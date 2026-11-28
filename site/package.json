@@ -1,0 +1,17 @@
+{
+  "name": "ytrec-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-catalog.mjs && astro build",
+    "dev": "node scripts/build-catalog.mjs && astro dev"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.0",
+    "astro": "^5.16.0",
+    "posthog-js": "^1.279.0",
+    "uqr": "^0.1.3",
+    "parse5": "^7.3.0"
+  }
+}

@@ -1,0 +1,1620 @@
+# Repo-static source table for curated feeds.
+sources:
+- id: openai
+  type: channel
+  external_id: UCXZCJLdBC09xxGZ6gcdrc6A
+  handle: OpenAI
+  display_name: OpenAI
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: anthropic
+  type: channel
+  external_id: UCrDwWp7EBBv4NwvScIpBDOA
+  handle: AnthropicAI
+  display_name: Anthropic
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: google-deepmind
+  type: channel
+  external_id: UCP7jMXSY2xbc3KCAE0MHQ-A
+  handle: GoogleDeepMind
+  display_name: Google DeepMind
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: ai-at-meta
+  type: channel
+  external_id: UC5qxlwEKM7-5YZudb24l0bg
+  handle: AIatMeta
+  display_name: AI at Meta
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: nvidia
+  type: channel
+  external_id: UCHuiy8bXnmK5nisYHUd1J5g
+  handle: nvidia
+  display_name: NVIDIA
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: hugging-face
+  type: channel
+  external_id: UCHlNU7kIZhRgSbhHvFoy72w
+  handle: huggingface
+  display_name: Hugging Face
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: stability-ai
+  type: channel
+  external_id: UCrhOqMww3ItTHOKxtYM56cg
+  handle: StabilityAI
+  display_name: Stability AI
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: midjourney
+  type: channel
+  external_id: UCldFPBqAVrok5DPUQeSMEqQ
+  handle: midjourney
+  display_name: Midjourney
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: deeplearning-ai
+  type: channel
+  external_id: UCcIXc5mJsHVYTZR1maL5l9w
+  handle: DeepLearningAI
+  display_name: DeepLearning.AI
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: mistral-ai
+  type: channel
+  external_id: UCRaz_dquopKtb4ptswKcxTA
+  handle: MistralAI
+  display_name: Mistral AI
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: cohere
+  type: channel
+  external_id: UCAKTUy0tz47ZY02DFpxMqoQ
+  handle: cohere
+  display_name: Cohere
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: perplexity
+  type: channel
+  external_id: UCTSqI4c58ffN6l5Mbdat6dg
+  handle: perplexity_ai
+  display_name: Perplexity
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: runway
+  type: channel
+  external_id: UCUBqu_z5uP0AZhYtuyFZB3g
+  handle: runwayml
+  display_name: Runway
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: elevenlabs
+  type: channel
+  external_id: UC-ew9TfeD887qUSiWWAAj1w
+  handle: ElevenLabs
+  display_name: ElevenLabs
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: character-ai
+  type: channel
+  external_id: UCwU4GDx7DC7eUVtgTuI4zeA
+  handle: character_ai
+  display_name: Character.AI
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: scale-ai
+  type: channel
+  external_id: UCAHS4cP-uIXdrpCsSfGq_OA
+  handle: scale_AI
+  display_name: Scale AI
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: together-ai
+  type: channel
+  external_id: UCgiSqzt-AFeQFa6-pAxTIvA
+  handle: togethercompute
+  display_name: Together AI
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: cursor
+  type: channel
+  external_id: UC6YYHJzM6PhZ2Yey9BQiUaw
+  handle: cursor_ai
+  display_name: Cursor
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: langchain
+  type: channel
+  external_id: UCC-lyoTfSrcJzA1ab3APAgw
+  handle: LangChain
+  display_name: LangChain
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: pinecone
+  type: channel
+  external_id: UCulYMQ-GOvXkDeoxFojwKQw
+  handle: pinecone
+  display_name: Pinecone
+  tier: 1
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: ai-engineer
+  type: channel
+  external_id: UCLKPca3kwwd-B59HNr-_lvA
+  handle: aiDotEngineer
+  display_name: AI Engineer
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: the-rundown-ai
+  type: channel
+  external_id: UC8LUzR34nNX8KH3Edd0un1g
+  handle: TheRundownAI
+  display_name: The Rundown AI
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: latent-space-ai
+  type: channel
+  external_id: UCxBcwypKK-W3GHd_RZ9FZrQ
+  handle: latentspacepod
+  display_name: Latent Space
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+  notes: AI whitelist channel; distinct from the podcast-whitelist Latent Space channel.
+- id: andrej-karpathy
+  type: channel
+  external_id: UCe4jUOmQPKMDvOkzJpDfMRQ
+  handle: karpathy
+  display_name: Andrej Karpathy
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: andrew-ng
+  type: channel
+  external_id: UC0nw93YVMDAuABkfDexpF2Q
+  handle: AndrewYNg
+  display_name: Andrew Ng
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: yann-lecun
+  type: channel
+  external_id: UCMU7l2bIv6MXlgJR3-E33Dw
+  handle: ylecun
+  display_name: Yann LeCun
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: francois-chollet
+  type: channel
+  external_id: UC820bCs6DQWEozZnLeBPpaQ
+  handle: fchollet
+  display_name: François Chollet
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: greg-brockman
+  type: channel
+  external_id: UCF3n5QTuQ6qel9kEZ6JWO7g
+  handle: gdb
+  display_name: Greg Brockman
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: jack-clark
+  type: channel
+  external_id: UCNFv-eBKW_xhTCiziy8zjJA
+  handle: jackclarkSF
+  display_name: Jack Clark
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: jim-fan
+  type: channel
+  external_id: UC4vr9HaKGCYLmmiCXnzac7A
+  handle: DrJimFan
+  display_name: Jim Fan
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: hardmaru
+  type: channel
+  external_id: UCw-ZrGIgic129_VsuwUHWFg
+  handle: hardmaru
+  display_name: hardmaru
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: lex-fridman
+  type: channel
+  external_id: UCSHZKyawb77ixDdsGog4iWA
+  handle: lexfridman
+  display_name: Lex Fridman
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+  - podcast
+- id: two-minute-papers
+  type: channel
+  external_id: UCbfYPyITQ-7l4upoX8nvctg
+  handle: twominutepapers
+  display_name: Two Minute Papers
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: sentdex
+  type: channel
+  external_id: UCfzlCWGWYyIQ0aLC5w48gBQ
+  handle: Sentdex
+  display_name: Sentdex
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: 3blue1brown
+  type: channel
+  external_id: UCYO_jab_esuFRV4b17AJtAw
+  handle: 3blue1brown
+  display_name: 3Blue1Brown
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: ai-explained
+  type: channel
+  external_id: UCNJ1Ymd5yFuUPtn21xtRbbw
+  handle: AIExplainedYT
+  display_name: AI Explained
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: siraj-raval
+  type: channel
+  external_id: UCWN3xxRkmTPmbKwht9FuE5A
+  handle: sirajraval
+  display_name: Siraj Raval
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: swyx
+  type: channel
+  external_id: UC50YKpKY_2Y86Qo4DZY3mMQ
+  handle: swyx
+  display_name: swyx
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: ethan-mollick
+  type: channel
+  external_id: UCuEvINOL2TLekZeeCk50Yug
+  handle: emollick
+  display_name: Ethan Mollick
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: rowan-cheung
+  type: channel
+  external_id: UCt6l0E-bBC1Z4d7C3qgh3cA
+  handle: rowancheung
+  display_name: Rowan Cheung
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: linus-ekenstam
+  type: channel
+  external_id: UCFnSHboIJpG6-hriXMyHvYg
+  handle: LinusEkenstam
+  display_name: Linus Ekenstam
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: mckay-wrigley
+  type: channel
+  external_id: UCXZFVVCFahewxr3est7aT7Q
+  handle: mckaywrigley
+  display_name: Mckay Wrigley
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+- id: dwarkesh
+  type: channel
+  external_id: UCXl4i9dYBrFOabk0xGmbkRA
+  handle: dwarkeshpatel
+  display_name: Dwarkesh
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: acquired
+  type: channel
+  external_id: UCyFqFYfTW2VoIQKylJ04Rtw
+  handle: acquiredfm
+  display_name: Acquired
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: lennys-podcast
+  type: channel
+  external_id: UC6t1O76G0jYXOAoYCm153dA
+  handle: LennysPodcast
+  display_name: Lenny's Podcast
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: 20vc
+  type: channel
+  external_id: UCf0PBRjhf0rF8fWBIxTuoWA
+  handle: 20vc
+  display_name: 20VC
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: latent-space-podcast
+  type: channel
+  external_id: UC_gbloeO227-3D_otwJUrGQ
+  handle: latentspace
+  display_name: Latent Space
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Podcast whitelist channel; distinct from the AI-whitelist Latent Space channel.
+- id: no-priors
+  type: channel
+  external_id: UCSI7h9hydQ40K5MJHnCrQvw
+  handle: NoPriorsPodcast
+  display_name: No Priors
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: silicon-valley-101
+  type: channel
+  external_id: UCd5AYYgeVHSO8eafpnkix6A
+  handle: SiliconValley101
+  display_name: 硅谷101
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: zhang-xiaojun
+  type: channel
+  external_id: UC3Sv1JuKpbOx3csUO8FAo5g
+  handle: xiaojunpodcast
+  display_name: 张小珺
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: latepost
+  type: channel
+  external_id: UCy5_zPTtj0aW8Tg8v3UpNNw
+  handle: latepost
+  display_name: 晚点 LatePost
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: luanfanshu
+  type: channel
+  external_id: UCQjFF8rhcydwOV7I4U9_YMQ
+  handle: luanfanshu
+  display_name: 乱翻书
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: Existing podcast whitelist.
+- id: npr-music
+  type: channel
+  external_id: UC4eYXhJI4-7wSWc8UNRwD4A
+  handle: nprmusic
+  display_name: NPR Music
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - music
+  notes: Existing music whitelist.
+- id: kexp
+  type: channel
+  external_id: UC3I2GFN_F8WudD_2jUZbojA
+  handle: kexp
+  display_name: KEXP
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - music
+  notes: Existing music whitelist.
+- id: colors
+  type: channel
+  external_id: UC2Qw1dzXDBAZPwS7zm37g8g
+  handle: COLORSxSTUDIOS
+  display_name: COLORS
+  tier: 3
+  daily_cap: 1
+  language: multi
+  status: active
+  topics:
+  - music
+  notes: Existing music whitelist.
+- id: cercle
+  type: channel
+  external_id: UCPKT_csvP72boVX0XrMtagQ
+  handle: Cercle
+  display_name: Cercle
+  tier: 3
+  daily_cap: 1
+  language: multi
+  status: active
+  topics:
+  - music
+  notes: Existing music whitelist.
+- id: boiler-room
+  type: channel
+  external_id: UCGBpxWJr9FNOcFYA5GkKrMg
+  handle: boilerroom
+  display_name: Boiler Room
+  tier: 3
+  daily_cap: 1
+  language: multi
+  status: active
+  topics:
+  - music
+  notes: Existing music whitelist.
+- id: bbc-radio-1
+  type: channel
+  external_id: UC-FQUIVQ-bZiefzBiQAa8Fw
+  handle: BBCRadio1
+  display_name: BBC Radio 1
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - music
+  notes: Existing music whitelist.
+- id: hacker-news
+  type: community
+  external_id: hn
+  display_name: Hacker News
+  tier: 4
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - community
+  notes: HN community source; no channel fetch.
+- id: lobsters
+  type: community
+  external_id: lobsters
+  display_name: Lobste.rs
+  tier: 4
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - community
+  endpoints:
+  - https://lobste.rs/domain/youtu.be.json
+  - https://lobste.rs/t/video.json
+  - https://lobste.rs/hottest.json
+  notes: Lobste.rs public JSON community consensus source; no login required.
+- id: crossroads-luoyonghao
+  type: channel
+  external_id: UC33VP_gIBzCVcEvaGKBocZA
+  handle: 罗永浩的十字路口
+  podcast_topic_gate: true
+  display_name: 罗永浩的十字路口
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: 45.5K subs; public upload 7d before 2026-11-11 (CrossRoads Ep.37). Chinese long-form talk channel.
+- id: stanford-hai
+  type: channel
+  external_id: UChugFTK0KyrES9terTid8vA
+  handle: stanfordhai
+  display_name: Stanford HAI
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - ai
+  notes: 36.5K subs; public upload 6d before 2026-11-11. Stanford HAI talks/conference series.
+- id: ycombinator
+  type: channel
+  external_id: UCcefcZRL2oaA_uBNeo5UOWg
+  handle: ycombinator
+  ai_topic_gate: true
+  display_name: Y Combinator
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+  notes: 2.43M subs; public upload 2d before 2026-11-11. Startup/AI speaker series.
+- id: a16z
+  type: channel
+  external_id: UC9cn0TuPq4dnbTY-CBsm8XA
+  handle: a16z
+  display_name: a16z
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+  notes: 308K subs; public upload 14h before 2026-11-11. AI/startup talks and interviews.
+- id: mit-csail
+  type: channel
+  external_id: UCBpxspUNl1Th33XbugiHJzw
+  handle: MITCSAIL
+  display_name: MIT CSAIL
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - ai
+  notes: 90.5K subs; public upload 3w before 2026-11-11. Research talks.
+- id: sequoia-capital
+  type: channel
+  external_id: UCWrF0oN6unbXrWsTN7RctTw
+  handle: sequoiacapital
+  display_name: Sequoia Capital
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - ai
+  notes: 257K subs; public upload 5d before 2026-11-11. Founder/AI interviews.
+- id: veritasium
+  type: channel
+  external_id: UCHnyfMqiRRG1u-2MsSQLbXA
+  handle: veritasium
+  display_name: Veritasium
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 21.4M subs; public upload 6d before 2026-11-11. Science explainers.
+- id: computerphile
+  type: channel
+  external_id: UC9-y-6csu5WGm29I7JiwpnA
+  handle: Computerphile
+  display_name: Computerphile
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 2.64M subs; public upload 5d before 2026-11-11. CS explainers.
+- id: ted
+  type: channel
+  external_id: UCAuUUnT6oDeKwE6v1NGQxug
+  handle: TED
+  display_name: TED
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 28M subs; public upload 14h before 2026-11-11. Talks.
+- id: long-now
+  type: channel
+  external_id: UCT1yd7gEOrja_gecmA1lT0Q
+  handle: longnow
+  display_name: The Long Now Foundation
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 141K subs; public upload 6d before 2026-11-11. Long-form talks.
+- id: computer-history-museum
+  type: channel
+  external_id: UCHDr4RtxwA1KqKGwxgdK4Vg
+  handle: ComputerHistory
+  display_name: Computer History Museum
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 180K subs; public upload 4d before 2026-11-11. Computing history.
+- id: kurzgesagt
+  type: channel
+  external_id: UCsXVk37bltHxD1rDPwtNM8Q
+  handle: kurzgesagt
+  display_name: Kurzgesagt – In a Nutshell
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 25.8M subs; public upload 15h before 2026-11-11. Science animation.
+- id: numberphile
+  type: channel
+  external_id: UCoxcjq-8xIDTYp3uz647V5A
+  handle: numberphile
+  display_name: Numberphile
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 4.79M subs; public upload 1d before 2026-11-11. Mathematics.
+- id: pbs-space-time
+  type: channel
+  external_id: UC7_gcs09iThXybpVgjHZ_7g
+  handle: pbsspacetime
+  display_name: PBS Space Time
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 3.54M subs; public upload 5d before 2026-11-11. Physics/space.
+- id: usenix
+  type: channel
+  external_id: UC4-GrpQBx6WCGwmwozP744Q
+  handle: UsenixOrg
+  display_name: USENIX
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 42.8K subs; public upload 1d before 2026-11-11. Systems conference talks.
+- id: stanford-gsb
+  type: channel
+  external_id: UCGwuxdEeCf0TIA2RbPOj-8g
+  handle: stanfordgsb
+  display_name: Stanford Graduate School of Business
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: 2.81M subs; public upload 4d before 2026-11-11. Business/tech talks.
+- id: harvard-business-review
+  type: channel
+  external_id: UCWo4IA01TXzBeGJJKWHOG9g
+  handle: harvardbusinessreview
+  display_name: Harvard Business Review
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 1.68M subs; public upload 12h before 2026-11-11. Business/tech interviews.
+- id: knowledge-project
+  type: channel
+  external_id: UCLtTf_uKt0Itd0NG7txrwXA
+  handle: tkppodcast
+  display_name: The Knowledge Project Podcast
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  - podcast
+  notes: 468K subs; public upload 19h before 2026-11-11. Long-form interviews.
+- id: hard-fork
+  type: channel
+  external_id: UCZcR2SVWaGWNlMqPxvQS3vw
+  handle: hardfork
+  display_name: Hard Fork
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  - podcast
+  notes: 77.4K subs; public upload 15h before 2026-11-11. Tech journalism.
+- id: steve-mould
+  type: channel
+  external_id: UCEIwxahdLz7bap-VDs9h35A
+  handle: SteveMould
+  display_name: Steve Mould
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 3.62M subs; public upload 10d before 2026-11-11. Science explainers.
+- id: sabine-hossenfelder
+  type: channel
+  external_id: UC1yNl2E66ZzKApQdRuTQ4tw
+  handle: SabineHossenfelder
+  display_name: Sabine Hossenfelder
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 1.79M subs; public upload 1d before 2026-11-11. Physics.
+- id: minutephysics
+  type: channel
+  external_id: UCUHW94eEFW7hkUMVaZz4eDg
+  handle: minutephysics
+  display_name: minutephysics
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - editorial
+  notes: 5.99M subs; public upload 12d before 2026-11-11. Physics animation.
+- id: stanford-online
+  type: channel
+  external_id: UCBa5G_ESCn8Yd4vw5U-gIcg
+  handle: stanfordonline
+  display_name: Stanford Online
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - ai
+  notes: Stanford School of Engineering & AI courses/seminars (>=20m).
+- id: mit-opencourseware
+  type: channel
+  external_id: UCEBb1b_L6zDS3xTUrIALZOw
+  handle: mitocw
+  display_name: MIT OpenCourseWare
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: MIT OpenCourseWare full university lectures (>=20m).
+- id: cmu-database-group
+  type: channel
+  external_id: UCHnBsf2rH-K7pn09rb3qvkA
+  handle: CMUDatabaseGroup
+  display_name: CMU Database Group
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: Carnegie Mellon database systems lectures & seminars (>=20m).
+- id: carnegie-mellon
+  type: channel
+  external_id: UCf-COwmdNelXvbj-KaMCuLw
+  handle: CarnegieMellonU
+  display_name: Carnegie Mellon University
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: Carnegie Mellon University research talks & lectures (>=20m).
+- id: stanford-university
+  type: channel
+  external_id: UC-EnprmCZ3OXyAoG7vjVNCA
+  handle: stanford
+  display_name: Stanford
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: Stanford University lectures & seminars (>=20m).
+- id: uc-television
+  type: channel
+  external_id: UCh6KFtW4a4Ozr81GI1cxaBQ
+  handle: UCTV
+  display_name: University of California Television (UCTV)
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: UC system academic lectures & symposia (>=20m).
+- id: harvard-cs50
+  type: channel
+  external_id: UCcabW7890RKJzL968QWEykA
+  handle: cs50
+  display_name: CS50
+  tier: 2
+  daily_cap: 1
+  language: en
+  status: active
+  source_group: university
+  source_badge: 高校公开课
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: Harvard CS50 computer science lectures & seminars (>=20m).
+- id: diary-of-a-ceo
+  type: channel
+  external_id: UCGq-a57w-aPwyi3pW7XLiHw
+  handle: TheDiaryOfACEO
+  display_name: The Diary Of A CEO
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Long-form business/founder/psychology interviews (>=30m podcast gate filters Shorts).
+- id: my-first-million
+  type: channel
+  external_id: UCyaN6mg5u8Cjy2ZI4ikWaug
+  handle: MyFirstMillionPod
+  display_name: My First Million
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Business ideas and startup conversations.
+- id: all-in-podcast
+  type: channel
+  external_id: UCESLZhusAkFfsNsApnjF_Cg
+  handle: allin
+  display_name: All-In Podcast
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, 1.18M subs, active 2026-11-26). Weekly tech, VC, and macro roundtable.
+- id: bg2-pod
+  type: channel
+  external_id: UC-yRDvpR99LUc5l7i7jLzew
+  handle: Bg2Pod
+  display_name: Bg2 Pod
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, 106K subs, active 2026-10-22). Tech investing and AI market deep dives.
+- id: huberman-lab
+  type: channel
+  external_id: UC2D2CMWXMOVWx7giW1n3LIg
+  handle: hubermanlab
+  display_name: Huberman Lab
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, 8.05M subs, active 2026-11-27). Science and neuroscience long-form interviews (>=30m podcast gate filters Shorts).
+- id: tim-ferriss
+  type: channel
+  external_id: UCznv7Vf9nBdJYvBagFdAHWw
+  handle: timferriss
+  display_name: Tim Ferriss
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, 1.79M subs, active 2026-11-27). Long-form interviews with world-class performers and founders.
+- id: crossing-koji
+  type: channel
+  external_id: UCqoy3g7ZH24j2mLOq_nbKrQ
+  handle: kojiyang
+  display_name: 十字路口 Crossing
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, 9.32K subs, active 2026-11-24). Chinese AI and founder deep interviews by Koji杨远骋.
+- id: shengfm
+  type: channel
+  external_id: UC3OAvZbMjwvtwCTePkwZiCg
+  handle: shengfm
+  display_name: 声动活泼
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, 4.64K subs, active 2026-11-27). Chinese tech, business, and finance long-form podcast.
+- id: thirteen-talks
+  type: channel
+  external_id: UC7eBKmeAz99qswOcm3VxOow
+  handle: THIRTEENTALKS
+  display_name: 十三邀 Thirteen Talks
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  topics:
+  - podcast
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, seasonal uploads; >=30m podcast gate filters short trailers). Chinese long-form cultural and thinker interviews.
+- id: johnny-harris
+  type: channel
+  external_id: UCmGSJVG3mCRXVOP4yZrU1Dw
+  handle: johnnyharris
+  display_name: Johnny Harris
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - editorial
+  - myspace:wanderlust
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-19). Visual investigative documentaries (>=10m).
+- id: coldfusion
+  type: channel
+  external_id: UC4QZ_LsYcvcq7qOsOhpAX4A
+  handle: ColdFusion
+  display_name: ColdFusion
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - editorial
+  - myspace:business-investing
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-28). Tech history and business documentaries (>=10m).
+- id: wendover-productions
+  type: channel
+  external_id: UC9RM-iSvTu1uPJb8X5yp3EQ
+  handle: Wendoverproductions
+  display_name: Wendover Productions
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - editorial
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-21). Logistics, aviation, and economics explainers (>=10m).
+- id: vox
+  type: channel
+  external_id: UCLXo7UDZvByw2ixzpQCufnA
+  handle: Vox
+  display_name: Vox
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - editorial
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, 12.7M subs, active 2026-11-26). Visual journalism and explainers (>=8m).
+- id: asianometry
+  type: channel
+  external_id: UC1LpsuAUaKoMzzJSEt5WImw
+  handle: Asianometry
+  display_name: Asianometry
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - editorial
+  - myspace:business-investing
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-22). Semiconductors, tech history, and East Asian industry deep dives (>=10m).
+- id: xiao-lin-shuo
+  type: channel
+  external_id: UCilwQlk62k1z7aUEZPOB6yw
+  handle: xiao_lin_shuo
+  display_name: 小Lin说
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - editorial
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-19). Approachable Chinese business, macro, and company case studies (>=10m).
+- id: mediastorm
+  type: channel
+  external_id: UC2cRwTuSWxxEtrRnT4lrlQA
+  handle: mediastorm6801
+  display_name: 影视飓风 Mediastorm
+  tier: 3
+  daily_cap: 1
+  language: zh
+  status: active
+  min_duration_seconds: 1200
+  topics:
+  - editorial
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-28). Long-form Chinese tech/creative documentaries and founder interviews (>=20m filters short reviews).
+- id: patrick-boyle
+  type: channel
+  external_id: UCASM0cgfkJxQ1ICmRilfHLw
+  handle: PatrickBoyleOnFinance
+  display_name: Patrick Boyle
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:business-investing
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-21). Hedge fund manager on finance history, bubbles, and markets (>=10m).
+- id: the-plain-bagel
+  type: channel
+  external_id: UCFCEuCsyWP0YkP3CZ3Mr01Q
+  handle: ThePlainBagel
+  display_name: The Plain Bagel
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:business-investing
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Investing fundamentals and financial literacy (>=10m).
+- id: ben-felix
+  type: channel
+  external_id: UCDXTQ8nWmx_EhZ2v-kp7QxA
+  handle: BenFelixCSI
+  display_name: Ben Felix
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:business-investing
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-10-18). Evidence-based investing and rational finance (>=10m).
+- id: principles-by-ray-dalio
+  type: channel
+  external_id: UCqvaXJ1K3HheTPNjH-KpwXQ
+  handle: principlesbyraydalio
+  display_name: Principles by Ray Dalio
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:business-investing
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-26). Macro debt cycles and economic frameworks (>=10m).
+- id: mark-rober
+  type: channel
+  external_id: UCY1kMZp36IQSyNx_9h4mpCg
+  handle: MarkRober
+  display_name: Mark Rober
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:maker
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Engineering builds, glitter bombs, and playful science (>=8m).
+- id: stuff-made-here
+  type: channel
+  external_id: UCj1VqrHhDte54oLgPG4xpuQ
+  handle: StuffMadeHere
+  display_name: Stuff Made Here
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:maker
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-01). Precision mechanical inventions and robotics (>=8m).
+- id: diy-perks
+  type: channel
+  external_id: UCUQo7nzH1sXVpzL92VesANw
+  handle: DIYPerks
+  display_name: DIY Perks
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:maker
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-09-29). Creative optical, acoustic, and hardware mods (>=8m).
+- id: simone-giertz
+  type: channel
+  external_id: UC3KEoMzNz8eYnwBC34RaKCQ
+  handle: simonegiertz
+  display_name: Simone Giertz
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:maker
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Imaginative maker builds and playful design (>=8m).
+- id: primitive-technology
+  type: channel
+  external_id: UCAL3JXZSzSm8AlZyD3nQdBA
+  handle: primitivetechnology9550
+  display_name: Primitive Technology
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:maker
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-10-01). Wilderness craft and material fabrication from scratch (>=8m).
+- id: strange-parts
+  type: channel
+  external_id: UCO8DQrSp5yEP937qNqTooOw
+  handle: StrangeParts
+  display_name: Strange Parts
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:maker
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-14). Hardware adventures and global supply chain journeys (>=8m).
+- id: technology-connections
+  type: channel
+  external_id: UCy0tKL1T7wFoYcxCe0xjN6Q
+  handle: TechnologyConnections
+  display_name: Technology Connections
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:how-things-work
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-19). Deep dives into everyday appliances and hidden engineering (>=8m).
+- id: tom-scott
+  type: channel
+  external_id: UCBa659QWEk1AI4Tg--mrJ2A
+  handle: TomScottGo
+  display_name: Tom Scott
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:how-things-work
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-23). Curious places, infrastructure, and how things work (>=8m).
+- id: practical-engineering
+  type: channel
+  external_id: UCMOqf8ab-42UUQIdVoKwjlQ
+  handle: PracticalEngineeringChannel
+  display_name: Practical Engineering
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:how-things-work
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-17). Civil infrastructure, dams, grids, and failure analysis (>=8m).
+- id: real-engineering
+  type: channel
+  external_id: UCR1IuLEqb6UEA_zQ81kwXfg
+  handle: RealEngineering
+  display_name: Real Engineering
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:how-things-work
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-07). Aerospace, energy, and megastructure engineering (>=8m).
+- id: branch-education
+  type: channel
+  external_id: UCdp4_l1vPmpN-gDbUwhaRUQ
+  handle: BranchEducation
+  display_name: Branch Education
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:how-things-work
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-19). 3D visual breakdowns of semiconductors and modern hardware (>=8m).
+- id: last-week-tonight
+  type: channel
+  external_id: UC3XTzVzaHQEd30rQbuvCtTQ
+  handle: LastWeekTonight
+  display_name: Last Week Tonight
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:comedy-talk
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-20). Sharp satirical deep dives with John Oliver (>=8m).
+- id: team-coco
+  type: channel
+  external_id: UCi7GJNg51C3jgmYTUwqoUXA
+  handle: TeamCoco
+  display_name: Team Coco
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:comedy-talk
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Conan O'Brien interviews, remotes, and comedy sketches (>=8m).
+- id: the-daily-show
+  type: channel
+  external_id: UCwWhs_6x42TyRM4Wstoq8HA
+  handle: TheDailyShow
+  display_name: The Daily Show
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:comedy-talk
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Jon Stewart and late-night topical satire (>=8m).
+- id: comedy-central-stand-up
+  type: channel
+  external_id: UCtw7q4SyOeoCwM1i_3x8lDg
+  handle: standup
+  display_name: Comedy Central Stand-Up
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 480
+  topics:
+  - myspace:comedy-talk
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Curated stand-up comedy sets (>=8m).
+- id: yes-theory
+  type: channel
+  external_id: UCvK4bOhULCpmLabd2pDMtnA
+  handle: YesTheory
+  display_name: Yes Theory
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 720
+  topics:
+  - myspace:wanderlust
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-22). Cinematic human-connection travel stories (>=12m).
+- id: abroad-in-japan
+  type: channel
+  external_id: UCHL9bfHTxCMi-7vfxQ-AYtg
+  handle: AbroadinJapan
+  display_name: Abroad in Japan
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 720
+  topics:
+  - myspace:wanderlust
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). In-depth cultural travel documentaries in Japan (>=12m).
+- id: life-where-im-from
+  type: channel
+  external_id: UCqwxJts-6yF33rupyF_DCsA
+  handle: LifeWhereImFrom
+  display_name: Life Where I'm From
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 720
+  topics:
+  - myspace:wanderlust
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-07-21). Everyday life, cities, and culture across countries (>=12m).
+- id: kara-and-nate
+  type: channel
+  external_id: UC4ijq8Cg-8zQKx8OH12dUSw
+  handle: KaraandNate
+  display_name: Kara and Nate
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 720
+  topics:
+  - myspace:wanderlust
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-21). Long-form global travel adventures (>=12m).
+- id: bbc-earth
+  type: channel
+  external_id: UCwmZiChSryoWQCZMIQezgTg
+  handle: bbcearth
+  display_name: BBC Earth
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:nature-wild
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-27). Wildlife and natural history documentaries (>=10m).
+- id: national-geographic
+  type: channel
+  external_id: UCpVm7bg6pXKo1Pr6k5kxG9A
+  handle: NatGeo
+  display_name: National Geographic
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:nature-wild
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-28). Nature, science, and expedition documentaries (>=10m).
+- id: kraig-adams
+  type: channel
+  external_id: UCpnuadQ_w3r6f4Q_NRlqd-w
+  handle: KraigAdams
+  display_name: Kraig Adams
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:nature-wild
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-22). Minimalist 4K solo hiking and wilderness films (>=10m).
+- id: free-documentary-nature
+  type: channel
+  external_id: UCQtW2oz8ec8pHjjxawujNjg
+  handle: FreeDocumentaryNature
+  display_name: Free Documentary - Nature
+  tier: 3
+  daily_cap: 1
+  language: en
+  status: active
+  min_duration_seconds: 600
+  topics:
+  - myspace:nature-wild
+  notes: Verified 2026-11-28 via YouTube RSS (HTTP 200, active 2026-11-28). Full-length wildlife and Earth documentaries (>=10m).
+

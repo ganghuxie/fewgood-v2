@@ -1,0 +1,120 @@
+{
+  "stories": [
+    {
+      "short_id": "lb0001",
+      "title": "Randy Pausch's Last Lecture: Achieving Your Childhood Dreams",
+      "url": "https://www.youtube.com/watch?v=ji5_MqicxSo",
+      "score": 42,
+      "comment_count": 9,
+      "comments_url": "https://lobste.rs/s/lb0001/randy_pausch_last_lecture",
+      "submitter_user": "systems_eng",
+      "description_plain": "Timeless lecture on time management, engineering craft, and pursuing big goals.",
+      "tags": ["video", "culture"],
+      "created_at": "2026-11-26T08:00:00.000Z"
+    },
+    {
+      "short_id": "lb0002",
+      "title": "CMU Database Systems: Query Optimization & Vectorized Execution",
+      "url": "https://youtu.be/m6bCmuDb001",
+      "score": 38,
+      "comment_count": 14,
+      "comments_url": "https://lobste.rs/s/lb0002/cmu_database_vectorized_execution",
+      "submitter_user": "andy_p",
+      "description_plain": "Deep dive into volcano vs vectorized execution models with real DuckDB/Velox benchmarks.",
+      "tags": ["databases", "video"],
+      "created_at": "2026-11-27T11:30:00.000Z"
+    },
+    {
+      "short_id": "lb0003",
+      "title": "Writing a Lock-Free Ring Buffer in Rust and C++20",
+      "url": "https://www.youtube.com/watch?v=m6bRustRf02",
+      "score": 27,
+      "comment_count": 7,
+      "comments_url": "https://lobste.rs/s/lb0003/lock_free_ring_buffer",
+      "submitter_user": "rustacean",
+      "description_plain": "Careful walkthrough of acquire-release memory ordering and cache-line padding.",
+      "tags": ["rust", "systems", "video"],
+      "created_at": "2026-11-27T18:45:00.000Z"
+    },
+    {
+      "short_id": "lb0004",
+      "title": "Quick 3-minute CLI Demo",
+      "url": "https://www.youtube.com/watch?v=m6bShort003",
+      "score": 22,
+      "comment_count": 2,
+      "comments_url": "https://lobste.rs/s/lb0004/quick_cli_demo",
+      "submitter_user": "cli_dev",
+      "description_plain": "Too short for long-form curation.",
+      "tags": ["video"],
+      "created_at": "2026-11-28T01:00:00.000Z"
+    },
+    {
+      "short_id": "lb0005",
+      "title": "Niche Debugging Stream",
+      "url": "https://www.youtube.com/watch?v=m6bLowScore",
+      "score": 5,
+      "comment_count": 1,
+      "comments_url": "https://lobste.rs/s/lb0005/niche_debugging_stream",
+      "submitter_user": "dbg_user",
+      "description_plain": "Below standalone score threshold.",
+      "tags": ["video"],
+      "created_at": "2026-11-28T03:00:00.000Z"
+    }
+  ],
+  "metadata": {
+    "m6bCmuDb001": {
+      "id": "m6bCmuDb001",
+      "title": "CMU Database Systems: Query Optimization & Vectorized Execution",
+      "channel": "CMU Database Group",
+      "channel_id": "UCHnBsf2rH-K7pn09rb3qvkA",
+      "published_at": "2026-11-20T15:00:00Z",
+      "default_audio_language": "en",
+      "duration_seconds": 4380,
+      "view_count": 28400,
+      "like_count": 1420,
+      "comment_count": 95,
+      "has_captions": true,
+      "has_chapters": true,
+      "source_group": "university",
+      "source_badge": "高校公开课"
+    },
+    "m6bRustRf02": {
+      "id": "m6bRustRf02",
+      "title": "Writing a Lock-Free Ring Buffer in Rust and C++20",
+      "channel": "Systems Craft",
+      "channel_id": "UCsystemsCraft00000000001",
+      "published_at": "2026-11-22T10:00:00Z",
+      "default_audio_language": "en",
+      "duration_seconds": 1920,
+      "view_count": 15600,
+      "like_count": 880,
+      "comment_count": 64,
+      "has_captions": true,
+      "has_chapters": true
+    },
+    "m6bShort003": {
+      "id": "m6bShort003",
+      "title": "Quick 3-minute CLI Demo",
+      "channel": "CLI Tools",
+      "channel_id": "UCcliTools0000000000001",
+      "published_at": "2026-11-25T10:00:00Z",
+      "default_audio_language": "en",
+      "duration_seconds": 180,
+      "view_count": 3200,
+      "like_count": 140,
+      "comment_count": 12
+    },
+    "m6bLowScore": {
+      "id": "m6bLowScore",
+      "title": "Niche Debugging Stream",
+      "channel": "Debug Lab",
+      "channel_id": "UCdebugLab0000000000001",
+      "published_at": "2026-11-25T12:00:00Z",
+      "default_audio_language": "en",
+      "duration_seconds": 2400,
+      "view_count": 1100,
+      "like_count": 40,
+      "comment_count": 5
+    }
+  }
+}

@@ -1,0 +1,65 @@
+---
+import Layout from './Layout.astro';
+import { SITE_NAME } from '../lib/brand.mjs';
+const { kind, title, empty } = Astro.props;
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<Layout title={`${title} · ${SITE_NAME}`}><section class="library-page" data-kind={kind} data-base={base}><div class="library-heading"><a class="library-back" href={base || '/'} aria-label="返回">‹ 返回</a><h1>{title}</h1>{kind === 'history' && <button class="clear" data-clear>清空历史</button>}</div><p class="empty" data-empty>{empty}</p><div class="video-grid library-list" data-list></div></section></Layout>
+<script>
+ import { KEYS, list as libraryList, migrate, remove, set, markWatchLaterSeen, updateBadges, watchLaterItems } from '../scripts/library.js';
+ import { CARD_THUMB_SIZES, renderDurationBadgeHtml, thumbFallbackAttr, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';
+ const root = document.querySelector('[data-kind]'), kind = root.dataset.kind, key = KEYS[kind], base = root.dataset.base;
+ const list = root.querySelector('[data-list]'), empty = root.querySelector('[data-empty]');
+ const esc = value => String(value || '').replace(/[&<>"]/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[char]));
+ const renderable = item => item?.id !== undefined && item?.id !== null && String(item.id).trim() !== '';
+ const readItems = () => (kind === 'watchLater' ? watchLaterItems() : libraryList(key)).filter(renderable);
+ const avatar = (channel, name) => { const title = channel?.title || name || '频道'; const letter = [...title.trim()][0] || '频'; let hash = 0; for (const character of title) hash = (hash * 31 + character.codePointAt(0)) >>> 0; const color = ['#d14b4b', '#b06b2f', '#8a6d1d', '#4f8a3d', '#357a8a', '#5367a6', '#7a5795'][hash % 7]; const rawThumb = String(channel?.thumbnail || '').replace(/=s\d+/, '=s88'); const thumbnail = rawThumb && rawThumb.startsWith('/') && base && !rawThumb.startsWith(`${base}/`) ? `${base}${rawThumb}` : rawThumb; const fallback = `<span class="channel-avatar channel-avatar-letter" style="background-color:${color}" aria-hidden="true">${esc(letter)}</span>`; const img = thumbnail ? `<img class="channel-avatar" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;" src="${esc(thumbnail)}" alt="">` : ''; return `<span class="channel-avatar-wrap">${fallback}${img}</span>`; };
+ let seenObserver;
+ const observeSeen = () => {
+   if (kind !== 'watchLater') return;
+   seenObserver?.disconnect();
+   seenObserver = new IntersectionObserver(entries => {
+     entries.forEach(entry => {
+       if (!entry.isIntersecting || entry.intersectionRatio < 0.6) return;
+       const id = entry.target.getAttribute('data-id');
+       if (markWatchLaterSeen(id)) updateBadges();
+       seenObserver.unobserve(entry.target);
+     });
+   }, { threshold: 0.6 });
+   list.querySelectorAll('article[data-id]').forEach(node => seenObserver.observe(node));
+ };
+ let zhMap = {};
+ const render = snapshots => {
+   empty.hidden = snapshots.length > 0;
+   list.innerHTML = snapshots.map(video => {
+     const z = zhMap[video.id] || {};
+     const title = z.title_zh || video.title || video.id;
+     const meta = videoMetaHtml({ channel: video.channel, views: video.views, publishedAt: video.published_at });
+     return `<article class="video-card" data-id="${esc(video.id)}"><a class="card-link" href="${base}/v/${encodeURIComponent(video.id)}/"><div class="thumbnail"><span class="thumb-fallback" aria-hidden="true"><span class="thumb-fallback-channel">${esc(video.channel || '')}</span><strong class="thumb-fallback-title">${esc(title)}</strong></span><img loading="lazy" src="${esc(thumbFor(video))}" srcset="${esc(thumbSrcset(video))}" sizes="${CARD_THUMB_SIZES}" ${thumbFallbackAttr(video.id)} alt="">${renderDurationBadgeHtml(video.duration, { hideZero: true })}<button class="watch-later-action" type="button" data-watch-later data-id="${esc(video.id)}" data-title="${esc(title)}" data-channel="${esc(video.channel || '')}" data-duration="${Number(video.duration) || 0}" data-published-at="${esc(video.published_at || '')}" data-tooltip="稍后再看" aria-label="稍后再看" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></button></div><div class="video-info">${avatar({thumbnail: video.avatar}, video.channel)}<div class="video-copy"><h2 class="video-title">${esc(title)}</h2><p class="video-meta">${meta}</p></div></div></a><button class="remove" aria-label="移除" data-remove="${esc(video.id)}" type="button">×</button></article>`;
+   }).join('');
+   list.querySelectorAll('[data-remove]').forEach(button => button.onclick = event => { event.preventDefault(); event.stopPropagation(); remove(key, button.dataset.remove); render(readItems()); });
+   document.dispatchEvent(new Event('youtuber:library-change'));
+   observeSeen();
+   updateBadges();
+ };
+ Promise.all([
+   fetch(`${base}/catalog.json`).then(response => response.json()),
+   fetch(`${base}/channels.json`).then(response => response.json()),
+   fetch(`${base}/zh.json`).then(response => response.ok ? response.json() : {videos: {}}).catch(() => ({videos: {}})),
+ ]).then(([catalog, channelData, zhData]) => {
+   zhMap = zhData.videos || {};
+   migrate(key, catalog, channelData);
+   render(readItems());
+ }).catch(() => render(readItems()));
+ root.querySelector('[data-clear]')?.addEventListener('click', () => { set(key, []); render([]); });
+</script>
+<style>
+.library-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.library-heading h1{font-size:26px;margin:0}.clear{border:0;background:#f2f2f2;border-radius:18px;padding:9px 14px;cursor:pointer;color:#0f0f0f}.empty{color:#606060;padding:36px 0;text-align:center}
+.library-back{color:#0f0f0f;text-decoration:none;font-size:14px}@media(max-width:767px){.library-heading{justify-content:flex-start;gap:12px}.library-heading h1{font-size:22px}.library-heading .clear{margin-left:auto}.library-list{grid-template-columns:1fr;gap:12px}.library-list .video-card{display:grid;grid-template-columns:140px minmax(0,1fr);gap:10px}.library-list .thumbnail{grid-row:1}.library-list .video-info{padding:0;grid-template-columns:1fr}.library-list .channel-avatar-wrap,.library-list .channel-avatar{display:none}.library-list .video-title{min-height:0;font-size:14px;line-height:19px}.library-list .video-meta{font-size:12px}.library-list .remove{opacity:1!important;width:26px!important;height:26px!important;font-size:18px!important}}
+:global(.library-list article){position:relative}
+:global(.library-list .card-link){display:block;color:#0f0f0f;text-decoration:none}
+:global(.library-list .video-title){color:#0f0f0f;text-decoration:none}
+:global(.library-list .remove){position:absolute;right:8px;top:8px;border:0;background:#0f0f0fcc;color:#fff;width:32px;height:32px;border-radius:50%;font-size:22px;line-height:28px;cursor:pointer;opacity:0;transition:opacity .15s}
+:global(.library-list article:hover .remove){opacity:1}
+:global(.library-list .remove:hover){background:#cc0000}
+</style>

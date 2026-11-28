@@ -1,0 +1,141 @@
+---
+import Layout from '../components/Layout.astro';
+import { SITE_NAME } from '../lib/brand.mjs';
+import { SHARE_ORIGIN } from '../lib/share.mjs';
+const homeHref = import.meta.env.BASE_URL || '/';
+const basePrefix = homeHref.replace(/\/$/, '');
+const rssFeeds = [
+  {
+    key: 'picks',
+    label: '全站精选',
+    desc: '每周精选长视频 + HN 社区经典',
+    href: `${basePrefix}/rss.xml`,
+    canonical: `${SHARE_ORIGIN}/rss.xml`,
+  },
+  {
+    key: 'community',
+    label: 'HN 社区推荐',
+    desc: '按最新入选排序的 Hacker News 高赞长视频',
+    href: `${basePrefix}/community/rss.xml`,
+    canonical: `${SHARE_ORIGIN}/community/rss.xml`,
+  },
+];
+---
+<Layout title={`关于 · ${SITE_NAME}`} active="about" description="fewgood. 关于本站">
+  <article class="about">
+    <h1>关于 {SITE_NAME}</h1>
+    <p class="about-subtitle">a few good videos · 告别无尽刷屏，只看好内容</p>
+
+    <section>
+      <h2>为什么做 fewgood？</h2>
+      <p>如今的视频平台充斥着算法推送、标题党与无休止的信息流，不知不觉就消耗掉数个小时，却很难留下真正有价值的收获。</p>
+      <p>fewgood（取意 a few good videos）是为那些厌倦了算法茧房的人做的。</p>
+      <p>我们相信好内容不该靠“刷”。每天少看一点，看精一点；把选择权从算法手里拿回来，交还给你自己。</p>
+    </section>
+
+    <section>
+      <h2>我们给你的三个承诺</h2>
+      <ul class="about-list">
+        <li><strong>少而精，拒绝信息过载：</strong>这里没有无限下拉的推荐瀑布流。每天只精选数条长视频，看完就能安心关闭网页，不绑架你的生活。</li>
+        <li><strong>高信噪比的硬核来源：</strong>内容不依赖单一平台的内部算法热度，而是结合 Hacker News 等深度讨论社区的高赞共识与跨领域推荐，确保每条内容都有被观看的理由。</li>
+        <li><strong>纯净、克制、诚实：</strong><p>关于视频广告的诚实说明：视频通过 YouTube 官方播放器嵌入展示，原片自带的创作者贴片广告由官方决定，我们无法也不去拦截，但本站绝不额外向你推销任何无关杂质。</p></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>隐私与数据承诺</h2>
+      <p>我的空间的订阅栏目默认仅保存在当前设备；在头像菜单里可以看到这项设置说明。登录后，视频库与订阅配置才会按账号同步。</p>
+      <p>你的个人数据属于你，我们不做用户画像追踪：</p>
+      <p>站内点击播放后会通过 YouTube 官方标准播放器加载，播放体验与 Cookie 受 YouTube 服务及其政策影响。</p>
+      <ul class="about-list">
+        <li><strong>本地优先：</strong>未登录时，你的播放记录、收藏和稍后看 100% 仅保存在你当前浏览器的本地存储（localStorage），不会同步到我们的数据库。</li>
+        <li><strong>跨端同步：</strong>登录后，你的配置会通过加密连接同步到云端数据库，仅用于多端使用，绝不用于任何推荐算法建模。</li>
+        <li><strong>访问统计：</strong>我们用 PostHog 和 Cloudflare Web Analytics 统计页面浏览、点击和搜索，只用来改进产品，不做用户画像；PostHog 会尊重「请勿追踪」设置。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>版权与内容归属</h2>
+      <ul class="about-list">
+        <li>fewgood 严格基于 YouTube Data API 构建，通过官方标准播放器呈现。</li>
+        <li>视频的所有播放量、广告分成与知识产权完整归原创作者所有。我们做的是内容策展与发现索引，而不是搬运。</li>
+      </ul>
+    </section>
+
+    <section class="about-cta">
+      <h2>开启今天的发现</h2>
+      <p>不必在海量视频里迷失，从今天精选的几条开始看起。</p>
+      <a class="cta-button" href={homeHref}>前往精选</a>
+    </section>
+
+    <section id="rss">
+      <h2>RSS 订阅</h2>
+      <p>如果你习惯用 RSS 阅读器追踪更新，可以直接订阅下面两个地址：</p>
+      <div class="about-rss-list">
+        {rssFeeds.map(feed => (
+          <div class="about-rss-item">
+            <div class="about-rss-info">
+              <strong>{feed.label}</strong>
+              <span class="about-rss-desc">{feed.desc}</span>
+              <code class="about-rss-url">{feed.canonical}</code>
+            </div>
+            <div class="about-rss-actions">
+              <a class="about-rss-open" href={feed.href}>打开</a>
+              <button type="button" class="about-rss-copy" data-rss-copy={feed.canonical}>复制地址</button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section id="feedback">
+      <h2>交流与反馈</h2>
+      <p>fewgood 是一个持续生长的独立产品，如果你有想看的频道、好点子或遇到了 Bug：</p>
+      <ul class="about-list">
+        <li><strong>邮箱：</strong><a href="mailto:hello@fewgood.io">hello@fewgood.io</a></li>
+        <li><strong>GitHub：</strong><a href="https://github.com/ganghuxie/fewgood/issues" target="_blank" rel="noopener noreferrer">github.com/ganghuxie/fewgood/issues</a></li>
+      </ul>
+    </section>
+  </article>
+</Layout>
+<script>
+  const copyText = async value => {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(value);
+      return;
+    }
+    const field = document.createElement('textarea');
+    field.value = value;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.opacity = '0';
+    document.body.append(field);
+    field.select();
+    const ok = document.execCommand('copy');
+    field.remove();
+    if (!ok) throw new Error('copy');
+  };
+
+  document.querySelectorAll('[data-rss-copy]').forEach(button => {
+    let timer;
+    button.addEventListener('click', async () => {
+      const value = button.dataset.rssCopy || '';
+      if (!value) return;
+      try {
+        await copyText(value);
+        button.textContent = '已复制';
+        button.classList.add('is-copied');
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          button.textContent = '复制地址';
+          button.classList.remove('is-copied');
+        }, 2000);
+      } catch {
+        button.textContent = '请手动复制';
+      }
+    });
+  });
+</script>
+<style>
+.about{max-width:760px;margin:auto}.about h1{font-size:28px;margin:0 0 6px}.about-subtitle{color:#606060;margin:0 0 28px}.about section{margin:0 0 24px}.about h2{font-size:18px;margin:0 0 8px}.about p{margin:0;line-height:1.7}.about p+p,.about p+.about-list,.about-list+p{margin-top:10px}.about-list{margin:0;padding-left:20px}.about-list li+li{margin-top:10px}.about-list p{margin-top:3px}.about a{color:#065fd4}.about-cta .cta-button{display:inline-block;margin-top:12px;border-radius:20px;background:#0f0f0f;color:#fff;padding:10px 22px;font-weight:500;text-decoration:none}.about .cta-button:hover{background:#2b2b2b}
+</style>

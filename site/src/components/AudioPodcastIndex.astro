@@ -1,0 +1,112 @@
+---
+import AudioPodcastLayout from './AudioPodcastLayout.astro';
+import { EPISODE_COUNT_LABEL, episodePath, showPath, sortRecentSelection } from '../lib/audio-podcast.mjs';
+import { latestEpisodeMarker } from '../lib/audio-podcast-newness.mjs';
+import { CARD_COVER_SIZES, CARD_COVER_WIDTHS, coverDisplayUrl, coverSrcset } from '../lib/audio-podcast-covers.mjs';
+import { relativePublishedTime } from '../lib/format.mjs';
+import weeklyPicks from '../data/audio_weekly_picks.json';
+const { data } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const EXCLUDED_CATEGORIES = new Set(['搞笑', '生活']);
+const shows = (data.shows || []).filter(show => !EXCLUDED_CATEGORIES.has(show.category));
+const allowedSlugs = new Set(shows.map(show => show.slug));
+const categories = (data.catalog?.categories || [...new Set(shows.map(show => show.category).filter(Boolean))]).filter(c => !EXCLUDED_CATEGORIES.has(c));
+const recent = sortRecentSelection(data.recent_selection?.items || []).filter(item => allowedSlugs.has(item.show_slug));
+const bySlug = Object.fromEntries(shows.map(show => [show.slug, show]));
+const missingShows = (data.catalog?.missing_shows || []).filter(show => !EXCLUDED_CATEGORIES.has(show.category));
+const confirmedCount = shows.length;
+const requestedCount = confirmedCount;
+// 周热度精选待可靠单集热度源：仅在“关于收录与来源”中低强调说明，不作为主内容提示。
+---
+<AudioPodcastLayout title="音频播客 · fewgood." description="发现最值得听的播客。" updatedAt={data.generated_at || ''}>
+  {data.available === false && <p class="audio-empty" role="status">{data.unavailable_message}</p>}
+  <div class="audio-index-tabs" role="tablist" aria-label="音频播客内容">
+    <button id="recent-tab" type="button" role="tab" aria-selected="true" aria-controls="recent-panel">近期精选</button>
+    <button id="directory-tab" type="button" role="tab" aria-selected="false" aria-controls="directory-panel" tabindex="-1">节目目录</button>
+  </div>
+  <section id="recent-panel" class="audio-tab-panel audio-preview-section audio-index-section" role="tabpanel" aria-labelledby="recent-tab">
+    <div class="audio-category-filters" data-category-filters="recent" aria-label="筛选近期精选类别">
+      <button type="button" class="active" data-audio-category="all" aria-pressed="true">全部</button>{categories.map(category => <button type="button" data-audio-category={category} aria-pressed="false">{category}</button>)}
+    </div>
+    {recent.length ? <div class="audio-recent-grid" data-audio-grid="recent">{recent.map(({show_slug, episode, show_name}, index) => {
+      const show = bySlug[show_slug];
+      const coverUrl = episode.cover_url || show?.feed?.cover_url;
+      const published = relativePublishedTime(episode.published_at_utc);
+      return show && <article class="audio-recent-card" data-audio-card-category={show.category || ''}>
+        <a class="audio-card-link" href={episodePath(show, episode, base)}>
+          <div class="audio-card-media">
+            <div class="audio-cover-fallback" aria-hidden="true"><span>{show.category || '播客'}</span><strong>{show_name}</strong></div>
+            {coverUrl && <img referrerpolicy="no-referrer" onerror="const original=this.dataset.coverOriginal;if(original && this.getAttribute('src') !== original){this.removeAttribute('srcset');this.src=original;}else{this.hidden=true;}" data-cover-original={coverUrl} class="audio-card-cover" src={coverDisplayUrl(coverUrl, { width: 640 })} srcset={coverSrcset(coverUrl, CARD_COVER_WIDTHS)} sizes={CARD_COVER_SIZES} alt={`${show_name} 官方封面`} width="320" height="320" decoding="async" loading="lazy" />}
+            {episode.duration_display && <span class="audio-card-duration">{episode.duration_display}</span>}
+          </div>
+          <div class="audio-card-copy"><h3 class="audio-card-title">{episode.title}</h3><p class="audio-card-meta audio-recent-meta"><span>{show_name}</span>{Number(episode.play_count) > 0 && <><span>·</span><span>{episode.play_count} 次播放</span></>}{published && <><span>·</span><time datetime={episode.published_at_utc}>{published}</time></>}{episode.sponsored_flag && <><span>·</span><span class="audio-meta-tag">含赞助</span></>}</p></div>
+        </a>
+      </article>;
+    })}</div> : <p class="audio-empty">最近 30 天内没有符合条件的非日更更新。可以从节目目录浏览。</p>}
+    <p class="audio-filter-empty" data-audio-empty="recent" hidden>这个类别暂时没有近期更新。</p>
+  </section>
+  <section id="directory-panel" class="audio-tab-panel audio-preview-section audio-index-section audio-directory" role="tabpanel" aria-labelledby="directory-tab" hidden>
+    <div class="audio-preview-section-head"><h2>节目目录</h2></div>
+    <div class="audio-category-filters" data-category-filters="directory" aria-label="筛选节目目录类别">
+      <button type="button" class="active" data-audio-category="all" aria-pressed="true">全部</button>{categories.map(category => <button type="button" data-audio-category={category} aria-pressed="false">{category}</button>)}
+    </div>
+    <div class="audio-show-grid" data-audio-grid="directory">{shows.map(show => {
+      const latest = latestEpisodeMarker(show);
+      const coverUrl = show.feed?.cover_url;
+      const latestTime = relativePublishedTime(latest?.publishedAt);
+      return <a class="audio-show-card" data-audio-newness-card data-audio-show={latest?.slug} data-audio-latest-id={latest?.episodeId} data-audio-latest-published-at={latest?.publishedAt} data-audio-card-category={show.category || ''} href={showPath(show.slug, 1, base)}>
+      <div class="audio-card-media"><div class="audio-cover-fallback" aria-hidden="true"><span>{show.category || '播客'}</span><strong>{show.display_name}</strong></div>{coverUrl && <img referrerpolicy="no-referrer" onerror="const original=this.dataset.coverOriginal;if(original && this.getAttribute('src') !== original){this.removeAttribute('srcset');this.src=original;}else{this.hidden=true;}" data-cover-original={coverUrl} class="audio-card-cover" src={coverDisplayUrl(coverUrl, { width: 640 })} srcset={coverSrcset(coverUrl, CARD_COVER_WIDTHS)} sizes={CARD_COVER_SIZES} alt={`${show.display_name} 官方封面`} width="320" height="320" decoding="async" loading="lazy" />}</div>
+        <div class="audio-card-copy"><h3 class="audio-card-title">{show.display_name}{latest && <span class="audio-newness-dot" data-audio-newness-dot role="img" aria-label="有新单集" hidden></span>}</h3><p class="audio-card-meta audio-show-count">{EPISODE_COUNT_LABEL} {show.episodes.length} 集</p>{show.daily_update && <p class="audio-card-meta"><span class="audio-meta-tag audio-meta-tag-daily">日更资讯</span></p>}{latestTime && <p class="audio-card-meta"><time datetime={latest?.publishedAt}>{latestTime}</time></p>}{show.episodes.length === 0 && <p class="audio-card-meta audio-show-status">{show.source_status === 'identity_verified_feed_unavailable' ? '内容暂不可用' : '暂未获取到单集'}</p>}</div>
+    </a>;
+    })}</div>
+    <p class="audio-filter-empty" data-audio-empty="directory" hidden>这个类别暂时没有节目。</p>
+    {missingShows.map(show => <article class="audio-missing-show"><h3>{show.name}</h3><p>{show.category} · 核验缺口</p><p>{show.reason}</p></article>)}
+  </section>
+  <details class="audio-method"><summary>关于收录与来源</summary><p>节目与单集元数据来自发布者官方 RSS；目录数量是本站已收录单集，不代表节目全部历史。音频使用官方 HTTPS enclosure，版权归原发布者所有。</p>{weeklyPicks.status === 'skipped' && <p class="audio-picks-status" role="status">周热度精选暂未启用：{weeklyPicks.reason}</p>}</details>
+</AudioPodcastLayout>
+<script is:inline>
+  const audioTabs = [...document.querySelectorAll('.audio-index-tabs [role="tab"]')];
+  const chooseAudioTab = selected => {
+    audioTabs.forEach(tab => {
+      const active = tab === selected;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !active;
+    });
+  };
+  audioTabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => chooseAudioTab(tab));
+    tab.addEventListener('keydown', event => {
+      if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+      event.preventDefault();
+      const next = audioTabs[event.key === 'Home' ? 0 : event.key === 'End' ? audioTabs.length - 1 : (index + 1) % audioTabs.length];
+      chooseAudioTab(next); next.focus();
+    });
+  });
+  document.querySelectorAll('[data-category-filters]').forEach(filters => {
+    const view = filters.dataset.categoryFilters;
+    const cards = [...document.querySelectorAll(`[data-audio-grid="${view}"] [data-audio-card-category]`)];
+    const empty = document.querySelector(`[data-audio-empty="${view}"]`);
+    filters.addEventListener('click', event => {
+      const button = event.target.closest('[data-audio-category]');
+      if (!button) return;
+      const category = button.dataset.audioCategory;
+      filters.querySelectorAll('[data-audio-category]').forEach(candidate => {
+        const active = candidate === button;
+        candidate.classList.toggle('active', active);
+        candidate.setAttribute('aria-pressed', String(active));
+      });
+      let visible = 0;
+      cards.forEach(card => {
+        const matches = category === 'all' || card.dataset.audioCardCategory === category;
+        card.hidden = !matches;
+        if (matches) visible += 1;
+      });
+      if (empty) empty.hidden = visible > 0;
+    });
+  });
+</script>
+<script>
+  import { applyAudioNewnessDots } from '../lib/audio-podcast-newness.mjs';
+  applyAudioNewnessDots();
+</script>

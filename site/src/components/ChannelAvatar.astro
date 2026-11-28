@@ -1,0 +1,16 @@
+---
+import { localAvatarFor, withBase } from '../lib/media.mjs';
+const { channel, name = '', size = 'sm' } = Astro.props;
+const title = channel?.title || name || '频道';
+const letter = [...title.trim()][0] || '频';
+let hash = 0;
+for (const character of title) hash = (hash * 31 + character.codePointAt(0)) >>> 0;
+const color = ['#d14b4b', '#b06b2f', '#8a6d1d', '#4f8a3d', '#357a8a', '#5367a6', '#7a5795'][hash % 7];
+const basePrefix = import.meta.env.BASE_URL.replace(/\/$/, '');
+const remoteThumb = channel?.thumbnail?.replace(/=s\d+/, size === 'sm' ? '=s88' : '$&');
+const localThumb = withBase(channel?.local_thumbnail || '', basePrefix) || localAvatarFor(channel?.id, basePrefix);
+const thumbnail = localThumb || remoteThumb;
+const avatarClass = `channel-avatar${size === 'lg' ? ' channel-avatar--lg' : ''}`;
+const wrapClass = `channel-avatar-wrap${size === 'lg' ? ' channel-avatar-wrap--lg' : ''}`;
+---
+<span class={wrapClass}><span class={`${avatarClass} channel-avatar-letter`} style={`background-color:${color}`} aria-hidden="true">{letter}</span>{thumbnail && <img class={avatarClass} src={thumbnail} data-avatar-fallback={localThumb && remoteThumb ? remoteThumb : undefined} alt="" loading={size === 'sm' ? 'lazy' : undefined} referrerpolicy="no-referrer" onerror="const fb=this.dataset.avatarFallback;if(fb&&this.getAttribute('src')!==fb){this.removeAttribute('data-avatar-fallback');this.src=fb;}else{this.hidden=true;}" />}</span>

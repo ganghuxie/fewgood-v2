@@ -1,0 +1,493 @@
+import { track } from './analytics.js';
+import { MYSPACE_KEY, MAX_ACTIVE_COLUMNS, TOPIC_GROUPS, defaultState, validateState, topicColumnId, isTopicColumn } from '../lib/myspace-schema.mjs';
+import { MYSPACE_SOURCES } from '../lib/brand.mjs';
+import { templateToColumns } from '../lib/template-columns.mjs';
+import { card as videoCard } from '../lib/myspace-card.mjs';
+import { relativePublishedTime } from '../lib/format.mjs';
+import { paintTopicChip } from '../lib/topic-labels.mjs';
+import { showPrompt } from './prompts.js';
+
+const enabled = String(import.meta.env.PUBLIC_ALPHA_MYSPACE ?? 'true').toLowerCase() !== 'false';
+const LAST_TAB_KEY = 'fewgood:lastTab';
+const MYSPACE_PREVIEW_LIMIT = 4;
+const MYSPACE_TOPIC_EXPANDED_LIMIT = 12;
+// 保持管理订阅栏目的无障碍文案：aria-label="管理订阅栏目" title="管理订阅栏目"
+const feedSourceById = new Map(MYSPACE_SOURCES.map(source => [source.id, source]));
+const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
+
+const shell = document.querySelector('[data-header-mode-switch]') || document.querySelector('[data-alpha-myspace]');
+const explore = document.querySelector('[data-explore-view]');
+const space = document.querySelector('[data-myspace-view]');
+
+if (enabled && shell && explore && space) {
+  const header = document.querySelector('.site-header');
+  const chipbar = header?.querySelector('.chipbar');
+  header?.classList.add('alpha-video-header');
+  shell.hidden = false;
+  const base = (document.querySelector('main')?.dataset.base || '').replace(/\/$/, '');
+  const normalizedPath = location.pathname.replace(/\/+$/, '') || '/';
+  const normalizedBase = base || '/';
+  const isHomePath = normalizedPath === normalizedBase;
+  const fetchJSON = path => fetch(`${base}${path}`, { cache: 'no-cache' }).then(response => response.ok ? response.json() : Promise.reject(new Error(path))).catch(() => null);
+
+  let state = null;
+  let catalog = [];
+  let topics = [];
+  const topicsById = new Map();
+  let pool = [];
+  const poolById = new Map();
+  let myspaceFeedVideos = [];
+  let musicVideos = [];
+  const topicPoolById = new Map();
+  const zhById = new Map();
+  const channelsById = new Map();
+  let audioItems = [];
+  let templates = [];
+  let mode = 'explore';
+  let dataLoaded = false;
+  const expandedTopics = new Set();
+
+  const sourceFor = column => {
+    if (isTopicColumn(column)) {
+      const topic = topicsById.get(column.topic_id || column.source);
+      return { id: column.topic_id || column.source, label: column.label || topic?.name_zh || column.source, kind: 'topic', section: 'topic' };
+    }
+    return feedSourceById.get(column.source) || { id: column.source, label: column.source, section: column.source };
+  };
+  const columnLabel = column => sourceFor(column).label;
+  const feedHrefFor = column => {
+    switch (column.source) {
+      case 'picks': return `${base}/?mode=explore`;
+      case 'ai': return `${base}/ai/`;
+      case 'community:people': return `${base}/community/`;
+      case 'community:newest': return `${base}/community/newest/`;
+      case 'podcast': return `${base}/podcast/`;
+      case 'audio-podcast': return `${base}/audio-podcast/`;
+      default: return `${base}/`;
+    }
+  };
+  const load = () => {
+    try {
+      const rawText = localStorage.getItem(MYSPACE_KEY);
+      if (!rawText) return defaultState(topics);
+      const parsed = JSON.parse(rawText);
+      const checked = validateState(parsed, MYSPACE_SOURCES, topics);
+      const resolved = checked || defaultState(topics);
+      if (!checked || JSON.stringify(checked) !== JSON.stringify(parsed)) {
+        try { localStorage.setItem(MYSPACE_KEY, JSON.stringify(resolved)); } catch { /* private browsing */ }
+      }
+      return resolved;
+    } catch {
+      return defaultState(topics);
+    }
+  };
+  const save = current => {
+    const checked = validateState(current, MYSPACE_SOURCES, topics);
+    if (!checked) return false;
+    try { localStorage.setItem(MYSPACE_KEY, JSON.stringify(checked)); } catch { return false; }
+    track('myspace_save', { active_columns: checked.columns.filter(column => column.enabled).length });
+    return true;
+  };
+  const activeColumns = () => (state?.columns || []).filter(column => column.enabled);
+  const currentSignature = () => activeColumns().map(column => column.id).join(',');
+  const templateSignature = template => templateToColumns(template, MYSPACE_SOURCES, topics).slice(0, MAX_ACTIVE_COLUMNS).map(column => column.id).join(',');
+
+  const withBasePath = value => (value && value.startsWith('/') && base && !value.startsWith(`${base}/`)) ? `${base}${value}` : value;
+
+  function card(video, column) {
+    const href = `${base}/v/${encodeURIComponent(video.id)}/${isTopicColumn(column) ? `?from=${encodeURIComponent('topic:' + (column.topic_id || column.source))}` : ''}`;
+    const channel = channelsById.get(video.channel_id);
+    const channelThumb = video.channel_thumbnail || channel?.local_thumbnail || channel?.thumbnail || '';
+    const localThumb = withBasePath(video.local_thumb || '');
+    const enriched = {
+      ...video,
+      ...(localThumb ? { local_thumb: localThumb } : {}),
+      ...(channelThumb ? { channel_thumbnail: withBasePath(channelThumb) } : {}),
+    };
+    return videoCard(enriched, href, zhById.get(video.id) || null);
+  }
+  function audioCard(item) {
+    const href = withBasePath(item.href || '/audio-podcast/');
+    const coverSrc = item.cover || item.cover_original || '';
+    const coverOriginal = item.cover_original || coverSrc;
+    const srcsetAttr = item.cover_srcset
+      ? ` srcset="${esc(item.cover_srcset)}" sizes="(min-width: 1200px) 25vw, (min-width: 900px) 33vw, (min-width: 600px) 50vw, 100vw"`
+      : '';
+    const imgHtml = coverSrc
+      ? `<img class="myspace-audio-cover" referrerpolicy="no-referrer" loading="lazy" src="${esc(coverSrc)}"${srcsetAttr} data-cover-original="${esc(coverOriginal)}" alt="${esc(item.show_name)} 官方封面" onerror="const original=this.dataset.coverOriginal;if(original && this.getAttribute('src') !== original){this.removeAttribute('srcset');this.src=original;}else{this.hidden=true;}">`
+      : '';
+    const metaParts = [
+      item.show_name ? `<span class="video-meta-channel">${esc(item.show_name)}</span>` : '',
+      item.published_at ? `<span class="video-meta-time">${esc(relativePublishedTime(item.published_at))}</span>` : '',
+      item.sponsored_flag ? '<span>含赞助</span>' : '',
+    ].filter(Boolean).join('<span class="video-meta-separator" aria-hidden="true">·</span>');
+    return `<article class="video-card myspace-audio-card"><a class="card-link" href="${esc(href)}"><div class="myspace-audio-thumb"><span class="thumb-fallback" aria-hidden="true"><span class="thumb-fallback-channel">${esc(item.category || '音频播客')}</span><strong class="thumb-fallback-title">${esc(item.show_name || item.title)}</strong></span>${imgHtml}<span class="myspace-audio-cat">${esc(item.category || '音频播客')}</span>${item.duration_display ? `<span class="myspace-audio-dur">${esc(item.duration_display)}</span>` : ''}</div><div class="myspace-audio-info"><h2 class="video-title">${esc(item.title)}</h2><p class="video-meta">${metaParts}</p></div></a></article>`;
+  }
+  function matching(videos, column) {
+    if (isTopicColumn(column)) {
+      const topicId = column.topic_id || column.source;
+      if (topicId === 'live-music') {
+        if (musicVideos.length) return musicVideos;
+        return catalog.filter(video => Array.isArray(video.sections) && video.sections.includes('music'));
+      }
+      const topic = topicsById.get(topicId);
+      const matched = [];
+      const seen = new Set();
+      for (const id of topic?.video_ids || []) {
+        if (!id || seen.has(id)) continue;
+        const item = topicPoolById.get(id);
+        if (item) {
+          seen.add(id);
+          matched.push(item);
+        }
+      }
+      for (const video of myspaceFeedVideos) {
+        if (!video?.id || seen.has(video.id)) continue;
+        if (Array.isArray(video.myspace_topics) && video.myspace_topics.includes(topicId)) {
+          seen.add(video.id);
+          matched.push(topicPoolById.get(video.id) || video);
+        }
+      }
+      return matched;
+    }
+    const source = feedSourceById.get(column.source);
+    if (!source) return [];
+    const results = videos.filter(video => Array.isArray(video.sections) && video.sections.includes(source.section));
+    if (source.id === 'community:newest') return results.sort((a, b) => Date.parse(b.selected_at || 0) - Date.parse(a.selected_at || 0));
+    if (source.section === 'community') return results.sort((a, b) => (b.recommenders || 0) - (a.recommenders || 0) || (b.months || 0) - (a.months || 0));
+    return results.sort((a, b) => (b.view_count || 0) - (a.view_count || 0));
+  }
+
+  // Keep global second-row navigation stable; only toggle active state for "精选" on home.
+  const picksNavLink = chipbar?.querySelector('a[data-nav-picks]');
+  const syncChipbarState = () => {
+    if (!isHomePath || !picksNavLink) return;
+    picksNavLink.classList.toggle('active', mode === 'explore');
+  };
+  picksNavLink?.addEventListener('click', event => {
+    if (!isHomePath || mode !== 'myspace' || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    setMode('explore');
+    track('mode_switch', { mode: 'explore' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  const subscribedTopicIds = () => new Set((state?.columns || []).filter(isTopicColumn).map(column => column.topic_id || column.source));
+  const subscribeTopic = topicId => {
+    if (!state || !topicId || !topicsById.has(topicId)) return false;
+    if (subscribedTopicIds().has(topicId)) return false;
+    if (activeColumns().length >= MAX_ACTIVE_COLUMNS) return false;
+    const topic = topicsById.get(topicId);
+    state.columns.push({ id: topicColumnId(topicId), source: topicId, kind: 'topic', topic_id: topicId, label: topic?.name_zh || topicId, enabled: true });
+    if (!save(state)) { state.columns.pop(); return false; }
+    render();
+    paintTopicChips();
+    if (activeColumns().length === 3) showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
+    return true;
+  };
+
+  const persist = keepEditor => { if (save(state)) render(keepEditor); };
+
+  const renderEditor = (limitWarning = false) => {
+    const dialog = space.querySelector('[data-myspace-editor]');
+    if (!dialog || !state) return;
+    const activeCount = activeColumns().length;
+    const subscribedTopics = new Set(
+      state.columns.filter(isTopicColumn).map(column => column.topic_id || column.source),
+    );
+    const availableTopics = topics.filter(topic => !subscribedTopics.has(topic.id));
+    const brainOrder = new Set(TOPIC_GROUPS.brain);
+    const lifestyleOrder = new Set(TOPIC_GROUPS.lifestyle);
+    const optionForTopic = topic => `<option value="${esc('topic:' + topic.id)}">${esc(topic.name_zh)}</option>`;
+    const brainOptions = TOPIC_GROUPS.brain
+      .map(id => availableTopics.find(topic => topic.id === id))
+      .filter(Boolean)
+      .map(optionForTopic)
+      .join('');
+    const lifestyleOptions = TOPIC_GROUPS.lifestyle
+      .map(id => availableTopics.find(topic => topic.id === id))
+      .filter(Boolean)
+      .map(optionForTopic)
+      .join('');
+    const extraTopicOptions = availableTopics
+      .filter(topic => !brainOrder.has(topic.id) && !lifestyleOrder.has(topic.id))
+      .map(optionForTopic)
+      .join('');
+    const feedOptions = MYSPACE_SOURCES
+      .filter(source => !state.columns.some(column => !isTopicColumn(column) && column.source === source.id))
+      .map(source => `<option value="${esc(source.id)}">${esc(source.label)}</option>`).join('');
+    dialog.innerHTML = `<div class="myspace-editor-inner"><div class="myspace-editor-title"><h2>管理订阅栏目</h2><button class="myspace-editor-close" type="button" data-editor-close aria-label="关闭">×</button></div><p class="myspace-editor-note">已启用 <strong>${activeCount} / ${MAX_ACTIVE_COLUMNS}</strong> 个栏目；顺序会同步到上方快捷跳转栏。</p>${limitWarning ? `<p class="myspace-editor-warn" role="alert">最多同时显示 ${MAX_ACTIVE_COLUMNS} 个栏目，请先取消勾选其他栏目后再开启。</p>` : ''}${state.columns.map((column, index) => `<div class="myspace-row"><label><input type="checkbox" data-enable="${esc(column.id)}" ${column.enabled ? 'checked' : ''} aria-label="显示 ${esc(columnLabel(column))}"></label><span class="myspace-row-name">${esc(columnLabel(column))}</span><button type="button" data-up="${esc(column.id)}" ${index === 0 ? 'disabled' : ''} aria-label="上移">↑</button><button type="button" data-down="${esc(column.id)}" ${index === state.columns.length - 1 ? 'disabled' : ''} aria-label="下移">↓</button><button type="button" data-remove="${esc(column.id)}" aria-label="移除">×</button></div>`).join('')}<div class="myspace-add"><select data-add aria-label="添加订阅栏目"><option value="">+ 添加分类或细分主题…</option>${feedOptions ? `<optgroup label="全站分类">${feedOptions}</optgroup>` : ''}${brainOptions ? `<optgroup label="干货脑洞">${brainOptions}</optgroup>` : ''}${lifestyleOptions ? `<optgroup label="生活湿润">${lifestyleOptions}</optgroup>` : ''}${extraTopicOptions ? `<optgroup label="更多主题">${extraTopicOptions}</optgroup>` : ''}</select></div></div>`;
+    dialog.querySelector('[data-editor-close]')?.addEventListener('click', () => dialog.close());
+    dialog.querySelectorAll('[data-enable]').forEach(input => input.addEventListener('change', () => {
+      const column = state.columns.find(item => item.id === input.dataset.enable);
+      if (!column) return;
+      if (input.checked && activeColumns().length >= MAX_ACTIVE_COLUMNS) {
+        input.checked = false;
+        renderEditor(true);
+        return;
+      }
+      column.enabled = input.checked;
+      persist(true);
+    }));
+    dialog.querySelectorAll('[data-up],[data-down]').forEach(button => button.addEventListener('click', () => {
+      const id = button.dataset.up || button.dataset.down;
+      const index = state.columns.findIndex(item => item.id === id);
+      const target = button.dataset.up ? index - 1 : index + 1;
+      if (index >= 0 && state.columns[target]) [state.columns[index], state.columns[target]] = [state.columns[target], state.columns[index]];
+      persist(true);
+    }));
+    dialog.querySelectorAll('[data-remove]').forEach(button => button.addEventListener('click', () => {
+      state.columns = state.columns.filter(column => column.id !== button.dataset.remove);
+      if (!state.columns.length) state = defaultState(topics);
+      persist(true);
+    }));
+    dialog.querySelector('[data-add]')?.addEventListener('change', event => {
+      const value = event.target.value;
+      if (!value) return;
+      if (value.startsWith('topic:')) {
+        const topicId = value.slice('topic:'.length);
+        const topic = topicsById.get(topicId);
+        if (!topic) return;
+        const canEnable = activeColumns().length < MAX_ACTIVE_COLUMNS;
+        state.columns.push({ id: topicColumnId(topicId), source: topicId, kind: 'topic', topic_id: topicId, label: topic.name_zh || topicId, enabled: canEnable });
+        if (activeColumns().length === 3) showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
+        persist(true);
+        if (!canEnable) renderEditor(true);
+        paintTopicChips();
+      } else {
+        if (state.columns.length >= MYSPACE_SOURCES.length + topics.length) return;
+        const canEnable = activeColumns().length < MAX_ACTIVE_COLUMNS;
+        state.columns.push({ id: value, source: value, kind: 'feed', topic_id: null, label: null, enabled: canEnable });
+        if (activeColumns().length === 3) showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
+        persist(true);
+        if (!canEnable) renderEditor(true);
+      }
+    });
+  };
+
+  const renderToolbar = () => {
+    const host = space.querySelector('[data-myspace-toolbar]');
+    if (!host || !state) return;
+    const active = activeColumns();
+    const sig = currentSignature();
+    host.innerHTML = `<div class="myspace-toolbar">
+      <div class="myspace-toolbar-head">
+        <div class="myspace-toolbar-copy">
+          <h1>我的空间</h1>
+          <span>按你的关注定制专属视频看板 · 每栏默认精选 4 条，点右侧进入全量分类</span>
+        </div>
+        <button type="button" class="myspace-manage-btn" data-myspace-manage aria-label="管理订阅栏目" title="管理订阅栏目">管理栏目（${active.length}/${MAX_ACTIVE_COLUMNS}）</button>
+      </div>
+      <div class="myspace-toolbar-controls">
+        ${active.length ? `<div class="myspace-anchors" role="navigation" aria-label="已订阅栏目快跳"><span class="myspace-control-label">快速跳转：</span>${active.map((column, idx) => `<button type="button" class="myspace-anchor-btn${idx === 0 ? ' is-active' : ''}" data-myspace-tab="${esc(column.id)}">${esc(columnLabel(column))}</button>`).join('')}</div>` : ''}
+        ${templates.length ? `<div class="myspace-templates"><span class="myspace-control-label">兴趣预设：</span>${templates.map(template => `<button type="button" class="myspace-template-btn${sig === templateSignature(template) ? ' is-active' : ''}" data-template="${esc(template.id)}">${esc(template.name_zh)}</button>`).join('')}</div>` : ''}
+      </div>
+    </div>`;
+
+    host.querySelector('[data-myspace-manage]')?.addEventListener('click', () => {
+      renderEditor();
+      space.querySelector('[data-myspace-editor]')?.showModal();
+    });
+
+    host.querySelectorAll('[data-myspace-tab]').forEach(tab => tab.addEventListener('click', () => {
+      const target = space.querySelector(`[data-myspace-column="${CSS.escape(tab.dataset.myspaceTab)}"]`);
+      if (target) {
+        const headerHeight = header?.querySelector('.header-row')?.getBoundingClientRect().height || 64;
+        target.style.scrollMarginTop = `${headerHeight + 16}px`;
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      host.querySelectorAll('[data-myspace-tab]').forEach(item => item.classList.toggle('is-active', item === tab));
+    }));
+
+    host.querySelectorAll('[data-template]').forEach(button => button.addEventListener('click', () => {
+      const template = templates.find(item => item.id === button.dataset.template);
+      if (!template) return;
+      const columns = templateToColumns(template, MYSPACE_SOURCES, topics).slice(0, MAX_ACTIVE_COLUMNS);
+      if (!columns.length) return;
+      state.columns = columns;
+      expandedTopics.clear();
+      save(state);
+      render();
+    }));
+  };
+
+  const renderColumns = () => {
+    const host = space.querySelector('[data-myspace-columns]');
+    if (!host) return;
+    if (!dataLoaded) {
+      host.innerHTML = '<p class="myspace-loading">正在读取现有内容池…</p>';
+      return;
+    }
+    const active = activeColumns();
+    if (!active.length) {
+      host.innerHTML = '<div class="myspace-empty"><p>当前没有启用的订阅栏目。</p><button type="button" class="myspace-manage-btn" data-myspace-empty-manage>去挑选栏目</button></div>';
+      host.querySelector('[data-myspace-empty-manage]')?.addEventListener('click', () => {
+        renderEditor();
+        space.querySelector('[data-myspace-editor]')?.showModal();
+      });
+      return;
+    }
+
+    host.innerHTML = active.map(column => {
+      if (column.source === 'audio-podcast') {
+        const picks = audioItems.slice(0, MYSPACE_PREVIEW_LIMIT);
+        const href = feedHrefFor(column);
+        const actionHtml = `<a class="myspace-column-more" href="${esc(href)}">查看全部 →</a>`;
+        return `<section class="myspace-column" data-myspace-column="${esc(column.id)}"><div class="myspace-column-head"><h2>${esc(columnLabel(column))}</h2><span class="myspace-column-rule" aria-hidden="true"></span>${actionHtml}</div>${picks.length ? `<div class="video-grid">${picks.map(item => audioCard(item)).join('')}</div>` : '<p class="myspace-loading">暂时没有可用的音频播客单集。</p>'}</section>`;
+      }
+      const isTopic = isTopicColumn(column);
+      const matched = matching(isTopic ? pool : catalog, column);
+      const isExpanded = isTopic && expandedTopics.has(column.id);
+      const limit = isExpanded ? MYSPACE_TOPIC_EXPANDED_LIMIT : MYSPACE_PREVIEW_LIMIT;
+      const videos = matched.slice(0, limit);
+      let actionHtml = '';
+      if (isTopic) {
+        if (matched.length > MYSPACE_PREVIEW_LIMIT) {
+          actionHtml = `<button type="button" class="myspace-column-more" data-topic-expand="${esc(column.id)}" aria-expanded="${isExpanded ? 'true' : 'false'}">${isExpanded ? '收起' : `展开更多（共 ${matched.length} 条）`}</button>`;
+        }
+      } else {
+        const href = feedHrefFor(column);
+        actionHtml = `<a class="myspace-column-more" href="${esc(href)}"${column.source === 'picks' ? ' data-switch-explore' : ''}>查看全部 →</a>`;
+      }
+      return `<section class="myspace-column" data-myspace-column="${esc(column.id)}"><div class="myspace-column-head"><h2>${esc(columnLabel(column))}</h2><span class="myspace-column-rule" aria-hidden="true"></span>${actionHtml}</div>${videos.length ? `<div class="video-grid">${videos.map(video => card(video, column)).join('')}</div>` : '<p class="myspace-loading">该栏目暂时没有匹配视频。</p>'}</section>`;
+    }).join('');
+
+    host.querySelectorAll('[data-topic-expand]').forEach(button => button.addEventListener('click', () => {
+      const id = button.dataset.topicExpand;
+      if (expandedTopics.has(id)) expandedTopics.delete(id);
+      else expandedTopics.add(id);
+      renderColumns();
+    }));
+
+    host.querySelectorAll('[data-switch-explore]').forEach(link => link.addEventListener('click', event => {
+      if (!isHomePath || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      setMode('explore');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }));
+  };
+
+  const paintTopicChips = () => {
+    const subscribed = subscribedTopicIds();
+    document.querySelectorAll('.topic-chip[data-topic-subscribe]').forEach(button => {
+      const id = button.dataset.topicSubscribe;
+      const active = subscribed.has(id);
+      paintTopicChip(button, active, button.dataset.topicName);
+    });
+    document.querySelectorAll('.hot-topics-row [data-topic-subscribe]').forEach(button => button.classList.toggle('is-subscribed', subscribed.has(button.dataset.topicSubscribe)));
+  };
+
+  const renderHotTopics = () => {
+    const host = document.querySelector('[data-hot-topics]');
+    if (!host) return;
+    const hot = topics.filter(topic => Number(topic.added_last_24h) > 0).sort((a, b) => Number(b.added_last_24h) - Number(a.added_last_24h)).slice(0, 8);
+    host.hidden = !hot.length;
+    if (!hot.length) return;
+    host.innerHTML = `<h2>热门栏目</h2><div class="hot-topics-row">${hot.map(topic => `<button type="button" data-topic-subscribe="${esc(topic.id)}" data-topic-name="${esc(topic.name_zh)}">${esc(topic.name_zh)} <span>今日新增 ${Number(topic.added_last_24h)} 条</span></button>`).join('')}</div>`;
+    paintTopicChips();
+  };
+
+  const render = (keepEditor = false) => {
+    space.innerHTML = `<div data-myspace-toolbar></div><dialog class="myspace-editor" data-myspace-editor aria-label="管理订阅栏目"></dialog><div class="myspace-columns" data-myspace-columns><p class="myspace-loading">正在读取现有内容池…</p></div>`;
+    renderToolbar();
+    renderColumns();
+    if (keepEditor) {
+      renderEditor();
+      space.querySelector('[data-myspace-editor]')?.showModal();
+    }
+  };
+
+  const setMode = (next, { persist: shouldPersist = true } = {}) => {
+    mode = next;
+    const mine = mode === 'myspace';
+    explore.hidden = mine;
+    space.hidden = !mine;
+    shell.querySelectorAll('[data-mode]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
+    if (shouldPersist && isHomePath) {
+      try { localStorage.setItem(LAST_TAB_KEY, mode); } catch { /* private browsing */ }
+    }
+    syncChipbarState();
+    if (mine) render();
+  };
+
+  shell.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
+    const next = button.dataset.mode;
+    if (!isHomePath && next === 'myspace') {
+      try { localStorage.setItem(LAST_TAB_KEY, 'myspace'); } catch { /* private browsing */ }
+      track('mode_switch', { mode: next });
+      location.assign(`${base}/?mode=myspace`);
+      return;
+    }
+    if (next === mode) return;
+    setMode(next);
+    track('mode_switch', { mode: next });
+  }));
+
+  document.querySelectorAll('[data-switch-myspace]').forEach(button => button.addEventListener('click', () => {
+    setMode('myspace');
+    track('mode_switch', { mode: 'myspace' });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }));
+
+  document.addEventListener('click', event => {
+    const chip = event.target.closest('[data-topic-subscribe]');
+    if (!chip) return;
+    event.preventDefault();
+    event.stopPropagation();
+    subscribeTopic(chip.dataset.topicSubscribe);
+  });
+  document.addEventListener('fewgood:subscribe-topic', event => subscribeTopic(event.detail?.topicId));
+
+  (async () => {
+    const [topicsPayload, poolPayload, myspaceFeedPayload, musicPayload, templatesPayload, catalogPayload, zhPayload, channelsPayload, audioPayload] = await Promise.all([
+      fetchJSON('/topics.json'), fetchJSON('/hn_pool.json'), fetchJSON('/myspace_feed.json'), fetchJSON('/music.json'), fetchJSON('/templates.json'), fetchJSON('/catalog.json'), fetchJSON('/zh.json'), fetchJSON('/channels.json'), fetchJSON('/myspace-audio.json'),
+    ]);
+    topics = topicsPayload?.topics || [];
+    topics.forEach(topic => topicsById.set(topic.id, topic));
+    pool = poolPayload?.videos || [];
+    pool.forEach(video => {
+      poolById.set(video.id, video);
+      topicPoolById.set(video.id, video);
+    });
+    myspaceFeedVideos = myspaceFeedPayload?.videos || [];
+    myspaceFeedVideos.forEach(video => {
+      if (!video?.id) return;
+      const prior = topicPoolById.get(video.id);
+      if (!prior || (Number(video.duration_seconds) || 0) > (Number(prior.duration_seconds) || 0)) {
+        topicPoolById.set(video.id, { ...prior, ...video });
+      }
+    });
+    musicVideos = musicPayload?.videos || [];
+    musicVideos.forEach(video => {
+      if (video?.id) topicPoolById.set(video.id, { ...topicPoolById.get(video.id), ...video });
+    });
+    templates = templatesPayload?.templates || [];
+    catalog = Array.isArray(catalogPayload) ? catalogPayload : [];
+    catalog.forEach(video => {
+      if (video?.id && !topicPoolById.has(video.id)) topicPoolById.set(video.id, video);
+    });
+    Object.entries(zhPayload?.videos || {}).forEach(([id, entry]) => zhById.set(id, entry));
+    (channelsPayload?.channels || []).forEach(channel => channelsById.set(channel.id, channel));
+    audioItems = audioPayload?.items || [];
+    dataLoaded = true;
+    state = load();
+
+    const params = new URLSearchParams(location.search);
+    const requestedMode = params.get('mode');
+    if (!isHomePath) {
+      setMode('explore', { persist: false });
+    } else {
+      const last = localStorage.getItem(LAST_TAB_KEY);
+      const first = (requestedMode === 'explore' || requestedMode === 'myspace')
+        ? requestedMode
+        : ((last === 'myspace' || last === 'explore') ? last : 'explore');
+      setMode(first, { persist: requestedMode === 'explore' || requestedMode === 'myspace' });
+      if (params.get('manage') === '1' && first === 'myspace') {
+        renderEditor();
+        space.querySelector('[data-myspace-editor]')?.showModal();
+      }
+    }
+    renderHotTopics();
+    paintTopicChips();
+  })();
+}
