@@ -18,8 +18,8 @@ jobs:
       contents: read
     runs-on: ubuntu-latest
     env:
-      PUBLIC_BASE: /fewgood-v2
-      PUBLIC_SITE: https://ganghuxie.github.io
+      PUBLIC_BASE: /
+      PUBLIC_SITE: https://fewgood.io
     steps:
       - name: Checkout
         uses: actions/checkout@v4

@@ -32,8 +32,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     env:
       MODE: ${{ github.event_name == 'schedule' && 'full' || inputs.mode }}
-      PUBLIC_BASE: /fewgood-v2
-      PUBLIC_SITE: https://ganghuxie.github.io
+      PUBLIC_BASE: /
+      PUBLIC_SITE: https://fewgood.io
     steps:
       - name: Checkout master
         uses: actions/checkout@v4

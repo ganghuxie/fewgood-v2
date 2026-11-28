@@ -42,8 +42,8 @@ def test_pages_build_checks_remain_before_upload():
     )
 
 
-def test_workflows_configure_github_pages_subpath():
+def test_workflows_configure_github_pages_root_domain():
     pages_source = WORKFLOW.read_text()
     refresh_source = (Path(__file__).parents[1] / ".github" / "workflows" / "daily-refresh.yml").read_text()
-    assert "PUBLIC_BASE: /fewgood-v2" in pages_source
-    assert "PUBLIC_BASE: /fewgood-v2" in refresh_source
+    assert "PUBLIC_BASE: /" in pages_source and "PUBLIC_SITE: https://fewgood.io" in pages_source
+    assert "PUBLIC_BASE: /" in refresh_source and "PUBLIC_SITE: https://fewgood.io" in refresh_source
