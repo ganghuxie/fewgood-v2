@@ -11,22 +11,13 @@ def read(path):
     return (ROOT / path).read_text(encoding='utf-8')
 
 
-def test_splash_is_prepainted_only_for_cold_standalone_or_preview_and_respects_reduced_motion():
+def test_splash_overlay_is_removed_on_launch():
     layout = read('site/src/components/Layout.astro')
     prompt = read('site/src/scripts/pwa.js')
-    head = layout.split('<body>', 1)[0]
 
-    assert 'data-pwa-splash-first' in head
-    assert 'html[data-pwa-splash-first] .pwa-splash[hidden]{display:grid!important}' in head
-    assert "if(preview||(standalone&&!seen))document.documentElement.dataset.pwaSplashFirst='1'" in head
-    assert "sessionStorage.getItem('fewgood-splash-shown')" in head
-    assert head.index('data-pwa-splash-first') < layout.index('<body>')
-
-    assert 'if (!isSplashPreview) markSplashShown();' in prompt
-    assert 'clearSplashFirstPaint();' in prompt
-    assert 'if (reducedMotion) hideSplash(true);' in prompt
-    assert 'else setTimeout(() => hideSplash(false), 1100);' in prompt
-    assert 'splash.addEventListener' in prompt
+    assert 'data-pwa-splash' not in layout
+    assert 'data-pwa-splash-first' not in layout
+    assert 'fewgood-splash-shown' not in prompt
 
 
 def test_library_flyout_is_measured_below_chipbar_and_chipbar_cancels_hover_open():

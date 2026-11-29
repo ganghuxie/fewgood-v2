@@ -55,6 +55,11 @@ def test_player_copy_tabs_and_scoped_390_chip_scroll():
     assert '播放失败' in detail
     assert 'episodeExcerpt(episode)' in show
     assert '单集更新' in show and '节目详情' in show
+    assert '<h2 id="episodes-heading">单集更新</h2>' not in show
+    assert '最新在前 · 第 {page} / {pages} 页' in show
+    index = (ROOT / 'site/src/components/AudioPodcastIndex.astro').read_text(encoding='utf-8')
+    assert '节目目录' in index
+    assert '<h2>节目目录</h2>' not in index
     assert 'show.feed?.description_text' in show
     assert 'aria-selected="true"' in show and 'about-panel' in show
     assert 'data-cover-original={showCoverUrl}' in show

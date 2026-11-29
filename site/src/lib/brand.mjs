@@ -1,5 +1,6 @@
 export const SITE_NAME = 'fewgood.';
 export const TAGLINE = 'a few good videos · 零弹窗无信息流广告 · 只看值得花时间的好内容';
+export const MOBILE_TAGLINE = 'a few good videos · 只看值得花时间的好内容';
 export const DIALOG_BRAND = SITE_NAME;
 export const MODE_LABELS = { explore: '探索世界', myspace: '我的空间' };
 export const SECTION_LABELS = { picks: '精选', trending: '趋势', ai: 'AI前沿', podcast: '视频播客', 'audio-podcast': '音频播客', music: '音乐', community: '社区推荐' };

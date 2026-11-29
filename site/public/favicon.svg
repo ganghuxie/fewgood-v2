@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="fewgood Orbit favicon">
-  <rect width="48" height="48" rx="10" fill="#17221F"/>
-  <g fill="#49C987"><ellipse cx="16.5" cy="22.5" rx="9.6" ry="12.6"/><ellipse cx="33.5" cy="22.5" rx="9.6" ry="12.6"/></g>
-  <g fill="#F5FAF7"><ellipse cx="16.5" cy="22.5" rx="5.8" ry="8.4"/><ellipse cx="33.5" cy="22.5" rx="5.8" ry="8.4"/></g>
-  <g fill="#17221F"><circle cx="19" cy="20" r="2.9"/><circle cx="36" cy="20" r="2.9"/></g>
-  <circle cx="40.5" cy="39" r="2.5" fill="#49C987"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="fewgood Orbit favicon">
+  <rect width="256" height="256" rx="52" fill="#17221F"/>
+  <g transform="translate(128 128) scale(1.055) translate(-134 -128)">
+    <g fill="#49C987"><ellipse cx="91" cy="121" rx="45" ry="57"/><ellipse cx="165" cy="121" rx="45" ry="57"/></g>
+    <g fill="#F5FAF7"><ellipse cx="91" cy="121" rx="27" ry="38"/><ellipse cx="165" cy="121" rx="27" ry="38"/></g>
+    <g fill="#17221F"><circle cx="103" cy="110" r="14"/><circle cx="177" cy="110" r="14"/></g>
+    <circle cx="218" cy="192" r="13" fill="#49C987"/>
+  </g>
 </svg>

@@ -1,25 +1,7 @@
 ---
 import Layout from '../components/Layout.astro';
 import { SITE_NAME } from '../lib/brand.mjs';
-import { SHARE_ORIGIN } from '../lib/share.mjs';
 const homeHref = import.meta.env.BASE_URL || '/';
-const basePrefix = homeHref.replace(/\/$/, '');
-const rssFeeds = [
-  {
-    key: 'picks',
-    label: '全站精选',
-    desc: '每周精选长视频 + HN 社区经典',
-    href: `${basePrefix}/rss.xml`,
-    canonical: `${SHARE_ORIGIN}/rss.xml`,
-  },
-  {
-    key: 'community',
-    label: 'HN 社区推荐',
-    desc: '按最新入选排序的 Hacker News 高赞长视频',
-    href: `${basePrefix}/community/rss.xml`,
-    canonical: `${SHARE_ORIGIN}/community/rss.xml`,
-  },
-];
 ---
 <Layout title={`关于 · ${SITE_NAME}`} active="about" description="fewgood. 关于本站">
   <article class="about">
@@ -68,26 +50,6 @@ const rssFeeds = [
       <a class="cta-button" href={homeHref}>前往精选</a>
     </section>
 
-    <section id="rss">
-      <h2>RSS 订阅</h2>
-      <p>如果你习惯用 RSS 阅读器追踪更新，可以直接订阅下面两个地址：</p>
-      <div class="about-rss-list">
-        {rssFeeds.map(feed => (
-          <div class="about-rss-item">
-            <div class="about-rss-info">
-              <strong>{feed.label}</strong>
-              <span class="about-rss-desc">{feed.desc}</span>
-              <code class="about-rss-url">{feed.canonical}</code>
-            </div>
-            <div class="about-rss-actions">
-              <a class="about-rss-open" href={feed.href}>打开</a>
-              <button type="button" class="about-rss-copy" data-rss-copy={feed.canonical}>复制地址</button>
-            </div>
-          </div>
-        ))}
-      </div>
-    </section>
-
     <section id="feedback">
       <h2>交流与反馈</h2>
       <p>fewgood 是一个持续生长的独立产品，如果你有想看的频道、好点子或遇到了 Bug：</p>
@@ -98,44 +60,6 @@ const rssFeeds = [
     </section>
   </article>
 </Layout>
-<script>
-  const copyText = async value => {
-    if (navigator.clipboard?.writeText) {
-      await navigator.clipboard.writeText(value);
-      return;
-    }
-    const field = document.createElement('textarea');
-    field.value = value;
-    field.setAttribute('readonly', '');
-    field.style.position = 'fixed';
-    field.style.opacity = '0';
-    document.body.append(field);
-    field.select();
-    const ok = document.execCommand('copy');
-    field.remove();
-    if (!ok) throw new Error('copy');
-  };
-
-  document.querySelectorAll('[data-rss-copy]').forEach(button => {
-    let timer;
-    button.addEventListener('click', async () => {
-      const value = button.dataset.rssCopy || '';
-      if (!value) return;
-      try {
-        await copyText(value);
-        button.textContent = '已复制';
-        button.classList.add('is-copied');
-        clearTimeout(timer);
-        timer = setTimeout(() => {
-          button.textContent = '复制地址';
-          button.classList.remove('is-copied');
-        }, 2000);
-      } catch {
-        button.textContent = '请手动复制';
-      }
-    });
-  });
-</script>
 <style>
 .about{max-width:760px;margin:auto}.about h1{font-size:28px;margin:0 0 6px}.about-subtitle{color:#606060;margin:0 0 28px}.about section{margin:0 0 24px}.about h2{font-size:18px;margin:0 0 8px}.about p{margin:0;line-height:1.7}.about p+p,.about p+.about-list,.about-list+p{margin-top:10px}.about-list{margin:0;padding-left:20px}.about-list li+li{margin-top:10px}.about-list p{margin-top:3px}.about a{color:#065fd4}.about-cta .cta-button{display:inline-block;margin-top:12px;border-radius:20px;background:#0f0f0f;color:#fff;padding:10px 22px;font-weight:500;text-decoration:none}.about .cta-button:hover{background:#2b2b2b}
 </style>

@@ -99,13 +99,14 @@ const layout = readText('../site/src/components/Layout.astro');
 assert.ok(layout.includes('type="application/rss+xml"'));
 assert.ok(layout.includes('/rss.xml'));
 assert.ok(layout.includes('/community/rss.xml'));
-assert.ok(layout.includes('<a href={`${base}/rss.xml`}>RSS</a>'));
+assert.ok(!layout.includes('>RSS</a>'));
+assert.ok(layout.includes('MOBILE_TAGLINE'));
+assert.ok(layout.includes('site-footer-desktop'));
+assert.ok(layout.includes('site-footer-mobile'));
 
 const about = readText('../site/src/pages/about.astro');
-assert.ok(about.includes('id="rss"'));
-assert.ok(about.includes('${SHARE_ORIGIN}/rss.xml'));
-assert.ok(about.includes('${SHARE_ORIGIN}/community/rss.xml'));
-assert.ok(about.includes('data-rss-copy'));
+assert.ok(!about.includes('id="rss"'));
+assert.ok(!about.includes('data-rss-copy'));
 
 const detail = readText('../site/src/pages/v/[id].astro');
 assert.ok(detail.includes('data-share-channel='));

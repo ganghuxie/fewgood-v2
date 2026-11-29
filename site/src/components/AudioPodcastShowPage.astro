@@ -28,8 +28,8 @@ const showCoverUrl = show.feed?.cover_url;
     <button id="updates-tab" role="tab" aria-selected="true" aria-controls="updates-panel">单集更新</button>
     <button id="about-tab" role="tab" aria-selected="false" aria-controls="about-panel" tabindex="-1">节目详情</button>
   </div>
-  <section id="updates-panel" class="audio-tab-panel audio-preview-section" role="tabpanel" aria-labelledby="updates-tab">
-    <div class="audio-preview-section-head"><h2 id="episodes-heading">单集更新</h2><p>最新在前 · 第 {page} / {pages} 页 · 每页 {PAGE_SIZE} 集</p></div>
+  <section id="updates-panel" class="audio-tab-panel audio-updates-panel" role="tabpanel" aria-labelledby="updates-tab">
+    <p class="audio-updates-meta">最新在前 · 第 {page} / {pages} 页 · 每页 {PAGE_SIZE} 集</p>
     {show.episodes.length === 0 && <p class="audio-source-status">{show.source_status === 'identity_verified_feed_unavailable' ? '内容暂不可用；节目身份已核验，暂未提供可解析的公开 RSS 单集。' : '暂未获取到单集；可通过节目官方入口查看。'}</p>}
     <ol class="audio-episode-list">
       {pageEpisodes.map(episode => {

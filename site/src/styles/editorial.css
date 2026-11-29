@@ -541,6 +541,7 @@
   .pagination a { border-color: var(--line); color: var(--ink); }
   .pagination [aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   .site-footer { border-top: 1px solid var(--line); color: var(--muted); font-family: var(--serif); font-size: 13px; letter-spacing: .02em; margin-top: 64px; }
+  .site-footer-mobile { display: none; }
   .site-footer a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line); }
 
   /* ---------- sidebar ---------- */
@@ -1231,6 +1232,8 @@
   :root:root body .library-list .duration { font-size: 10.5px; right: 4px; bottom: 4px; }
   :root:root body .library-list .duration-clock,
   :root:root body .library-list .duration-tier { padding: 1.5px 4px; }
+  :root:root body .site-footer-desktop { display: none; }
+  :root:root body .site-footer-mobile { display: inline; }
 }
 @media (max-width: 599px) {
   :root:root body main { padding: 16px 14px 0; }

@@ -52,21 +52,13 @@ def test_layout_has_pwa_head_registration_and_safe_area_styles():
     assert 'apple-mobile-web-app-title" content="fewgood"' in layout
 
 
-def test_pwa_cold_start_splash_is_standalone_only_session_once_and_previewable():
+def test_pwa_cold_start_splash_is_removed():
     layout = (ROOT / 'site/src/components/Layout.astro').read_text()
     prompt = (ROOT / 'site/src/scripts/pwa.js').read_text()
-    head = layout.split('<body>', 1)[0]
-    for phrase in ('data-pwa-splash', 'logo-mark.svg', 'fewgood</strong>', 'a few good videos', '告别无尽刷屏，只看好内容', '#F7F9F8', 'z-index:1000'):
-        assert phrase in layout
-    assert 'data-pwa-splash-first' in head
-    assert 'html[data-pwa-splash-first] .pwa-splash[hidden]{display:grid!important}' in head
-    assert head.index('data-pwa-splash-first') < layout.index('<body>')
-    for phrase in ('fewgood-splash-shown', 'sessionStorage', 'display-mode: standalone', 'navigator.standalone', 'preview_splash', 'URLSearchParams', 'prefers-reduced-motion', 'setTimeout(() => hideSplash(false), 1100)', 'splash.addEventListener'):
-        assert phrase in prompt
-    assert "if (!splash || (!isStandalone() && !isSplashPreview)" in prompt
-    assert 'if (reducedMotion) hideSplash(true);' in prompt
-    assert 'else setTimeout(() => hideSplash(false), 1100);' in prompt
-    assert 'if (!isSplashPreview) markSplashShown();' in prompt
+    assert 'data-pwa-splash' not in layout
+    assert 'data-pwa-splash-first' not in layout
+    assert 'fewgood-splash-shown' not in prompt
+    assert 'showSplash' not in prompt
 
 
 def test_install_prompt_covers_native_fallback_and_persistent_dismissal():
