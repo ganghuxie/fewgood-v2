@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-11T23:57:47Z",
+  "generated_at": "2026-11-29T03:47:54Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 698,
+  "count": 702,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -26192,6 +26192,128 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/zwi5b5xSsKA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "MYyyhAhHgT8",
+      "title": "Metro: The Documentary on Microsoft's Boldest Design",
+      "channel": "David V. Kimball",
+      "channel_id": "UCVlyD8vd2rDrvINz4PV1WRA",
+      "published_at": "2026-11-20T21:00:10Z",
+      "duration_seconds": 4988,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 136653,
+      "like_count": 4312,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 3.443912037037037,
+      "first": 1795375198,
+      "last": 1795672752,
+      "quotes": [
+        {
+          "author": "alexcos",
+          "text": "Metro: The Documentary on Microsoft's Boldest Design",
+          "url": "https://news.ycombinator.com/item?id=50602942"
+        },
+        {
+          "author": "todsacerdoti",
+          "text": "Metro: The Documentary on Microsoft's Boldest Design",
+          "url": "https://news.ycombinator.com/item?id=50635301"
+        },
+        {
+          "author": "qntmfred",
+          "text": "related - a great documentary on Metro UI came out last week https://youtu.be/MYyyhAhHgT8",
+          "url": "https://news.ycombinator.com/item?id=50651981"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/MYyyhAhHgT8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "37Jdl9c9wps",
+      "title": "Why the Library of Congress Destroys Rare Books",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published_at": "2026-11-12T15:00:25Z",
+      "duration_seconds": 895,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 378957,
+      "like_count": 4513,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795481005,
+      "last": 1795481005,
+      "quotes": [
+        {
+          "author": "ButlerianJihad",
+          "text": "Why the Library of Congress Destroys Rare Books | Adam Savage's Tested",
+          "url": "https://news.ycombinator.com/item?id=50621873"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/37Jdl9c9wps/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ZDDf62O26-o",
+      "title": "We're Here To Help (Official Feature Film)",
+      "channel": "KIWITV",
+      "channel_id": "UCJAMNgEmwhs_UYWKJW9qYog",
+      "published_at": "2023-11-05T20:18:53Z",
+      "duration_seconds": 5143,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 3819,
+      "like_count": 61,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795856685,
+      "last": 1795856685,
+      "quotes": [
+        {
+          "author": "pseudohadamard",
+          "text": "An acquaintance of mine has a long history of being a bit of a thorn in the government's side. Nothing illegal, he just likes to publicly point out when the emperor has no clothes. Eventually when they'd got too tired of him he was suddenly investigated by the IRS who manged to find some minor discrepancy in his tax filings, probably the same as you could wi",
+          "url": "https://news.ycombinator.com/item?id=50675956"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ZDDf62O26-o/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "-XToMWLJEIg",
+      "title": "EXCLUSIVE STREAM: The Transformers: The Movie & Optimus Prime: Awakening | LIMITED TIME ONLY!",
+      "channel": "TRANSFORMERS",
+      "channel_id": "UCoUWYIKOr1pxtk_2pKtTzkQ",
+      "published_at": "2026-11-28T01:00:10Z",
+      "duration_seconds": 5849,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 731405,
+      "like_count": 30758,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795879158,
+      "last": 1795879158,
+      "quotes": [
+        {
+          "author": "bookofjoe",
+          "text": "Exclusive Stream: The Transformers: The Movie and Optimus Prime: Awakening [video]",
+          "url": "https://news.ycombinator.com/item?id=50678544"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/-XToMWLJEIg/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-11T23:57:47Z",
+  "generated_at": "2026-11-29T03:47:54Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 698,
+  "count": 702,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -40,7 +40,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/d-7o9xYp7eE/hqdefault.jpg",
       "thumb_kind": "hqdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/d-7o9xYp7eE.jpg"
     },
     {
       "id": "dBnniua6-oM",
@@ -441,7 +442,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/JrMiSQAGOS4/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/JrMiSQAGOS4.jpg"
     },
     {
       "id": "ZTC_RxWN_xo",
@@ -797,7 +799,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/0fKBhvDjuy0/hqdefault.jpg",
       "thumb_kind": "hqdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/0fKBhvDjuy0.jpg"
     },
     {
       "id": "oyLBGkS5ICk",
@@ -920,7 +923,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/YQ_xWvX1n9g/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/YQ_xWvX1n9g.jpg"
     },
     {
       "id": "lKXe3HUG2l4",
@@ -1279,7 +1283,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/spUNpyF58BY/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/spUNpyF58BY.jpg"
     },
     {
       "id": "7Nw6qyyrTeI",
@@ -1762,7 +1767,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/s1i-dnAH9Y4/hqdefault.jpg",
       "thumb_kind": "hqdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/s1i-dnAH9Y4.jpg"
     },
     {
       "id": "M3BM9TB-8yA",
@@ -2081,7 +2087,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/XEVlyP4_11M/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/XEVlyP4_11M.jpg"
     },
     {
       "id": "SGJ5cZnoodY",
@@ -2119,7 +2126,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/SGJ5cZnoodY/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/SGJ5cZnoodY.jpg"
     },
     {
       "id": "0CDXJ6bMkMY",
@@ -2199,7 +2207,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/oVfHeWTKjag/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/oVfHeWTKjag.jpg"
     },
     {
       "id": "Nb2tebYAaOA",
@@ -2620,7 +2629,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/aXQ2lO3ieBA/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/aXQ2lO3ieBA.jpg"
     },
     {
       "id": "LkH2r-sNjQs",
@@ -3046,7 +3056,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/t705r8ICkRw/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/t705r8ICkRw.jpg"
     },
     {
       "id": "LJ4W1g-6JiY",
@@ -3084,7 +3095,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/LJ4W1g-6JiY/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/LJ4W1g-6JiY.jpg"
     },
     {
       "id": "HxaD_trXwRE",
@@ -3280,7 +3292,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/cIQ9IXSUzuM/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/cIQ9IXSUzuM.jpg"
     },
     {
       "id": "ar9WRwCiSr0",
@@ -3664,7 +3677,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/_gXlauRB1EQ/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/_gXlauRB1EQ.jpg"
     },
     {
       "id": "S2xHZPH5Sng",
@@ -4013,7 +4027,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/4Q7FTjhvZ7Y/hqdefault.jpg",
       "thumb_kind": "hqdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/4Q7FTjhvZ7Y.jpg"
     },
     {
       "id": "PaKIZ7gJlRU",
@@ -4051,7 +4066,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/PaKIZ7gJlRU/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/PaKIZ7gJlRU.jpg"
     },
     {
       "id": "U7VwtOrwceo",
@@ -4243,7 +4259,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/XXBxV6-zamM/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/XXBxV6-zamM.jpg"
     },
     {
       "id": "8aGhZQkoFbQ",
@@ -4897,7 +4914,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/Fy0aCDmgnxg/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/Fy0aCDmgnxg.jpg"
     },
     {
       "id": "xAoljeRJ3lU",
@@ -6013,7 +6031,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/izxXGuVL21o/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/izxXGuVL21o.jpg"
     },
     {
       "id": "pTn6Ewhb27k",
@@ -6244,7 +6263,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/gPlpphT7n9s/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/gPlpphT7n9s.jpg"
     },
     {
       "id": "x7cQ3mrcKaY",
@@ -6511,7 +6531,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/bpAi70WWBlw/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/bpAi70WWBlw.jpg"
     },
     {
       "id": "IV3dnLzthDA",
@@ -8020,7 +8041,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/If61baWF4GE/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/If61baWF4GE.jpg"
     },
     {
       "id": "aFQFB5YpDZE",
@@ -8788,7 +8810,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/5RpPTRcz1no/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/5RpPTRcz1no.jpg"
     },
     {
       "id": "MiUHjLxm3V0",
@@ -26378,6 +26401,128 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/zwi5b5xSsKA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "MYyyhAhHgT8",
+      "title": "Metro: The Documentary on Microsoft's Boldest Design",
+      "channel": "David V. Kimball",
+      "channel_id": "UCVlyD8vd2rDrvINz4PV1WRA",
+      "published_at": "2026-11-20T21:00:10Z",
+      "duration_seconds": 4988,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 136653,
+      "like_count": 4312,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 3.443912037037037,
+      "first": 1795375198,
+      "last": 1795672752,
+      "quotes": [
+        {
+          "author": "alexcos",
+          "text": "Metro: The Documentary on Microsoft's Boldest Design",
+          "url": "https://news.ycombinator.com/item?id=50602942"
+        },
+        {
+          "author": "todsacerdoti",
+          "text": "Metro: The Documentary on Microsoft's Boldest Design",
+          "url": "https://news.ycombinator.com/item?id=50635301"
+        },
+        {
+          "author": "qntmfred",
+          "text": "related - a great documentary on Metro UI came out last week https://youtu.be/MYyyhAhHgT8",
+          "url": "https://news.ycombinator.com/item?id=50651981"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/MYyyhAhHgT8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "37Jdl9c9wps",
+      "title": "Why the Library of Congress Destroys Rare Books",
+      "channel": "Adam Savage’s Tested",
+      "channel_id": "UCiDJtJKMICpb9B1qf7qjEOA",
+      "published_at": "2026-11-12T15:00:25Z",
+      "duration_seconds": 895,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 378957,
+      "like_count": 4513,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1795481005,
+      "last": 1795481005,
+      "quotes": [
+        {
+          "author": "ButlerianJihad",
+          "text": "Why the Library of Congress Destroys Rare Books | Adam Savage's Tested",
+          "url": "https://news.ycombinator.com/item?id=50621873"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/37Jdl9c9wps/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ZDDf62O26-o",
+      "title": "We're Here To Help (Official Feature Film)",
+      "channel": "KIWITV",
+      "channel_id": "UCJAMNgEmwhs_UYWKJW9qYog",
+      "published_at": "2023-11-05T20:18:53Z",
+      "duration_seconds": 5143,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 3819,
+      "like_count": 61,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1795856685,
+      "last": 1795856685,
+      "quotes": [
+        {
+          "author": "pseudohadamard",
+          "text": "An acquaintance of mine has a long history of being a bit of a thorn in the government's side. Nothing illegal, he just likes to publicly point out when the emperor has no clothes. Eventually when they'd got too tired of him he was suddenly investigated by the IRS who manged to find some minor discrepancy in his tax filings, probably the same as you could wi",
+          "url": "https://news.ycombinator.com/item?id=50675956"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ZDDf62O26-o/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "-XToMWLJEIg",
+      "title": "EXCLUSIVE STREAM: The Transformers: The Movie & Optimus Prime: Awakening | LIMITED TIME ONLY!",
+      "channel": "TRANSFORMERS",
+      "channel_id": "UCoUWYIKOr1pxtk_2pKtTzkQ",
+      "published_at": "2026-11-28T01:00:10Z",
+      "duration_seconds": 5849,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 731405,
+      "like_count": 30758,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1795879158,
+      "last": 1795879158,
+      "quotes": [
+        {
+          "author": "bookofjoe",
+          "text": "Exclusive Stream: The Transformers: The Movie and Optimus Prime: Awakening [video]",
+          "url": "https://news.ycombinator.com/item?id=50678544"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/-XToMWLJEIg/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

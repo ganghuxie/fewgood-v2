@@ -1550,7 +1550,10 @@
           "url": "https://lobste.rs/s/s1btqo/this_background_sound_leaks_your_exact"
         }
       ],
-      "selected_at": 1795853349
+      "selected_at": 1795853349,
+      "thumb": "https://i.ytimg.com/vi/UytYrhYLOKI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
     },
     {
       "id": "a7qEOtkkDb8",
@@ -1593,7 +1596,10 @@
           "url": "https://lobste.rs/s/utpgi9/preview_roc_0_1_0"
         }
       ],
-      "selected_at": 1795853349
+      "selected_at": 1795853349,
+      "thumb": "https://i.ytimg.com/vi/a7qEOtkkDb8/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
     },
     {
       "id": "5D7QPOIZ7gY",
@@ -1637,7 +1643,10 @@
           "url": "https://lobste.rs/s/yomksa/reflections_on_rust_llm_age"
         }
       ],
-      "selected_at": 1795853349
+      "selected_at": 1795853349,
+      "thumb": "https://i.ytimg.com/vi/5D7QPOIZ7gY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
     },
     {
       "id": "Jm2HZhwreNs",
@@ -1680,7 +1689,10 @@
           "url": "https://lobste.rs/s/afjqpg/gleam_programming_language_update"
         }
       ],
-      "selected_at": 1795853349
+      "selected_at": 1795853349,
+      "thumb": "https://i.ytimg.com/vi/Jm2HZhwreNs/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
     },
     {
       "id": "tHgApFhevrQ",
@@ -1770,7 +1782,10 @@
           "url": "https://lobste.rs/s/uhlnqx/zig_from_beginner_slightly_less_beginner"
         }
       ],
-      "selected_at": 1795853349
+      "selected_at": 1795853349,
+      "thumb": "https://i.ytimg.com/vi/jWCQXBVIyrY/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
     }
   ],
   "summary": {
@@ -2214,9 +2229,9 @@
         "deepseek_model": "deepseek-chat"
       }
     },
-    "lobsters_ingested_at": "2026-11-28T08:09:19Z",
-    "lobsters_cross_source_matches": 0,
-    "lobsters_standalone_added": 6
+    "lobsters_ingested_at": "2026-11-29T03:47:42Z",
+    "lobsters_cross_source_matches": 6,
+    "lobsters_standalone_added": 0
   },
   "dropped_language": 0,
   "dropped_channel": 0,
