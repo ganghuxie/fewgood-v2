@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-29T03:47:41Z",
+  "generated_at": "2026-11-30T04:17:45Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
   "channels_ok": 30,
   "channels_failed": [],
-  "dropped_short": 16,
+  "dropped_short": 17,
   "dropped_language": 0,
   "dropped_visible_language": 0,
   "dropped_content_type": 13,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
-  "final_count": 137,
+  "final_count": 136,
   "topics": {
     "business-investing": [
       "UWvObtGg6Rk",
       "bUG55deqDXE",
       "bR2sb-QinFg",
-      "CIFWlxQrl88",
+      "g6mOO3D9Mkc",
       "S9InNdQhFwc",
       "qV-JDd4V41k",
       "6dOFQHTVzEg",
@@ -27,22 +27,22 @@
       "PptRrzYY61w",
       "yU8JpuK5NZs",
       "6ZrgRjdJs3o",
-      "ZQ_1cH6_2N4",
+      "CIFWlxQrl88",
       "h3ajVyC5vJc",
       "Sb1_j9A25nQ",
       "Ic1Jf7VlXRM",
       "mzkdUnCThjc",
-      "y5YKL75e78Y",
+      "ZQ_1cH6_2N4",
       "E7pl0tqzIUQ",
       "pjNnDQgAvOw",
       "7MYXy0ROFM8",
       "0ZCVKL_PDsg",
-      "aPuPzqJN1DQ",
+      "y5YKL75e78Y",
       "TdKK1f21xvA",
       "FsEbLPqeo7k",
       "wZaYyNAXHK4",
       "CqApXh80HVo",
-      "nIzRMNjTm50",
+      "aPuPzqJN1DQ",
       "iOyFja87uyw"
     ],
     "comedy-talk": [
@@ -55,32 +55,32 @@
     ],
     "how-things-work": [
       "of60wacXiTQ",
-      "I1rlK3BKmyA",
+      "FcbwVXk83U8",
       "rj-G_gmFWtE",
       "xod_mCN-K38",
       "aa6YISbAJEA",
       "0V-4lQYNugA",
-      "FcbwVXk83U8",
+      "qh44Mo3mRzg",
       "JsRiC6vGb1E",
-      "y1KipwEoRBA",
+      "6B96xetwrqI",
       "N_6k_jd5pnA",
       "NBXu6Z9Fw_M",
-      "qh44Mo3mRzg",
+      "KtQ9nt2ZeGM",
       "-17mPnFxi30",
-      "6B96xetwrqI",
+      "FYMdllTCrc0",
       "TfhL5kBiQVI",
       "sdORrH7d2ug",
-      "KtQ9nt2ZeGM",
+      "I1rlK3BKmyA",
       "3YvwqMDDb3k",
-      "FYMdllTCrc0",
+      "_qpdUNMt2yg",
       "pZtU48TjxXg",
       "_KWdCqpXB7A",
       "Ku_ockR2t44",
-      "_qpdUNMt2yg",
+      "rCM6dvK2Hjg",
       "TumxO2glmPQ",
       "DAX2_mPr9W8",
       "5_B1Mq02wcI",
-      "rCM6dvK2Hjg"
+      "y1KipwEoRBA"
     ],
     "maker": [
       "cmGMlzXlbUQ",
@@ -118,7 +118,7 @@
       "tnyFw-9e2u8",
       "XxBWSv1rTbg",
       "5xdZNHf5T2k",
-      "2upU96IeRlw",
+      "lLTVjVoLnV4",
       "d9VWY2RlHqM",
       "LiHI1h-FEU8",
       "ApunUhUyoMY",
@@ -128,37 +128,36 @@
       "47sPJSEgk8I",
       "kLbnahmm4NY",
       "xJ9_I1JtV-w",
-      "TYWla3oaNaw",
       "MGWxPFAm8ig"
     ],
     "wanderlust": [
-      "3LEi3rvQ9Fk",
       "LR0vKhL29_Q",
+      "66BDqIsByUE",
       "20CgG5pUv9Q",
       "ew2js_-v94Q",
       "8B9M6Bzc4Us",
-      "66BDqIsByUE",
       "g-gIX8qD8Xc",
+      "spzy1WWhN-w",
       "axRhjqd-rus",
       "1-lMqXJGbEs",
       "YPRpDVqMgio",
-      "spzy1WWhN-w",
       "hVKm1l8cT2E",
+      "3LEi3rvQ9Fk",
       "XXpqejgnaB0",
       "Z-gYpM5S0pk",
       "3xkbMQC3DAU",
-      "TMQ31DQjjWg",
       "UO4X2oKmi68",
+      "TMQ31DQjjWg",
       "O7LvhSQ5Te4",
       "v_HfR_MS-gQ",
       "pxPjKoFKFVw",
-      "dpHpKeXm-B0",
       "2d3NsFfWVGo",
+      "dpHpKeXm-B0",
       "WFzFT2wW9sI",
       "86dSixZOtFo",
       "AHDvVhfU1Og",
-      "PApu9YFk1HI",
       "eo0N-G-yEtM",
+      "PApu9YFk1HI",
       "dKS-CESxL5A",
       "KayeBeE6hrs"
     ]
@@ -188,31 +187,6 @@
         "maker"
       ],
       "local_thumb": "/media/thumbs/cmGMlzXlbUQ.jpg"
-    },
-    {
-      "id": "3LEi3rvQ9Fk",
-      "title": "Inside a Secret Nazi Town Erased from Maps",
-      "channel": "Yes Theory",
-      "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
-      "published_at": "2026-11-22T17:00:25+00:00",
-      "description": "Hi friends, our Yes Theory Atlas is almost sold out! We only have a few thousand copies left, and we don't know if we'll ever print it again. If you've been thinking about getting one, now's the time. Thank you for helping us bring this dream to life. 🌍 👉 Get your copy here: http://seek-discomfort.com/yes-theory\n\nThank you to the amazing Joanna Lamparska for joining us on this fascinating adventure. Check out her website and her work here:\nhttps://joannalamparska.pl/index.php/about-me/\nGet one of her books!\n\nThank you to @CorySMartin for capturing this story with us once again!\n\nWho are we? \nWe believe life’s greatest moments and deepest connections exist outside your comfort zone.\n\n🙏🏼 Thank you for making these videos possible through your support of Seek Discomfort \n⚡️ SEEK DISCOMFORT: http://seek-discomfort.com/yes-theory\n\nLISTEN TO OUR PODCAST!  @yestheorypodcast \nhttps://www.youtube.com/@yestheorypodcast\n\nJOIN OUR COMMUNITY\n⁺ Seek Discomfort: https://www.youtube.com/seekdiscomfort\n📸 Instagram -  https://www.instagram.com/yestheory/\n🐦 Twitter - https://twitter.com/yestheory\n🎬  Facebook- https://www.facebook.com/yestheory/\n📱TikTok - https://www.tiktok.com/@yestheory/\n\n☮️ If you want to join the Yes Fam Facebook group which is 100,000+ of our most engaged and badass community members, you can apply here: \nhttps://www.facebook.com/groups/yesfam/\n\n🎥 HOW WE MAKE OUR VIDEOS\n\n🎵 Where we find our music:\n1- Epidemic Sound. Amazing royalty free music for YouTube. Free 30 day trial here: http://share.epidemicsound.com/wFFbr  \n\n2- Musicbed. Amazing label-quality cinematic music. 30-day free trial here:\nhttp://share.mscbd.fm/YesTheory​\n\n3- Artlist. 2 Months Free High Quality Music: https://artlist.io/artlist-70446/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\n\n4- Soundstripe: Get 15% off by using the code YESTHEORY at the link https://soundstripe.com?fpr=yestheory\n\n🎞 Our b-roll and stock footage:\n2 Months Free Stock Footage Videos: https://artgrid.io/artgrid-114820/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\nFor an amazing b-roll and footage library, checkout:  http://www.storyblocks.com/YesTheory\n\nGET IN TOUCH\n🌍 Our website -  http://www.yestheory.com \n🌍 Advertise With Us - partnerships@yestheory.com\n🌍 Production - production@yestheory.com \n\nAsk us a Question:\nTweet us @yestheory\n\nHosts: Thomas Brag, Ammar Kandil, Staffan Taylor, Thomas Dajer\nEditors: Thomas Dajer, Cam Peddle, Driaan Louw, Alan Haljeta\nProducer: Micaela Goldstein\nProduction Coordinator: Beatrice Longo\nExecutive Assistant: Kai Otomo",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1876,
-      "view_count": 2887484,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/3LEi3rvQ9Fk/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/bdI_oMvgn9Ib9rwv89h89Xd5TcOh2K2DEgzsJdi1dfzXPXLXj2ARFTGzs9oOu_xQLHsCjj2E=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "wanderlust"
-      ],
-      "local_thumb": "/media/thumbs/3LEi3rvQ9Fk.jpg"
     },
     {
       "id": "UWvObtGg6Rk",
@@ -361,31 +335,6 @@
       "local_thumb": "/media/thumbs/bR2sb-QinFg.jpg"
     },
     {
-      "id": "CIFWlxQrl88",
-      "title": "Why the Soviet GitHub Failed",
-      "channel": "Asianometry",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "published_at": "2026-11-22T23:00:22+00:00",
-      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1432,
-      "view_count": 307321,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/CIFWlxQrl88/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/t_WHWwjVFb-837gRQ-ExcsjK1q5Z4dZ-mb4I6ItI4aBo3woGH7MkO7RAKf5kiAZUa3148lgNWw=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/CIFWlxQrl88.jpg"
-    },
-    {
       "id": "tnyFw-9e2u8",
       "title": "Black Market Friday: Grand Theft Auto | Trafficked with Mariana van Zeller MEGA Episode | Nat Geo",
       "channel": "National Geographic",
@@ -409,6 +358,27 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/tnyFw-9e2u8.jpg"
+    },
+    {
+      "id": "g6mOO3D9Mkc",
+      "title": "Hollow Core: Breakthrough Optical Fiber",
+      "channel": "Asianometry",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "published_at": "2026-11-29T23:00:24Z",
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "duration_seconds": 1334,
+      "view_count": 143475,
+      "like_count": 3197,
+      "comment_count": 238,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-11-30T04:17:39Z",
+      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/g6mOO3D9Mkc.jpg"
     },
     {
       "id": "AuNZt5mcRto",
@@ -611,6 +581,27 @@
       "local_thumb": "/media/thumbs/5xdZNHf5T2k.jpg"
     },
     {
+      "id": "lLTVjVoLnV4",
+      "title": "Hiking 85 Miles Alone in Arctic Norway",
+      "channel": "Kraig Adams",
+      "channel_id": "UCpnuadQ_w3r6f4Q_NRlqd-w",
+      "published_at": "2026-11-29T15:00:00Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1523,
+      "view_count": 22904,
+      "like_count": 454,
+      "comment_count": 49,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-11-30T04:17:39Z",
+      "description": "Hike Lofoten my way, free guide: https://followthehiker.com/hikes/lofoten/kraig-adams?ref=yt-desc-lLTVjVoLnV4\nInteractive GPS route, free GPX download, ferry & bus stops, no-tent zones, and what I actually spent.\n\nIn July 2026 I flew above the Arctic Circle to hike 85 miles alone across the Lofoten Islands in Norway under the midnight sun. I took the overnight ferry from Bodø to Moskenes, climbed Andstabben above Å, crossed the mountains past Munkebu to Vindstad, took the Reinefjord boat to Horseid Valley, and pieced together the rest through Nusfjord, Gravdal, Kartstaven, and Lauvdalen to the E10 near Borg. A collapsed tent, a snapped tripod, two storm zero days, and some of the best views I've ever seen — the full story of the trip, the good and the bad.\n\nHow I made this film (the full behind the scenes, AI included): https://kraigadams.com/projects/how-i-made-my-norway-film-with-ai/?ref=yt-desc-lLTVjVoLnV4\n\n0:00 Opening\n1:11 Getting to Bodø\n2:29 Midnight Sun Ferry to Moskenes\n3:38 Day 1: Moskenes to Å & Andstabben\n7:45 Day 2: Munkebu, Vindstad & Horseid Beach\n11:34 Day 3: Collapsed Tent, Mud & Bailing to Leknes\n14:29 Day 4: Sunshine, Broken Tripod, Nusfjord & 21 Miles to Napp\n17:28 Two Storm Zero Days\n18:30 Day 5: Gravdal Over the Highlands to Lauvdalen\n20:41 Day 6: Ending on a Whimper, Borg & Svolvær\n23:38 Real Costs, What I Missed & Follow the Hiker\n\nThe long version (all 6 days, 1 hour 19 minutes): https://www.youtube.com/watch?v=4hqnuXqLGuk\n\nWhat I used on this trip (paid links — I earn a commission if you buy):\niPhone 16 Pro (all ground footage)\nDJI Air 3 drone: https://geni.us/LoMnlE\nSmallRig carbon fiber tripod (the one that broke): https://geni.us/LoPvthg\nArc'teryx Beta AR rain jacket: https://geni.us/Z8bam6k\nNitecore NB20000 power bank: https://geni.us/2SJmAO\nEverything I carry now: https://kraigadams.com/gear?ref=yt-desc-lLTVjVoLnV4\nAs an Amazon Associate I earn from qualifying purchases.\n\nMusic (paid links — I earn a commission if you sign up):\nMusicbed (free trial): https://fm.pxf.io/kraigadamsfreetrial\nArtlist (2 extra months free): https://geni.us/qlA7fpW\n\nMusic (licensed via Musicbed & Artlist):\n- RORE — Lofoten (Aurora Mix) (Musicbed)\n- Alaskan Tapes — Blank Slate (Musicbed)\n- Elad Perez — Feast of Starlight (Artlist)\n- RORE — Lofoten (Musicbed)\n- Dear Gravity — If I Wait (Artlist)\n- Voyageur feat. RORE — Coriander (Cinematic Instrumental) (Musicbed)\n- inola — Shoreline (Musicbed)\n- Beneath The Mountain — As the Sky Turns Grey (Artlist)\n- Yehezkel Raz — After You Came (Artlist)\n- Okaya — Clear View (Artlist)\n- Simon Wester — Monochrome (feat. Dear Gravity) (Musicbed)\n- Jacob David — Sway (Musicbed)\n- Longlake — Alpenglow (Musicbed)\n- Miles Kredich — The Leaves Are Changing (Artlist)\n- Jacob David — Undervejs (Musicbed)\n- Simon Wester — Unison (feat. Christopher Galovan) (Musicbed)\n\nMissed-highlight reference photos (Wikimedia Commons):\n- Reinebringen: Siegfried Rabanser (CC BY-SA 2.0, cropped) — https://commons.wikimedia.org/wiki/File:Blick_vom_Reinebringen.jpg · https://creativecommons.org/licenses/by-sa/2.0/\n- Kvalvika Beach: Svein-Magne Tunli / tunliweb.no (CC BY-SA 4.0, cropped) — https://commons.wikimedia.org/wiki/File:Ryten_Kvalvika_Lofoten_tunliweb.jpg · https://creativecommons.org/licenses/by-sa/4.0/\n- Henningsvær Stadium: Paul W (CC0) — https://commons.wikimedia.org/wiki/File:Henningsvar_Stadion,_looking_from_southwest.jpg\n- Svolvær Peaks (Fløya trail): Patrice78500 (CC BY-SA 4.0, cropped) — https://commons.wikimedia.org/wiki/File:Vue_de_Svolv%C3%A6r_(Gardsosen)_depuis_Fl%C3%B8ya_trail.jpg · https://creativecommons.org/licenses/by-sa/4.0/\n\n#Lofoten #Norway #Hiking",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/lLTVjVoLnV4.jpg"
+    },
+    {
       "id": "gPXUb79p6Kg",
       "title": "Comedy Central Stand-Up Selects: Amy Miller",
       "channel": "Comedy Central Stand-Up",
@@ -736,31 +727,6 @@
       "local_thumb": "/media/thumbs/66BDqIsByUE.jpg"
     },
     {
-      "id": "I1rlK3BKmyA",
-      "title": "Alkaline batteries are obsolete — but not for the reason you'd think",
-      "channel": "Technology Connections",
-      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "published_at": "2026-10-30T17:35:51+00:00",
-      "description": "Innovation is sometimes funny.\n\nLinks 'n stuff:\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1818,
-      "view_count": 4539283,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/I1rlK3BKmyA/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lG8iUz4mpHBrzJSDYEKT0qe2XmhZUUUzhzcJbz9cE3rQ=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "local_thumb": "/media/thumbs/I1rlK3BKmyA.jpg"
-    },
-    {
       "id": "spzy1WWhN-w",
       "title": "\"FBI got involved\" - Inside the US town where people disappear",
       "channel": "Yes Theory",
@@ -782,7 +748,8 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "wanderlust"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/spzy1WWhN-w.jpg"
     },
     {
       "id": "0V-4lQYNugA",
@@ -906,6 +873,31 @@
         "business-investing"
       ],
       "local_thumb": "/media/thumbs/PptRrzYY61w.jpg"
+    },
+    {
+      "id": "3LEi3rvQ9Fk",
+      "title": "Inside a Secret Nazi Town Erased from Maps",
+      "channel": "Yes Theory",
+      "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
+      "published_at": "2026-11-22T17:00:25+00:00",
+      "description": "Hi friends, our Yes Theory Atlas is almost sold out! We only have a few thousand copies left, and we don't know if we'll ever print it again. If you've been thinking about getting one, now's the time. Thank you for helping us bring this dream to life. 🌍 👉 Get your copy here: http://seek-discomfort.com/yes-theory\n\nThank you to the amazing Joanna Lamparska for joining us on this fascinating adventure. Check out her website and her work here:\nhttps://joannalamparska.pl/index.php/about-me/\nGet one of her books!\n\nThank you to @CorySMartin for capturing this story with us once again!\n\nWho are we? \nWe believe life’s greatest moments and deepest connections exist outside your comfort zone.\n\n🙏🏼 Thank you for making these videos possible through your support of Seek Discomfort \n⚡️ SEEK DISCOMFORT: http://seek-discomfort.com/yes-theory\n\nLISTEN TO OUR PODCAST!  @yestheorypodcast \nhttps://www.youtube.com/@yestheorypodcast\n\nJOIN OUR COMMUNITY\n⁺ Seek Discomfort: https://www.youtube.com/seekdiscomfort\n📸 Instagram -  https://www.instagram.com/yestheory/\n🐦 Twitter - https://twitter.com/yestheory\n🎬  Facebook- https://www.facebook.com/yestheory/\n📱TikTok - https://www.tiktok.com/@yestheory/\n\n☮️ If you want to join the Yes Fam Facebook group which is 100,000+ of our most engaged and badass community members, you can apply here: \nhttps://www.facebook.com/groups/yesfam/\n\n🎥 HOW WE MAKE OUR VIDEOS\n\n🎵 Where we find our music:\n1- Epidemic Sound. Amazing royalty free music for YouTube. Free 30 day trial here: http://share.epidemicsound.com/wFFbr  \n\n2- Musicbed. Amazing label-quality cinematic music. 30-day free trial here:\nhttp://share.mscbd.fm/YesTheory​\n\n3- Artlist. 2 Months Free High Quality Music: https://artlist.io/artlist-70446/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\n\n4- Soundstripe: Get 15% off by using the code YESTHEORY at the link https://soundstripe.com?fpr=yestheory\n\n🎞 Our b-roll and stock footage:\n2 Months Free Stock Footage Videos: https://artgrid.io/artgrid-114820/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\nFor an amazing b-roll and footage library, checkout:  http://www.storyblocks.com/YesTheory\n\nGET IN TOUCH\n🌍 Our website -  http://www.yestheory.com \n🌍 Advertise With Us - partnerships@yestheory.com\n🌍 Production - production@yestheory.com \n\nAsk us a Question:\nTweet us @yestheory\n\nHosts: Thomas Brag, Ammar Kandil, Staffan Taylor, Thomas Dajer\nEditors: Thomas Dajer, Cam Peddle, Driaan Louw, Alan Haljeta\nProducer: Micaela Goldstein\nProduction Coordinator: Beatrice Longo\nExecutive Assistant: Kai Otomo",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1876,
+      "view_count": 2887484,
+      "like_count": null,
+      "comment_count": null,
+      "has_captions": null,
+      "has_chapters": false,
+      "thumb": "https://i.ytimg.com/vi/3LEi3rvQ9Fk/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "channel_thumbnail": "https://yt3.ggpht.com/bdI_oMvgn9Ib9rwv89h89Xd5TcOh2K2DEgzsJdi1dfzXPXLXj2ARFTGzs9oOu_xQLHsCjj2E=s160-c-k-c0x00ffffff-no-rj",
+      "_metadata_source": "watch_page",
+      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "wanderlust"
+      ],
+      "local_thumb": "/media/thumbs/3LEi3rvQ9Fk.jpg"
     },
     {
       "id": "BuRyQYf03xA",
@@ -1085,7 +1077,8 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "how-things-work"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/qh44Mo3mRzg.jpg"
     },
     {
       "id": "ew2js_-v94Q",
@@ -1402,30 +1395,6 @@
       "local_thumb": "/media/thumbs/xod_mCN-K38.jpg"
     },
     {
-      "id": "y1KipwEoRBA",
-      "title": "The Rise and Fall of the Concorde",
-      "channel": "Real Engineering",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-10-30T15:38:00+00:00",
-      "description": "If you or someone you know experienced serious mental health struggles as a result of social media use, you may be entitled to a potential recovery of over $1,000. Visit https://morganmorganpa.sjv.io/c/7273707/4089046/23429?sharedid=real-engineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2408,
-      "view_count": 706061,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/y1KipwEoRBA/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mzOoa3L9W_0hApabWg66Ryujuw7FGmLt23dOpIoO5mVNaC=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ]
-    },
-    {
       "id": "ZnNRkW51qng",
       "title": "Indonesia’s Mega Rice Failure",
       "channel": "Asianometry",
@@ -1523,6 +1492,31 @@
       ]
     },
     {
+      "id": "CIFWlxQrl88",
+      "title": "Why the Soviet GitHub Failed",
+      "channel": "Asianometry",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "published_at": "2026-11-22T23:00:22+00:00",
+      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1432,
+      "view_count": 307321,
+      "like_count": null,
+      "comment_count": null,
+      "has_captions": null,
+      "has_chapters": false,
+      "thumb": "https://i.ytimg.com/vi/CIFWlxQrl88/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "channel_thumbnail": "https://yt3.ggpht.com/t_WHWwjVFb-837gRQ-ExcsjK1q5Z4dZ-mb4I6ItI4aBo3woGH7MkO7RAKf5kiAZUa3148lgNWw=s160-c-k-c0x00ffffff-no-rj",
+      "_metadata_source": "watch_page",
+      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/CIFWlxQrl88.jpg"
+    },
+    {
       "id": "V6Vm1LU0kbQ",
       "title": "Canada Just Made Some Big Tax Changes",
       "channel": "The Plain Bagel",
@@ -1598,30 +1592,6 @@
       "local_thumb": "/media/thumbs/d9VWY2RlHqM.jpg"
     },
     {
-      "id": "TYWla3oaNaw",
-      "title": "The Incredible World Of Desert Wildlife | 4K UHD | BBC Earth",
-      "channel": "BBC Earth",
-      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
-      "published_at": "2026-11-09T15:08:15+00:00",
-      "description": "When an old bull giraffe refuses to back down from a rival, a fierce battle erupts. Meanwhile, a group of fluffy baby ostriches must desperately find water, or their survival may be at risk.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1809,
-      "view_count": 233805,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/TYWla3oaNaw/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/4aOOdq9yagLxasYPhdG7qQEVP-nrcmqoFD74N-dxw9ctOxXZtuSTTZKGzNsx-Nn0OqzVGnPZUA=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
       "id": "y5YKL75e78Y",
       "title": "The Rise of GLM and China’s Zhipu AI",
       "channel": "Asianometry",
@@ -1670,31 +1640,6 @@
         "business-investing"
       ],
       "local_thumb": "/media/thumbs/aPuPzqJN1DQ.jpg"
-    },
-    {
-      "id": "nIzRMNjTm50",
-      "title": "TSMC Making 3D DRAM?",
-      "channel": "Asianometry",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "published_at": "2026-11-19T23:00:31+00:00",
-      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1058,
-      "view_count": 169946,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/nIzRMNjTm50/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/t_WHWwjVFb-837gRQ-ExcsjK1q5Z4dZ-mb4I6ItI4aBo3woGH7MkO7RAKf5kiAZUa3148lgNWw=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/nIzRMNjTm50.jpg"
     },
     {
       "id": "HpTq9XRGzh8",
@@ -2430,6 +2375,31 @@
       "myspace_topics": [
         "maker"
       ]
+    },
+    {
+      "id": "I1rlK3BKmyA",
+      "title": "Alkaline batteries are obsolete — but not for the reason you'd think",
+      "channel": "Technology Connections",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "published_at": "2026-10-30T17:35:51+00:00",
+      "description": "Innovation is sometimes funny.\n\nLinks 'n stuff:\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1818,
+      "view_count": 4539283,
+      "like_count": null,
+      "comment_count": null,
+      "has_captions": null,
+      "has_chapters": false,
+      "thumb": "https://i.ytimg.com/vi/I1rlK3BKmyA/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lG8iUz4mpHBrzJSDYEKT0qe2XmhZUUUzhzcJbz9cE3rQ=s160-c-k-c0x00ffffff-no-rj",
+      "_metadata_source": "watch_page",
+      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "local_thumb": "/media/thumbs/I1rlK3BKmyA.jpg"
     },
     {
       "id": "UkQfhwrlfJ4",
@@ -3341,6 +3311,30 @@
       ]
     },
     {
+      "id": "y1KipwEoRBA",
+      "title": "The Rise and Fall of the Concorde",
+      "channel": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "published_at": "2026-10-30T15:38:00+00:00",
+      "description": "If you or someone you know experienced serious mental health struggles as a result of social media use, you may be entitled to a potential recovery of over $1,000. Visit https://morganmorganpa.sjv.io/c/7273707/4089046/23429?sharedid=real-engineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2408,
+      "view_count": 706061,
+      "like_count": null,
+      "comment_count": null,
+      "has_captions": null,
+      "has_chapters": false,
+      "thumb": "https://i.ytimg.com/vi/y1KipwEoRBA/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mzOoa3L9W_0hApabWg66Ryujuw7FGmLt23dOpIoO5mVNaC=s160-c-k-c0x00ffffff-no-rj",
+      "_metadata_source": "watch_page",
+      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "CqApXh80HVo",
       "title": "Canada's Condo Conundrum",
       "channel": "The Plain Bagel",
@@ -3692,31 +3686,6 @@
       "myspace_topics": [
         "maker"
       ]
-    },
-    {
-      "id": "2upU96IeRlw",
-      "title": "7 Hours of Ambient Hiking Footage",
-      "channel": "Kraig Adams",
-      "channel_id": "UCpnuadQ_w3r6f4Q_NRlqd-w",
-      "published_at": "2026-10-27T14:49:45+00:00",
-      "description": "Twelve of my hiking trips from 2024 to 2026, each one start to finish, with the sponsor and talking parts taken out. From sunrise above the clouds in the Dolomites and the Tian Shan in Kyrgyzstan to K2, Lofoten, Patagonia and the Peaks of the Balkans. The sound of the trail, calm music, and no narration.\n\n0:00 Alta Via 1, Dolomites, Italy https://followthehiker.com/hikes/alta-via-1/kraig-adams?ref=yt-desc-2upU96IeRlw\n1:07:57 Ak-Suu Traverse, Tian Shan, Kyrgyzstan https://followthehiker.com/hikes/ak-suu/kraig-adams?ref=yt-desc-2upU96IeRlw\n1:46:20 K2 Base Camp trek, Karakoram, Pakistan https://followthehiker.com/hikes/k2-base-camp/kraig-adams?ref=yt-desc-2upU96IeRlw\n2:18:46 Lofoten Islands, Norway https://followthehiker.com/hikes/lofoten/kraig-adams?ref=yt-desc-2upU96IeRlw\n3:36:56 Skye Trail, Scotland https://followthehiker.com/hikes/skye-trail/kraig-adams?ref=yt-desc-2upU96IeRlw\n3:59:48 Haute Route, Chamonix to Zermatt, France and Switzerland https://followthehiker.com/hikes/haute-route/kraig-adams?ref=yt-desc-2upU96IeRlw\n4:45:14 Dientes de Navarino, Chile https://followthehiker.com/hikes/dientes-de-navarino/kraig-adams?ref=yt-desc-2upU96IeRlw\n5:02:59 GR221 Dry Stone Route, Mallorca, Spain https://followthehiker.com/hikes/gr221/kraig-adams?ref=yt-desc-2upU96IeRlw\n5:38:29 Glacier National Park, Montana, USA https://followthehiker.com/hikes/glacier-north-loop/kraig-adams?ref=yt-desc-2upU96IeRlw\n5:52:28 Cerro Huemul Circuit, El Chaltén, Argentina https://followthehiker.com/hikes/cerro-huemul/kraig-adams?ref=yt-desc-2upU96IeRlw\n6:20:49 Tenerife, Canary Islands, Spain https://followthehiker.com/hikes/canary-islands/kraig-adams?ref=yt-desc-2upU96IeRlw\n6:33:17 Peaks of the Balkans, Kosovo, Montenegro and Albania https://followthehiker.com/hikes/peaks-of-the-balkans/kraig-adams?ref=yt-desc-2upU96IeRlw\n\n#AmbientHiking #SilentHiking #Hiking",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 26967,
-      "view_count": 68893,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": true,
-      "thumb": "https://i.ytimg.com/vi/2upU96IeRlw/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/85PZkD1zkI6HqjC3dFIkp2_3-c3Bf6Hj49qLw3MoocQNAOu8KHzAdPbMJ1bXXZ0Gi9r1TS8L=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/2upU96IeRlw.jpg"
     },
     {
       "id": "xlc59uHHweQ",

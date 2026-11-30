@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T03:47:54Z",
+  "generated_at": "2026-11-30T04:18:00Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 702,
+  "count": 703,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -26314,6 +26314,34 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/-XToMWLJEIg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Mdj-EeFIKZc",
+      "title": "Inside the country promising no taxes | In The Field",
+      "channel": "Al Jazeera English",
+      "channel_id": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+      "published_at": "2026-11-25T11:30:08Z",
+      "duration_seconds": 1921,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 29488,
+      "like_count": 261,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1795717138,
+      "last": 1795717138,
+      "quotes": [
+        {
+          "author": "lode",
+          "text": "Liberland - Inside the country promising no taxes",
+          "url": "https://news.ycombinator.com/item?id=50657997"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Mdj-EeFIKZc/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
