@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /search/
+Disallow: /demo/
+Disallow: /library/
+Disallow: /favorites/
+Disallow: /history/
+Disallow: /watch-later/
+Disallow: /following/
+
+Sitemap: https://fewgood.io/sitemap.xml

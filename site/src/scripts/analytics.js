@@ -1,8 +1,14 @@
 import posthog from 'posthog-js';
+import { resolvePostHogConfig } from '../lib/analytics-config.mjs';
 import { shouldInitPostHog } from './analytics-policy.mjs';
 
 const key = import.meta.env.PUBLIC_POSTHOG_KEY?.trim();
-const host = import.meta.env.PUBLIC_POSTHOG_HOST?.trim() || 'https://us.i.posthog.com';
+const posthogConfig = resolvePostHogConfig({
+  envHost: import.meta.env.PUBLIC_POSTHOG_HOST,
+  explicitEnvHost: typeof __FEWGOOD_EXPLICIT_POSTHOG_HOST__ === 'string' ? __FEWGOOD_EXPLICIT_POSTHOG_HOST__ : '',
+  isCloudflarePages: typeof __FEWGOOD_CF_PAGES__ === 'boolean' ? __FEWGOOD_CF_PAGES__ : false,
+  baseUrl: import.meta.env.BASE_URL,
+});
 const localHost = ['localhost', '127.0.0.1', '[::1]', '::1'].includes(window.location.hostname);
 const dnt = [navigator.doNotTrack, window.doNotTrack, navigator.msDoNotTrack]
   .some(value => ['1', 'yes'].includes(String(value ?? '').toLowerCase()));
@@ -12,7 +18,7 @@ let inited = false;
 // install window.posthog.capture after page load without enabling network I/O.
 if (shouldInitPostHog({ key, dnt, localHost, search: window.location.search })) {
   posthog.init(key, {
-    api_host: host,
+    ...posthogConfig,
     autocapture: true,
     capture_pageview: 'history_change',
     disable_session_recording: true,
