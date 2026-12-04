@@ -19,10 +19,10 @@ def test_stage1_header_has_desktop_single_row_and_mobile_top_row_search_contract
     assert 'contain:layout' in layout or 'contain:layout' in header
     assert '.header-row{height:56px;padding:0 24px;display:flex;align-items:center;gap:18px}' in layout
     for source in (header, layout):
-        assert 'grid-template-columns:auto auto minmax(72px,1fr) auto auto' in source
-        assert 'grid-template-areas:"menu logo search library auth" "mode mode mode mode mode"' in source
+        assert 'grid-template-columns:auto minmax(72px,1fr) auto' in source
+        assert 'grid-template-areas:"logo search library"' in source
         assert 'grid-area:search;grid-column:auto;min-width:0;width:100%;max-width:none;margin:0;position:static!important' in source
-        assert 'grid-area:mode;display:flex' in source
+        assert '.site-header .menu-toggle,.site-header .mode-switch,.site-header .auth-menu' in source or ':global(.site-header .menu-toggle),:global(.site-header .mode-switch),:global(.site-header .auth-menu)' in source
     assert 'grid-template-areas:"menu logo library auth"' not in header
     assert 'grid-template-areas:"menu logo library auth"' not in layout
     assert 'order:3;position:absolute' not in layout

@@ -18,6 +18,7 @@ export function sanitizePosterFilename(id) {
 export function buildPosterModel({
   id = '',
   title = '',
+  blurb = '',
   channel = '',
   durationLabel = '',
   recommenders = 0,
@@ -25,12 +26,14 @@ export function buildPosterModel({
   url = '',
 } = {}) {
   const cleanTitle = String(title || '').trim() || 'fewgood. 精选长视频';
+  const cleanBlurbText = String(blurb || '').replace(/\s+/g, ' ').trim();
   const cleanChannel = String(channel || '').trim();
   const cleanDuration = String(durationLabel || '').trim();
   const recCount = Number(recommenders) || 0;
   return {
     id: String(id || '').trim(),
     title: cleanTitle,
+    blurb: cleanBlurbText,
     channel: cleanChannel,
     durationLabel: cleanDuration,
     metaLine: [cleanChannel, cleanDuration].filter(Boolean).join(' · '),

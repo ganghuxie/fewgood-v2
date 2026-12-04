@@ -11,10 +11,11 @@ def read(name):
 def test_shared_mobile_header_has_real_rows_at_all_narrow_breakpoints():
     header = read('site/src/components/Header.astro')
     layout = read('site/src/components/Layout.astro')
+    bottom_nav = read('site/src/components/MobileBottomNav.astro')
     for width in (375, 390, 767):
         assert width < 768
-    assert '"menu logo search library auth" "mode mode mode mode mode"' in header
-    assert 'grid-area:search' in header and 'grid-area:mode;display:flex' in header
+    assert '"logo search library"' in header
+    assert 'grid-area:search' in header and 'data-mobile-bottom-nav' in bottom_nav
     assert '.header-row{position:static!important}' in layout
 
 

@@ -5,8 +5,27 @@ const link = path => `${base}${path}`;
 <aside id="site-sidebar" class="site-sidebar" aria-label="侧边栏">
   <div class="side-top">
     <button class="menu-toggle" type="button" data-sidebar-close aria-label="关闭导览" aria-controls="site-sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <span class="side-mobile-title">我的</span>
   </div>
   <nav class="side-nav">
+    <div class="side-mobile-account" data-side-mobile-account hidden>
+      <div class="side-mobile-account-guest" data-side-account-guest>
+        <span class="side-mobile-avatar" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0"/></svg></span>
+        <div class="side-mobile-account-copy">
+          <strong>未登录</strong>
+          <span>登录后跨设备同步收藏与栏目</span>
+        </div>
+        <button type="button" class="side-mobile-login-btn" data-side-login>登录 / 注册</button>
+      </div>
+      <div class="side-mobile-account-user" data-side-account-user hidden>
+        <span class="side-mobile-avatar is-signed-in" data-side-user-avatar aria-hidden="true"></span>
+        <div class="side-mobile-account-copy">
+          <strong data-side-user-email></strong>
+          <span>已开启跨设备同步</span>
+        </div>
+        <button type="button" class="side-mobile-logout-btn" data-side-signout>退出登录</button>
+      </div>
+    </div>
     <a class="side-section" href={link('/favorites/')}><b>收藏</b><span>›</span></a>
     <a class="side-section" href={link('/history/')}><b>历史</b><span>›</span></a>
     <button class="side-section side-pwa-install" type="button" data-pwa-reopen><b>添加到桌面</b><span>›</span></button>
@@ -57,10 +76,57 @@ const link = path => `${base}${path}`;
       document.dispatchEvent(new Event('fewgood:pwa-reopen'));
     });
   }
+
+  const mobileAccount = document.querySelector('[data-side-mobile-account]');
+  const mobileGuest = mobileAccount?.querySelector('[data-side-account-guest]');
+  const mobileUser = mobileAccount?.querySelector('[data-side-account-user]');
+  const mobileUserAvatar = mobileAccount?.querySelector('[data-side-user-avatar]');
+  const mobileUserEmail = mobileAccount?.querySelector('[data-side-user-email]');
+  const closeSidebar = () => document.querySelector('.menu-toggle[data-sidebar-close]')?.click();
+  const paintMobileAccount = detail => {
+    if (!mobileAccount || !mobileGuest || !mobileUser) return;
+    mobileAccount.hidden = false;
+    const signedIn = Boolean(detail?.signedIn);
+    mobileGuest.hidden = signedIn;
+    mobileUser.hidden = !signedIn;
+    if (!signedIn) {
+      if (mobileUserAvatar) mobileUserAvatar.replaceChildren();
+      if (mobileUserEmail) mobileUserEmail.textContent = '';
+      return;
+    }
+    if (mobileUserEmail) mobileUserEmail.textContent = detail.email || '已登录用户';
+    if (mobileUserAvatar) {
+      const fallback = () => {
+        mobileUserAvatar.replaceChildren();
+        mobileUserAvatar.textContent = detail.initial || '?';
+      };
+      if (!detail.avatarSrc) {
+        fallback();
+      } else {
+        const img = document.createElement('img');
+        img.alt = '';
+        img.loading = 'lazy';
+        img.referrerPolicy = 'no-referrer';
+        img.addEventListener('error', () => { if (img.isConnected) fallback(); }, { once: true });
+        img.src = detail.avatarSrc;
+        mobileUserAvatar.replaceChildren(img);
+      }
+    }
+  };
+  if (window.__fewgoodAuthState) paintMobileAccount(window.__fewgoodAuthState);
+  document.addEventListener('fewgood:auth-change', event => paintMobileAccount(event.detail));
+  mobileAccount?.querySelector('[data-side-login]')?.addEventListener('click', () => {
+    closeSidebar();
+    document.dispatchEvent(new Event('fewgood:open-auth'));
+  });
+  mobileAccount?.querySelector('[data-side-signout]')?.addEventListener('click', () => {
+    closeSidebar();
+    document.dispatchEvent(new Event('fewgood:signout'));
+  });
 </script>
 <style is:global>
-.site-sidebar{position:fixed;z-index:40;top:0;bottom:0;left:0;width:240px;padding:0;background:#fff;transform:translateX(-100%);transition:transform .2s ease;overflow-y:auto;box-shadow:2px 0 8px #0001}.site-sidebar a{color:#0f0f0f;text-decoration:none}.sidebar-open .site-sidebar{transform:translateX(0)}.side-top{height:56px;padding:0 16px;display:flex;align-items:center;gap:16px}.side-top .menu-toggle{margin:0;width:40px;height:40px}.side-top .logo{font-size:20px;gap:6px}.side-nav{padding:8px 12px 16px}.side-home,.side-section,.followed-item{display:flex;align-items:center;gap:24px;min-height:40px;padding:0 12px;border-radius:12px;color:#0f0f0f;text-decoration:none;font-size:14px}.side-home:hover,.side-home.active,.side-section:hover,.followed-item:hover{background:#f2f2f2}.side-home.active{font-weight:700}.side-home svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;flex:none}.side-section{justify-content:space-between;gap:8px}.side-section b{font-weight:500}.side-section span{font-size:25px;color:#606060}.side-auth{width:100%;border:0;background:none;cursor:pointer;font:inherit}.side-auth:hover{background:#f2f2f2}.side-divider{border-top:1px solid #e5e5e5;margin:12px}.followed-list p{padding:12px 12px 6px;color:#606060;font-size:13px}.site-sidebar a.empty-cta{display:inline-block;margin:0 12px 12px;padding:8px 12px;border-radius:8px;background:#0f0f0f;color:#fff;font-size:13px}.followed-item{gap:10px;min-height:40px;padding-right:8px}.followed-item img{width:24px;height:24px;border-radius:50%;object-fit:cover;background:#eee;flex:none}.followed-item span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.new-dot{width:7px;height:7px;margin-left:auto;border-radius:50%;background:#065fd4;flex:none}.sidebar-backdrop{display:none}.sidebar-open .sidebar-backdrop{display:block;position:fixed;inset:0;z-index:35;background:#0006}@media(max-width:899px){.site-sidebar{width:280px}}
+.site-sidebar{position:fixed;z-index:40;top:0;bottom:0;left:0;width:240px;padding:0;background:#fff;transform:translateX(-100%);transition:transform .2s ease;overflow-y:auto;box-shadow:2px 0 8px #0001}.site-sidebar a{color:#0f0f0f;text-decoration:none}.sidebar-open .site-sidebar{transform:translateX(0)}.side-top{height:56px;padding:0 16px;display:flex;align-items:center;gap:16px}.side-top .menu-toggle{margin:0;width:40px;height:40px}.side-mobile-title{display:none;font-size:17px;font-weight:700}.side-mobile-account{display:none}.side-top .logo{font-size:20px;gap:6px}.side-nav{padding:8px 12px 16px}.side-home,.side-section,.followed-item{display:flex;align-items:center;gap:24px;min-height:40px;padding:0 12px;border-radius:12px;color:#0f0f0f;text-decoration:none;font-size:14px}.side-home:hover,.side-home.active,.side-section:hover,.followed-item:hover{background:#f2f2f2}.side-home.active{font-weight:700}.side-home svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;flex:none}.side-section{justify-content:space-between;gap:8px}.side-section b{font-weight:500}.side-section span{font-size:25px;color:#606060}.side-auth{width:100%;border:0;background:none;cursor:pointer;font:inherit}.side-auth:hover{background:#f2f2f2}.side-divider{border-top:1px solid #e5e5e5;margin:12px}.followed-list p{padding:12px 12px 6px;color:#606060;font-size:13px}.site-sidebar a.empty-cta{display:inline-block;margin:0 12px 12px;padding:8px 12px;border-radius:8px;background:#0f0f0f;color:#fff;font-size:13px}.followed-item{gap:10px;min-height:40px;padding-right:8px}.followed-item img{width:24px;height:24px;border-radius:50%;object-fit:cover;background:#eee;flex:none}.followed-item span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.new-dot{width:7px;height:7px;margin-left:auto;border-radius:50%;background:#065fd4;flex:none}.sidebar-backdrop{display:none}.sidebar-open .sidebar-backdrop{display:block;position:fixed;inset:0;z-index:35;background:#0006}@media(max-width:899px){.site-sidebar{width:280px}}
 .theme-control{margin-top:8px;padding:8px 12px}.theme-label{display:block;font-size:12px;color:#606060;margin-bottom:8px;font-weight:500}.theme-segmented{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;border-radius:10px;background:#f2f2f2}.theme-segmented button{border:0;background:transparent;cursor:pointer;font:500 13px inherit;text-align:center;min-height:32px;padding:0 6px;border-radius:8px;color:#606060}.theme-segmented button:hover{color:#0f0f0f}.theme-segmented [aria-pressed="true"]{font-weight:600;background:#fff;color:#0f0f0f;box-shadow:0 1px 3px #00000018}html[data-theme="pale-green"] .theme-segmented{background:#C2E8D2}html[data-theme="pale-green"] .theme-segmented [aria-pressed="true"]{background:#49C987;color:#17221F}
 .side-pwa-install{width:100%;border:0;background:none;cursor:pointer;font:inherit;text-align:left}
+@media(max-width:767px){.site-sidebar{width:80vw;max-width:none;z-index:80;padding-bottom:calc(68px + env(safe-area-inset-bottom))}.sidebar-open .sidebar-backdrop{z-index:75}.site-sidebar .side-mobile-title{display:inline-block;color:var(--ink,#0f0f0f);font-family:var(--serif,Georgia,serif)}.site-sidebar .side-mobile-account{display:block;margin:2px 4px 10px;padding:12px;border:1px solid var(--line,#e5e5e5);border-radius:12px;background:var(--surface,#fff)}.site-sidebar .side-mobile-account[hidden]{display:none}.side-mobile-account-guest,.side-mobile-account-user{display:flex;align-items:center;gap:10px}.side-mobile-account-guest[hidden],.side-mobile-account-user[hidden]{display:none}.side-mobile-avatar{width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--chip,#f0ece2);color:var(--ink,#0f0f0f);overflow:hidden}.side-mobile-avatar.is-signed-in{background:#6b59c7;color:#fff;font-weight:700;font-size:14px}.side-mobile-avatar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.side-mobile-avatar img{width:100%;height:100%;object-fit:cover;display:block}.side-mobile-account-copy{min-width:0;flex:1;display:flex;flex-direction:column;gap:2px}.side-mobile-account-copy strong{font-size:14px;font-weight:600;color:var(--ink,#0f0f0f);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.side-mobile-account-copy span{font-size:12px;color:var(--muted,#606060);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.side-mobile-login-btn,.side-mobile-logout-btn{flex:none;height:32px;padding:0 12px;border-radius:999px;font:600 12.5px inherit;cursor:pointer;white-space:nowrap}.side-mobile-login-btn{border:0;background:var(--accent,#2e7d57);color:#fff}.side-mobile-logout-btn{border:1px solid var(--line,#d9d1bf);background:var(--chip,#f0ece2);color:var(--ink,#0f0f0f)}}
 </style>
-<style is:global>@media(max-width:767px){.site-sidebar{width:80vw;max-width:none;z-index:80}.sidebar-open .sidebar-backdrop{z-index:75}}</style>

@@ -59,10 +59,11 @@ assert.ok(xml.includes('<atom:link href="https://fewgood.io/rss.xml" rel="self" 
 assert.ok(xml.includes('<title>测试 &amp; 视频 &lt;1&gt;</title>'));
 assert.ok(xml.includes('<link>https://fewgood.io/v/abc123/</link>'));
 
-// 2. Share poster pure helpers (no blurb paragraph!)
+// 2. Share poster pure helpers (with optional blurb)
 const posterWithHn = buildPosterModel({
   id: 'dBnniua6-oM',
   title: '糖：苦涩的真相',
+  blurb: '  加州大学教授拆解果糖代谢机制，\n说明糖分如何影响慢性病。  ',
   channel: 'University of California Television (UCTV)',
   durationLabel: '1:29:37 · 长谈',
   recommenders: 198,
@@ -70,9 +71,9 @@ const posterWithHn = buildPosterModel({
   url: 'https://fewgood.io/v/dBnniua6-oM/',
 });
 assert.equal(posterWithHn.hnBadge, 'HN 198 人推荐');
+assert.equal(posterWithHn.blurb, '加州大学教授拆解果糖代谢机制， 说明糖分如何影响慢性病。');
 assert.equal(posterWithHn.metaLine, 'University of California Television (UCTV) · 1:29:37 · 长谈');
 assert.equal(posterWithHn.filename, 'fewgood-dBnniua6-oM.png');
-assert.equal('blurb' in posterWithHn, false);
 
 const posterPlain = buildPosterModel({
   id: '-NFMsM2y0Vk',
@@ -110,17 +111,28 @@ assert.ok(!about.includes('data-rss-copy'));
 
 const detail = readText('../site/src/pages/v/[id].astro');
 assert.ok(detail.includes('data-share-channel='));
+assert.ok(detail.includes('data-share-blurb='));
 assert.ok(detail.includes('data-share-duration='));
 assert.ok(detail.includes('data-share-hn='));
 assert.ok(detail.includes('data-share-thumb='));
+assert.ok(detail.includes('immersive={true}'));
+
+const brand = readText('../site/src/lib/brand.mjs');
+assert.ok(brand.includes("export const TAGLINE = 'a few good videos · 只看好内容';"));
+assert.ok(brand.includes("export const MOBILE_TAGLINE = 'a few good videos · 只看好内容';"));
 
 const shareModal = readText('../site/src/scripts/share-modal.js');
 assert.ok(shareModal.includes("from 'uqr'"));
 assert.ok(shareModal.includes('renderSVG'));
 assert.ok(shareModal.includes('保存图片'));
 assert.ok(shareModal.includes('复制链接'));
-assert.ok(shareModal.includes('微信扫码分享'));
+assert.ok(shareModal.includes('data-poster-blurb'));
+assert.ok(shareModal.includes('扫码观看二维码'));
+assert.ok(!shareModal.includes('微信扫码分享'));
 assert.ok(shareModal.includes('data-share-poster'));
+assert.ok(shareModal.includes("track('share_open'"));
+assert.ok(shareModal.includes("track('share_copy_link'"));
+assert.ok(shareModal.includes("track('share_download_poster'"));
 
 const authMenu = readText('../site/src/components/AuthMenu.astro');
 assert.ok(authMenu.includes('登录后可跨设备同步收藏、稍后再看与我的空间。'));

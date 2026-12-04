@@ -154,42 +154,29 @@ def _box(left, right):
 
 
 def _header_hit_boxes(viewport, theme):
-    """Resolve the mobile grid to on-screen boxes from the winning cascade."""
+    """Resolve the slim mobile single-row grid to on-screen boxes from the winning cascade."""
     row = _computed_css('header-row', viewport, theme)
     search = _computed_css('search-form', viewport, theme)
     search_input = _computed_css('search-input', viewport, theme)
     search_button = _computed_css('search-button', viewport, theme)
-    menu = _computed_css('menu-toggle', viewport, theme)
     mark = _computed_css('logo-mark', viewport, theme)
     watch = _computed_css('watch-later', viewport, theme)
     trigger = _computed_css('watch-trigger', viewport, theme)
     icon = _computed_css('library-icon', viewport, theme)
-    auth = _computed_css('auth-login', viewport, theme)
-    auth_icon = _computed_css('auth-login-icon', viewport, theme)
 
     assert row['display'] == 'grid'
-    assert row['grid-template-columns'] == 'auto auto minmax(72px,1fr) auto auto'
-    assert row['grid-template-areas'] == '"menu logo search library auth" "mode mode mode mode mode"'
+    assert row['grid-template-columns'] == 'auto minmax(72px,1fr) auto'
+    assert row['grid-template-areas'] == '"logo search library"'
 
     padding = _horizontal_padding(row['padding'])
     gap = _number(row['gap'])
-    menu_width = _number(menu['width'])
     logo_width = _number(mark['width'])
     watch_width = max(_number(watch['min-width']), _number(icon['width']) + _horizontal_padding(trigger['padding']))
-    auth_width = (
-        _horizontal_padding(auth['padding'])
-        + _number(auth['gap'])
-        + _number(auth_icon['width'])
-        + 2 * _number(auth['border'])
-        + 72  # worst-case visible 13px label: 登录/注册
-    )
     content_width = viewport - padding
-    search_track = content_width - menu_width - logo_width - watch_width - auth_width - 4 * gap
+    search_track = content_width - logo_width - watch_width - 2 * gap
     assert search_track >= 72, (viewport, theme, search_track)
 
     cursor = padding / 2
-    menu_box = _box(cursor, cursor + menu_width)
-    cursor = menu_box['right'] + gap
     logo_box = _box(cursor, cursor + logo_width)
     cursor = logo_box['right'] + gap
     search_width = max(search_track, _number(search['min-width']))
@@ -199,15 +186,12 @@ def _header_hit_boxes(viewport, theme):
     input_box = _box(search_box['left'], button_box['left'])
     watch_start = cursor + search_track + gap
     watch_box = _box(watch_start, watch_start + watch_width)
-    auth_box = _box(watch_box['right'] + gap, watch_box['right'] + gap + auth_width)
     return {
-        'menu': menu_box,
         'logo': logo_box,
         'search': search_box,
         'search_input': input_box,
         'search_button': button_box,
         'watch_later': watch_box,
-        'account': auth_box,
     }
 
 
@@ -269,22 +253,39 @@ def test_library_routes_use_dedicated_page_with_back_link_and_titles():
         assert 'LibraryPage' in source and f'title="{title}"' in source
 
 
-def test_drawer_keeps_library_links_without_account_actions():
+def test_drawer_keeps_library_links_and_mobile_account_controls():
     source = read('site/src/components/Sidebar.astro')
     for href in ('/favorites/', '/history/', '/following/'):
         assert f"link('{href}')" in source
-    for removed in ('/about/', '/about/#feedback', 'data-sidebar-auth', '退出登录'):
+    for removed in ('/about/', '/about/#feedback', 'data-sidebar-auth'):
         assert removed not in source
+    assert 'data-side-mobile-account' in source
+    assert 'data-side-login' in source and 'data-side-signout' in source
     assert 'width:80vw' in source
 
 
-def test_mobile_header_has_one_four_item_sticky_row_and_nonsticky_controls():
+def test_mobile_bottom_nav_and_immersive_detail_contract():
+    nav = read('site/src/components/MobileBottomNav.astro')
+    layout = read('site/src/components/Layout.astro')
+    header = read('site/src/components/Header.astro')
+    detail = read('site/src/pages/v/[id].astro')
+    assert 'data-mobile-bottom-nav' in nav
+    for token in ('探索世界', '我的空间', '我的', 'data-mobile-me-avatar', 'data-mobile-tab="me"'):
+        assert token in nav
+    assert '{!immersive && <MobileBottomNav active={active}/>}' in layout
+    assert 'data-immersive={immersive ? \'true\' : undefined}' in layout
+    assert '{!immersive && <section class="mode-switch"' in header
+    assert '{!immersive && <div class="chipbar">' in header
+    assert 'immersive={true}' in detail
+
+
+def test_mobile_header_has_one_three_item_row_and_nonsticky_controls():
     header = read('site/src/components/Header.astro')
     layout = read('site/src/components/Layout.astro')
     row, after_row = header.split('</div>', 1)
     assert 'chipbar' not in row
-    assert '"menu logo search library auth" "mode mode mode mode mode"' in header
-    assert '.site-header .mode-switch){grid-area:mode;display:flex' in header
+    assert '"logo search library"' in header
+    assert '.site-header .menu-toggle,.site-header .mode-switch,.site-header .auth-menu' in layout
     assert 'href={link(\'/watch-later/\')}' in header
     assert '.site-header .search input){height:34px' in header
     assert '.header-row{position:sticky!important' in layout
@@ -293,17 +294,15 @@ def test_mobile_header_has_one_four_item_sticky_row_and_nonsticky_controls():
 
 
 def test_mobile_header_hit_boxes_do_not_overlap_at_375_390_767_in_both_themes():
-    """The search column may shrink, but the watch-later and account hit areas may not."""
+    """The search column may shrink, but the logo and watch-later hit areas may not."""
     for viewport in (375, 390, 767):
         for theme in ('light', 'pale-green'):
             boxes = _header_hit_boxes(viewport, theme)
-            assert boxes['menu']['right'] <= boxes['logo']['left'], (viewport, theme, boxes)
             assert boxes['logo']['right'] <= boxes['search']['left'], (viewport, theme, boxes)
             assert boxes['search_input']['right'] <= boxes['search_button']['left'], (viewport, theme, boxes)
             assert boxes['search']['right'] <= boxes['watch_later']['left'], (viewport, theme, boxes)
             assert boxes['search_button']['right'] <= boxes['watch_later']['left'], (viewport, theme, boxes)
-            assert boxes['watch_later']['right'] <= boxes['account']['left'], (viewport, theme, boxes)
-            assert boxes['account']['right'] <= viewport, (viewport, theme, boxes)
+            assert boxes['watch_later']['right'] <= viewport, (viewport, theme, boxes)
             search = _computed_css('search-form', viewport, theme)
             search_input = _computed_css('search-input', viewport, theme)
             search_button = _computed_css('search-button', viewport, theme)

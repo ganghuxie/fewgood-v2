@@ -2,6 +2,7 @@ import { renderSVG } from 'uqr';
 import { shareIntents, shareUrlFor } from '../lib/share.mjs';
 import { buildPosterModel, wrapPosterLines } from '../lib/share-poster.mjs';
 import { showPrompt } from './prompts.js';
+import { track } from './analytics.js';
 
 const ICONS = {
   x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.7 3h3.1l-6.8 7.8L22 21h-6.3l-4.9-6.4L5.2 21H2l7.3-8.4L2 3h6.4l4.4 5.8L17.7 3zm-1.1 16.1h1.7L7.4 4.8H5.6l11 14.3z"/></svg>',
@@ -29,6 +30,7 @@ let posterCoverImg = null;
 let posterMasthead = null;
 let posterHn = null;
 let posterTitle = null;
+let posterBlurb = null;
 let posterMeta = null;
 let qrHost = null;
 let closeButton = null;
@@ -104,6 +106,7 @@ async function copyText(value) {
 async function copyCurrentUrl() {
   try {
     await copyText(currentUrl);
+    track('share_copy_link', { video_id: currentId });
     copyButton.textContent = '已复制';
     copyButton.classList.add('is-copied');
     showPrompt('已复制', { ttl: 2200 });
@@ -200,14 +203,20 @@ function renderPosterCanvas(model, qrImg, coverImg) {
   probe.font = `700 22px ${POSTER_SERIF}`;
   const rawLines = wrapPosterLines(model.title, 28, 3);
   const titleLines = clampLinesByPixelWidth(probe, rawLines, contentW, 3);
+  probe.font = `400 13px ${POSTER_SANS}`;
+  const blurbLines = model.blurb
+    ? clampLinesByPixelWidth(probe, wrapPosterLines(model.blurb, 40, 3), contentW, 3)
+    : [];
 
   let yCursor = topHeight + 22;
   if (model.hnBadge) yCursor += 30;
   const titleLineHeight = 32;
   yCursor += Math.max(1, titleLines.length) * titleLineHeight;
+  const blurbLineHeight = 20;
+  if (blurbLines.length) yCursor += 7 + blurbLines.length * blurbLineHeight;
   if (model.metaLine) yCursor += 26;
   yCursor += 22; // gap before hairline
-  const footerHeight = 96;
+  const footerHeight = 88;
   const totalHeight = yCursor + footerHeight;
 
   const canvas = document.createElement('canvas');
@@ -273,6 +282,16 @@ function renderPosterCanvas(model, qrImg, coverImg) {
     y += titleLineHeight;
   }
 
+  if (blurbLines.length) {
+    y += 7;
+    ctx.fillStyle = '#3d3a34';
+    ctx.font = `400 13px ${POSTER_SANS}`;
+    for (const line of blurbLines) {
+      ctx.fillText(line, padX, y);
+      y += blurbLineHeight;
+    }
+  }
+
   if (model.metaLine) {
     y += 6;
     ctx.fillStyle = '#6b665c';
@@ -291,21 +310,17 @@ function renderPosterCanvas(model, qrImg, coverImg) {
   ctx.stroke();
 
   // Footer brand + QR
-  const footTop = y + 16;
+  const footTop = y + 14;
   ctx.fillStyle = '#1f1d1a';
-  ctx.font = `700 20px ${POSTER_SERIF}`;
-  ctx.fillText(model.brand, padX, footTop + 4);
+  ctx.font = `700 15px ${POSTER_SERIF}`;
+  ctx.fillText(model.brand, padX, footTop + 12);
 
   ctx.fillStyle = '#6b665c';
-  ctx.font = `400 12px ${POSTER_SANS}`;
-  ctx.fillText(model.tagline, padX, footTop + 31);
-
-  ctx.fillStyle = '#2e7d57';
-  ctx.font = `500 11.5px ${POSTER_SANS}`;
-  ctx.fillText('微信扫码分享', padX, footTop + 51);
+  ctx.font = `400 10.5px ${POSTER_SANS}`;
+  ctx.fillText(model.tagline, padX, footTop + 34);
 
   if (qrImg) {
-    const qrSize = 68;
+    const qrSize = 62;
     const qrX = width - padX - qrSize;
     const qrY = footTop - 1;
     ctx.fillStyle = '#ffffff';
@@ -383,6 +398,7 @@ async function exportPosterPng() {
     link.click();
     link.remove();
     setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
+    track('share_download_poster', { video_id: currentId });
     showPrompt('海报图片已保存', { ttl: 2200 });
   } catch {
     showPrompt('保存图片失败，请截图分享或复制链接。', { ttl: 4000 });
@@ -425,6 +441,13 @@ function renderPosterPreview(model) {
   }
 
   posterTitle.textContent = model.title;
+  if (model.blurb) {
+    posterBlurb.textContent = model.blurb;
+    posterBlurb.hidden = false;
+  } else {
+    posterBlurb.textContent = '';
+    posterBlurb.hidden = true;
+  }
   if (model.metaLine) {
     posterMeta.textContent = model.metaLine;
     posterMeta.hidden = false;
@@ -492,14 +515,14 @@ function ensureModal() {
             <div class="share-poster-content">
               <span class="share-poster-hn" data-poster-hn hidden></span>
               <h3 class="share-poster-title" data-poster-title></h3>
+              <p class="share-poster-blurb" data-poster-blurb hidden></p>
               <p class="share-poster-meta" data-poster-meta></p>
               <div class="share-poster-foot">
                 <div class="share-poster-brand">
                   <strong>fewgood.</strong>
                   <span>只看值得花时间的好内容</span>
-                  <small>微信扫码分享</small>
                 </div>
-                <div class="share-poster-qr" data-share-qr aria-label="微信扫码分享二维码"></div>
+                <div class="share-poster-qr" data-share-qr aria-label="扫码观看二维码"></div>
               </div>
             </div>
           </article>
@@ -531,6 +554,7 @@ function ensureModal() {
   posterMasthead = root.querySelector('[data-poster-masthead]');
   posterHn = root.querySelector('[data-poster-hn]');
   posterTitle = root.querySelector('[data-poster-title]');
+  posterBlurb = root.querySelector('[data-poster-blurb]');
   posterMeta = root.querySelector('[data-poster-meta]');
   qrHost = root.querySelector('[data-share-qr]');
   closeButton = root.querySelector('[data-share-close]');
@@ -568,12 +592,15 @@ function openModal(trigger) {
   currentModel = buildPosterModel({
     id: currentId,
     title: currentTitle,
+    blurb: trigger?.dataset?.shareBlurb || '',
     channel: trigger?.dataset?.shareChannel || '',
     durationLabel: trigger?.dataset?.shareDuration || '',
     recommenders: Number(trigger?.dataset?.shareHn) || 0,
     thumb: trigger?.dataset?.shareThumb || '',
     url: currentUrl,
   });
+
+  track('share_open', { video_id: currentId });
 
   linkField.value = currentUrl;
   copyButton.textContent = '复制链接';

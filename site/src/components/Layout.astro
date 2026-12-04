@@ -1,9 +1,10 @@
 ---
 import Header from './Header.astro';
 import Sidebar from './Sidebar.astro';
+import MobileBottomNav from './MobileBottomNav.astro';
 import '../styles/editorial.css';
 import { SITE_NAME, TAGLINE, MOBILE_TAGLINE } from '../lib/brand.mjs';
-const { title = SITE_NAME, active = 'picks', updatedAt = '', description = '每天从 YouTube 与 Hacker News 里挑几条值得看的长视频', ogTitle = title, ogDescription = description, ogImage, noindex = false } = Astro.props;
+const { title = SITE_NAME, active = 'picks', updatedAt = '', description = '每天从 YouTube 与 Hacker News 里挑几条值得看的长视频', ogTitle = title, ogDescription = description, ogImage, immersive = false, noindex = false } = Astro.props;
 const siteOrigin = (import.meta.env.SITE || 'https://fewgood.io').replace(/\/$/, '');
 const defaultOgImage = `${siteOrigin}${import.meta.env.BASE_URL}og-image-1200x630.png`.replace(/([^:]\/)\/+/g, '$1');
 const shareImage = ogImage || defaultOgImage;
@@ -38,7 +39,7 @@ const websiteJsonLd = isHomePage
 ---
 <!doctype html><script is:inline>(()=>{try{const t=localStorage.getItem('fewgood-theme');if(t==='pale-green'||t==='dark')document.documentElement.dataset.theme=t}catch{}})()</script>
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><meta name="theme-color" content="#49C987"/><meta name="mobile-web-app-capable" content="yes"/><meta name="application-name" content="fewgood"/><meta name="apple-mobile-web-app-capable" content="yes"/><meta name="apple-mobile-web-app-status-bar-style" content="default"/><meta name="apple-mobile-web-app-title" content="fewgood"/><meta name="description" content={description}/>{shouldNoindex ? <meta name="robots" content="noindex, follow"/> : <link rel="canonical" href={canonicalUrl}/>}{!shouldNoindex && <meta property="og:url" content={canonicalUrl}/>}<link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml"/><link rel="alternate icon" href={`${import.meta.env.BASE_URL}favicon.ico`} sizes="any"/><link rel="icon" type="image/png" sizes="16x16" href={`${import.meta.env.BASE_URL}favicon-16.png`}/><link rel="icon" type="image/png" sizes="32x32" href={`${import.meta.env.BASE_URL}favicon-32.png`}/><link rel="apple-touch-icon" sizes="180x180" href={`${import.meta.env.BASE_URL}apple-touch-icon-180.png`}/><link rel="manifest" href={`${import.meta.env.BASE_URL}site.webmanifest`}/><link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} 全站精选`} href={`${base}/rss.xml`}/><link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} HN 社区推荐`} href={`${base}/community/rss.xml`}/><meta property="og:title" content={ogTitle}/><meta property="og:description" content={ogDescription}/><meta property="og:image" content={absoluteShareImage}/>{!ogImage && <meta property="og:image:width" content="1200"/>}{!ogImage && <meta property="og:image:height" content="630"/>}<meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content={ogTitle}/><meta name="twitter:description" content={ogDescription}/><meta name="twitter:image" content={absoluteShareImage}/><link rel="preconnect" href="https://i.ytimg.com"/><link rel="preconnect" href="https://yt3.ggpht.com"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet"/>{websiteJsonLd && <script type="application/ld+json" set:html={websiteJsonLd}/>}<title>{title}</title></head>
-<body><Header active={active} updatedAt={updatedAt}/><aside class="pwa-install" data-pwa-install hidden aria-label="添加 fewgood 到桌面"><span class="pwa-install-android">把 fewgood 添加到桌面</span><span class="pwa-install-ios">添加到桌面：点底部分享 → 添加到主屏幕，像 App 一样打开</span><span class="pwa-install-inapp">把 fewgood 添加到桌面：点右上角 … 用系统浏览器打开</span><span class="pwa-install-manual">把 fewgood 添加到桌面：点浏览器菜单 → 添加到桌面</span><button class="pwa-install-action" data-pwa-install-action type="button">添加到桌面</button><button class="pwa-install-close" data-pwa-install-close type="button" aria-label="关闭">×</button><p class="pwa-install-guide" data-pwa-install-guide hidden></p></aside><Sidebar/><div class="sidebar-backdrop"></div><main data-base={import.meta.env.BASE_URL.replace(/\/$/, "")}><slot/></main><footer class="site-footer"><span class="site-footer-desktop">{SITE_NAME} · {TAGLINE}</span><span class="site-footer-mobile">{SITE_NAME} · {MOBILE_TAGLINE}</span><a href={`${base}/about/`}>关于</a></footer>
+<body data-immersive={immersive ? 'true' : undefined}><Header active={active} updatedAt={updatedAt} immersive={immersive}/><aside class="pwa-install" data-pwa-install hidden aria-label="添加 fewgood 到桌面"><span class="pwa-install-android">把 fewgood 添加到桌面</span><span class="pwa-install-ios">添加到桌面：点底部分享 → 添加到主屏幕，像 App 一样打开</span><span class="pwa-install-inapp">把 fewgood 添加到桌面：点右上角 … 用系统浏览器打开</span><span class="pwa-install-manual">把 fewgood 添加到桌面：点浏览器菜单 → 添加到桌面</span><button class="pwa-install-action" data-pwa-install-action type="button">添加到桌面</button><button class="pwa-install-close" data-pwa-install-close type="button" aria-label="关闭">×</button><p class="pwa-install-guide" data-pwa-install-guide hidden></p></aside><Sidebar/><div class="sidebar-backdrop"></div><main data-base={import.meta.env.BASE_URL.replace(/\/$/, "")}><slot/></main><footer class="site-footer"><span class="site-footer-desktop">{SITE_NAME} · {TAGLINE}</span><span class="site-footer-mobile">{SITE_NAME} · {MOBILE_TAGLINE}</span><a href={`${base}/about/`}>关于</a></footer>{!immersive && <MobileBottomNav active={active}/>}
 <script>import '../scripts/analytics.js'; import '../scripts/thumbnails.js'; import '../scripts/pwa.js'; import '../scripts/search-watch-later.js';</script>
 <script is:inline>
   (() => {
@@ -114,20 +115,19 @@ const websiteJsonLd = isHomePage
 <style is:global>
 @media(max-width:767px){
   .site-header{padding-bottom:0}
-  .site-header .header-row{display:grid;grid-template-columns:auto auto minmax(72px,1fr) auto auto;grid-template-areas:"menu logo search library auth" "mode mode mode mode mode";height:auto;padding:8px;gap:6px;align-items:center;min-width:0}
-  .site-header .menu-toggle{grid-area:menu;width:36px}
+  .site-header .header-row{display:grid;grid-template-columns:auto minmax(72px,1fr) auto;grid-template-areas:"logo search library";height:auto;padding:8px 12px;gap:8px;align-items:center;min-width:0}
+  .site-header .menu-toggle,.site-header .mode-switch,.site-header .auth-menu{display:none!important}
   .site-header .logo{grid-area:logo;min-width:0}
   .site-header .logo>span:last-child{display:none}
-  .site-header .mode-switch{grid-area:mode;display:flex;margin:0;justify-self:start}
   .site-header .search{grid-area:search;grid-column:auto;min-width:0;width:100%;max-width:none;margin:0;position:static!important;left:auto!important;right:auto!important;top:auto!important}
   .site-header .search input{height:34px;min-width:0;flex:1 1 auto;padding:0 9px;font-size:14px}
   .site-header .search button{flex:0 0 34px;width:34px;min-width:34px;font-size:20px}
   .site-header .library-cluster{grid-area:library;margin:0;flex:none}
   .site-header .libraries{gap:0}.site-header .libraries .lib-item:not([data-lib-kind="watchLater"]){display:none}
   .site-header .libraries .lib-trigger{padding:4px 3px}
-  .site-header .auth-menu{grid-area:auth}
-  .site-header .auth-login{height:34px;padding:0 7px;gap:4px;font-size:13px;white-space:nowrap}
-  .site-header .auth-login svg{width:18px;height:18px}
+  body.is-myspace .site-header .chipbar{display:none}
+  body:not([data-immersive="true"]) .site-footer{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
+  body:not([data-immersive="true"]) .soft-prompt{bottom:calc(70px + env(safe-area-inset-bottom))}
 }
 </style>
 <style is:global>

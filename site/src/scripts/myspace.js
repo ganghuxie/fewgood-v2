@@ -397,12 +397,21 @@ if (enabled && shell && explore && space) {
     }
   };
 
+  const modeButtons = () => [...document.querySelectorAll('[data-mode]')];
+  const closeSidebar = () => {
+    document.body.classList.remove('sidebar-open');
+    document.body.classList.add('sidebar-collapsed');
+    document.querySelectorAll('.menu-toggle').forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+    document.dispatchEvent(new CustomEvent('fewgood:sidebar-state', { detail: { open: false } }));
+  };
+
   const setMode = (next, { persist: shouldPersist = true } = {}) => {
     mode = next;
     const mine = mode === 'myspace';
     explore.hidden = mine;
     space.hidden = !mine;
-    shell.querySelectorAll('[data-mode]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
+    document.body.classList.toggle('is-myspace', mine);
+    modeButtons().forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
     if (shouldPersist && isHomePath) {
       try { localStorage.setItem(LAST_TAB_KEY, mode); } catch { /* private browsing */ }
     }
@@ -410,12 +419,19 @@ if (enabled && shell && explore && space) {
     if (mine) render();
   };
 
-  shell.querySelectorAll('[data-mode]').forEach(button => button.addEventListener('click', () => {
+  modeButtons().forEach(button => button.addEventListener('click', () => {
+    closeSidebar();
     const next = button.dataset.mode;
     if (!isHomePath && next === 'myspace') {
       try { localStorage.setItem(LAST_TAB_KEY, 'myspace'); } catch { /* private browsing */ }
       track('mode_switch', { mode: next });
       location.assign(`${base}/?mode=myspace`);
+      return;
+    }
+    if (!isHomePath && next === 'explore' && button.closest('[data-mobile-bottom-nav]')) {
+      try { localStorage.setItem(LAST_TAB_KEY, 'explore'); } catch { /* private browsing */ }
+      track('mode_switch', { mode: 'explore' });
+      location.assign(`${base}/?mode=explore`);
       return;
     }
     if (next === mode) return;

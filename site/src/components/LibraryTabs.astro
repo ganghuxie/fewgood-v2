@@ -4,7 +4,7 @@ import { SITE_NAME } from '../lib/brand.mjs';
 const { initial = 'watchLater' } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
-<Layout title={SITE_NAME} active="trending">
+<Layout title={SITE_NAME} active="trending" noindex={true}>
   <section class="library-page library-tabs-page" data-library-tabs data-initial={initial} data-base={base}>
     <div class="library-heading"><h1>视频库</h1><button class="clear" data-clear hidden>清空历史</button></div>
     <nav class="library-tabs" role="tablist" aria-label="个人视频库"><a href={base + '/library/?tab=watchLater'} data-tab="watchLater">稍后观看</a><a href={base + '/library/?tab=favorites'} data-tab="favorites">收藏</a><a href={base + '/library/?tab=history'} data-tab="history">历史</a></nav>

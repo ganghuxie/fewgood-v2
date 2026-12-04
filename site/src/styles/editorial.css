@@ -130,10 +130,10 @@
   .editorial-intro {
     background: transparent;
     border: 0;
-    border-top: 2px solid var(--ink);
+    border-top: 0;
     border-bottom: 1px solid var(--line);
     border-radius: 0;
-    padding: 16px 2px 15px;
+    padding: 4px 2px 15px;
     margin: 0 0 34px;
   }
   .editorial-intro-copy { gap: 6px 14px; align-items: baseline; }
@@ -264,9 +264,9 @@
 
   /* ---------- myspace toolbar & column headers (Module 3) ---------- */
   .myspace-toolbar {
-    border-top: 2px solid var(--ink);
+    border-top: 0;
     border-bottom: 1px solid var(--line);
-    padding: 16px 2px 16px;
+    padding: 4px 2px 16px;
     margin: 0 0 36px;
     display: grid;
     gap: 14px;
@@ -1066,6 +1066,19 @@
     overflow: hidden;
     overflow-wrap: anywhere;
   }
+  .share-poster-blurb {
+    margin: 7px 0 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #3d3a34;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+  }
+  .share-poster-blurb[hidden] { display: none; }
   .share-poster-meta {
     margin: 7px 0 0;
     font-size: 12.5px;
@@ -1092,19 +1105,13 @@
   }
   .share-poster-brand strong {
     font-family: var(--serif);
-    font-size: 18px;
+    font-size: 14.5px;
     line-height: 1.2;
     color: #1f1d1a;
   }
   .share-poster-brand span {
-    font-size: 11.5px;
+    font-size: 10.5px;
     color: #6b665c;
-  }
-  .share-poster-brand small {
-    margin-top: 2px;
-    font-size: 11px;
-    font-weight: 600;
-    color: #2e7d57;
   }
   .share-poster-qr {
     flex: none;
@@ -1204,7 +1211,7 @@
   :root:root body .mode-switch button { height: 30px; padding: 0 14px; }
   :root:root body .chipbar { padding: 0 14px; gap: 18px; height: 44px; }
   :root:root body .chipbar nav { gap: 20px; }
-  :root:root body .editorial-intro { margin-bottom: 24px; padding: 14px 2px 13px; }
+  :root:root body .editorial-intro { margin-bottom: 24px; padding: 2px 2px 13px; }
   :root:root body .editorial-intro-copy strong { font-size: 19px; }
   :root:root body .home-section { margin-bottom: 40px; }
   :root:root body .home-section-head { flex-wrap: wrap; gap: 8px 12px; }
@@ -1214,7 +1221,7 @@
   :root:root body .home-section-sub { margin-bottom: 16px; font-size: 13px; }
   :root:root body .home-ending { padding: 22px 14px; }
   :root:root body .home-ending-title { font-size: 18px; }
-  :root:root body .myspace-toolbar { margin-bottom: 26px; padding: 14px 2px; }
+  :root:root body .myspace-toolbar { margin-bottom: 26px; padding: 2px 2px 14px; }
   :root:root body .myspace-toolbar-copy > h1 { font-size: 20px; }
   :root:root body .myspace-column-head > h2,
   :root:root body .myspace-column > h2 { font-size: 20px; }
@@ -1249,6 +1256,9 @@
   :root:root body .share-poster-content { padding: 12px 13px 13px; }
   :root:root body .share-poster-title { font-size: 16.5px; }
   :root:root body .share-poster-qr { width: 58px; height: 58px; }
+  :root:root body .share-icons { gap: 6px; }
+  :root:root body .share-icon-item { flex: 0 0 48px; width: 48px; }
+  :root:root body .share-icons-wrap:has(.share-scroll:not([hidden])) .share-icons { padding-right: 34px; }
 }
 @media (prefers-reduced-motion: reduce) {
   :root:root body .thumbnail img, :root:root body .sr-thumbnail img { transition: none; }

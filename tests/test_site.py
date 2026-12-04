@@ -386,7 +386,8 @@ def test_detail_share_modal_uses_canonical_fewgood_url_and_local_qr():
     assert 'navigator.clipboard' in modal
     assert 'writeText' in modal
     assert "from 'uqr'" in modal and 'renderSVG' in modal
-    assert '微信扫码分享' in modal
+    assert '微信扫码分享' not in modal
+    assert '扫码观看二维码' in modal
     assert '已复制' in modal
     assert 'shareUrlFor' in modal and "linkField.value = currentUrl" in modal
     assert "target = '_blank'" in modal and "rel = 'noopener noreferrer'" in modal

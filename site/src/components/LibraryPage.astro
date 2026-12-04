@@ -4,7 +4,7 @@ import { SITE_NAME } from '../lib/brand.mjs';
 const { kind, title, empty } = Astro.props;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
-<Layout title={`${title} · ${SITE_NAME}`}><section class="library-page" data-kind={kind} data-base={base}><div class="library-heading"><a class="library-back" href={base || '/'} aria-label="返回">‹ 返回</a><h1>{title}</h1>{kind === 'history' && <button class="clear" data-clear>清空历史</button>}</div><p class="empty" data-empty>{empty}</p><div class="video-grid library-list" data-list></div></section></Layout>
+<Layout title={`${title} · ${SITE_NAME}`} active="library" noindex={true}><section class="library-page" data-kind={kind} data-base={base}><div class="library-heading"><a class="library-back" href={base || '/'} aria-label="返回">‹ 返回</a><h1>{title}</h1>{kind === 'history' && <button class="clear" data-clear>清空历史</button>}</div><p class="empty" data-empty>{empty}</p><div class="video-grid library-list" data-list></div></section></Layout>
 <script>
  import { KEYS, list as libraryList, migrate, remove, set, markWatchLaterSeen, updateBadges, watchLaterItems } from '../scripts/library.js';
  import { CARD_THUMB_SIZES, renderDurationBadgeHtml, thumbFallbackAttr, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';

@@ -3,7 +3,7 @@ import Layout from '../components/Layout.astro';
 import { SITE_NAME } from '../lib/brand.mjs';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
-<Layout title={SITE_NAME + ' · 搜索'} active="search"><section class="search-page" data-base={base}><h1>搜索</h1><p class="search-note">只搜索 fewgood 精选池</p><p class="search-summary" data-summary>输入关键词，搜索视频标题和频道。只搜索 fewgood 精选池。</p><section class="video-section" data-video-section hidden><h2>视频</h2><div class="sr-video-grid" data-results></div></section><section class="channel-section" data-channel-section hidden><h2>频道</h2><div class="sr-channel-results" data-channels></div><button class="show-more" data-channel-more type="button" hidden>更多频道</button></section></section></Layout>
+<Layout title={SITE_NAME + ' · 搜索'} active="search" noindex={true}><section class="search-page" data-base={base}><h1>搜索</h1><p class="search-note">只搜索 fewgood 精选池</p><p class="search-summary" data-summary>输入关键词，搜索视频标题和频道。只搜索 fewgood 精选池。</p><section class="video-section" data-video-section hidden><h2>视频</h2><div class="sr-video-grid" data-results></div></section><section class="channel-section" data-channel-section hidden><h2>频道</h2><div class="sr-channel-results" data-channels></div><button class="show-more" data-channel-more type="button" hidden>更多频道</button></section></section></Layout>
 <script>
  import { track } from '../scripts/analytics.js';
  import { CARD_THUMB_SIZES, renderDurationBadgeHtml, thumbFallbackAttr, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';

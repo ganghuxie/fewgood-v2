@@ -1,0 +1,207 @@
+---
+const { active = 'picks' } = Astro.props;
+const isMeActive = active === 'library';
+const isExploreDefault = !isMeActive;
+---
+<nav class="mobile-bottom-nav" data-mobile-bottom-nav aria-label="手机端底部导航">
+  <button
+    type="button"
+    class="mobile-bottom-item"
+    data-mode="explore"
+    data-mobile-tab="explore"
+    aria-pressed={isExploreDefault ? 'true' : 'false'}
+  >
+    <span class="mobile-bottom-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"/>
+        <polygon points="15.5,8.5 13.4,13.4 8.5,15.5 10.6,10.6"/>
+      </svg>
+    </span>
+    <span class="mobile-bottom-label">探索世界</span>
+  </button>
+
+  <button
+    type="button"
+    class="mobile-bottom-item"
+    data-mode="myspace"
+    data-mobile-tab="myspace"
+    aria-pressed="false"
+  >
+    <span class="mobile-bottom-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24">
+        <rect x="3.5" y="4" width="7.2" height="7.2" rx="1.8"/>
+        <rect x="13.3" y="4" width="7.2" height="7.2" rx="1.8"/>
+        <rect x="3.5" y="13.8" width="7.2" height="6.2" rx="1.8"/>
+        <rect x="13.3" y="13.8" width="7.2" height="6.2" rx="1.8"/>
+      </svg>
+    </span>
+    <span class="mobile-bottom-label">我的空间</span>
+  </button>
+
+  <button
+    type="button"
+    class:list={['mobile-bottom-item', { 'is-active': isMeActive }]}
+    data-mobile-tab="me"
+    aria-controls="site-sidebar"
+    aria-expanded="false"
+  >
+    <span class="mobile-tab-avatar" data-mobile-me-avatar aria-hidden="true">
+      <svg viewBox="0 0 24 24">
+        <circle cx="12" cy="8.5" r="3.6"/>
+        <path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0"/>
+      </svg>
+    </span>
+    <span class="mobile-bottom-label">我的</span>
+  </button>
+</nav>
+
+<script>
+  const nav = document.querySelector('[data-mobile-bottom-nav]');
+  const avatarHost = nav?.querySelector('[data-mobile-me-avatar]');
+  const meButton = nav?.querySelector('[data-mobile-tab="me"]');
+  const defaultSvg = '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0"/></svg>';
+
+  const renderMeAvatar = detail => {
+    if (!avatarHost) return;
+    if (!detail?.signedIn) {
+      avatarHost.classList.remove('is-signed-in');
+      avatarHost.innerHTML = defaultSvg;
+      return;
+    }
+    avatarHost.classList.add('is-signed-in');
+    const fallback = () => {
+      avatarHost.replaceChildren();
+      const span = document.createElement('span');
+      span.className = 'mobile-tab-avatar-initial';
+      span.textContent = detail.initial || '?';
+      avatarHost.append(span);
+    };
+    if (!detail.avatarSrc) {
+      fallback();
+      return;
+    }
+    const img = document.createElement('img');
+    img.alt = '';
+    img.loading = 'lazy';
+    img.referrerPolicy = 'no-referrer';
+    img.addEventListener('error', () => {
+      if (img.isConnected) fallback();
+    }, { once: true });
+    img.src = detail.avatarSrc;
+    avatarHost.replaceChildren(img);
+  };
+
+  if (window.__fewgoodAuthState) renderMeAvatar(window.__fewgoodAuthState);
+  document.addEventListener('fewgood:auth-change', event => renderMeAvatar(event.detail));
+
+  const initialLibraryActive = Boolean(meButton?.classList.contains('is-active'));
+  document.addEventListener('fewgood:sidebar-state', event => {
+    if (!meButton) return;
+    const open = Boolean(event.detail?.open);
+    meButton.setAttribute('aria-expanded', String(open));
+    meButton.classList.toggle('is-active', open || initialLibraryActive);
+  });
+</script>
+
+<style is:global>
+  .mobile-bottom-nav { display: none; }
+  @media (max-width: 767px) {
+    body:not([data-immersive="true"]) .mobile-bottom-nav {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 50;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      height: calc(58px + env(safe-area-inset-bottom));
+      padding: 4px 8px env(safe-area-inset-bottom);
+      background: var(--bg, #faf8f3);
+      background: color-mix(in srgb, var(--bg, #faf8f3) 94%, transparent);
+      backdrop-filter: saturate(1.4) blur(12px);
+      -webkit-backdrop-filter: saturate(1.4) blur(12px);
+      border-top: 1px solid var(--line, #d9d1bf);
+    }
+    .mobile-bottom-item {
+      border: 0;
+      background: transparent;
+      padding: 4px 2px;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      color: var(--muted, #6b665c);
+      font: 500 11px/1.2 var(--sans, system-ui, sans-serif);
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .mobile-bottom-icon {
+      width: 24px;
+      height: 24px;
+      display: grid;
+      place-items: center;
+    }
+    .mobile-bottom-icon svg {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.85;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .mobile-tab-avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 1.5px solid currentColor;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: var(--chip, #f0ece2);
+      color: inherit;
+    }
+    .mobile-tab-avatar.is-signed-in {
+      border-color: transparent;
+      background: #6b59c7;
+      color: #fff;
+    }
+    .mobile-tab-avatar svg {
+      width: 16px;
+      height: 16px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.9;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .mobile-tab-avatar img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .mobile-tab-avatar-initial {
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .mobile-bottom-item[aria-pressed="true"],
+    .mobile-bottom-item.is-active {
+      color: var(--accent, #2e7d57);
+      font-weight: 700;
+    }
+    .mobile-bottom-item[aria-pressed="true"] .mobile-bottom-icon svg {
+      stroke-width: 2.2;
+    }
+    .mobile-bottom-item.is-active .mobile-tab-avatar {
+      box-shadow: 0 0 0 2px var(--accent, #2e7d57);
+      border-color: var(--accent, #2e7d57);
+    }
+    .mobile-bottom-item.is-active .mobile-tab-avatar.is-signed-in {
+      border-color: transparent;
+    }
+  }
+</style>

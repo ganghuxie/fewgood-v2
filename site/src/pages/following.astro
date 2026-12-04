@@ -2,7 +2,7 @@
 import Layout from '../components/Layout.astro';
 import { SITE_NAME } from '../lib/brand.mjs';
 ---
-<Layout title={`已关注 · ${SITE_NAME}`} active="trending">
+<Layout title={`已关注 · ${SITE_NAME}`} active="library" noindex={true}>
   <section class="following" data-base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
     <h1>已关注</h1>
     <p class="empty" data-empty hidden>还没有关注的频道。去看看喜欢的视频吧。</p>

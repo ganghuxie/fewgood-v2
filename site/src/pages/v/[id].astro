@@ -129,7 +129,7 @@ const displayTitle = primaryZh?.title_zh || primary.video.title;
 const shareDescription = primaryZh?.blurb_zh || humanWhyGood(primary.video.why_good) || 'fewgood. 上的一条长视频';
 const shareImage = heroThumbFor(primary.video);
 ---
-<Layout title={`${displayTitle} · ${SITE_NAME}`} active={primary.section} description={shareDescription} ogTitle={displayTitle} ogDescription={shareDescription} ogImage={shareImage}>
+<Layout title={`${displayTitle} · ${SITE_NAME}`} active={primary.section} description={shareDescription} ogTitle={displayTitle} ogDescription={shareDescription} ogImage={shareImage} immersive={true}>
 {localizedEntries.map(({ section, video }) => {
   const zh = zhFor(section, video);
   const blurb = cleanBlurb(zh?.blurb_zh);
@@ -145,6 +145,7 @@ const shareImage = heroThumbFor(primary.video);
   const tierName = durationTier(video.duration_seconds);
   const communityRec = isCommunity(section, video) && Number(video.recommenders) > 0;
   const sourceBadge = formatSourceBadge(video, { isCommunity: isCommunity(section, video) });
+  const posterBlurb = blurb || cleanBlurb(zh?.one_line_takeaway) || humanWhyGood(video.why_good) || '';
   return (
     <section class="detail" data-source={section} data-video-json={JSON.stringify(snapshot(video))} data-next-json={JSON.stringify(relatedFor(section, video))}>
       <div class="detail-workspace">
@@ -196,6 +197,7 @@ const shareImage = heroThumbFor(primary.video);
                 data-share
                 data-share-id={video.id}
                 data-share-title={titleFor(section, video)}
+                data-share-blurb={posterBlurb}
                 data-share-channel={video.channel}
                 data-share-duration={video.duration_seconds > 0 ? tierLabel : ''}
                 data-share-hn={communityRec ? String(video.recommenders) : ''}

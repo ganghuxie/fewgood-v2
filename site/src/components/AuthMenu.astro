@@ -76,7 +76,17 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
       avatarVisual.replaceChildren(image);
       avatar.dataset.avatarSrc = src;
     };
-    const paint = session => { const account = session?.user; const email = account?.email || ''; closeDropdown(); login.hidden = !!account; user.hidden = !account; if (account) { paintAvatar(account); user.querySelector('[data-auth-email]').textContent = email; } else { avatarVisual.replaceChildren(); avatar.removeAttribute('data-avatar-src'); user.querySelector('[data-auth-email]').textContent = ''; } };
+    const emitAuthState = (account, src = '') => {
+      const email = account?.email || '';
+      const name = account?.user_metadata?.full_name || account?.user_metadata?.name || email;
+      const initial = [...String(name).trim()][0]?.toUpperCase() || '?';
+      window.__fewgoodAuthState = { signedIn: Boolean(account), email, initial, avatarSrc: src };
+      document.dispatchEvent(new CustomEvent('fewgood:auth-change', { detail: window.__fewgoodAuthState }));
+    };
+    const paint = session => { const account = session?.user; const email = account?.email || ''; closeDropdown(); login.hidden = !!account; user.hidden = !account; if (account) { paintAvatar(account); user.querySelector('[data-auth-email]').textContent = email; emitAuthState(account, avatar.dataset.avatarSrc || avatarSrc(account)); } else { avatarVisual.replaceChildren(); avatar.removeAttribute('data-avatar-src'); user.querySelector('[data-auth-email]').textContent = ''; emitAuthState(null, ''); } };
+    emitAuthState(null, '');
+    document.addEventListener('fewgood:open-auth', () => show(true));
+    document.addEventListener('fewgood:signout', () => db.auth.signOut());
     login.addEventListener('click', () => show(true)); closeButtons.forEach(button => button.addEventListener('click', () => show(false)));
     document.addEventListener('keydown', event => { if (event.key !== 'Escape' || dropdown.hidden) return; closeDropdown(); avatar.focus(); event.preventDefault(); event.stopPropagation(); });
     document.addEventListener('click', event => { if (!dropdown.hidden && !dropdown.contains(event.target) && !avatar.contains(event.target)) closeDropdown(); });
