@@ -269,14 +269,22 @@ def test_mobile_bottom_nav_and_immersive_detail_contract():
     layout = read('site/src/components/Layout.astro')
     header = read('site/src/components/Header.astro')
     detail = read('site/src/pages/v/[id].astro')
+    me_page = read('site/src/pages/me.astro')
+    myspace = read('site/src/scripts/myspace.js')
     assert 'data-mobile-bottom-nav' in nav
     for token in ('探索世界', '我的空间', '我的', 'data-mobile-me-avatar', 'data-mobile-tab="me"'):
         assert token in nav
+    assert "href={`${base}/me/`}" in nav
     assert '{!immersive && <MobileBottomNav active={active}/>}' in layout
     assert 'data-immersive={immersive ? \'true\' : undefined}' in layout
+    assert 'data-initial-mode' in layout
     assert '{!immersive && <section class="mode-switch"' in header
     assert '{!immersive && <div class="chipbar">' in header
     assert 'immersive={true}' in detail
+    for token in ('data-me-auth-gate', 'data-me-profile', 'data-me-guest-skip', 'data-me-history-rail', 'data-me-favorites-rail', 'data-me-following-rail', 'data-me-theme-choice'):
+        assert token in me_page
+    assert '每栏精选 4 条' in myspace
+    assert 'data-acc-toggle' in myspace
 
 
 def test_mobile_header_has_one_three_item_row_and_nonsticky_controls():

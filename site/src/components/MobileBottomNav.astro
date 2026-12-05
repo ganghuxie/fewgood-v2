@@ -1,6 +1,7 @@
 ---
 const { active = 'picks' } = Astro.props;
-const isMeActive = active === 'library';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const isMeActive = active === 'me' || active === 'library';
 const isExploreDefault = !isMeActive;
 ---
 <nav class="mobile-bottom-nav" data-mobile-bottom-nav aria-label="手机端底部导航">
@@ -38,12 +39,11 @@ const isExploreDefault = !isMeActive;
     <span class="mobile-bottom-label">我的空间</span>
   </button>
 
-  <button
-    type="button"
+  <a
+    href={`${base}/me/`}
     class:list={['mobile-bottom-item', { 'is-active': isMeActive }]}
     data-mobile-tab="me"
-    aria-controls="site-sidebar"
-    aria-expanded="false"
+    aria-current={isMeActive ? 'page' : undefined}
   >
     <span class="mobile-tab-avatar" data-mobile-me-avatar aria-hidden="true">
       <svg viewBox="0 0 24 24">
@@ -52,13 +52,42 @@ const isExploreDefault = !isMeActive;
       </svg>
     </span>
     <span class="mobile-bottom-label">我的</span>
-  </button>
+  </a>
 </nav>
+<script is:inline>
+  (() => {
+    try {
+      const nav = document.querySelector('[data-mobile-bottom-nav]');
+      if (!nav) return;
+      if (document.documentElement.dataset.initialMode === 'myspace') {
+        nav.querySelector('[data-mobile-tab="explore"]')?.setAttribute('aria-pressed', 'false');
+        nav.querySelector('[data-mobile-tab="myspace"]')?.setAttribute('aria-pressed', 'true');
+      }
+      const cached = JSON.parse(localStorage.getItem('fewgood:authAvatarCache') || 'null');
+      const host = nav.querySelector('[data-mobile-me-avatar]');
+      if (cached?.signedIn && host) {
+        host.classList.add('is-signed-in');
+        const span = document.createElement('span');
+        span.className = 'mobile-tab-avatar-initial';
+        span.textContent = cached.initial || '?';
+        if (cached.avatarSrc) {
+          const img = document.createElement('img');
+          img.alt = '';
+          img.referrerPolicy = 'no-referrer';
+          img.addEventListener('error', () => { host.replaceChildren(span); }, { once: true });
+          img.src = cached.avatarSrc;
+          host.replaceChildren(img);
+        } else {
+          host.replaceChildren(span);
+        }
+      }
+    } catch {}
+  })();
+</script>
 
 <script>
   const nav = document.querySelector('[data-mobile-bottom-nav]');
   const avatarHost = nav?.querySelector('[data-mobile-me-avatar]');
-  const meButton = nav?.querySelector('[data-mobile-tab="me"]');
   const defaultSvg = '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0"/></svg>';
 
   const renderMeAvatar = detail => {
@@ -80,6 +109,8 @@ const isExploreDefault = !isMeActive;
       fallback();
       return;
     }
+    const existingImg = avatarHost.querySelector('img');
+    if (existingImg && existingImg.getAttribute('src') === detail.avatarSrc) return;
     const img = document.createElement('img');
     img.alt = '';
     img.loading = 'lazy';
@@ -93,14 +124,6 @@ const isExploreDefault = !isMeActive;
 
   if (window.__fewgoodAuthState) renderMeAvatar(window.__fewgoodAuthState);
   document.addEventListener('fewgood:auth-change', event => renderMeAvatar(event.detail));
-
-  const initialLibraryActive = Boolean(meButton?.classList.contains('is-active'));
-  document.addEventListener('fewgood:sidebar-state', event => {
-    if (!meButton) return;
-    const open = Boolean(event.detail?.open);
-    meButton.setAttribute('aria-expanded', String(open));
-    meButton.classList.toggle('is-active', open || initialLibraryActive);
-  });
 </script>
 
 <style is:global>
@@ -134,6 +157,7 @@ const isExploreDefault = !isMeActive;
       gap: 3px;
       color: var(--muted, #6b665c);
       font: 500 11px/1.2 var(--sans, system-ui, sans-serif);
+      text-decoration: none;
       cursor: pointer;
       -webkit-tap-highlight-color: transparent;
     }

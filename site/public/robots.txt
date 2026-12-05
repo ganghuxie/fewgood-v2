@@ -7,5 +7,6 @@ Disallow: /favorites/
 Disallow: /history/
 Disallow: /watch-later/
 Disallow: /following/
+Disallow: /me/
 
 Sitemap: https://fewgood.io/sitemap.xml

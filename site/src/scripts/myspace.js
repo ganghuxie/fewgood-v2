@@ -1,5 +1,5 @@
 import { track } from './analytics.js';
-import { MYSPACE_KEY, MAX_ACTIVE_COLUMNS, TOPIC_GROUPS, defaultState, validateState, topicColumnId, isTopicColumn } from '../lib/myspace-schema.mjs';
+import { MYSPACE_KEY, MAX_ACTIVE_COLUMNS, TOPIC_GROUPS, TOPIC_LABELS_FALLBACK, defaultState, validateState, topicColumnId, isTopicColumn } from '../lib/myspace-schema.mjs';
 import { MYSPACE_SOURCES } from '../lib/brand.mjs';
 import { templateToColumns } from '../lib/template-columns.mjs';
 import { card as videoCard } from '../lib/myspace-card.mjs';
@@ -46,11 +46,13 @@ if (enabled && shell && explore && space) {
   let mode = 'explore';
   let dataLoaded = false;
   const expandedTopics = new Set();
+  const openEditorGroups = new Set();
 
   const sourceFor = column => {
     if (isTopicColumn(column)) {
-      const topic = topicsById.get(column.topic_id || column.source);
-      return { id: column.topic_id || column.source, label: column.label || topic?.name_zh || column.source, kind: 'topic', section: 'topic' };
+      const id = column.topic_id || column.source;
+      const topic = topicsById.get(id);
+      return { id, label: column.label || topic?.name_zh || TOPIC_LABELS_FALLBACK[id] || column.source, kind: 'topic', section: 'topic' };
     }
     return feedSourceById.get(column.source) || { id: column.source, label: column.source, section: column.source };
   };
@@ -188,36 +190,82 @@ if (enabled && shell && explore && space) {
 
   const persist = keepEditor => { if (save(state)) render(keepEditor); };
 
+  const addSubscription = value => {
+    if (!value) return;
+    if (value.startsWith('topic:')) {
+      const topicId = value.slice('topic:'.length);
+      const topic = topicsById.get(topicId);
+      if (!topic) return;
+      const canEnable = activeColumns().length < MAX_ACTIVE_COLUMNS;
+      state.columns.push({ id: topicColumnId(topicId), source: topicId, kind: 'topic', topic_id: topicId, label: topic.name_zh || topicId, enabled: canEnable });
+      if (activeColumns().length === 3) showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
+      persist(true);
+      if (!canEnable) renderEditor(true);
+      paintTopicChips();
+      return;
+    }
+    if (state.columns.some(column => !isTopicColumn(column) && column.source === value)) return;
+    if (state.columns.length >= MYSPACE_SOURCES.length + topics.length) return;
+    const canEnable = activeColumns().length < MAX_ACTIVE_COLUMNS;
+    state.columns.push({ id: value, source: value, kind: 'feed', topic_id: null, label: null, enabled: canEnable });
+    if (activeColumns().length === 3) showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
+    persist(true);
+    if (!canEnable) renderEditor(true);
+  };
+
   const renderEditor = (limitWarning = false) => {
     const dialog = space.querySelector('[data-myspace-editor]');
     if (!dialog || !state) return;
     const activeCount = activeColumns().length;
+    const sig = currentSignature();
     const subscribedTopics = new Set(
       state.columns.filter(isTopicColumn).map(column => column.topic_id || column.source),
     );
     const availableTopics = topics.filter(topic => !subscribedTopics.has(topic.id));
     const brainOrder = new Set(TOPIC_GROUPS.brain);
     const lifestyleOrder = new Set(TOPIC_GROUPS.lifestyle);
-    const optionForTopic = topic => `<option value="${esc('topic:' + topic.id)}">${esc(topic.name_zh)}</option>`;
-    const brainOptions = TOPIC_GROUPS.brain
+    const toTopicItem = topic => ({ value: `topic:${topic.id}`, label: topic.name_zh });
+    const brainItems = TOPIC_GROUPS.brain
       .map(id => availableTopics.find(topic => topic.id === id))
       .filter(Boolean)
-      .map(optionForTopic)
-      .join('');
-    const lifestyleOptions = TOPIC_GROUPS.lifestyle
+      .map(toTopicItem);
+    const lifestyleItems = TOPIC_GROUPS.lifestyle
       .map(id => availableTopics.find(topic => topic.id === id))
       .filter(Boolean)
-      .map(optionForTopic)
-      .join('');
-    const extraTopicOptions = availableTopics
+      .map(toTopicItem);
+    const extraItems = availableTopics
       .filter(topic => !brainOrder.has(topic.id) && !lifestyleOrder.has(topic.id))
-      .map(optionForTopic)
-      .join('');
-    const feedOptions = MYSPACE_SOURCES
+      .map(toTopicItem);
+    const feedItems = MYSPACE_SOURCES
       .filter(source => !state.columns.some(column => !isTopicColumn(column) && column.source === source.id))
-      .map(source => `<option value="${esc(source.id)}">${esc(source.label)}</option>`).join('');
-    dialog.innerHTML = `<div class="myspace-editor-inner"><div class="myspace-editor-title"><h2>管理订阅栏目</h2><button class="myspace-editor-close" type="button" data-editor-close aria-label="关闭">×</button></div><p class="myspace-editor-note">已启用 <strong>${activeCount} / ${MAX_ACTIVE_COLUMNS}</strong> 个栏目；顺序会同步到上方快捷跳转栏。</p>${limitWarning ? `<p class="myspace-editor-warn" role="alert">最多同时显示 ${MAX_ACTIVE_COLUMNS} 个栏目，请先取消勾选其他栏目后再开启。</p>` : ''}${state.columns.map((column, index) => `<div class="myspace-row"><label><input type="checkbox" data-enable="${esc(column.id)}" ${column.enabled ? 'checked' : ''} aria-label="显示 ${esc(columnLabel(column))}"></label><span class="myspace-row-name">${esc(columnLabel(column))}</span><button type="button" data-up="${esc(column.id)}" ${index === 0 ? 'disabled' : ''} aria-label="上移">↑</button><button type="button" data-down="${esc(column.id)}" ${index === state.columns.length - 1 ? 'disabled' : ''} aria-label="下移">↓</button><button type="button" data-remove="${esc(column.id)}" aria-label="移除">×</button></div>`).join('')}<div class="myspace-add"><select data-add aria-label="添加订阅栏目"><option value="">+ 添加分类或细分主题…</option>${feedOptions ? `<optgroup label="全站分类">${feedOptions}</optgroup>` : ''}${brainOptions ? `<optgroup label="干货脑洞">${brainOptions}</optgroup>` : ''}${lifestyleOptions ? `<optgroup label="生活湿润">${lifestyleOptions}</optgroup>` : ''}${extraTopicOptions ? `<optgroup label="更多主题">${extraTopicOptions}</optgroup>` : ''}</select></div></div>`;
+      .map(source => ({ value: source.id, label: source.label }));
+    const groups = [
+      { key: 'feeds', label: '全站分类', items: feedItems },
+      { key: 'brain', label: '干货脑洞', items: brainItems },
+      { key: 'lifestyle', label: '生活湿润', items: lifestyleItems },
+      { key: 'extra', label: '更多主题', items: extraItems },
+    ].filter(group => group.items.length > 0);
+    const presetsHtml = templates.length
+      ? `<div class="myspace-editor-presets"><span class="myspace-control-label">兴趣预设：</span>${templates.map(template => `<button type="button" class="myspace-template-btn${sig === templateSignature(template) ? ' is-active' : ''}" data-template="${esc(template.id)}">${esc(template.name_zh)}</button>`).join('')}</div>`
+      : '';
+    const accordionHtml = groups.length
+      ? `<div class="myspace-add-section" aria-label="添加订阅栏目"><p class="myspace-add-heading">添加更多栏目</p><div class="myspace-accordion">${groups.map(group => {
+          const isOpen = openEditorGroups.has(group.key);
+          return `<div class="myspace-acc-group" data-acc-group="${esc(group.key)}"><button type="button" class="myspace-acc-head" data-acc-toggle="${esc(group.key)}" aria-expanded="${isOpen ? 'true' : 'false'}"><span class="myspace-acc-title">${esc(group.label)}</span><span class="myspace-acc-meta">${group.items.length} 项</span><span class="myspace-acc-arrow" aria-hidden="true">▾</span></button><div class="myspace-acc-body"${isOpen ? '' : ' hidden'}>${group.items.map(item => `<div class="myspace-acc-item"><span>${esc(item.label)}</span><button type="button" class="myspace-acc-add" data-add-item="${esc(item.value)}">+ 添加</button></div>`).join('')}</div></div>`;
+        }).join('')}</div></div>`
+      : '';
+    dialog.innerHTML = `<div class="myspace-editor-inner"><div class="myspace-editor-title"><h2>管理订阅栏目</h2><button class="myspace-editor-close" type="button" data-editor-close aria-label="关闭">×</button></div><p class="myspace-editor-note">已启用 <strong>${activeCount} / ${MAX_ACTIVE_COLUMNS}</strong> 个栏目；顺序会同步到上方快捷跳转栏。</p>${presetsHtml}${limitWarning ? `<p class="myspace-editor-warn" role="alert">最多同时显示 ${MAX_ACTIVE_COLUMNS} 个栏目，请先取消勾选其他栏目后再开启。</p>` : ''}${state.columns.map((column, index) => `<div class="myspace-row"><label><input type="checkbox" data-enable="${esc(column.id)}" ${column.enabled ? 'checked' : ''} aria-label="显示 ${esc(columnLabel(column))}"></label><span class="myspace-row-name">${esc(columnLabel(column))}</span><button type="button" data-up="${esc(column.id)}" ${index === 0 ? 'disabled' : ''} aria-label="上移">↑</button><button type="button" data-down="${esc(column.id)}" ${index === state.columns.length - 1 ? 'disabled' : ''} aria-label="下移">↓</button><button type="button" data-remove="${esc(column.id)}" aria-label="移除">×</button></div>`).join('')}${accordionHtml}</div>`;
     dialog.querySelector('[data-editor-close]')?.addEventListener('click', () => dialog.close());
+    dialog.querySelectorAll('[data-template]').forEach(button => button.addEventListener('click', () => {
+      const template = templates.find(item => item.id === button.dataset.template);
+      if (!template) return;
+      const columns = templateToColumns(template, MYSPACE_SOURCES, topics).slice(0, MAX_ACTIVE_COLUMNS);
+      if (!columns.length) return;
+      state.columns = columns;
+      expandedTopics.clear();
+      save(state);
+      render(true);
+    }));
     dialog.querySelectorAll('[data-enable]').forEach(input => input.addEventListener('change', () => {
       const column = state.columns.find(item => item.id === input.dataset.enable);
       if (!column) return;
@@ -241,47 +289,33 @@ if (enabled && shell && explore && space) {
       if (!state.columns.length) state = defaultState(topics);
       persist(true);
     }));
-    dialog.querySelector('[data-add]')?.addEventListener('change', event => {
-      const value = event.target.value;
-      if (!value) return;
-      if (value.startsWith('topic:')) {
-        const topicId = value.slice('topic:'.length);
-        const topic = topicsById.get(topicId);
-        if (!topic) return;
-        const canEnable = activeColumns().length < MAX_ACTIVE_COLUMNS;
-        state.columns.push({ id: topicColumnId(topicId), source: topicId, kind: 'topic', topic_id: topicId, label: topic.name_zh || topicId, enabled: canEnable });
-        if (activeColumns().length === 3) showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
-        persist(true);
-        if (!canEnable) renderEditor(true);
-        paintTopicChips();
-      } else {
-        if (state.columns.length >= MYSPACE_SOURCES.length + topics.length) return;
-        const canEnable = activeColumns().length < MAX_ACTIVE_COLUMNS;
-        state.columns.push({ id: value, source: value, kind: 'feed', topic_id: null, label: null, enabled: canEnable });
-        if (activeColumns().length === 3) showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
-        persist(true);
-        if (!canEnable) renderEditor(true);
-      }
-    });
+    dialog.querySelectorAll('[data-acc-toggle]').forEach(button => button.addEventListener('click', () => {
+      const key = button.dataset.accToggle;
+      const body = button.closest('[data-acc-group]')?.querySelector('.myspace-acc-body');
+      const nextOpen = !openEditorGroups.has(key);
+      if (nextOpen) openEditorGroups.add(key);
+      else openEditorGroups.delete(key);
+      button.setAttribute('aria-expanded', String(nextOpen));
+      if (body) body.hidden = !nextOpen;
+    }));
+    dialog.querySelectorAll('[data-add-item]').forEach(button => button.addEventListener('click', () => {
+      addSubscription(button.dataset.addItem);
+    }));
   };
 
   const renderToolbar = () => {
     const host = space.querySelector('[data-myspace-toolbar]');
     if (!host || !state) return;
     const active = activeColumns();
-    const sig = currentSignature();
     host.innerHTML = `<div class="myspace-toolbar">
       <div class="myspace-toolbar-head">
         <div class="myspace-toolbar-copy">
-          <h1>我的空间</h1>
-          <span>按你的关注定制专属视频看板 · 每栏默认精选 4 条，点右侧进入全量分类</span>
+          <strong class="myspace-toolbar-title">按兴趣定制你的精选看板</strong>
+          <span class="myspace-toolbar-sub">每栏精选 4 条</span>
         </div>
         <button type="button" class="myspace-manage-btn" data-myspace-manage aria-label="管理订阅栏目" title="管理订阅栏目">管理栏目（${active.length}/${MAX_ACTIVE_COLUMNS}）</button>
       </div>
-      <div class="myspace-toolbar-controls">
-        ${active.length ? `<div class="myspace-anchors" role="navigation" aria-label="已订阅栏目快跳"><span class="myspace-control-label">快速跳转：</span>${active.map((column, idx) => `<button type="button" class="myspace-anchor-btn${idx === 0 ? ' is-active' : ''}" data-myspace-tab="${esc(column.id)}">${esc(columnLabel(column))}</button>`).join('')}</div>` : ''}
-        ${templates.length ? `<div class="myspace-templates"><span class="myspace-control-label">兴趣预设：</span>${templates.map(template => `<button type="button" class="myspace-template-btn${sig === templateSignature(template) ? ' is-active' : ''}" data-template="${esc(template.id)}">${esc(template.name_zh)}</button>`).join('')}</div>` : ''}
-      </div>
+      ${active.length ? `<div class="myspace-anchors" role="navigation" aria-label="已订阅栏目快跳">${active.map((column, idx) => `<button type="button" class="myspace-anchor-btn${idx === 0 ? ' is-active' : ''}" data-myspace-tab="${esc(column.id)}">${esc(columnLabel(column))}</button>`).join('')}</div>` : ''}
     </div>`;
 
     host.querySelector('[data-myspace-manage]')?.addEventListener('click', () => {
@@ -297,17 +331,6 @@ if (enabled && shell && explore && space) {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
       host.querySelectorAll('[data-myspace-tab]').forEach(item => item.classList.toggle('is-active', item === tab));
-    }));
-
-    host.querySelectorAll('[data-template]').forEach(button => button.addEventListener('click', () => {
-      const template = templates.find(item => item.id === button.dataset.template);
-      if (!template) return;
-      const columns = templateToColumns(template, MYSPACE_SOURCES, topics).slice(0, MAX_ACTIVE_COLUMNS);
-      if (!columns.length) return;
-      state.columns = columns;
-      expandedTopics.clear();
-      save(state);
-      render();
     }));
   };
 
@@ -454,6 +477,17 @@ if (enabled && shell && explore && space) {
   });
   document.addEventListener('fewgood:subscribe-topic', event => subscribeTopic(event.detail?.topicId));
 
+  const params = new URLSearchParams(location.search);
+  const requestedMode = params.get('mode');
+  const initialMode = !isHomePath
+    ? 'explore'
+    : ((requestedMode === 'explore' || requestedMode === 'myspace')
+        ? requestedMode
+        : (localStorage.getItem(LAST_TAB_KEY) === 'myspace' ? 'myspace' : 'explore'));
+  state = load();
+  setMode(initialMode, { persist: isHomePath && (requestedMode === 'explore' || requestedMode === 'myspace') });
+  document.documentElement.removeAttribute('data-initial-mode');
+
   (async () => {
     const [topicsPayload, poolPayload, myspaceFeedPayload, musicPayload, templatesPayload, catalogPayload, zhPayload, channelsPayload, audioPayload] = await Promise.all([
       fetchJSON('/topics.json'), fetchJSON('/hn_pool.json'), fetchJSON('/myspace_feed.json'), fetchJSON('/music.json'), fetchJSON('/templates.json'), fetchJSON('/catalog.json'), fetchJSON('/zh.json'), fetchJSON('/channels.json'), fetchJSON('/myspace-audio.json'),
@@ -488,17 +522,9 @@ if (enabled && shell && explore && space) {
     dataLoaded = true;
     state = load();
 
-    const params = new URLSearchParams(location.search);
-    const requestedMode = params.get('mode');
-    if (!isHomePath) {
-      setMode('explore', { persist: false });
-    } else {
-      const last = localStorage.getItem(LAST_TAB_KEY);
-      const first = (requestedMode === 'explore' || requestedMode === 'myspace')
-        ? requestedMode
-        : ((last === 'myspace' || last === 'explore') ? last : 'explore');
-      setMode(first, { persist: requestedMode === 'explore' || requestedMode === 'myspace' });
-      if (params.get('manage') === '1' && first === 'myspace') {
+    if (mode === 'myspace') {
+      render();
+      if (params.get('manage') === '1') {
         renderEditor();
         space.querySelector('[data-myspace-editor]')?.showModal();
       }

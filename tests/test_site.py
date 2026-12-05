@@ -473,12 +473,12 @@ assert.equal(button.attrs['aria-pressed'], 'false');
     assert 'data-watch-later' in myspace or 'data-watch-later' in page
     assert '<h2>管理订阅栏目</h2>' in myspace
     assert 'aria-label="添加订阅栏目"' in myspace
-    assert '+ 添加分类或细分主题…' in myspace
+    assert 'data-acc-toggle' in myspace
     assert '兴趣预设：' in myspace
     assert '职业模板：' not in myspace
-    assert '<optgroup label="全站分类">' in myspace
-    assert '<optgroup label="干货脑洞">' in myspace
-    assert '<optgroup label="生活湿润">' in myspace
+    assert '全站分类' in myspace
+    assert '干货脑洞' in myspace
+    assert '生活湿润' in myspace
     assert 'aria-label="管理订阅栏目" title="管理订阅栏目"' in myspace
     assert '要不要订阅「${name}」栏目？' in affinity
 

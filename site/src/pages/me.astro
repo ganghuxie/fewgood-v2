@@ -1,0 +1,1015 @@
+---
+import Layout from '../components/Layout.astro';
+import { DIALOG_BRAND, SITE_NAME } from '../lib/brand.mjs';
+
+const base = import.meta.env.BASE_URL;
+const basePrefix = base.replace(/\/$/, '');
+const link = path => `${basePrefix}${path}`;
+---
+<Layout title={`我的 · ${SITE_NAME}`} active="me" noindex={true}>
+  <section class="me-page" data-me-page data-base={basePrefix} data-dialog-brand={DIALOG_BRAND}>
+    <div class="me-auth-gate" data-me-auth-gate>
+      <div class="me-auth-card">
+        <div class="me-auth-brand">
+          <img src={`${base}logo-mark.svg`} alt="" width="34" height="34" />
+          <h1>登录 {DIALOG_BRAND}</h1>
+        </div>
+        <p class="me-auth-sub" data-me-auth-subtitle>登录后可跨设备同步收藏、观看历史、已关注与我的空间。</p>
+
+        <form class="me-auth-form" data-me-auth-form>
+          <div class="auth-fields">
+            <label>
+              <span>账号</span>
+              <input id="me-auth-email" name="email" type="email" autocomplete="username" placeholder="请输入邮箱" required />
+            </label>
+            <label>
+              <span>密码</span>
+              <div class="auth-password-wrap">
+                <input id="me-auth-password" name="password" type="password" autocomplete="current-password" minlength="6" placeholder="请输入密码" required />
+                <button class="auth-password-toggle" type="button" data-me-password-toggle aria-controls="me-auth-password" aria-label="显示密码" aria-pressed="false">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z" /><circle cx="12" cy="12" r="2.7" /></svg>
+                </button>
+              </div>
+              <button class="auth-forgot" type="button" data-me-forgot>忘记密码？</button>
+            </label>
+          </div>
+          <p class="auth-message" data-me-auth-message aria-live="polite"></p>
+          <div class="auth-actions">
+            <button class="auth-secondary" type="submit" data-auth-action="signup">注册</button>
+            <button class="auth-primary" type="submit" data-auth-action="login">登录</button>
+          </div>
+        </form>
+
+        <form class="me-auth-recovery" data-me-recovery-form hidden>
+          <div class="auth-fields">
+            <label><span>新密码</span><input name="new-password" type="password" autocomplete="new-password" minlength="6" placeholder="请输入新密码" required /></label>
+            <label><span>确认密码</span><input name="confirm-password" type="password" autocomplete="new-password" minlength="6" placeholder="请再次输入新密码" required /></label>
+          </div>
+          <p class="auth-message" data-me-recovery-message aria-live="polite"></p>
+          <button class="auth-primary me-recovery-submit" type="submit">保存新密码</button>
+        </form>
+
+        {import.meta.env.PUBLIC_AUTH_OAUTH === 'true' && (
+          <div class="auth-other">
+            <div class="auth-other-divider">其他方式登录</div>
+            <button class="auth-google" type="button" data-me-oauth="google" aria-label="使用 Google 登录">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M21.35 12.23c0-.72-.06-1.42-.18-2.09H12v3.96h5.24a4.48 4.48 0 0 1-1.94 2.94v2.45h3.14c1.84-1.7 2.91-4.2 2.91-7.26Z" />
+                <path fill="#34A853" d="M12 21.5c2.63 0 4.84-.87 6.46-2.36l-3.14-2.45c-.87.58-1.98.92-3.32.92-2.55 0-4.71-1.72-5.49-4.03H3.27v2.53A9.75 9.75 0 0 0 12 21.5Z" />
+                <path fill="#FBBC05" d="M6.51 13.58A5.86 5.86 0 0 1 6.2 12c0-.55.11-1.08.31-1.58V7.89H3.27A9.75 9.75 0 0 0 2.25 12c0 1.57.38 3.05 1.02 4.11l3.24-2.53Z" />
+                <path fill="#EA4335" d="M12 6.39c1.43 0 2.71.49 3.72 1.45l2.79-2.79C16.84 3.46 14.63 2.5 12 2.5a9.75 9.75 0 0 0-8.73 5.39l3.24 2.53C6.29 8.11 8.45 6.39 12 6.39Z" />
+              </svg>
+              <span>Google</span>
+            </button>
+          </div>
+        )}
+      </div>
+
+      <button type="button" class="me-guest-skip" data-me-guest-skip>暂不登录，仅使用本机记录与主题 →</button>
+    </div>
+
+    <div class="me-profile" data-me-profile hidden>
+      <header class="me-hero">
+        <div class="me-hero-avatar" data-me-hero-avatar aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6" /><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0" /></svg>
+        </div>
+        <div class="me-hero-copy">
+          <h1 data-me-hero-name>本地访客</h1>
+          <p data-me-hero-sub>本机浏览模式 · 仅保存在当前设备</p>
+        </div>
+        <div class="me-hero-actions">
+          <button type="button" class="me-hero-btn is-primary" data-me-open-login>登录 / 注册</button>
+          <button type="button" class="me-hero-btn" data-me-signout hidden>退出登录</button>
+        </div>
+      </header>
+
+      <section class="me-section" aria-labelledby="me-history-heading">
+        <a class="me-section-head" href={link('/history/')}>
+          <h2 id="me-history-heading">历史记录</h2>
+          <span>查看全部 ›</span>
+        </a>
+        <div class="me-video-rail" data-me-history-rail></div>
+        <p class="me-empty" data-me-history-empty hidden>还没有观看历史，看过的视频会出现在这里。</p>
+      </section>
+
+      <section class="me-section" aria-labelledby="me-favorites-heading">
+        <a class="me-section-head" href={link('/favorites/')}>
+          <h2 id="me-favorites-heading">收藏</h2>
+          <span>查看全部 ›</span>
+        </a>
+        <div class="me-video-rail" data-me-favorites-rail></div>
+        <p class="me-empty" data-me-favorites-empty hidden>还没有收藏视频，遇到喜欢的内容可以随手收藏。</p>
+      </section>
+
+      <section class="me-section" aria-labelledby="me-following-heading">
+        <a class="me-section-head" href={link('/following/')}>
+          <h2 id="me-following-heading">已关注频道</h2>
+          <span>查看全部 ›</span>
+        </a>
+        <div class="me-following-rail" data-me-following-rail></div>
+        <p class="me-empty" data-me-following-empty hidden>还没有关注的频道，<a href={link('/')}>去探索世界看看</a>。</p>
+      </section>
+
+      <section class="me-settings" aria-label="偏好设置与快捷入口">
+        <a class="me-row" href={link('/watch-later/')}>
+          <span class="me-row-label">稍后观看</span>
+          <span class="me-row-right">
+            <span class="me-row-count" data-me-watchlater-count hidden></span>
+            <span class="me-row-chevron" aria-hidden="true">›</span>
+          </span>
+        </a>
+
+        <div class="me-row me-row-theme" role="group" aria-label="外观主题">
+          <span class="me-row-label">外观主题</span>
+          <div class="theme-segmented me-theme-segmented">
+            <button type="button" data-me-theme-choice="light" aria-pressed="true">浅色</button>
+            <button type="button" data-me-theme-choice="pale-green" aria-pressed="false">浅绿</button>
+            <button type="button" data-me-theme-choice="dark" aria-pressed="false">深色</button>
+          </div>
+        </div>
+
+        <button class="me-row me-row-button" type="button" data-me-pwa-install hidden>
+          <span class="me-row-label">添加到桌面</span>
+          <span class="me-row-chevron" aria-hidden="true">›</span>
+        </button>
+
+        <a class="me-row" href={link('/about/')}>
+          <span class="me-row-label">关于 fewgood</span>
+          <span class="me-row-chevron" aria-hidden="true">›</span>
+        </a>
+      </section>
+    </div>
+  </section>
+</Layout>
+
+<script is:inline>
+  (() => {
+    try {
+      const gate = document.querySelector('[data-me-auth-gate]');
+      const profile = document.querySelector('[data-me-profile]');
+      if (!gate || !profile) return;
+      const cached = JSON.parse(localStorage.getItem('fewgood:authAvatarCache') || 'null');
+      const guestSkip = sessionStorage.getItem('fewgood:meGuestSkip') === '1';
+      if (cached?.signedIn || guestSkip) {
+        gate.hidden = true;
+        profile.hidden = false;
+      }
+    } catch {}
+  })();
+</script>
+
+<script>
+  import { KEYS, channelHasNew, list, watchLaterItems } from '../scripts/library.js';
+  import { CARD_THUMB_SIZES, thumbFallbackAttr, thumbFor, thumbSrcset } from '../lib/format.mjs';
+  import { renderDurationBadgeHtml } from '../lib/detail-flow.mjs';
+  import { emailRedirectTo, getSupabase, supabaseEnabled } from '../scripts/supabase.js';
+  import { track } from '../scripts/analytics.js';
+
+  const root = document.querySelector('[data-me-page]');
+  if (root) {
+    const base = (root.dataset.base || '').replace(/\/$/, '');
+    const dialogBrand = root.dataset.dialogBrand || 'fewgood.';
+    const GUEST_SKIP_KEY = 'fewgood:meGuestSkip';
+    const THEME_KEY = 'fewgood-theme';
+
+    const gate = root.querySelector('[data-me-auth-gate]');
+    const profile = root.querySelector('[data-me-profile]');
+    const guestSkipButton = root.querySelector('[data-me-guest-skip]');
+    const openLoginButton = root.querySelector('[data-me-open-login]');
+    const signoutButton = root.querySelector('[data-me-signout]');
+
+    const heroAvatar = root.querySelector('[data-me-hero-avatar]');
+    const heroName = root.querySelector('[data-me-hero-name]');
+    const heroSub = root.querySelector('[data-me-hero-sub]');
+    const defaultHeroSvg = '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0"/></svg>';
+
+    const authForm = root.querySelector('[data-me-auth-form]');
+    const recoveryForm = root.querySelector('[data-me-recovery-form]');
+    const authMessage = root.querySelector('[data-me-auth-message]');
+    const recoveryMessage = root.querySelector('[data-me-recovery-message]');
+    const authSubtitle = root.querySelector('[data-me-auth-subtitle]');
+    const passwordInput = root.querySelector('#me-auth-password');
+    const passwordToggle = root.querySelector('[data-me-password-toggle]');
+    const forgotButton = root.querySelector('[data-me-forgot]');
+    const oauthButtons = root.querySelectorAll('[data-me-oauth]');
+
+    const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    const withBasePath = value => (value && value.startsWith('/') && base && !value.startsWith(`${base}/`)) ? `${base}${value}` : value;
+
+    let currentAuth = window.__fewgoodAuthState || { signedIn: false };
+    let guestSkipped = false;
+    try { guestSkipped = sessionStorage.getItem(GUEST_SKIP_KEY) === '1'; } catch {}
+
+    const showProfile = () => {
+      gate.hidden = true;
+      profile.hidden = false;
+    };
+
+    const showLoginGate = (recovery = false) => {
+      gate.hidden = false;
+      profile.hidden = true;
+      if (authForm && recoveryForm) {
+        authForm.hidden = recovery;
+        recoveryForm.hidden = !recovery;
+      }
+      if (authSubtitle) authSubtitle.hidden = recovery;
+    };
+
+    const paintHero = detail => {
+      const signedIn = Boolean(detail?.signedIn);
+      if (openLoginButton) openLoginButton.hidden = signedIn;
+      if (signoutButton) signoutButton.hidden = !signedIn;
+      if (!signedIn) {
+        if (heroAvatar) {
+          heroAvatar.classList.remove('is-signed-in');
+          heroAvatar.innerHTML = defaultHeroSvg;
+        }
+        if (heroName) heroName.textContent = '本地访客';
+        if (heroSub) heroSub.textContent = '本机浏览模式 · 仅保存在当前设备';
+        return;
+      }
+      const labelName = detail.name || detail.email?.split('@')[0] || '已登录用户';
+      if (heroName) heroName.textContent = labelName;
+      if (heroSub) heroSub.textContent = detail.email ? `${detail.email} · 已开启跨设备同步` : '已开启跨设备同步';
+      if (heroAvatar) {
+        heroAvatar.classList.add('is-signed-in');
+        const fallback = () => {
+          heroAvatar.replaceChildren();
+          heroAvatar.textContent = detail.initial || '?';
+        };
+        if (!detail.avatarSrc) {
+          fallback();
+        } else {
+          const existing = heroAvatar.querySelector('img');
+          if (!existing || existing.getAttribute('src') !== detail.avatarSrc) {
+            const img = document.createElement('img');
+            img.alt = '';
+            img.referrerPolicy = 'no-referrer';
+            img.addEventListener('error', () => { if (img.isConnected) fallback(); }, { once: true });
+            img.src = detail.avatarSrc;
+            heroAvatar.replaceChildren(img);
+          }
+        }
+      }
+    };
+
+    const syncView = detail => {
+      currentAuth = detail || { signedIn: false };
+      paintHero(currentAuth);
+      if (currentAuth.signedIn || guestSkipped) showProfile();
+      else showLoginGate(false);
+    };
+
+    syncView(currentAuth);
+    document.addEventListener('fewgood:auth-change', event => {
+      if (event.detail?.signedIn) {
+        try { sessionStorage.removeItem(GUEST_SKIP_KEY); } catch {}
+        guestSkipped = false;
+      }
+      syncView(event.detail);
+    });
+
+    guestSkipButton?.addEventListener('click', () => {
+      guestSkipped = true;
+      try { sessionStorage.setItem(GUEST_SKIP_KEY, '1'); } catch {}
+      showProfile();
+    });
+
+    openLoginButton?.addEventListener('click', () => {
+      guestSkipped = false;
+      try { sessionStorage.removeItem(GUEST_SKIP_KEY); } catch {}
+      showLoginGate(false);
+    });
+
+    signoutButton?.addEventListener('click', () => {
+      guestSkipped = false;
+      try { sessionStorage.removeItem(GUEST_SKIP_KEY); } catch {}
+      document.dispatchEvent(new Event('fewgood:signout'));
+    });
+
+    // Video rails (历史记录 / 收藏)
+    const renderable = item => item?.id !== undefined && item?.id !== null && String(item.id).trim() !== '';
+    const renderRailCard = item => {
+      const thumb = withBasePath(thumbFor(item));
+      const srcset = thumbSrcset(item);
+      const durationHtml = renderDurationBadgeHtml(item.duration || 0);
+      return `<a class="me-rail-card" href="${base}/v/${encodeURIComponent(item.id)}/">
+        <div class="thumbnail me-rail-thumb">
+          <span class="thumb-fallback" aria-hidden="true"><span class="thumb-fallback-channel">${esc(item.channel || '')}</span><strong class="thumb-fallback-title">${esc(item.title || item.id)}</strong></span>
+          <img loading="lazy" src="${esc(thumb)}"${srcset ? ` srcset="${esc(srcset)}" sizes="${CARD_THUMB_SIZES}"` : ''} ${thumbFallbackAttr(item.id)} alt="">
+          ${durationHtml}
+        </div>
+        <strong class="me-rail-title">${esc(item.title || item.id)}</strong>
+        <span class="me-rail-meta">${esc(item.channel || '')}</span>
+      </a>`;
+    };
+
+    let channels = [];
+    const renderLibrarySections = () => {
+      const historyItems = list(KEYS.history).filter(renderable).slice(0, 12);
+      const historyRail = root.querySelector('[data-me-history-rail]');
+      const historyEmpty = root.querySelector('[data-me-history-empty]');
+      if (historyRail && historyEmpty) {
+        historyRail.innerHTML = historyItems.map(renderRailCard).join('');
+        historyRail.hidden = !historyItems.length;
+        historyEmpty.hidden = Boolean(historyItems.length);
+      }
+
+      const favItems = list(KEYS.favorites).filter(renderable).slice(0, 12);
+      const favRail = root.querySelector('[data-me-favorites-rail]');
+      const favEmpty = root.querySelector('[data-me-favorites-empty]');
+      if (favRail && favEmpty) {
+        favRail.innerHTML = favItems.map(renderRailCard).join('');
+        favRail.hidden = !favItems.length;
+        favEmpty.hidden = Boolean(favItems.length);
+      }
+
+      const channelMap = Object.fromEntries(channels.map(c => [c.id, c]));
+      const followingItems = list(KEYS.following).slice(0, 20);
+      const followingRail = root.querySelector('[data-me-following-rail]');
+      const followingEmpty = root.querySelector('[data-me-following-empty]');
+      if (followingRail && followingEmpty) {
+        followingRail.innerHTML = followingItems.map(c => {
+          const info = channelMap[c.id] || c;
+          const title = info.title || c.title || '频道';
+          const thumb = withBasePath(info.local_thumbnail || info.thumbnail || c.thumbnail || '');
+          const latest = info.videos?.[0]?.published_at;
+          const hasNew = channelHasNew(c.id, latest);
+          const letter = [...title.trim()][0] || '频';
+          return `<a class="me-follow-chip" href="${base}/channel/${encodeURIComponent(c.id)}/">
+            <span class="me-follow-avatar">
+              ${thumb ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(thumb)}" alt="" onerror="this.hidden=true;">` : ''}
+              <span class="me-follow-letter">${esc(letter)}</span>
+              ${hasNew ? '<i class="new-dot" aria-label="有新视频"></i>' : ''}
+            </span>
+            <span class="me-follow-name">${esc(title)}</span>
+          </a>`;
+        }).join('');
+        followingRail.hidden = !followingItems.length;
+        followingEmpty.hidden = Boolean(followingItems.length);
+      }
+
+      const watchLaterBadge = root.querySelector('[data-me-watchlater-count]');
+      if (watchLaterBadge) {
+        const count = watchLaterItems().filter(renderable).length;
+        watchLaterBadge.textContent = count > 0 ? `${count} 条` : '';
+        watchLaterBadge.hidden = count === 0;
+      }
+    };
+
+    renderLibrarySections();
+    fetch(`${base}/channels.json`)
+      .then(res => res.ok ? res.json() : null)
+      .then(data => {
+        if (data?.channels) {
+          channels = data.channels;
+          renderLibrarySections();
+        }
+      })
+      .catch(() => {});
+    document.addEventListener('youtuber:library-change', renderLibrarySections);
+    window.addEventListener('storage', renderLibrarySections);
+
+    // Theme switching (synced with Sidebar [data-theme-choice])
+    const currentTheme = () => {
+      const val = document.documentElement.dataset.theme;
+      return val === 'pale-green' || val === 'dark' ? val : 'light';
+    };
+    const paintThemeButtons = () => {
+      const theme = currentTheme();
+      root.querySelectorAll('[data-me-theme-choice]').forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.meThemeChoice === theme)));
+      document.querySelectorAll('[data-theme-choice]').forEach(btn => btn.setAttribute('aria-pressed', String(btn.dataset.themeChoice === theme)));
+    };
+    root.querySelectorAll('[data-me-theme-choice]').forEach(btn => btn.addEventListener('click', () => {
+      const theme = btn.dataset.meThemeChoice;
+      document.documentElement.dataset.theme = (theme === 'pale-green' || theme === 'dark') ? theme : '';
+      try { localStorage.setItem(THEME_KEY, theme); } catch {}
+      paintThemeButtons();
+    }));
+    paintThemeButtons();
+
+    // Add to Home Screen
+    const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+    const pwaInstallBtn = root.querySelector('[data-me-pwa-install]');
+    if (pwaInstallBtn) {
+      pwaInstallBtn.hidden = isStandalone();
+      pwaInstallBtn.addEventListener('click', () => document.dispatchEvent(new Event('fewgood:pwa-reopen')));
+    }
+
+    // Inline login / signup wiring on /me/
+    const setMsg = (el, text, success = false) => {
+      if (!el) return;
+      el.textContent = text;
+      el.className = `auth-message${success ? ' success' : ''}`;
+    };
+    const friendlyError = error => {
+      const original = error?.message || '';
+      const text = original.toLowerCase();
+      if (text.includes('invalid login credentials')) return '邮箱或密码不对；如果之前用 Google 登录过，请用 Google 登录或点“忘记密码”设置密码';
+      if (text.includes('user already registered')) return '这个邮箱已注册，请直接登录或点“忘记密码”';
+      if (text.includes('password') && (text.includes('6') || text.includes('short') || text.includes('weak'))) return '密码至少 6 位';
+      if (text.includes('email') && (text.includes('invalid') || text.includes('valid'))) return '邮箱格式不正确';
+      if (text.includes('rate limit') || text.includes('too many')) return '发信太频繁，请稍后再试';
+      return original;
+    };
+
+    passwordToggle?.addEventListener('click', () => {
+      const visible = passwordInput.type === 'password';
+      passwordInput.type = visible ? 'text' : 'password';
+      passwordToggle.setAttribute('aria-pressed', String(visible));
+      passwordToggle.setAttribute('aria-label', visible ? '隐藏密码' : '显示密码');
+    });
+
+    if (supabaseEnabled) {
+      const db = getSupabase();
+      let pendingOAuth = null;
+
+      authForm?.addEventListener('submit', async event => {
+        event.preventDefault();
+        const values = new FormData(event.currentTarget);
+        const email = values.get('email');
+        const password = values.get('password');
+        const action = event.submitter?.dataset.authAction || 'login';
+        setMsg(authMessage, '');
+        const result = action === 'login'
+          ? await db.auth.signInWithPassword({ email, password })
+          : await db.auth.signUp({ email, password, options: { emailRedirectTo: emailRedirectTo() } });
+        if (result.error) {
+          setMsg(authMessage, friendlyError(result.error));
+          return;
+        }
+        if (action === 'signup' && result.data?.user?.identities && result.data.user.identities.length === 0) {
+          setMsg(authMessage, '这个邮箱已注册，请直接登录或点“忘记密码”');
+          return;
+        }
+        track(action === 'login' ? 'login' : 'signup', { method: 'password' });
+        if (result.data?.session) {
+          setMsg(authMessage, action === 'login' ? '登录成功' : '注册成功', true);
+          showProfile();
+        } else if (action === 'signup') {
+          setMsg(authMessage, '注册成功，请查收确认邮件', true);
+        } else {
+          setMsg(authMessage, '登录成功', true);
+          showProfile();
+        }
+      });
+
+      forgotButton?.addEventListener('click', async () => {
+        const email = authForm?.querySelector('[name=email]')?.value.trim();
+        if (!email) { setMsg(authMessage, '请先填写邮箱'); return; }
+        const { error } = await db.auth.resetPasswordForEmail(email, { redirectTo: new URL(import.meta.env.BASE_URL, location.origin).href });
+        if (error) setMsg(authMessage, friendlyError(error));
+        else setMsg(authMessage, '重置密码邮件已发送，请去邮箱点击链接', true);
+      });
+
+      recoveryForm?.addEventListener('submit', async event => {
+        event.preventDefault();
+        const values = new FormData(event.currentTarget);
+        const password = values.get('new-password');
+        const confirm = values.get('confirm-password');
+        if (password !== confirm) { setMsg(recoveryMessage, '两次输入的密码不一致'); return; }
+        const { error } = await db.auth.updateUser({ password });
+        if (error) { setMsg(recoveryMessage, friendlyError(error)); return; }
+        setMsg(recoveryMessage, '密码已更新', true);
+        setTimeout(showProfile, 700);
+      });
+
+      oauthButtons.forEach(button => button.addEventListener('click', async () => {
+        setMsg(authMessage, '');
+        pendingOAuth = button.dataset.meOauth;
+        try {
+          const { data, error } = await db.auth.signInWithOAuth({
+            provider: pendingOAuth,
+            options: { redirectTo: emailRedirectTo(), skipBrowserRedirect: true },
+          });
+          if (error || !data?.url) {
+            setMsg(authMessage, friendlyError(error || new Error('暂时无法打开 Google 登录，请稍后重试')));
+            return;
+          }
+          location.assign(data.url);
+        } catch (error) {
+          setMsg(authMessage, friendlyError(error));
+        }
+      }));
+
+      db.auth.onAuthStateChange((event, session) => {
+        if (event === 'PASSWORD_RECOVERY') showLoginGate(true);
+        if (session && event === 'SIGNED_IN' && pendingOAuth) {
+          track('login', { method: pendingOAuth });
+          pendingOAuth = null;
+        }
+      });
+    } else {
+      authForm?.addEventListener('submit', event => {
+        event.preventDefault();
+        setMsg(authMessage, `当前预览环境未连接 ${dialogBrand} 云端账号服务，请点下方按钮体验本机功能。`);
+      });
+    }
+  }
+</script>
+
+<style>
+  .me-page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding-bottom: 16px;
+  }
+  .me-auth-gate {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 0 28px;
+  }
+  .me-auth-gate[hidden],
+  .me-profile[hidden] {
+    display: none;
+  }
+  .me-auth-card {
+    width: min(420px, 100%);
+    padding: 24px 20px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+  .me-auth-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .me-auth-brand h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 21px;
+    color: var(--ink);
+  }
+  .me-auth-sub {
+    margin: 0 0 18px;
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--muted);
+  }
+  .me-auth-sub[hidden],
+  .me-auth-form[hidden],
+  .me-auth-recovery[hidden] {
+    display: none;
+  }
+  .me-auth-card label {
+    position: relative;
+    display: block;
+    margin: 0;
+    padding: 12px 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .me-auth-card label > span {
+    display: block;
+    margin-bottom: 5px;
+  }
+  .me-auth-card input {
+    display: block;
+    width: 100%;
+    height: 38px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--ink);
+    padding: 0 10px;
+    font: 16px inherit;
+    box-sizing: border-box;
+  }
+  .me-auth-card .auth-password-wrap {
+    position: relative;
+  }
+  .me-auth-card .auth-password-wrap input {
+    padding-right: 44px;
+  }
+  .me-auth-card .auth-password-toggle {
+    position: absolute;
+    right: 2px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 32px;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .me-auth-card .auth-password-toggle svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .me-auth-card .auth-fields {
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 0 14px;
+    background: var(--surface);
+  }
+  .me-auth-card .auth-fields label + label {
+    border-top: 1px solid var(--line);
+  }
+  .me-auth-card .auth-forgot {
+    display: block;
+    margin: 6px 0 0 auto;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--accent);
+    font: 13px inherit;
+    cursor: pointer;
+  }
+  .me-auth-card .auth-message {
+    min-height: 18px;
+    margin: 10px 0;
+    color: #d93025;
+    font-size: 13px;
+  }
+  .me-auth-card .auth-message.success {
+    color: #188038;
+  }
+  .me-auth-card .auth-actions {
+    display: flex;
+    gap: 10px;
+  }
+  .me-auth-card .auth-primary,
+  .me-auth-card .auth-secondary {
+    flex: 1;
+    height: 40px;
+    border-radius: 20px;
+    font: 500 15px inherit;
+    cursor: pointer;
+  }
+  .me-auth-card .auth-primary {
+    border: 0;
+    background: var(--btn-bg);
+    color: var(--btn-ink);
+  }
+  .me-auth-card .auth-secondary {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .me-auth-card .auth-other {
+    margin-top: 20px;
+    text-align: center;
+  }
+  .me-auth-card .auth-other-divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .me-auth-card .auth-other-divider::before,
+  .me-auth-card .auth-other-divider::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: var(--line);
+  }
+  .me-auth-card .auth-google {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    margin-top: 12px;
+    border: 0;
+    background: none;
+    color: var(--muted);
+    font: 12px inherit;
+    cursor: pointer;
+  }
+  .me-auth-card .auth-google svg {
+    width: 34px;
+    height: 34px;
+    padding: 7px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    box-sizing: border-box;
+    background: #fff;
+  }
+  .me-recovery-submit {
+    width: 100%;
+    margin-top: 8px;
+  }
+  .me-guest-skip {
+    border: 0;
+    background: transparent;
+    padding: 8px 12px;
+    font: 500 13.5px var(--sans);
+    color: var(--muted);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .me-guest-skip:hover {
+    color: var(--accent);
+  }
+
+  .me-hero {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 8px 2px 18px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 22px;
+  }
+  .me-hero-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    flex: none;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: var(--chip);
+    border: 1px solid var(--line);
+    color: var(--ink);
+  }
+  .me-hero-avatar.is-signed-in {
+    border-color: transparent;
+    background: #6b59c7;
+    color: #fff;
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .me-hero-avatar svg {
+    width: 28px;
+    height: 28px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .me-hero-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .me-hero-copy {
+    min-width: 0;
+    flex: 1;
+  }
+  .me-hero-copy h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.25;
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .me-hero-copy p {
+    margin: 4px 0 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .me-hero-actions {
+    flex: none;
+  }
+  .me-hero-btn {
+    height: 34px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--chip);
+    color: var(--ink);
+    font: 600 13px var(--sans);
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .me-hero-btn.is-primary {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #fff;
+  }
+  .me-hero-btn[hidden] {
+    display: none;
+  }
+
+  .me-section {
+    margin-bottom: 24px;
+  }
+  .me-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    color: var(--ink);
+    margin: 0 0 12px;
+  }
+  .me-section-head h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .me-section-head span {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .me-video-rail,
+  .me-following-rail {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+  }
+  .me-video-rail::-webkit-scrollbar,
+  .me-following-rail::-webkit-scrollbar {
+    display: none;
+  }
+  .me-video-rail[hidden],
+  .me-following-rail[hidden],
+  .me-empty[hidden] {
+    display: none;
+  }
+  :global(.me-rail-card) {
+    flex: 0 0 156px;
+    width: 156px;
+    text-decoration: none;
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  :global(.me-rail-thumb) {
+    border-radius: 10px;
+  }
+  :global(.me-rail-thumb .duration) {
+    font-size: 10.5px;
+    right: 4px;
+    bottom: 4px;
+  }
+  :global(.me-rail-thumb .duration-clock),
+  :global(.me-rail-thumb .duration-tier) {
+    padding: 1.5px 4px;
+  }
+  :global(.me-rail-title) {
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--ink);
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  :global(.me-rail-meta) {
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  :global(.me-follow-chip) {
+    flex: 0 0 68px;
+    width: 68px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  :global(.me-follow-avatar) {
+    position: relative;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: var(--chip);
+    border: 1px solid var(--line);
+    display: grid;
+    place-items: center;
+  }
+  :global(.me-follow-avatar img) {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  :global(.me-follow-letter) {
+    position: absolute;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--muted);
+  }
+  :global(.me-follow-avatar .new-dot) {
+    position: absolute;
+    right: 1px;
+    bottom: 1px;
+    z-index: 2;
+    margin: 0;
+    border: 2px solid var(--bg);
+  }
+  :global(.me-follow-name) {
+    width: 100%;
+    font-size: 11.5px;
+    color: var(--ink);
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .me-empty {
+    margin: 0;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px dashed var(--line);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .me-empty a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .me-settings {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--surface);
+    overflow: hidden;
+  }
+  .me-row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 50px;
+    padding: 10px 14px;
+    border: 0;
+    border-top: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    text-decoration: none;
+    font: 500 14.5px var(--sans);
+    text-align: left;
+    box-sizing: border-box;
+  }
+  .me-row:first-child {
+    border-top: 0;
+  }
+  .me-row-button {
+    cursor: pointer;
+  }
+  .me-row[hidden] {
+    display: none;
+  }
+  .me-row-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .me-row-count {
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .me-row-count[hidden] {
+    display: none;
+  }
+  .me-row-chevron {
+    font-size: 20px;
+    line-height: 1;
+    color: var(--muted);
+  }
+  .me-row-theme {
+    flex-wrap: wrap;
+  }
+  .me-theme-segmented {
+    min-width: 186px;
+  }
+  html[data-theme="dark"] .me-theme-segmented {
+    background: #25231d;
+  }
+  html[data-theme="dark"] .me-theme-segmented [aria-pressed="true"] {
+    background: #49C987;
+    color: #14130f;
+  }
+</style>

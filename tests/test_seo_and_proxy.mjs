@@ -136,10 +136,12 @@ test('built SEO artifacts exist and exclude 404/utility canonical leakage', () =
   assert.equal(existsSync(resolve(DIST, 'index.html')), true);
   assert.equal(existsSync(resolve(DIST, '404.html')), true);
   assert.equal(existsSync(resolve(DIST, 'search/index.html')), true);
+  assert.equal(existsSync(resolve(DIST, 'me/index.html')), true);
 
   const robots = readFileSync(resolve(DIST, 'robots.txt'), 'utf8');
   assert.match(robots, /Sitemap:\s*https:\/\/fewgood\.io\/sitemap\.xml/);
   assert.match(robots, /Disallow:\s*\/search\//);
+  assert.match(robots, /Disallow:\s*\/me\//);
 
   const sitemap = readFileSync(resolve(DIST, 'sitemap.xml'), 'utf8');
   assert.match(sitemap, /^<\?xml version="1\.0" encoding="UTF-8"\?>/);
@@ -148,7 +150,7 @@ test('built SEO artifacts exist and exclude 404/utility canonical leakage', () =
   assert.match(sitemap, /<loc>https:\/\/fewgood\.io\/v\/[^<]+\/<\/loc>/);
   assert.match(sitemap, /<loc>https:\/\/fewgood\.io\/channel\/[^<]+\/<\/loc>/);
   assert.match(sitemap, /<loc>https:\/\/fewgood\.io\/audio-podcast\/[^<]+\/<\/loc>/);
-  assert.doesNotMatch(sitemap, /https:\/\/fewgood\.io\/(404|search|favorites|history|watch-later|following|library)\//);
+  assert.doesNotMatch(sitemap, /https:\/\/fewgood\.io\/(404|search|favorites|history|watch-later|following|library|me)\//);
 
   const homeHtml = readFileSync(resolve(DIST, 'index.html'), 'utf8');
   assert.match(homeHtml, /<link rel="canonical" href="https:\/\/fewgood\.io\/"\s*\/?>/);
@@ -162,4 +164,8 @@ test('built SEO artifacts exist and exclude 404/utility canonical leakage', () =
   const searchHtml = readFileSync(resolve(DIST, 'search/index.html'), 'utf8');
   assert.match(searchHtml, /<meta name="robots" content="noindex, follow"\s*\/?>/);
   assert.doesNotMatch(searchHtml, /rel="canonical"/);
+
+  const meHtml = readFileSync(resolve(DIST, 'me/index.html'), 'utf8');
+  assert.match(meHtml, /<meta name="robots" content="noindex, follow"\s*\/?>/);
+  assert.doesNotMatch(meHtml, /rel="canonical"/);
 });
