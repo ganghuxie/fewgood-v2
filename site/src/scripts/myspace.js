@@ -310,7 +310,7 @@ if (enabled && shell && explore && space) {
     host.innerHTML = `<div class="myspace-toolbar">
       <div class="myspace-toolbar-head">
         <div class="myspace-toolbar-copy">
-          <strong class="myspace-toolbar-title">按兴趣定制你的精选看板</strong>
+          <strong class="myspace-toolbar-title">按兴趣，定制内容</strong>
           <span class="myspace-toolbar-sub">每栏精选 4 条</span>
         </div>
         <button type="button" class="myspace-manage-btn" data-myspace-manage aria-label="管理订阅栏目" title="管理订阅栏目">管理栏目（${active.length}/${MAX_ACTIVE_COLUMNS}）</button>
