@@ -1,6 +1,7 @@
 import { KEYS, set, updateBadges } from './library.js';
 import { getSupabase, supabaseEnabled } from './supabase.js';
-import { MYSPACE_KEY, mergeColumns } from '../lib/myspace-schema.mjs';
+import { MYSPACE_SOURCES } from '../lib/brand.mjs';
+import { MYSPACE_KEY, MYSPACE_VERSION, mergeColumns, validateState } from '../lib/myspace-schema.mjs';
 
 const kinds = ['history', 'favorites', 'watchLater', 'following', 'channelSeen'];
 const keyForKind = Object.fromEntries(kinds.filter(kind => kind !== 'channelSeen').map(kind => [kind, KEYS[kind]]));
@@ -65,19 +66,24 @@ async function syncMySpaceColumns(user) {
   // No DDL here: if user_topics is absent we keep localStorage-only behavior.
   if (!user || syncDisabled) return;
   const db = getSupabase();
-  const local = readLocalColumns();
   const { data: rows, error } = await db.from('user_topics')
     .select('column_id,source,kind,topic_id,label,enabled,position')
     .eq('user_id', user.id).order('position');
   if (error) return; // table not available in this environment
+  const local = readLocalColumns();
   const cloud = (rows || []).map(row => ({ id: row.column_id, source: row.source, kind: row.kind, topic_id: row.topic_id, label: row.label, enabled: row.enabled }));
   if (!local && !cloud.length) return;
   const merged = mergeColumns(local, cloud);
   const payload = merged.map((column, index) => ({ user_id: user.id, column_id: column.id, source: column.source, kind: column.kind, topic_id: column.topic_id || null, label: column.label || null, enabled: column.enabled, position: index }));
   const { error: upsertError } = await db.from('user_topics').upsert(payload, { onConflict: 'user_id,column_id' });
   if (upsertError) return warn(upsertError);
-  localStorage.removeItem(MYSPACE_KEY);
-  document.dispatchEvent(new CustomEvent('fewgood:myspace-merged'));
+  if (!local && !localStorage.getItem(MYSPACE_KEY)) {
+    const state = validateState({ version: MYSPACE_VERSION, columns: cloud }, MYSPACE_SOURCES, null);
+    if (state) {
+      localStorage.setItem(MYSPACE_KEY, JSON.stringify(state));
+      document.dispatchEvent(new CustomEvent('fewgood:myspace-merged'));
+    }
+  }
 }
 
 async function pullAndMerge(user) {

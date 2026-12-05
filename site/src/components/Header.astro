@@ -24,7 +24,7 @@ const link = path => `${base.replace(/\/$/, '')}${path}`;
     </div>
     <AuthMenu />
   </div>
-{!immersive && <div class="chipbar"><nav aria-label="视频分类"><a class:list={{ active: active === 'picks' }} data-nav-picks href={link('/?mode=explore')}>{SECTION_LABELS.picks}</a><a class:list={{ active: active === 'ai' }} href={link('/ai/')}>{SECTION_LABELS.ai}</a><a class:list={{ active: active === 'tutorials' }} href={link('/tutorials/')}>{SECTION_LABELS.tutorials}</a><a class:list={{ active: active === 'community' }} href={link('/community/')}>{SECTION_LABELS.community}</a><a class:list={{ active: active === 'podcast' }} href={link('/podcast/')}>{SECTION_LABELS.podcast}</a><a class:list={{ active: active === 'audio-podcast' }} href={link('/audio-podcast/')}>音频播客</a></nav></div>}
+{!immersive && <div class="chipbar"><nav aria-label="视频分类"><a class:list={{ active: active === 'picks' }} data-nav-picks href={link('/?mode=explore')}>{SECTION_LABELS.picks}</a><a class:list={{ active: active === 'ai' }} href={link('/ai/')}>{SECTION_LABELS.ai}</a><a class:list={{ active: active === 'community' }} href={link('/community/')}>{SECTION_LABELS.community}</a><a class:list={{ active: active === 'podcast' }} href={link('/podcast/')}>{SECTION_LABELS.podcast}</a><a class:list={{ active: active === 'audio-podcast' }} href={link('/audio-podcast/')}>音频播客</a></nav></div>}
 </header>
 <style>
 @media (max-width: 767px) { .site-header.immersive-header { display: none; } }

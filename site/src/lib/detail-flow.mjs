@@ -194,3 +194,7 @@ export function isForeignLanguageVideo(video) {
   const title = String(video?.title ?? '');
   return /[a-zA-Z]/.test(title) && !/[\u4e00-\u9fff]/.test(title);
 }
+
+export function chineseWatchTitle(video, zh) {
+  return zh?.title_zh || (!isForeignLanguageVideo(video) && /\p{Script=Han}/u.test(video.title) ? video.title : '暂无中文标题');
+}

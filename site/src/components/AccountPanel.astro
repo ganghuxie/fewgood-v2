@@ -44,6 +44,17 @@
     document.addEventListener('fewgood:auth-change', event => {
       if (!event.detail?.signedIn && panel.open) panel.close();
     }, { signal });
+    const isBackdrop = event => {
+      if (event.target !== panel) return false;
+      const { left, right, top, bottom } = panel.getBoundingClientRect();
+      return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom;
+    };
+    let pressedBackdrop = false;
+    panel.addEventListener('pointerdown', event => { pressedBackdrop = isBackdrop(event); });
+    panel.addEventListener('click', event => {
+      if (pressedBackdrop && isBackdrop(event)) panel.close();
+      pressedBackdrop = false;
+    });
     panel.addEventListener('close', () => { panel.querySelector('[data-account-email]').textContent = ''; });
     manage.addEventListener('click', () => { showManagement(true); back.focus(); });
     back.addEventListener('click', () => { showManagement(false); manage.focus(); });

@@ -25,6 +25,7 @@ import { localAvatarFor, withLocalMedia } from '../../lib/media.mjs';
 import {
   buildCommunityViews,
   buildOutline,
+  chineseWatchTitle,
   cleanBlurb,
   durationTier,
   durationTierKey,
@@ -80,8 +81,7 @@ const subscriberLabelFor = video => { const count = channelFor(video)?.subscribe
 const channelUrl = video => video.channel_id ? `${base.replace(/\/$/, '')}/channel/${video.channel_id}/` : undefined;
 const zhFor = (section, video) => (zhData.videos || {})[video.id] || null;
 const isCommunity = (section, video) => section === 'community' || (section === 'picks' && video.source === 'community');
-const titleFor = (section, video) => zhFor(section, video)?.title_zh
-  || (section === 'tutorials' && !/\p{Script=Han}/u.test(video.title || '') ? '暂无中文标题' : video.title);
+const titleFor = (section, video) => zhFor(section, video)?.title_zh || video.title;
 const bannedWhyGood = /本周新片|近30天播放|近 30 天同类|播放第/;
 const humanWhyGood = value => { const text = String(value || '').trim(); return text && !bannedWhyGood.test(text) ? text : ''; };
 const beijingDate = value => { if (!value) return ''; const date = new Date(value); if (Number.isNaN(date.getTime())) return ''; const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(date); const part = type => parts.find(item => item.type === type)?.value || ''; return `${part('year')}-${part('month')}-${part('day')}`; };
@@ -122,7 +122,6 @@ const actionIcons = {
   favorites: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/>',
   share: '<path d="m13 4 8 7-8 7v-4c-4.5 0-7.5 1-10 5 0-7 3.5-10 10-10z"/>',
   watchLater: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
-  check: '<path d="m5 12 4 4L19 6"/>',
   subtitles: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 10a2 2 0 1 0 0 4m7-4a2 2 0 1 0 0 4"/>',
 };
 ---
@@ -132,7 +131,7 @@ const actionIcons = {
   const foreignVideo = isForeignLanguageVideo(video);
   const tutorial = section === 'tutorials';
   const title = titleFor(section, video);
-  const chineseTitle = tutorial ? title : (zh?.title_zh || (!foreignVideo && /\p{Script=Han}/u.test(video.title) ? video.title : '暂无中文标题'));
+  const chineseTitle = chineseWatchTitle(video, zh);
   const blurb = cleanBlurb(zh?.blurb_zh);
   const whyText = whyTextFor(section, video);
   const takeaway = !whyText && zh?.one_line_takeaway && zh.one_line_takeaway !== blurb ? `一句话收获：${zh.one_line_takeaway}` : '';
@@ -154,60 +153,60 @@ const actionIcons = {
           <div class="detail-expand-bar" data-reading-expand-bar hidden>
             <button type="button" class="reading-expand-btn" data-reading-expand aria-controls={readingId} aria-expanded="false">展开导读与看点</button>
           </div>
-          <div class="player watch-stage" data-watch-stage data-video-id={video.id}>
-            <img class="player-poster" src={heroThumbFor(video)} data-thumb-id={video.id} referrerpolicy="no-referrer" alt=""/>
-            <button class="player-play" type="button" data-player-load aria-label={'播放 ' + title}>▶ 播放</button>
-          </div>
-          {foreignVideo && (
-            <aside class="subtitle-hint watch-desktop-only" data-subtitle-widget aria-label="中文字幕开启指引">
-              <div class="subtitle-hint-bar">
-                <span class="subtitle-hint-copy">英文原片 · 未自动显示中文字幕？</span>
-                <div class="subtitle-hint-actions">
-                  <button type="button" class="subtitle-hint-btn" data-subtitle-toggle aria-expanded="false">查看 3 步开启指引</button>
-                  <button type="button" class="subtitle-hint-dismiss" data-subtitle-dismiss>知道了</button>
+          <div class="watch-pinned" data-watch-pinned>
+            <div class="player watch-stage" data-watch-stage data-video-id={video.id}>
+              <img class="player-poster" src={heroThumbFor(video)} data-thumb-id={video.id} referrerpolicy="no-referrer" alt=""/>
+              <button class="player-play" type="button" data-player-load aria-label={'播放 ' + title}>▶ 播放</button>
+            </div>
+            {foreignVideo && (
+              <aside class="subtitle-hint watch-desktop-only" data-subtitle-widget aria-label="中文字幕开启指引">
+                <div class="subtitle-hint-bar">
+                  <span class="subtitle-hint-copy">英文原片 · 未自动显示中文字幕？</span>
+                  <div class="subtitle-hint-actions">
+                    <button type="button" class="subtitle-hint-btn" data-subtitle-toggle aria-expanded="false">查看 3 步开启指引</button>
+                    <button type="button" class="subtitle-hint-dismiss" data-subtitle-dismiss>知道了</button>
+                  </div>
+                </div>
+                <ol class="subtitle-hint-steps" data-subtitle-steps hidden>
+                  <li>点击播放器的「字幕 CC」开启原片字幕。</li>
+                  <li>点击「设置」→「字幕」→「自动翻译」。</li>
+                  <li>选择「中文（简体）」。</li>
+                </ol>
+              </aside>
+            )}
+            <div class="watch-info">
+              <h1>{chineseTitle === title ? title : <><span class="watch-desktop-only">{title}</span><span class="watch-mobile-only">{chineseTitle}</span></>}</h1>
+              {foreignVideo && title !== video.title && <p class="original-title watch-desktop-only">{video.title}</p>}
+              <div class="watch-meta">
+                <a href={channelUrl(video)}>{video.channel}</a>
+                {formatCompactViews(video.view_count) && <span>· {formatCompactViews(video.view_count)}</span>}
+                {beijingDate(video.published_at) && <time datetime={video.published_at}>· {beijingDate(video.published_at)}</time>}
+                <button type="button" class="watch-mobile-only" data-watch-more aria-haspopup="dialog">更多</button>
+              </div>
+              <div class="watch-controls">
+                <a class="owner-avatar" href={channelUrl(video)} aria-label={video.channel}><ChannelAvatar channel={channelFor(video)} name={video.channel} /></a>
+                {video.channel_id && <button type="button" class="subscribe-btn" data-follow-channel data-channel={video.channel_id}>关注</button>}
+                <div class="watch-actions">
+                  <button type="button" data-library-toggle="favorites" aria-pressed="false" aria-label="收藏" title="收藏"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.favorites}/><span class="watch-desktop-only" data-action-label>收藏</span></button>
+                  <button type="button" data-share aria-label="分享" title="分享"
+                    data-share-id={video.id}
+                    data-share-title={title}
+                    data-share-blurb={posterBlurb}
+                    data-share-channel={video.channel}
+                    data-share-duration={video.duration_seconds > 0 ? tierLabel : ''}
+                    data-share-hn={communityRec ? String(video.recommenders) : ''}
+                    data-share-thumb={heroThumbFor(video)}
+                  ><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.share}/><span class="watch-desktop-only">分享</span></button>
+                  <button type="button" data-library-toggle="watchLater" aria-pressed="false" aria-label="稍后观看" title="稍后观看">
+                    <svg class="watch-later-clock" viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.watchLater}/>
+                    <span class="watch-desktop-only" data-action-label>稍后观看</span>
+                  </button>
+                  <button type="button" class="watch-mobile-only" data-subtitle-open aria-haspopup="dialog" aria-label="字幕指引" title="字幕指引"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.subtitles}/></button>
+                  {foreignVideo && <button type="button" class="watch-desktop-only" data-subtitle-reopen hidden>字幕指引</button>}
                 </div>
               </div>
-              <ol class="subtitle-hint-steps" data-subtitle-steps hidden>
-                <li>点击播放器的「字幕 CC」开启原片字幕。</li>
-                <li>点击「设置」→「字幕」→「自动翻译」。</li>
-                <li>选择「中文（简体）」。</li>
-              </ol>
-            </aside>
-          )}
-          <div class="watch-info">
-            <h1>{chineseTitle === title ? title : <><span class="watch-desktop-only">{video.title}</span><span class="watch-mobile-only">{chineseTitle}</span></>}</h1>
-            {!tutorial && foreignVideo && zh?.title_zh && <p class="original-title watch-desktop-only">{video.title}</p>}
-            <div class="watch-meta">
-              <a href={channelUrl(video)}>{video.channel}</a>
-              {formatCompactViews(video.view_count) && <span>· {formatCompactViews(video.view_count)}</span>}
-              {beijingDate(video.published_at) && <time datetime={video.published_at}>· {beijingDate(video.published_at)}</time>}
-              <button type="button" class="watch-mobile-only" data-watch-more aria-haspopup="dialog">更多</button>
+              <a class="yt-open watch-source watch-desktop-only" href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">在 YouTube 打开 ↗</a>
             </div>
-            <div class="watch-controls">
-              <a class="owner-avatar" href={channelUrl(video)} aria-label={video.channel}><ChannelAvatar channel={channelFor(video)} name={video.channel} /></a>
-              {video.channel_id && <button type="button" class="subscribe-btn" data-follow-channel data-channel={video.channel_id}>关注</button>}
-              <div class="watch-actions">
-                <button type="button" data-library-toggle="favorites" aria-pressed="false" aria-label="收藏" title="收藏"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.favorites}/><span class="watch-desktop-only" data-action-label>收藏</span></button>
-                <button type="button" data-share aria-label="分享" title="分享"
-                  data-share-id={video.id}
-                  data-share-title={title}
-                  data-share-blurb={posterBlurb}
-                  data-share-channel={video.channel}
-                  data-share-duration={video.duration_seconds > 0 ? tierLabel : ''}
-                  data-share-hn={communityRec ? String(video.recommenders) : ''}
-                  data-share-thumb={heroThumbFor(video)}
-                ><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.share}/><span class="watch-desktop-only">分享</span></button>
-                <button type="button" data-library-toggle="watchLater" aria-pressed="false" aria-label="稍后观看" title="稍后观看">
-                  <svg class="watch-later-clock" viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.watchLater}/>
-                  <svg class="watch-later-check" viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.check}/>
-                  <span class="watch-desktop-only" data-action-label>稍后观看</span>
-                </button>
-                <button type="button" class="watch-mobile-only" data-subtitle-open aria-haspopup="dialog" aria-label="字幕指引" title="字幕指引"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.subtitles}/></button>
-                {foreignVideo && <button type="button" class="watch-desktop-only" data-subtitle-reopen hidden>字幕指引</button>}
-
-              </div>
-            </div>
-            <a class="yt-open watch-source watch-desktop-only" href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">在 YouTube 打开 ↗</a>
           </div>
         </div>
 
@@ -287,7 +286,7 @@ const actionIcons = {
 
       <dialog class="watch-sheet" data-watch-sheet aria-labelledby={'watch-title-' + section}>
         <div class="watch-sheet-head">
-          <h2 id={'watch-title-' + section}>{title}</h2>
+          <h2 id={'watch-title-' + section}>{chineseTitle}</h2>
           <form method="dialog"><button type="submit" class="watch-sheet-x" aria-label="关闭详情" autofocus>×</button></form>
         </div>
         <div class="watch-sheet-scroll">
@@ -324,7 +323,7 @@ const actionIcons = {
         <div class="related-grid">
           {[...new Map([...relatedSourceVideos(section, video), ...picks.videos].map(item => [item.id, item])).values()]
             .filter(item => item.id !== video.id).slice(0, 6).map(item => withLocalMedia(item, basePrefix)).map(v => (
-              <a href={videoUrl(section, v.id, base)}>
+              <a href={section === 'tutorials' && (tutorials.videos || []).some(item => item.id === v.id) ? `${videoUrl(section, v.id, base)}?from=tutorials` : videoUrl(section, v.id, base)}>
                 <div class="watch-related-thumb">
                   <img loading="lazy" src={thumbFor(v)} data-thumb-id={v.id} alt=""/>
                   {v.duration_seconds > 0 && <span class="watch-related-duration">{formatClock(v.duration_seconds)}</span>}

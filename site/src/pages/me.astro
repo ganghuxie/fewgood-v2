@@ -74,7 +74,7 @@ const link = path => `${basePrefix}${path}`;
           <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6" /><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0" /></svg>
         </div>
         <div class="me-hero-copy">
-          <h1><span data-me-guest-name>本地访客</span><button type="button" class="me-account-chip" data-account-open data-me-account-chip aria-haspopup="dialog" hidden><span data-me-hero-name></span><span aria-hidden="true">⌄</span></button></h1>
+          <h1><span data-me-guest-name>本地访客</span><button type="button" class="me-account-chip" data-account-open data-me-account-chip aria-haspopup="dialog" hidden><span data-me-hero-name></span></button></h1>
         </div>
         <div class="me-hero-actions">
           <button type="button" class="me-hero-btn is-primary" data-me-open-login>登录 / 注册</button>
@@ -709,7 +709,7 @@ const link = path => `${basePrefix}${path}`;
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  .me-account-chip { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .me-account-chip { display: inline-flex; align-items: center; max-width: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
   .me-account-chip[hidden] { display: none; }
   .me-account-chip [data-me-hero-name] { overflow: hidden; text-overflow: ellipsis; }
   .me-hero-actions {

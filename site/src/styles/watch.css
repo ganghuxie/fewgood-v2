@@ -47,9 +47,8 @@
 .watch-actions button[aria-pressed="true"] { color: var(--accent); }
 .watch-actions button[data-library-toggle="favorites"][aria-pressed="true"] svg { fill: currentColor; }
 .watch-actions svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-.watch-actions .watch-later-check,
-.watch-actions [aria-pressed="true"] .watch-later-clock { display: none; }
-.watch-actions [aria-pressed="true"] .watch-later-check { display: block; }
+.watch-actions [aria-pressed="true"] .watch-later-clock circle { fill: currentColor; }
+.watch-actions [aria-pressed="true"] .watch-later-clock path { stroke: var(--bg); }
 
 .watch-sheet { display: none; }
 .watch-sheet-head { display: flex; align-items: start; justify-content: space-between; gap: 8px; padding: 12px 12px 10px 16px; border-bottom: 1px solid var(--line); }
@@ -96,28 +95,34 @@
   .detail .watch-desktop-only { display: none; }
   :root:root body[data-immersive="true"] .detail-workspace,
   .detail-main { display: contents; }
-  .watch-stage {
+  .watch-pinned {
     position: sticky;
     top: 0;
     z-index: 20;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .watch-stage {
     width: min(100%, 100dvh * 8 / 9);
     margin-inline: auto;
     border-radius: 0;
-    scroll-margin-top: 0;
   }
+  :root:root body .watch-stage { scroll-margin-top: 0; }
   .watch-info { width: min(100%, 100dvh * 8 / 9); margin-inline: auto; padding: 9px 13px 12px; }
   :root:root body[data-immersive="true"] .watch-info h1 {
     margin: 0;
     font-size: clamp(18px, 4.5vw, 23px);
     line-height: 1.4;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
     overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
   }
   .watch-sheet {
     position: fixed;
     inset: var(--sheet-top, 32vh) 0 0;
     width: 100%;
+    height: auto;
     max-width: none;
     max-height: none;
     margin: 0 auto;

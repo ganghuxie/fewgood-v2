@@ -48,6 +48,8 @@ if (enabled && shell && explore && space) {
   let templates = [];
   let mode = 'explore';
   let dataLoaded = false;
+  let topicCatalog = null;
+  let selectedColumnId = null;
   const expandedTopics = new Set();
   const openEditorGroups = new Set();
 
@@ -74,21 +76,14 @@ if (enabled && shell && explore && space) {
   };
   const load = () => {
     try {
-      const rawText = localStorage.getItem(MYSPACE_KEY);
-      if (!rawText) return defaultState(topics);
-      const parsed = JSON.parse(rawText);
-      const checked = validateState(parsed, MYSPACE_SOURCES, topics);
-      const resolved = checked || defaultState(topics);
-      if (!checked || JSON.stringify(checked) !== JSON.stringify(parsed)) {
-        try { localStorage.setItem(MYSPACE_KEY, JSON.stringify(resolved)); } catch { /* private browsing */ }
-      }
-      return resolved;
+      const stored = JSON.parse(localStorage.getItem(MYSPACE_KEY) || 'null');
+      return validateState(stored, MYSPACE_SOURCES, topicCatalog) || defaultState(topics);
     } catch {
       return defaultState(topics);
     }
   };
   const save = current => {
-    const checked = validateState(current, MYSPACE_SOURCES, topics);
+    const checked = validateState(current, MYSPACE_SOURCES, topicCatalog);
     if (!checked) return false;
     try { localStorage.setItem(MYSPACE_KEY, JSON.stringify(checked)); } catch { return false; }
     track('myspace_save', { active_columns: checked.columns.filter(column => column.enabled).length });
@@ -101,7 +96,8 @@ if (enabled && shell && explore && space) {
   const withBasePath = value => (value && value.startsWith('/') && base && !value.startsWith(`${base}/`)) ? `${base}${value}` : value;
 
   function card(video, column) {
-    const href = `${base}/v/${encodeURIComponent(video.id)}/${isTopicColumn(column) ? `?from=${encodeURIComponent('topic:' + (column.topic_id || column.source))}` : ''}`;
+    const from = isTopicColumn(column) ? column.id : column.source === 'tutorials' ? 'tutorials' : '';
+    const href = `${base}/v/${encodeURIComponent(video.id)}/${from ? `?from=${encodeURIComponent(from)}` : ''}`;
     const channel = channelsById.get(video.channel_id);
     const channelThumb = video.channel_thumbnail || channel?.local_thumbnail || channel?.thumbnail || '';
     const localThumb = withBasePath(video.local_thumb || '');
@@ -258,7 +254,7 @@ if (enabled && shell && explore && space) {
           return `<div class="myspace-acc-group" data-acc-group="${esc(group.key)}"><button type="button" class="myspace-acc-head" data-acc-toggle="${esc(group.key)}" aria-expanded="${isOpen ? 'true' : 'false'}"><span class="myspace-acc-title">${esc(group.label)}</span><span class="myspace-acc-meta">${group.items.length} 项</span><span class="myspace-acc-arrow" aria-hidden="true">▾</span></button><div class="myspace-acc-body"${isOpen ? '' : ' hidden'}>${group.items.map(item => `<div class="myspace-acc-item"><span>${esc(item.label)}</span><button type="button" class="myspace-acc-add" data-add-item="${esc(item.value)}">+ 添加</button></div>`).join('')}</div></div>`;
         }).join('')}</div></div>`
       : '';
-    dialog.innerHTML = `<div class="myspace-editor-inner"><div class="myspace-editor-title"><h2>管理订阅栏目</h2><button class="myspace-editor-close" type="button" data-editor-close aria-label="关闭">×</button></div><p class="myspace-editor-note">已启用 <strong>${activeCount} / ${MAX_ACTIVE_COLUMNS}</strong> 个栏目；顺序会同步到上方快捷跳转栏。</p>${presetsHtml}${limitWarning ? `<p class="myspace-editor-warn" role="alert">最多同时显示 ${MAX_ACTIVE_COLUMNS} 个栏目，请先取消勾选其他栏目后再开启。</p>` : ''}${state.columns.map((column, index) => `<div class="myspace-row"><label><input type="checkbox" data-enable="${esc(column.id)}" ${column.enabled ? 'checked' : ''} aria-label="显示 ${esc(columnLabel(column))}"></label><span class="myspace-row-name">${esc(columnLabel(column))}</span><button type="button" data-up="${esc(column.id)}" ${index === 0 ? 'disabled' : ''} aria-label="上移">↑</button><button type="button" data-down="${esc(column.id)}" ${index === state.columns.length - 1 ? 'disabled' : ''} aria-label="下移">↓</button><button type="button" data-remove="${esc(column.id)}" aria-label="移除">×</button></div>`).join('')}${accordionHtml}</div>`;
+    dialog.innerHTML = `<div class="myspace-editor-inner"><div class="myspace-editor-title"><h2>管理订阅栏目</h2><button class="myspace-editor-close" type="button" data-editor-close aria-label="关闭">×</button></div><p class="myspace-editor-note">已启用 <strong>${activeCount} / ${MAX_ACTIVE_COLUMNS}</strong> 个栏目，按下列顺序显示在顶部。</p>${presetsHtml}${limitWarning ? `<p class="myspace-editor-warn" role="alert">最多同时显示 ${MAX_ACTIVE_COLUMNS} 个栏目，请先取消勾选其他栏目后再开启。</p>` : ''}${state.columns.map((column, index) => `<div class="myspace-row"><label><input type="checkbox" data-enable="${esc(column.id)}" ${column.enabled ? 'checked' : ''} aria-label="显示 ${esc(columnLabel(column))}"></label><span class="myspace-row-name">${esc(columnLabel(column))}</span><button type="button" data-up="${esc(column.id)}" ${index === 0 ? 'disabled' : ''} aria-label="上移">↑</button><button type="button" data-down="${esc(column.id)}" ${index === state.columns.length - 1 ? 'disabled' : ''} aria-label="下移">↓</button><button type="button" data-remove="${esc(column.id)}" aria-label="移除">×</button></div>`).join('')}${accordionHtml}</div>`;
     dialog.querySelector('[data-editor-close]')?.addEventListener('click', () => dialog.close());
     dialog.querySelectorAll('[data-template]').forEach(button => button.addEventListener('click', () => {
       const template = templates.find(item => item.id === button.dataset.template);
@@ -266,6 +262,7 @@ if (enabled && shell && explore && space) {
       const columns = templateToColumns(template, MYSPACE_SOURCES, topics).slice(0, MAX_ACTIVE_COLUMNS);
       if (!columns.length) return;
       state.columns = columns;
+      selectedColumnId = columns[0].id;
       expandedTopics.clear();
       save(state);
       render(true);
@@ -311,6 +308,7 @@ if (enabled && shell && explore && space) {
     const host = space.querySelector('[data-myspace-toolbar]');
     if (!host || !state) return;
     const active = activeColumns();
+    if (!active.some(column => column.id === selectedColumnId)) selectedColumnId = active[0]?.id ?? null;
     host.innerHTML = `<div class="myspace-toolbar">
       <div class="myspace-toolbar-head">
         <div class="myspace-toolbar-copy">
@@ -319,7 +317,7 @@ if (enabled && shell && explore && space) {
         </div>
         <button type="button" class="myspace-manage-btn" data-myspace-manage aria-label="管理订阅栏目" title="管理订阅栏目">管理栏目（${active.length}/${MAX_ACTIVE_COLUMNS}）</button>
       </div>
-      ${active.length ? `<div class="myspace-anchors" role="navigation" aria-label="已订阅栏目快跳">${active.map((column, idx) => `<button type="button" class="myspace-anchor-btn${idx === 0 ? ' is-active' : ''}" data-myspace-tab="${esc(column.id)}">${esc(columnLabel(column))}</button>`).join('')}</div>` : ''}
+      ${active.length ? `<div class="myspace-tabs" role="group" aria-label="已订阅栏目">${active.map(column => `<button type="button" class="myspace-tab" aria-pressed="${column.id === selectedColumnId}" data-myspace-tab="${esc(column.id)}">${esc(columnLabel(column))}</button>`).join('')}</div>` : ''}
     </div>`;
 
     host.querySelector('[data-myspace-manage]')?.addEventListener('click', () => {
@@ -327,14 +325,12 @@ if (enabled && shell && explore && space) {
       space.querySelector('[data-myspace-editor]')?.showModal();
     });
 
-    host.querySelectorAll('[data-myspace-tab]').forEach(tab => tab.addEventListener('click', () => {
-      const target = space.querySelector(`[data-myspace-column="${CSS.escape(tab.dataset.myspaceTab)}"]`);
-      if (target) {
-        const headerHeight = header?.querySelector('.header-row')?.getBoundingClientRect().height || 64;
-        target.style.scrollMarginTop = `${headerHeight + 16}px`;
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-      host.querySelectorAll('[data-myspace-tab]').forEach(item => item.classList.toggle('is-active', item === tab));
+    const tabs = host.querySelectorAll('[data-myspace-tab]');
+    tabs.forEach(tab => tab.addEventListener('click', () => {
+      if (selectedColumnId === tab.dataset.myspaceTab) return;
+      selectedColumnId = tab.dataset.myspaceTab;
+      tabs.forEach(item => item.setAttribute('aria-pressed', String(item === tab)));
+      renderColumns();
     }));
   };
 
@@ -345,8 +341,8 @@ if (enabled && shell && explore && space) {
       host.innerHTML = '<p class="myspace-loading">正在读取现有内容池…</p>';
       return;
     }
-    const active = activeColumns();
-    if (!active.length) {
+    const selected = activeColumns().find(column => column.id === selectedColumnId);
+    if (!selected) {
       host.innerHTML = '<div class="myspace-empty"><p>当前没有启用的订阅栏目。</p><button type="button" class="myspace-manage-btn" data-myspace-empty-manage>去挑选栏目</button></div>';
       host.querySelector('[data-myspace-empty-manage]')?.addEventListener('click', () => {
         renderEditor();
@@ -355,7 +351,9 @@ if (enabled && shell && explore && space) {
       return;
     }
 
-    host.innerHTML = active.map(column => {
+    host.innerHTML = renderColumn(selected);
+
+    function renderColumn(column) {
       if (column.source === 'audio-podcast') {
         const picks = audioItems.slice(0, MYSPACE_PREVIEW_LIMIT);
         const href = feedHrefFor(column);
@@ -377,7 +375,7 @@ if (enabled && shell && explore && space) {
         actionHtml = `<a class="myspace-column-more" href="${esc(href)}"${column.source === 'picks' ? ' data-switch-explore' : ''}>查看全部 →</a>`;
       }
       return `<section class="myspace-column" data-myspace-column="${esc(column.id)}"><div class="myspace-column-head"><h2>${esc(columnLabel(column))}</h2><span class="myspace-column-rule" aria-hidden="true"></span>${actionHtml}</div>${videos.length ? `<div class="video-grid">${videos.map(video => card(video, column)).join('')}</div>` : '<p class="myspace-loading">该栏目暂时没有匹配视频。</p>'}</section>`;
-    }).join('');
+    }
 
     host.querySelectorAll('[data-topic-expand]').forEach(button => button.addEventListener('click', () => {
       const id = button.dataset.topicExpand;
@@ -415,7 +413,7 @@ if (enabled && shell && explore && space) {
   };
 
   const render = (keepEditor = false) => {
-    space.innerHTML = `<div data-myspace-toolbar></div><dialog class="myspace-editor" data-myspace-editor aria-label="管理订阅栏目"></dialog><div class="myspace-columns" data-myspace-columns><p class="myspace-loading">正在读取现有内容池…</p></div>`;
+    space.innerHTML = `<div class="myspace-toolbar-sticky" data-myspace-toolbar></div><dialog class="myspace-editor" data-myspace-editor aria-label="管理订阅栏目"></dialog><div class="myspace-columns" data-myspace-columns><p class="myspace-loading">正在读取现有内容池…</p></div>`;
     renderToolbar();
     renderColumns();
     if (keepEditor) {
@@ -491,13 +489,19 @@ if (enabled && shell && explore && space) {
   state = load();
   setMode(initialMode, { persist: isHomePath && (requestedMode === 'explore' || requestedMode === 'myspace') });
   document.documentElement.removeAttribute('data-initial-mode');
+  document.addEventListener('fewgood:myspace-merged', () => {
+    state = load();
+    if (mode === 'myspace') render(space.querySelector('[data-myspace-editor]')?.open);
+    paintTopicChips();
+  }, { signal });
 
   (async () => {
     const [topicsPayload, poolPayload, myspaceFeedPayload, musicPayload, templatesPayload, catalogPayload, zhPayload, channelsPayload, audioPayload] = await Promise.all([
       fetchJSON('/topics.json'), fetchJSON('/hn_pool.json'), fetchJSON('/myspace_feed.json'), fetchJSON('/music.json'), fetchJSON('/templates.json'), fetchJSON('/catalog.json'), fetchJSON('/zh.json'), fetchJSON('/channels.json'), fetchJSON('/myspace-audio.json'),
     ]);
     if (signal.aborted) return;
-    topics = topicsPayload?.topics || [];
+    topicCatalog = Array.isArray(topicsPayload?.topics) ? topicsPayload.topics : null;
+    topics = topicCatalog || [];
     topics.forEach(topic => topicsById.set(topic.id, topic));
     pool = poolPayload?.videos || [];
     pool.forEach(video => {
@@ -516,7 +520,7 @@ if (enabled && shell && explore && space) {
     musicVideos.forEach(video => {
       if (video?.id) topicPoolById.set(video.id, { ...topicPoolById.get(video.id), ...video });
     });
-    templates = templatesPayload?.templates || [];
+    templates = topicCatalog ? templatesPayload?.templates || [] : [];
     catalog = Array.isArray(catalogPayload) ? catalogPayload : [];
     catalog.forEach(video => {
       if (video?.id && !topicPoolById.has(video.id)) topicPoolById.set(video.id, video);
@@ -528,10 +532,11 @@ if (enabled && shell && explore && space) {
     state = load();
 
     if (mode === 'myspace') {
-      render();
+      render(space.querySelector('[data-myspace-editor]')?.open);
       if (params.get('manage') === '1') {
         renderEditor();
-        space.querySelector('[data-myspace-editor]')?.showModal();
+        const editor = space.querySelector('[data-myspace-editor]');
+        if (editor && !editor.open) editor.showModal();
       }
     }
     renderHotTopics();

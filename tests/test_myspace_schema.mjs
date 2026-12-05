@@ -133,6 +133,7 @@ assert.deepEqual(aiBusinessColumns.map(column => column.id), [
 const tutorialColumn = aiBusinessColumns.at(-1);
 assert.deepEqual(tutorialColumn, { id: 'tutorials', source: 'tutorials', kind: 'feed', topic_id: null, label: null, enabled: true });
 assert.deepEqual(validateState({ version: 2, columns: aiBusinessColumns }, MYSPACE_SOURCES, presetTopics)?.columns, aiBusinessColumns);
+assert.deepEqual(validateState({ version: 2, columns: aiBusinessColumns }, MYSPACE_SOURCES, null)?.columns, aiBusinessColumns);
 assert.equal(templateColumnsReady(aiBusiness, MYSPACE_SOURCES, presetTopics, readData('catalog')), true);
 
 // Audio podcast feed column validates cleanly.

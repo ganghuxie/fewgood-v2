@@ -80,7 +80,7 @@ function normalizeColumn(column, sources, topicById) {
     }
     let resolvedId = rawTopicId;
     let migrated = false;
-    if (!topicById.has(resolvedId)) {
+    if (topicById && !topicById.has(resolvedId)) {
       const targetId = LEGACY_TOPIC_MIGRATION[rawTopicId];
       if (!targetId || !topicById.has(targetId)) {
         return { column: null, migrated: true, malformed: false };
@@ -88,7 +88,7 @@ function normalizeColumn(column, sources, topicById) {
       resolvedId = targetId;
       migrated = true;
     }
-    const topic = topicById.get(resolvedId);
+    const topic = topicById?.get(resolvedId);
     const label = topic?.name_zh
       || (migrated ? TOPIC_LABELS_FALLBACK[resolvedId] : null)
       || (typeof column.label === 'string' ? column.label : null);
@@ -125,7 +125,8 @@ function normalizeColumn(column, sources, topicById) {
 export function validateState(value, sources, topics = []) {
   if (!value || !Array.isArray(value.columns) || !Array.isArray(sources)) return null;
   if (value.version !== 1 && value.version !== MYSPACE_VERSION) return null;
-  const topicById = new Map((topics || []).map(topic => [topic.id, topic]));
+  // A null catalog means topic membership cannot be checked yet.
+  const topicById = topics === null ? null : new Map(topics.map(topic => [topic.id, topic]));
   const seen = new Set();
   const columns = [];
   let hadLegacyChange = false;

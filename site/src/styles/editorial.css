@@ -263,6 +263,12 @@
   }
 
   /* ---------- myspace toolbar & column headers (Module 3) ---------- */
+  .myspace-toolbar-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--bg);
+  }
   .myspace-toolbar {
     border-top: 0;
     border-bottom: 1px solid var(--line);
@@ -315,7 +321,7 @@
     background: var(--accent);
     color: var(--surface);
   }
-  .myspace-anchors {
+  .myspace-tabs {
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
@@ -327,7 +333,7 @@
     -webkit-overflow-scrolling: touch;
     padding: 1px 0;
   }
-  .myspace-anchors::-webkit-scrollbar { display: none; }
+  .myspace-tabs::-webkit-scrollbar { display: none; }
   .myspace-templates {
     display: flex;
     flex-wrap: wrap;
@@ -349,7 +355,7 @@
     color: var(--muted);
     white-space: nowrap;
   }
-  .myspace-anchor-btn,
+  .myspace-tab,
   .myspace-template-btn {
     flex: none;
     height: 30px;
@@ -363,12 +369,12 @@
     white-space: nowrap;
     transition: background .15s, border-color .15s, color .15s;
   }
-  .myspace-anchor-btn:hover,
+  .myspace-tab:hover,
   .myspace-template-btn:hover {
     background: var(--chip);
     border-color: var(--ink);
   }
-  .myspace-anchor-btn.is-active,
+  .myspace-tab[aria-pressed="true"],
   .myspace-template-btn.is-active {
     background: var(--ink);
     border-color: var(--ink);
@@ -630,14 +636,11 @@
   .community-classic-badge { background: var(--badge-bg); border: 1px solid var(--badge-line); color: var(--badge-ink); font-weight: 600; letter-spacing: .02em; }
   .source-origin-badge { position: absolute; z-index: 2; padding: 2px 7px; border-radius: 5px; font-size: 11.5px; line-height: 1.35; background: var(--surface); border: 1px solid var(--line); color: var(--ink); font-weight: 600; letter-spacing: .02em; opacity: .94; }
   .thumbnail > .community-classic-badge, .thumbnail > .source-origin-badge { top: 9px; left: 9px; }
-  .tutorial-intro { margin: 0 0 18px; color: var(--muted); font-size: 14px; line-height: 1.5; }
-  .tutorial-card-extra { margin-top: 6px; }
   .tutorial-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
   .tutorial-pill { display: inline-flex; align-items: center; border-radius: 999px; padding: 1px 7px; font-size: 11px; line-height: 18px; font-weight: 600; background: var(--chip); color: var(--ink); text-decoration: none; }
   .tutorial-pill.tool { background: var(--btn-bg); color: var(--btn-ink); }
   .tutorial-pill.fresh { background: var(--accent-soft); color: var(--accent); }
   .tutorial-pill.stale { background: var(--badge-bg); color: var(--badge-ink); }
-  .tutorial-blurb { margin: 4px 0 0; color: var(--muted); font-size: 13px; line-height: 18px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .tutorial-region { margin: 4px 0 0; color: var(--badge-ink); font-size: 12px; line-height: 1.4; }
   .tutorial-x:hover { color: var(--accent); }
   .channel-avatar-wrap, .channel-avatar { box-shadow: 0 0 0 1px var(--line); }

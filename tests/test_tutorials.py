@@ -523,23 +523,20 @@ def test_missing_api_key_points_at_seed_only(monkeypatch):
         tutorials_feed(seed_only=False, sync_zh=False)
 
 
-def test_tutorial_card_labels_render_tool_source_freshness_and_x_source():
+def test_tutorial_reading_labels_render_tool_source_freshness_and_x_source():
     subprocess.run(['node', '--input-type=module', '-e', r'''
 import assert from 'node:assert/strict';
-import { renderTutorialCardExtra, renderTutorialDetailHtml, tutorialFacts } from './site/src/lib/tutorial-labels.mjs';
+import { renderTutorialDetailHtml, tutorialFacts } from './site/src/lib/tutorial-labels.mjs';
 import { pageUrl, sortVideos } from './site/src/lib/pagination.mjs';
 
-const current = renderTutorialCardExtra({
+const current = renderTutorialDetailHtml({
   tool: 'grok-bot', tool_label: 'Grok Bot', source_type: '大神', freshness: 'current',
   x_source: 'https://x.com/petergyang/status/1', region_note: '',
-  zh: { blurb_zh: '手把手搭五个 Bot。' },
 });
 assert.match(current, /Grok Bot/);
 assert.match(current, /大神/);
 assert.match(current, /当前/);
-assert.match(current, /来自 X/);
-assert.match(current, /手把手搭五个 Bot。/);
-assert.doesNotMatch(current, /<a /);
+assert.match(current, /X 来源帖/);
 
 const stale = renderTutorialDetailHtml({
   tool_label: 'Codex', source_type: '官方', freshness: 'outdated',
@@ -547,7 +544,7 @@ const stale = renderTutorialDetailHtml({
 });
 assert.match(stale, /可能过时/);
 assert.match(stale, /官方/);
-assert.doesNotMatch(stale, /来自 X/);
+assert.doesNotMatch(stale, /X 来源帖/);
 
 const muse = renderTutorialDetailHtml({
   tool_label: 'Muse', source_type: '大神', freshness: 'current',
@@ -557,12 +554,6 @@ const muse = renderTutorialDetailHtml({
 assert.match(muse, /可能有地区限制/);
 assert.match(muse, /href="https:\/\/x\.com\/Muse\/status\/1"/);
 assert.match(muse, /X 来源帖/);
-
-const cardRegion = renderTutorialCardExtra({
-  tool_label: 'Muse', source_type: '大神', freshness: 'current', region_note: '长说明',
-});
-assert.match(cardRegion, /可能有地区限制/);
-assert.doesNotMatch(cardRegion, /长说明/);
 
 assert.equal(tutorialFacts({ title: 'plain' }), null);
 assert.equal(pageUrl('tutorials', 1), '/tutorials/');

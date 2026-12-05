@@ -13,6 +13,7 @@ export function initWatchDetail(signal) {
   syncWatchPlayer();
   const snapshot = JSON.parse(detail.dataset.videoJson);
   const stage = detail.querySelector('[data-watch-stage]');
+  const pinned = detail.querySelector('[data-watch-pinned]');
   const playButton = stage.querySelector('[data-player-load]');
   const more = detail.querySelector('[data-watch-sheet]');
   const subtitle = detail.querySelector('[data-subtitle-sheet]');
@@ -31,7 +32,7 @@ export function initWatchDetail(signal) {
   placeReading();
 
   const positionSheet = dialog => {
-    dialog.style.setProperty('--sheet-top', `${Math.max(0, stage.getBoundingClientRect().bottom)}px`);
+    dialog.style.setProperty('--sheet-top', `${Math.max(0, pinned.getBoundingClientRect().bottom)}px`);
   };
   const openSheet = dialog => {
     if (!mobileWatch.matches || dialog.open) return;
