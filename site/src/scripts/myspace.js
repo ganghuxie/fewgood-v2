@@ -6,6 +6,8 @@ import { card as videoCard } from '../lib/myspace-card.mjs';
 import { relativePublishedTime } from '../lib/format.mjs';
 import { paintTopicChip } from '../lib/topic-labels.mjs';
 import { showPrompt } from './prompts.js';
+import { navigate } from 'astro:transitions/client';
+import { onPage } from './page-lifecycle.js';
 
 const enabled = String(import.meta.env.PUBLIC_ALPHA_MYSPACE ?? 'true').toLowerCase() !== 'false';
 const LAST_TAB_KEY = 'fewgood:lastTab';
@@ -15,6 +17,7 @@ const MYSPACE_TOPIC_EXPANDED_LIMIT = 12;
 const feedSourceById = new Map(MYSPACE_SOURCES.map(source => [source.id, source]));
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
 
+onPage(signal => {
 const shell = document.querySelector('[data-header-mode-switch]') || document.querySelector('[data-alpha-myspace]');
 const explore = document.querySelector('[data-explore-view]');
 const space = document.querySelector('[data-myspace-view]');
@@ -311,7 +314,7 @@ if (enabled && shell && explore && space) {
     host.innerHTML = `<div class="myspace-toolbar">
       <div class="myspace-toolbar-head">
         <div class="myspace-toolbar-copy">
-          <strong class="myspace-toolbar-title">按兴趣，定制内容</strong>
+          <strong class="myspace-toolbar-title">按兴趣，订阅内容栏目</strong>
           <span class="myspace-toolbar-sub">每栏精选 4 条</span>
         </div>
         <button type="button" class="myspace-manage-btn" data-myspace-manage aria-label="管理订阅栏目" title="管理订阅栏目">管理栏目（${active.length}/${MAX_ACTIVE_COLUMNS}）</button>
@@ -449,13 +452,13 @@ if (enabled && shell && explore && space) {
     if (!isHomePath && next === 'myspace') {
       try { localStorage.setItem(LAST_TAB_KEY, 'myspace'); } catch { /* private browsing */ }
       track('mode_switch', { mode: next });
-      location.assign(`${base}/?mode=myspace`);
+      navigate(`${base}/?mode=myspace`);
       return;
     }
     if (!isHomePath && next === 'explore' && button.closest('[data-mobile-bottom-nav]')) {
       try { localStorage.setItem(LAST_TAB_KEY, 'explore'); } catch { /* private browsing */ }
       track('mode_switch', { mode: 'explore' });
-      location.assign(`${base}/?mode=explore`);
+      navigate(`${base}/?mode=explore`);
       return;
     }
     if (next === mode) return;
@@ -475,8 +478,8 @@ if (enabled && shell && explore && space) {
     event.preventDefault();
     event.stopPropagation();
     subscribeTopic(chip.dataset.topicSubscribe);
-  });
-  document.addEventListener('fewgood:subscribe-topic', event => subscribeTopic(event.detail?.topicId));
+  }, { signal });
+  document.addEventListener('fewgood:subscribe-topic', event => subscribeTopic(event.detail?.topicId), { signal });
 
   const params = new URLSearchParams(location.search);
   const requestedMode = params.get('mode');
@@ -493,6 +496,7 @@ if (enabled && shell && explore && space) {
     const [topicsPayload, poolPayload, myspaceFeedPayload, musicPayload, templatesPayload, catalogPayload, zhPayload, channelsPayload, audioPayload] = await Promise.all([
       fetchJSON('/topics.json'), fetchJSON('/hn_pool.json'), fetchJSON('/myspace_feed.json'), fetchJSON('/music.json'), fetchJSON('/templates.json'), fetchJSON('/catalog.json'), fetchJSON('/zh.json'), fetchJSON('/channels.json'), fetchJSON('/myspace-audio.json'),
     ]);
+    if (signal.aborted) return;
     topics = topicsPayload?.topics || [];
     topics.forEach(topic => topicsById.set(topic.id, topic));
     pool = poolPayload?.videos || [];
@@ -534,3 +538,4 @@ if (enabled && shell && explore && space) {
     paintTopicChips();
   })();
 }
+});

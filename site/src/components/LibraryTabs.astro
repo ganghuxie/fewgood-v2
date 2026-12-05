@@ -12,8 +12,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   </section>
 </Layout>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
  import { KEYS, has, list, migrate, remove, set, markWatchLaterSeen, updateBadges, watchLaterItems } from '../scripts/library.js';
  import { CARD_THUMB_SIZES, renderDurationBadgeHtml, thumbFallbackAttr, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';
+  onPage(() => {
+ if (!document.querySelector('[data-library-tabs]')) return;
  const root = document.querySelector('[data-library-tabs]'), base = root.dataset.base;
  const labels = { watchLater: '稍后观看是空的。把想看的内容先放在这里。', favorites: '还没有收藏视频。遇到真正喜欢的内容，再把它留下。', history: '还没有观看历史。看过的视频会显示在这里。' };
  const query = new URLSearchParams(location.search).get('tab');
@@ -37,6 +40,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
  };
  Promise.all([fetch(base + '/catalog.json').then(r => r.json()), fetch(base + '/channels.json').then(r => r.json()), fetch(base + '/zh.json').then(r => r.json()).catch(() => ({ videos: {} }))]).then(([catalog, channels, zh]) => { zhMap = zh.videos || {}; migrate(KEYS[kind], catalog, channels); render(readItems()); }).catch(() => render(readItems()));
  clear.addEventListener('click', () => { set(KEYS.history, []); render([]); });
+  });
 </script>
 <style>
 .library-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.library-heading h1{font-size:26px;margin:0}.library-tabs{display:flex;gap:8px;border-bottom:1px solid #e5e5e5;margin-bottom:22px}.library-tabs a{padding:10px 14px;color:#606060;text-decoration:none;border-bottom:2px solid transparent}.library-tabs a.active,.library-tabs a[aria-selected="true"]{color:#0f0f0f;border-color:#49C987;font-weight:600}.empty{color:#606060;padding:36px 0;text-align:center}.library-list article{position:relative}.library-list .card-link{display:block;color:#0f0f0f;text-decoration:none}

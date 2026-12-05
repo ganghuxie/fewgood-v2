@@ -9,7 +9,7 @@
         { "kind": "topic", "topic_id": "business-investing" },
         { "kind": "feed", "source": "podcast" },
         { "kind": "topic", "topic_id": "world-lens" },
-        { "kind": "topic", "topic_id": "comedy-talk" }
+        { "kind": "feed", "source": "tutorials" }
       ]
     },
     {

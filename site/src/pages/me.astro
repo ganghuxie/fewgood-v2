@@ -74,12 +74,10 @@ const link = path => `${basePrefix}${path}`;
           <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6" /><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0" /></svg>
         </div>
         <div class="me-hero-copy">
-          <h1 data-me-hero-name>本地访客</h1>
-          <p data-me-hero-sub>本机浏览模式 · 仅保存在当前设备</p>
+          <h1><span data-me-guest-name>本地访客</span><button type="button" class="me-account-chip" data-account-open data-me-account-chip aria-haspopup="dialog" hidden><span data-me-hero-name></span><span aria-hidden="true">⌄</span></button></h1>
         </div>
         <div class="me-hero-actions">
           <button type="button" class="me-hero-btn is-primary" data-me-open-login>登录 / 注册</button>
-          <button type="button" class="me-hero-btn" data-me-signout hidden>退出登录</button>
         </div>
       </header>
 
@@ -92,25 +90,15 @@ const link = path => `${basePrefix}${path}`;
         <p class="me-empty" data-me-history-empty hidden>还没有观看历史，看过的视频会出现在这里。</p>
       </section>
 
-      <section class="me-section" aria-labelledby="me-favorites-heading">
-        <a class="me-section-head" href={link('/favorites/')}>
-          <h2 id="me-favorites-heading">收藏</h2>
-          <span>查看全部 ›</span>
-        </a>
-        <div class="me-video-rail" data-me-favorites-rail></div>
-        <p class="me-empty" data-me-favorites-empty hidden>还没有收藏视频，遇到喜欢的内容可以随手收藏。</p>
-      </section>
-
-      <section class="me-section" aria-labelledby="me-following-heading">
-        <a class="me-section-head" href={link('/following/')}>
-          <h2 id="me-following-heading">已关注频道</h2>
-          <span>查看全部 ›</span>
-        </a>
-        <div class="me-following-rail" data-me-following-rail></div>
-        <p class="me-empty" data-me-following-empty hidden>还没有关注的频道，<a href={link('/')}>去探索世界看看</a>。</p>
-      </section>
-
       <section class="me-settings" aria-label="偏好设置与快捷入口">
+        <a class="me-row" href={link('/favorites/')}>
+          <span class="me-row-label">收藏</span>
+          <span class="me-row-chevron" aria-hidden="true">›</span>
+        </a>
+        <a class="me-row" href={link('/following/')}>
+          <span class="me-row-label">已关注频道</span>
+          <span class="me-row-chevron" aria-hidden="true">›</span>
+        </a>
         <a class="me-row" href={link('/watch-later/')}>
           <span class="me-row-label">稍后观看</span>
           <span class="me-row-right">
@@ -133,16 +121,12 @@ const link = path => `${basePrefix}${path}`;
           <span class="me-row-chevron" aria-hidden="true">›</span>
         </button>
 
-        <a class="me-row" href={link('/about/')}>
-          <span class="me-row-label">关于 fewgood</span>
-          <span class="me-row-chevron" aria-hidden="true">›</span>
-        </a>
       </section>
     </div>
   </section>
 </Layout>
 
-<script is:inline>
+<script is:inline data-astro-rerun>
   (() => {
     try {
       const gate = document.querySelector('[data-me-auth-gate]');
@@ -159,12 +143,14 @@ const link = path => `${basePrefix}${path}`;
 </script>
 
 <script>
-  import { KEYS, channelHasNew, list, watchLaterItems } from '../scripts/library.js';
+  import { onPage } from '../scripts/page-lifecycle.js';
+  import { KEYS, list, watchLaterItems } from '../scripts/library.js';
   import { CARD_THUMB_SIZES, thumbFallbackAttr, thumbFor, thumbSrcset } from '../lib/format.mjs';
   import { renderDurationBadgeHtml } from '../lib/detail-flow.mjs';
   import { emailRedirectTo, getSupabase, supabaseEnabled } from '../scripts/supabase.js';
   import { track } from '../scripts/analytics.js';
 
+  onPage(signal => {
   const root = document.querySelector('[data-me-page]');
   if (root) {
     const base = (root.dataset.base || '').replace(/\/$/, '');
@@ -176,11 +162,11 @@ const link = path => `${basePrefix}${path}`;
     const profile = root.querySelector('[data-me-profile]');
     const guestSkipButton = root.querySelector('[data-me-guest-skip]');
     const openLoginButton = root.querySelector('[data-me-open-login]');
-    const signoutButton = root.querySelector('[data-me-signout]');
+    const accountChip = root.querySelector('[data-me-account-chip]');
+    const guestName = root.querySelector('[data-me-guest-name]');
 
     const heroAvatar = root.querySelector('[data-me-hero-avatar]');
     const heroName = root.querySelector('[data-me-hero-name]');
-    const heroSub = root.querySelector('[data-me-hero-sub]');
     const defaultHeroSvg = '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0"/></svg>';
 
     const authForm = root.querySelector('[data-me-auth-form]');
@@ -218,19 +204,17 @@ const link = path => `${basePrefix}${path}`;
     const paintHero = detail => {
       const signedIn = Boolean(detail?.signedIn);
       if (openLoginButton) openLoginButton.hidden = signedIn;
-      if (signoutButton) signoutButton.hidden = !signedIn;
+      accountChip.hidden = !signedIn;
+      guestName.hidden = signedIn;
       if (!signedIn) {
         if (heroAvatar) {
           heroAvatar.classList.remove('is-signed-in');
           heroAvatar.innerHTML = defaultHeroSvg;
         }
-        if (heroName) heroName.textContent = '本地访客';
-        if (heroSub) heroSub.textContent = '本机浏览模式 · 仅保存在当前设备';
         return;
       }
-      const labelName = detail.name || detail.email?.split('@')[0] || '已登录用户';
+      const labelName = detail.name || '已登录用户';
       if (heroName) heroName.textContent = labelName;
-      if (heroSub) heroSub.textContent = detail.email ? `${detail.email} · 已开启跨设备同步` : '已开启跨设备同步';
       if (heroAvatar) {
         heroAvatar.classList.add('is-signed-in');
         const fallback = () => {
@@ -267,7 +251,7 @@ const link = path => `${basePrefix}${path}`;
         guestSkipped = false;
       }
       syncView(event.detail);
-    });
+    }, { signal });
 
     guestSkipButton?.addEventListener('click', () => {
       guestSkipped = true;
@@ -281,13 +265,6 @@ const link = path => `${basePrefix}${path}`;
       showLoginGate(false);
     });
 
-    signoutButton?.addEventListener('click', () => {
-      guestSkipped = false;
-      try { sessionStorage.removeItem(GUEST_SKIP_KEY); } catch {}
-      document.dispatchEvent(new Event('fewgood:signout'));
-    });
-
-    // Video rails (历史记录 / 收藏)
     const renderable = item => item?.id !== undefined && item?.id !== null && String(item.id).trim() !== '';
     const renderRailCard = item => {
       const thumb = withBasePath(thumbFor(item));
@@ -304,7 +281,6 @@ const link = path => `${basePrefix}${path}`;
       </a>`;
     };
 
-    let channels = [];
     const renderLibrarySections = () => {
       const historyItems = list(KEYS.history).filter(renderable).slice(0, 12);
       const historyRail = root.querySelector('[data-me-history-rail]');
@@ -313,40 +289,6 @@ const link = path => `${basePrefix}${path}`;
         historyRail.innerHTML = historyItems.map(renderRailCard).join('');
         historyRail.hidden = !historyItems.length;
         historyEmpty.hidden = Boolean(historyItems.length);
-      }
-
-      const favItems = list(KEYS.favorites).filter(renderable).slice(0, 12);
-      const favRail = root.querySelector('[data-me-favorites-rail]');
-      const favEmpty = root.querySelector('[data-me-favorites-empty]');
-      if (favRail && favEmpty) {
-        favRail.innerHTML = favItems.map(renderRailCard).join('');
-        favRail.hidden = !favItems.length;
-        favEmpty.hidden = Boolean(favItems.length);
-      }
-
-      const channelMap = Object.fromEntries(channels.map(c => [c.id, c]));
-      const followingItems = list(KEYS.following).slice(0, 20);
-      const followingRail = root.querySelector('[data-me-following-rail]');
-      const followingEmpty = root.querySelector('[data-me-following-empty]');
-      if (followingRail && followingEmpty) {
-        followingRail.innerHTML = followingItems.map(c => {
-          const info = channelMap[c.id] || c;
-          const title = info.title || c.title || '频道';
-          const thumb = withBasePath(info.local_thumbnail || info.thumbnail || c.thumbnail || '');
-          const latest = info.videos?.[0]?.published_at;
-          const hasNew = channelHasNew(c.id, latest);
-          const letter = [...title.trim()][0] || '频';
-          return `<a class="me-follow-chip" href="${base}/channel/${encodeURIComponent(c.id)}/">
-            <span class="me-follow-avatar">
-              ${thumb ? `<img loading="lazy" referrerpolicy="no-referrer" src="${esc(thumb)}" alt="" onerror="this.hidden=true;">` : ''}
-              <span class="me-follow-letter">${esc(letter)}</span>
-              ${hasNew ? '<i class="new-dot" aria-label="有新视频"></i>' : ''}
-            </span>
-            <span class="me-follow-name">${esc(title)}</span>
-          </a>`;
-        }).join('');
-        followingRail.hidden = !followingItems.length;
-        followingEmpty.hidden = Boolean(followingItems.length);
       }
 
       const watchLaterBadge = root.querySelector('[data-me-watchlater-count]');
@@ -358,17 +300,8 @@ const link = path => `${basePrefix}${path}`;
     };
 
     renderLibrarySections();
-    fetch(`${base}/channels.json`)
-      .then(res => res.ok ? res.json() : null)
-      .then(data => {
-        if (data?.channels) {
-          channels = data.channels;
-          renderLibrarySections();
-        }
-      })
-      .catch(() => {});
-    document.addEventListener('youtuber:library-change', renderLibrarySections);
-    window.addEventListener('storage', renderLibrarySections);
+    document.addEventListener('youtuber:library-change', renderLibrarySections, { signal });
+    window.addEventListener('storage', renderLibrarySections, { signal });
 
     // Theme switching (synced with Sidebar [data-theme-choice])
     const currentTheme = () => {
@@ -506,6 +439,7 @@ const link = path => `${basePrefix}${path}`;
       });
     }
   }
+  });
 </script>
 
 <style>
@@ -753,11 +687,13 @@ const link = path => `${basePrefix}${path}`;
     stroke-linecap: round;
     stroke-linejoin: round;
   }
-  .me-hero-avatar img {
+  .me-hero-avatar :global(img) {
     display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    min-width: 0;
+    min-height: 0;
   }
   .me-hero-copy {
     min-width: 0;
@@ -773,14 +709,9 @@ const link = path => `${basePrefix}${path}`;
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  .me-hero-copy p {
-    margin: 4px 0 0;
-    font-size: 12.5px;
-    color: var(--muted);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
+  .me-account-chip { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .me-account-chip[hidden] { display: none; }
+  .me-account-chip [data-me-hero-name] { overflow: hidden; text-overflow: ellipsis; }
   .me-hero-actions {
     flex: none;
   }
@@ -883,73 +814,6 @@ const link = path => `${basePrefix}${path}`;
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  :global(.me-follow-chip) {
-    flex: 0 0 68px;
-    width: 68px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-    text-decoration: none;
-    color: var(--ink);
-  }
-  :global(.me-follow-avatar) {
-    position: relative;
-    width: 48px;
-    height: 48px;
-    border-radius: 50%;
-    overflow: hidden;
-    background: var(--chip);
-    border: 1px solid var(--line);
-    display: grid;
-    place-items: center;
-  }
-  :global(.me-follow-avatar img) {
-    position: relative;
-    z-index: 1;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-  :global(.me-follow-letter) {
-    position: absolute;
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--muted);
-  }
-  :global(.me-follow-avatar .new-dot) {
-    position: absolute;
-    right: 1px;
-    bottom: 1px;
-    z-index: 2;
-    margin: 0;
-    border: 2px solid var(--bg);
-  }
-  :global(.me-follow-name) {
-    width: 100%;
-    font-size: 11.5px;
-    color: var(--ink);
-    text-align: center;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-  .me-empty {
-    margin: 0;
-    padding: 14px;
-    border-radius: 12px;
-    border: 1px dashed var(--line);
-    background: var(--surface);
-    color: var(--muted);
-    font-size: 13px;
-  }
-  .me-empty a {
-    color: var(--accent);
-    font-weight: 600;
-    text-decoration: none;
-  }
-
   .me-settings {
     border: 1px solid var(--line);
     border-radius: 14px;

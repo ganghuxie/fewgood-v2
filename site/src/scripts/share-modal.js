@@ -86,6 +86,8 @@ function closeModal() {
   lastFocus = null;
 }
 
+document.addEventListener('astro:before-swap', closeModal);
+
 async function copyText(value) {
   if (navigator.clipboard?.writeText) {
     await navigator.clipboard.writeText(value);

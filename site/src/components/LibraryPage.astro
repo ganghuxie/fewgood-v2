@@ -6,8 +6,11 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 <Layout title={`${title} · ${SITE_NAME}`} active="library" noindex={true}><section class="library-page" data-kind={kind} data-base={base}><div class="library-heading"><a class="library-back" href={base || '/'} aria-label="返回">‹ 返回</a><h1>{title}</h1>{kind === 'history' && <button class="clear" data-clear>清空历史</button>}</div><p class="empty" data-empty>{empty}</p><div class="video-grid library-list" data-list></div></section></Layout>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
  import { KEYS, list as libraryList, migrate, remove, set, markWatchLaterSeen, updateBadges, watchLaterItems } from '../scripts/library.js';
  import { CARD_THUMB_SIZES, renderDurationBadgeHtml, thumbFallbackAttr, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';
+  onPage(signal => {
+ if (!document.querySelector('.library-page[data-kind]')) return;
  const root = document.querySelector('[data-kind]'), kind = root.dataset.kind, key = KEYS[kind], base = root.dataset.base;
  const list = root.querySelector('[data-list]'), empty = root.querySelector('[data-empty]');
  const esc = value => String(value || '').replace(/[&<>"]/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[char]));
@@ -52,6 +55,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
    render(readItems());
  }).catch(() => render(readItems()));
  root.querySelector('[data-clear]')?.addEventListener('click', () => { set(key, []); render([]); });
+ signal.addEventListener('abort', () => seenObserver?.disconnect(), { once: true });
+  });
 </script>
 <style>
 .library-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.library-heading h1{font-size:26px;margin:0}.clear{border:0;background:#f2f2f2;border-radius:18px;padding:9px 14px;cursor:pointer;color:#0f0f0f}.empty{color:#606060;padding:36px 0;text-align:center}

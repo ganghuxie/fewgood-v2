@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { MYSPACE_SOURCES } from '../site/src/lib/brand.mjs';
 import {
   DEFAULT_COLUMNS,
   LEGACY_TOPIC_MIGRATION,
@@ -37,6 +39,7 @@ const topics = [
 
 assert.equal(TOPIC_GROUPS.brain.length, 5);
 assert.equal(TOPIC_GROUPS.lifestyle.length, 7);
+assert.ok(TOPIC_GROUPS.lifestyle.includes('comedy-talk'));
 assert.equal(DEFAULT_COLUMNS.length, 5);
 
 const validatedDefault = validateState(defaultState(topics), sources, topics);
@@ -119,6 +122,18 @@ const aiCatalog = Array.from({ length: 6 }, (_, i) => ({ id: `v${i}`, sections: 
 assert.equal(templateColumnsReady(mixedTemplate, templateSources, topics, aiCatalog, [{ id: 'ep1' }]), true);
 assert.equal(templateColumnsReady(mixedTemplate, templateSources, topics, aiCatalog, []), false);
 assert.equal(templateColumnsReady(mixedTemplate, templateSources, topics, aiCatalog.slice(0, 5), [{ id: 'ep1' }]), false);
+
+const readData = name => JSON.parse(readFileSync(new URL(`../site/src/data/${name}.json`, import.meta.url), 'utf8'));
+const aiBusiness = readData('templates').templates.find(template => template.id === 'ai-business');
+const presetTopics = readData('topics').topics;
+const aiBusinessColumns = templateToColumns(aiBusiness, MYSPACE_SOURCES, presetTopics);
+assert.deepEqual(aiBusinessColumns.map(column => column.id), [
+  'ai', 'topic:business-investing', 'podcast', 'topic:world-lens', 'tutorials',
+]);
+const tutorialColumn = aiBusinessColumns.at(-1);
+assert.deepEqual(tutorialColumn, { id: 'tutorials', source: 'tutorials', kind: 'feed', topic_id: null, label: null, enabled: true });
+assert.deepEqual(validateState({ version: 2, columns: aiBusinessColumns }, MYSPACE_SOURCES, presetTopics)?.columns, aiBusinessColumns);
+assert.equal(templateColumnsReady(aiBusiness, MYSPACE_SOURCES, presetTopics, readData('catalog')), true);
 
 // Audio podcast feed column validates cleanly.
 const withAudio = validateState({ version: 2, columns: [{ id: 'audio-podcast', source: 'audio-podcast', kind: 'feed', topic_id: null, label: null, enabled: true }] }, sources, topics);

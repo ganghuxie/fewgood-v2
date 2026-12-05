@@ -1,24 +1,6 @@
 const SUBTITLE_HINT_STORAGE_KEY = 'fewgood:subtitleHintDismissed';
 
-function isSubtitleHintDismissed() {
-  try {
-    return localStorage.getItem(SUBTITLE_HINT_STORAGE_KEY) === '1';
-  } catch {
-    return false;
-  }
-}
-
-function setSubtitleHintDismissed(dismissed) {
-  try {
-    if (dismissed) localStorage.setItem(SUBTITLE_HINT_STORAGE_KEY, '1');
-    else localStorage.removeItem(SUBTITLE_HINT_STORAGE_KEY);
-  } catch {
-    // Ignore storage errors in private browsing or restricted frames.
-  }
-}
-
-export function focusPlayerAndHighlight(detail, button) {
-  if (!detail) return;
+export function focusPlayerAndHighlight(detail, button, stage) {
   detail.querySelectorAll('[data-seek]').forEach(item => {
     const active = item === button;
     item.classList.toggle('is-active', active);
@@ -26,11 +8,13 @@ export function focusPlayerAndHighlight(detail, button) {
     else item.removeAttribute('aria-current');
   });
 
-  const player = detail.querySelector('.player');
-  if (!player || typeof player.getBoundingClientRect !== 'function') return;
-  const rect = player.getBoundingClientRect();
-  if (rect.top < 72 || rect.bottom > window.innerHeight) {
-    player.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  const rect = stage.getBoundingClientRect();
+  const topMargin = parseFloat(getComputedStyle(stage).scrollMarginTop) || 0;
+  if (rect.top < topMargin || rect.bottom > window.innerHeight) {
+    window.scrollTo({
+      top: window.scrollY + rect.top - topMargin,
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    });
   }
 }
 
@@ -77,82 +61,50 @@ function initCommentToggles(root) {
 }
 
 function initSubtitleHint(root) {
-  const dismissedInitially = isSubtitleHintDismissed();
-  root.querySelectorAll('[data-subtitle-widget]').forEach(widget => {
-    const detail = widget.closest('.detail');
-    const banner = widget.querySelector('[data-subtitle-banner]');
-    const steps = widget.querySelector('[data-subtitle-steps]');
-    const toggle = widget.querySelector('[data-subtitle-toggle]');
-    const dismiss = widget.querySelector('[data-subtitle-dismiss]');
-    const reopen = detail?.querySelector('[data-subtitle-reopen]');
+  const hint = root.querySelector('[data-subtitle-widget]');
+  if (!hint) return;
+  const steps = hint.querySelector('[data-subtitle-steps]');
+  const toggle = hint.querySelector('[data-subtitle-toggle]');
+  const reopen = root.querySelector('[data-subtitle-reopen]');
+  const setExpanded = expanded => {
+    steps.hidden = !expanded;
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? '收起指引' : '查看 3 步开启指引';
+  };
+  const setDismissed = dismissed => {
+    hint.hidden = dismissed;
+    reopen.hidden = !dismissed;
+    if (dismissed) setExpanded(false);
+  };
+  try { setDismissed(localStorage.getItem(SUBTITLE_HINT_STORAGE_KEY) === '1'); } catch {}
 
-    const applyDismissed = dismissed => {
-      widget.hidden = dismissed;
-      if (banner) banner.hidden = dismissed;
-      if (steps && dismissed) {
-        steps.hidden = true;
-        if (toggle) {
-          toggle.setAttribute('aria-expanded', 'false');
-          toggle.textContent = '查看 3 步开启指引';
-        }
-      }
-      if (reopen) reopen.hidden = !dismissed;
-    };
-
-    applyDismissed(dismissedInitially);
-
-    toggle?.addEventListener('click', () => {
-      if (!steps) return;
-      const open = steps.hidden;
-      steps.hidden = !open;
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.textContent = open ? '收起指引' : '查看 3 步开启指引';
-    });
-
-    dismiss?.addEventListener('click', () => {
-      setSubtitleHintDismissed(true);
-      applyDismissed(true);
-    });
-
-    reopen?.addEventListener('click', () => {
-      setSubtitleHintDismissed(false);
-      applyDismissed(false);
-      if (steps) {
-        steps.hidden = false;
-        if (toggle) {
-          toggle.setAttribute('aria-expanded', 'true');
-          toggle.textContent = '收起指引';
-        }
-      }
-    });
+  toggle.addEventListener('click', () => setExpanded(steps.hidden));
+  hint.querySelector('[data-subtitle-dismiss]').addEventListener('click', () => {
+    try { localStorage.setItem(SUBTITLE_HINT_STORAGE_KEY, '1'); } catch {}
+    setDismissed(true);
+    reopen.focus();
+  });
+  reopen.addEventListener('click', () => {
+    try { localStorage.removeItem(SUBTITLE_HINT_STORAGE_KEY); } catch {}
+    setDismissed(false);
+    setExpanded(true);
+    toggle.focus();
   });
 }
 
 function initReadingCollapse(root) {
-  root.querySelectorAll('.detail-workspace').forEach(workspace => {
-    const reading = workspace.querySelector('.detail-reading');
-    const collapse = workspace.querySelector('[data-reading-collapse]');
-    const expandBar = workspace.querySelector('[data-reading-expand-bar]');
-    const expand = workspace.querySelector('[data-reading-expand]');
-    if (!reading || !collapse || !expandBar || !expand) return;
-
-    const setCollapsed = collapsed => {
-      workspace.classList.toggle('is-reading-collapsed', collapsed);
-      reading.hidden = collapsed;
-      expandBar.hidden = !collapsed;
-      collapse.setAttribute('aria-expanded', String(!collapsed));
-    };
-
-    collapse.addEventListener('click', () => {
-      setCollapsed(true);
-      expand.focus();
-    });
-
-    expand.addEventListener('click', () => {
-      setCollapsed(false);
-      collapse.focus();
-    });
-  });
+  const workspace = root.querySelector('.detail-workspace');
+  const collapse = root.querySelector('[data-reading-collapse]');
+  const expandBar = root.querySelector('[data-reading-expand-bar]');
+  const expand = root.querySelector('[data-reading-expand]');
+  const setCollapsed = collapsed => {
+    workspace.classList.toggle('is-reading-collapsed', collapsed);
+    expandBar.hidden = !collapsed;
+    collapse.setAttribute('aria-expanded', String(!collapsed));
+    (collapsed ? expand : collapse).focus();
+  };
+  collapse.addEventListener('click', () => setCollapsed(true));
+  expand.addEventListener('click', () => setCollapsed(false));
 }
 
 export function initDetailFlow(root = document) {

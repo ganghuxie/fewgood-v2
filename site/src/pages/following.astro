@@ -12,8 +12,11 @@ import { SITE_NAME } from '../lib/brand.mjs';
   </section>
 </Layout>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
   import { KEYS, list as libraryList, migrate } from '../scripts/library.js';
   import { CARD_THUMB_SIZES, renderDurationBadgeHtml, thumbFallbackAttr, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';
+  onPage(signal => {
+ if (!document.querySelector('.following')) return;
 
   const root = document.querySelector('.following');
   const base = root.dataset.base;
@@ -47,6 +50,8 @@ import { SITE_NAME } from '../lib/brand.mjs';
   fetch(`${base}/channels.json`).then(response => response.json()).then(data => { migrate(KEYS.following, [], data); render(data.channels || []); }).catch(() => render([]));
   const observer = new IntersectionObserver(entries => { if (entries.some(entry => entry.isIntersecting)) { spinner.hidden = false; requestAnimationFrame(() => { renderMore(); spinner.hidden = true; }); } }, { rootMargin: '500px' });
   observer.observe(sentinel);
+  signal.addEventListener('abort', () => observer.disconnect(), { once: true });
+  });
 </script>
 <style>
 .following h1{font-size:26px;margin:0 0 22px}.empty{color:#606060;padding:30px 0}.infinite-sentinel{height:1px}.infinite-spinner{text-align:center;color:#606060;padding:20px}

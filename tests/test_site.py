@@ -379,8 +379,9 @@ def test_detail_share_modal_uses_canonical_fewgood_url_and_local_qr():
     assert '生成分享链接需要登录' not in detail
     assert '不用验证邮箱' not in detail
     assert '请登录' not in detail
-    assert "import { initShareModal } from '../../scripts/share-modal.js';" in detail
-    assert 'initShareModal();' in detail
+    actions = (root / 'site/src/scripts/watch-detail.js').read_text(encoding='utf-8')
+    assert "import { initShareModal } from './share-modal.js';" in actions
+    assert 'initShareModal(detail);' in actions
     assert 'data-share' in detail and 'data-share-id={video.id}' in detail
     assert 'navigator.share' in modal
     assert 'navigator.clipboard' in modal
@@ -413,17 +414,18 @@ assert.ok(!JSON.stringify(intents).includes('localhost'));
 
 
 def test_detail_click_to_play_uses_standard_embed_only_after_user_action():
-    detail = (Path(__file__).resolve().parents[1] / 'site/src/pages/v/[id].astro').read_text()
+    site = Path(__file__).resolve().parents[1] / 'site/src'
+    detail = (site / 'pages/v/[id].astro').read_text(encoding='utf-8')
+    player = (site / 'scripts/watch-player.js').read_text(encoding='utf-8')
+    actions = (site / 'scripts/watch-detail.js').read_text(encoding='utf-8')
     initial_html = detail.split('</Layout>', 1)[0]
     assert '<iframe' not in initial_html
     assert 'youtube-nocookie.com/embed' not in detail
     assert 'data-player-load' in detail
     assert '>▶ 播放</button>' in detail
-    assert "const STANDARD_EMBED_HOST = 'www.youtube.com';" in detail
-    assert 'const embedSrc = (videoId, { start, autoplay } = {})' in detail
-    assert "params.set('autoplay', '1')" in detail
-    assert "document.querySelectorAll('[data-player-load]')" in detail
-    assert "loadEmbed(detail, button.dataset.videoId, { autoplay: true })" in detail
+    assert 'https://www.youtube.com/embed/${encodeURIComponent(id)}' in player
+    assert "autoplay: '1'" in player
+    assert "playButton.addEventListener('click', () => startPlayback())" in actions
     assert 'https://www.youtube.com/watch?v=${video.id}' in detail
     assert '在 YouTube 打开' in detail
     assert 'localStorage' not in detail
@@ -432,12 +434,14 @@ def test_detail_click_to_play_uses_standard_embed_only_after_user_action():
 
 
 def test_detail_seek_loads_or_controls_the_standard_embed_without_host_switching():
-    detail = (Path(__file__).resolve().parents[1] / 'site/src/pages/v/[id].astro').read_text()
-    assert 'const loadEmbed = (detail, videoId, { start, autoplay } = {})' in detail
-    assert 'frame.src = embedSrc(videoId, { start, autoplay });' in detail
-    assert "else loadEmbed(detail, button.dataset.videoId, { start: seconds, autoplay: true });" in detail
-    assert 'if (player && player.seekTo)' in detail
-    assert 'youtube-nocookie.com' not in detail
+    site = Path(__file__).resolve().parents[1] / 'site/src'
+    player = (site / 'scripts/watch-player.js').read_text(encoding='utf-8')
+    actions = (site / 'scripts/watch-detail.js').read_text(encoding='utf-8')
+    assert 'function playWatchVideo(id, title, start)' in player
+    assert "params.set('start', String(start))" in player
+    assert 'playback.player.seekTo(start, true)' in player
+    assert 'if (more.open) more.close();\n    startPlayback(start);' in actions
+    assert 'youtube-nocookie.com' not in player
 
 
 def test_topic_subscribe_copy_and_chip_is_on_thumbnail():

@@ -260,7 +260,9 @@ def test_drawer_keeps_library_links_and_mobile_account_controls():
     for removed in ('/about/', '/about/#feedback', 'data-sidebar-auth'):
         assert removed not in source
     assert 'data-side-mobile-account' in source
-    assert 'data-side-login' in source and 'data-side-signout' in source
+    assert 'data-side-login' in source and 'data-account-open' in source
+    assert 'data-side-user-name' in source and 'data-side-user-email' not in source
+    assert '退出登录' not in source
     assert 'width:80vw' in source
 
 
@@ -275,16 +277,38 @@ def test_mobile_bottom_nav_and_immersive_detail_contract():
     for token in ('探索世界', '我的空间', '我的', 'data-mobile-me-avatar', 'data-mobile-tab="me"'):
         assert token in nav
     assert "href={`${base}/me/`}" in nav
-    assert '{!immersive && <MobileBottomNav active={active}/>}' in layout
+    assert '<MobileBottomNav active={active}/>' in layout
     assert 'data-immersive={immersive ? \'true\' : undefined}' in layout
     assert 'data-initial-mode' in layout
-    assert '{!immersive && <section class="mode-switch"' in header
-    assert '{!immersive && <div class="chipbar">' in header
+    assert "'immersive-header': immersive" in header
+    assert '@media (max-width: 767px) { .site-header.immersive-header { display: none; } }' in header
     assert 'immersive={true}' in detail
-    for token in ('data-me-auth-gate', 'data-me-profile', 'data-me-guest-skip', 'data-me-history-rail', 'data-me-favorites-rail', 'data-me-following-rail', 'data-me-theme-choice'):
+    assert 'data-nav-hidden' in nav and 'y > previousY' in nav
+    assert 'data-watch-more' in detail and 'data-watch-sheet' in detail
+    assert 'class="original-title watch-desktop-only"' in detail
+    for token in ('data-me-auth-gate', 'data-me-profile', 'data-me-guest-skip', 'data-me-history-rail', 'data-me-account-chip', 'data-me-theme-choice'):
         assert token in me_page
+    settings = me_page.split('<section class="me-settings"', 1)[1].split('</section>', 1)[0]
+    for label in ('收藏', '已关注频道', '稍后观看', '外观主题'):
+        assert label in settings
+    assert me_page.count('class="me-section"') == 1
+    assert '关于 fewgood' not in me_page and 'data-me-signout' not in me_page
+    assert '按兴趣，订阅内容栏目' in myspace
     assert '每栏精选 4 条' in myspace
     assert 'data-acc-toggle' in myspace
+
+
+def test_watch_player_and_account_controls_have_one_shared_host_each():
+    layout = read('site/src/components/Layout.astro')
+    player = read('site/src/scripts/watch-player.js')
+    account = read('site/src/components/AccountPanel.astro')
+    assert '<ClientRouter fallback="swap" />' in layout
+    assert layout.count('<WatchPlayer/>') == 1
+    assert 'node !== host' in player and 'body.append(...next.body.childNodes)' in player
+    assert 'data-watch-player-close' in player and "host.toggleAttribute('data-mini'" in player
+    assert 'data-account-email' in account and 'panel.showModal()' in account
+    assert account.index('data-account-management hidden') < account.index('data-account-signout')
+    assert 'await db.auth.signOut()' in account
 
 
 def test_mobile_header_has_one_three_item_row_and_nonsticky_controls():

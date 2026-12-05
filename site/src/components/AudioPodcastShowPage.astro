@@ -55,7 +55,8 @@ const showCoverUrl = show.feed?.cover_url;
   </section>
   </div>
 </AudioPodcastLayout>
-<script is:inline>
+<script is:inline data-astro-rerun>
+(() => {
   const tabs = [...document.querySelectorAll('.audio-tabs [role="tab"]')];
   function selectTab(selected) {
     tabs.forEach(tab => {
@@ -74,9 +75,13 @@ const showCoverUrl = show.feed?.cover_url;
       selectTab(next); next.focus();
     });
   });
+})();
 </script>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
   import { markAudioShowSeen, markerFromDataset } from '../lib/audio-podcast-newness.mjs';
+  onPage(() => {
   const currentShow = document.querySelector('[data-audio-show-seen]');
   markAudioShowSeen(markerFromDataset(currentShow?.dataset));
+  });
 </script>

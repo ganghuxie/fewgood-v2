@@ -123,10 +123,12 @@ const updatedLabel = lastUpdated(feed?.generated_at || feed?.summary?.generated_
 <script type="application/json" id="feed-data" set:html={JSON.stringify(feedData).replace(/</g, '\\u003c')}></script>
 <script>import '../scripts/myspace.js';</script>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
 import { CARD_THUMB_SIZES, humanizeRecommendSpan, renderDurationBadgeHtml, thumbFallbackAttr, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';
   import { renderSourceBadgeHtml } from '../lib/source-badge.mjs';
   import { renderTutorialCardExtra } from '../lib/tutorial-labels.mjs';
   import { paintTopicChip } from '../lib/topic-labels.mjs';
+  onPage(signal => {
   const grid = document.querySelector('[data-feed-grid]');
   const sentinel = document.querySelector('[data-infinite-sentinel]');
   const spinner = document.querySelector('[data-infinite-spinner]');
@@ -158,8 +160,10 @@ import { CARD_THUMB_SIZES, humanizeRecommendSpan, renderDurationBadgeHtml, thumb
       return article; };
     const load = async () => { if (loading || cursor >= data.length) return; loading = true; spinner.hidden = false; await new Promise(requestAnimationFrame); data.slice(cursor, cursor + pageSize).forEach(video => grid.append(card(video))); cursor += pageSize; loading = false; spinner.hidden = true; if (cursor >= data.length) observer.disconnect(); };
     const observer = new IntersectionObserver(entries => { if (entries[0].isIntersecting) load(); }, { rootMargin: '500px' });
+    signal.addEventListener('abort', () => observer.disconnect(), { once: true });
     if (cursor < data.length) observer.observe(sentinel); else sentinel.remove();
   }
+  });
 </script>
 <style>
 .mode-switch{display:flex;gap:2px;padding:2px;border-radius:8px;background:#f2f2f2}.mode-switch button{height:36px;border:0;border-radius:6px;padding:0 14px;background:transparent;font:600 15px inherit;cursor:pointer;color:#606060;white-space:nowrap}.mode-switch button[aria-pressed="true"]{background:#fff;color:#0f0f0f;box-shadow:0 1px 3px #0000001c}.page-heading{display:flex;justify-content:space-between;align-items:end;margin:6px 0 26px}.page-heading h1{font-size:28px;margin:0 0 6px}.page-heading p,.page-heading span{margin:0;color:#606060;font-size:14px}.sort-row{padding:12px 0;margin:-8px 0 22px;border-block:1px solid #e5e5e5;display:flex;justify-content:space-between;font-size:13px;color:#606060}.sort-row nav{display:flex;gap:16px}.sort-row a{text-decoration:none}.sort-row a[aria-current="page"]{color:#0f0f0f;font-weight:700}@media(max-width:600px){.sort-row{display:block}.sort-row nav{margin-top:10px}}

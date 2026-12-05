@@ -22,8 +22,8 @@
           "topic_id": "world-lens"
         },
         {
-          "kind": "topic",
-          "topic_id": "comedy-talk"
+          "kind": "feed",
+          "source": "tutorials"
         }
       ]
     },

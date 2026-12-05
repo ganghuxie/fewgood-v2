@@ -96,7 +96,8 @@ html[data-theme="pale-green"] .audio-preview{--paper:#d6f1e2;--surface:#eaf8f0;-
 html[data-theme="pale-green"] .audio-show-head,html[data-theme="pale-green"] .audio-back{background:#eaf8f0;border-color:var(--line)}
 html[data-theme="pale-green"] .audio-cover-fallback{background:linear-gradient(135deg,#c2e8d2 0%,#eaf8f0 100%);color:#17221f}
 </style>
-<script is:inline>
+<script is:inline data-astro-rerun>
+(() => {
   // Scope the horizontal scroll to audio pages; never move the page vertically.
   const revealAudioChip = () => {
     if (!document.querySelector('.audio-preview')) return;
@@ -109,6 +110,8 @@ html[data-theme="pale-green"] .audio-cover-fallback{background:linear-gradient(1
   };
   const revealAfterLayout = () => requestAnimationFrame(() => requestAnimationFrame(revealAudioChip));
   revealAfterLayout();
-  window.addEventListener('load', revealAfterLayout, { once: true });
+  if (document.readyState === 'complete') revealAfterLayout();
+  else window.addEventListener('load', revealAfterLayout, { once: true });
   document.fonts?.ready.then(revealAfterLayout);
+})();
 </script>

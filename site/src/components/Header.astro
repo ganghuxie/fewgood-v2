@@ -7,11 +7,11 @@ const updated = updatedAt ? new Date(updatedDate).toLocaleTimeString('zh-CN', { 
 const base = import.meta.env.BASE_URL;
 const link = path => `${base.replace(/\/$/, '')}${path}`;
 ---
-<header class="site-header" data-updated-at={updated || undefined}>
+<header class:list={['site-header', { 'immersive-header': immersive }]} data-updated-at={updated || undefined}>
   <div class="header-row">
     <button class="menu-toggle" type="button" aria-label="导览" aria-controls="site-sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     <a class="logo" href={link('/')} aria-label={`${SITE_NAME} 首页`} title={TAGLINE}><img class="logo-mark" src={`${base}logo-mark.svg`} alt="" width="28" height="28"/><span>{SITE_NAME}</span></a>
-    {!immersive && <section class="mode-switch" data-header-mode-switch aria-label="内容模式"><button type="button" data-mode="explore" aria-pressed="true">探索世界</button><button type="button" data-mode="myspace" aria-pressed="false">我的空间</button></section>}
+    <section class="mode-switch" data-header-mode-switch aria-label="内容模式"><button type="button" data-mode="explore" aria-pressed="true">探索世界</button><button type="button" data-mode="myspace" aria-pressed="false">我的空间</button></section>
     <form class="search" action={link('/search/')} role="search"><input name="q" type="search" placeholder="搜索精选池" aria-label="搜索精选池"/><button aria-label="搜索">⌕</button></form>
     <div class="library-cluster">
       <nav class="libraries" aria-label="个人视频库">
@@ -24,9 +24,10 @@ const link = path => `${base.replace(/\/$/, '')}${path}`;
     </div>
     <AuthMenu />
   </div>
-  {!immersive && <div class="chipbar"><nav aria-label="视频分类"><a class:list={{ active: active === 'picks' }} data-nav-picks href={link('/?mode=explore')}>{SECTION_LABELS.picks}</a><a class:list={{ active: active === 'ai' }} href={link('/ai/')}>{SECTION_LABELS.ai}</a><a class:list={{ active: active === 'tutorials' }} href={link('/tutorials/')}>{SECTION_LABELS.tutorials}</a><a class:list={{ active: active === 'community' }} href={link('/community/')}>{SECTION_LABELS.community}</a><a class:list={{ active: active === 'podcast' }} href={link('/podcast/')}>{SECTION_LABELS.podcast}</a><a class:list={{ active: active === 'audio-podcast' }} href={link('/audio-podcast/')}>音频播客</a></nav></div>}
+{!immersive && <div class="chipbar"><nav aria-label="视频分类"><a class:list={{ active: active === 'picks' }} data-nav-picks href={link('/?mode=explore')}>{SECTION_LABELS.picks}</a><a class:list={{ active: active === 'ai' }} href={link('/ai/')}>{SECTION_LABELS.ai}</a><a class:list={{ active: active === 'tutorials' }} href={link('/tutorials/')}>{SECTION_LABELS.tutorials}</a><a class:list={{ active: active === 'community' }} href={link('/community/')}>{SECTION_LABELS.community}</a><a class:list={{ active: active === 'podcast' }} href={link('/podcast/')}>{SECTION_LABELS.podcast}</a><a class:list={{ active: active === 'audio-podcast' }} href={link('/audio-podcast/')}>音频播客</a></nav></div>}
 </header>
 <style>
+@media (max-width: 767px) { .site-header.immersive-header { display: none; } }
 .library-cluster{position:relative;display:flex;align-items:center}
 .lib-item[data-lib-kind="watchLater"]{display:block}
 .libraries{display:flex;gap:8px;align-items:center}
@@ -64,9 +65,13 @@ html[data-theme="pale-green"]{color:#17221F;background:#D6F1E2}html[data-theme="
   import { KEYS, list, watchLaterItems, updateBadges, markWatchLaterSeen } from '../scripts/library.js';
   import { track } from '../scripts/analytics.js';
   import { CARD_THUMB_SIZES, thumbFallbackAttr, thumbFor, thumbSrcset } from '../lib/format.mjs';
+  import { navigate } from 'astro:transitions/client';
+  import { onPage } from '../scripts/page-lifecycle.js';
+
+  onPage(signal => {
   updateBadges();
-  window.addEventListener('storage', updateBadges);
-  document.addEventListener('youtuber:library-change', updateBadges);
+  window.addEventListener('storage', updateBadges, { signal });
+  document.addEventListener('youtuber:library-change', updateBadges, { signal });
 
   const toggles = document.querySelectorAll('.menu-toggle');
   const backdrop = document.querySelector('.sidebar-backdrop');
@@ -79,7 +84,7 @@ html[data-theme="pale-green"]{color:#17221F;background:#D6F1E2}html[data-theme="
   paint(false);
   toggles.forEach(button => button.addEventListener('click', () => paint(button.hasAttribute('data-sidebar-close') ? false : !document.body.classList.contains('sidebar-open'))));
   backdrop?.addEventListener('click', () => paint(false));
-  document.addEventListener('keydown', event => { if (event.key === 'Escape') paint(false); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') paint(false); }, { signal });
 
   const base = (document.querySelector('main')?.dataset.base || '').replace(/\/$/, '');
   const esc = value => String(value || '').replace(/[&<>"]/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[char]));
@@ -137,18 +142,19 @@ html[data-theme="pale-green"]{color:#17221F;background:#D6F1E2}html[data-theme="
   if (!mobile()) {
     libraries?.addEventListener('mouseenter', () => scheduleOpen('watchLater'));
   }
-  window.addEventListener('resize', positionPanel);
-  window.addEventListener('scroll', () => { if (!panel?.hidden) positionPanel(); }, { passive: true });
+  window.addEventListener('resize', positionPanel, { signal });
+  window.addEventListener('scroll', () => { if (panel && !panel.hidden) positionPanel(); }, { passive: true, signal });
   panel?.addEventListener('mouseenter', () => clearTimeout(closeTimer));
   panel?.addEventListener('mouseleave', scheduleClose);
   libraries?.addEventListener('mouseleave', scheduleClose);
-  document.addEventListener('click', event => { if (!panel?.hidden && libraries && !libraries.contains(event.target)) close(); });
+  document.addEventListener('click', event => { if (panel && !panel.hidden && !libraries.contains(event.target)) close(); }, { signal });
+  signal.addEventListener('abort', () => { clearTimeout(closeTimer); clearTimeout(openTimer); });
 
   const searchInput = document.querySelector('.site-header .search input');
   const compactSearch = matchMedia('(max-width: 767px)');
   const paintSearchPlaceholder = () => { if (searchInput) searchInput.placeholder = compactSearch.matches ? '搜索' : '搜索精选池'; };
   paintSearchPlaceholder();
-  compactSearch.addEventListener('change', paintSearchPlaceholder);
+  compactSearch.addEventListener('change', paintSearchPlaceholder, { signal });
 
   // Fallback header & mobile bottom mode switch on pages without VideoPage/myspace.js (e.g. /audio-podcast/, /v/[id]/, /search/, /about/, /favorites/).
   if (!document.querySelector('[data-myspace-view]')) {
@@ -160,15 +166,16 @@ html[data-theme="pale-green"]{color:#17221F;background:#D6F1E2}html[data-theme="
         if (next === 'myspace') {
           try { localStorage.setItem('fewgood:lastTab', 'myspace'); } catch {}
           track('mode_switch', { mode: 'myspace' });
-          location.assign(`${base}/?mode=myspace`);
+          navigate(`${base}/?mode=myspace`);
           return;
         }
         if (next === 'explore' && (!isAudioSection || button.closest('[data-mobile-bottom-nav]'))) {
           try { localStorage.setItem('fewgood:lastTab', 'explore'); } catch {}
           track('mode_switch', { mode: 'explore' });
-          location.assign(`${base}/?mode=explore`);
+          navigate(`${base}/?mode=explore`);
         }
       });
     });
   }
+  });
 </script>

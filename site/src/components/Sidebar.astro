@@ -19,11 +19,7 @@ const link = path => `${base}${path}`;
       </div>
       <div class="side-mobile-account-user" data-side-account-user hidden>
         <span class="side-mobile-avatar is-signed-in" data-side-user-avatar aria-hidden="true"></span>
-        <div class="side-mobile-account-copy">
-          <strong data-side-user-email></strong>
-          <span>已开启跨设备同步</span>
-        </div>
-        <button type="button" class="side-mobile-logout-btn" data-side-signout>退出登录</button>
+        <button class="side-mobile-account-copy side-account-chip" type="button" data-account-open aria-haspopup="dialog"><strong data-side-user-name></strong><span aria-hidden="true">›</span></button>
       </div>
     </div>
     <a class="side-section" href={link('/favorites/')}><b>收藏</b><span>›</span></a>
@@ -43,14 +39,16 @@ const link = path => `${base}${path}`;
   </nav>
 </aside>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
   import { KEYS, channelHasNew, list } from '../scripts/library.js';
+  onPage(signal => {
   const root = document.querySelector('[data-followed-list]');
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const esc = value => String(value || '').replace(/[&<>\"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
   let channels = [];
   const render = () => { const map = Object.fromEntries(channels.map(c => [c.id, c])); const selected = list(KEYS.following); root.innerHTML = selected.length ? selected.map(c => { const data = map[c.id] || c; const latest = data.videos?.[0]?.published_at; return `<a class="followed-item" href="${base}/channel/${c.id}/"><img src="${esc(data.thumbnail || c.thumbnail)}" alt=""><span>${esc(data.title || c.title)}</span>${channelHasNew(c.id, latest) ? '<i class="new-dot" aria-label="有新视频"></i>' : ''}</a>`; }).join('') : '<p>还没有关注的频道</p><a class="empty-cta" href="' + base + '/">去探索世界看看</a>'; };
   fetch(`${import.meta.env.BASE_URL}channels.json`).then(response => response.json()).then(data => { channels = data.channels || []; render(); }).catch(render);
-  document.addEventListener('youtuber:library-change', render);
+  document.addEventListener('youtuber:library-change', render, { signal });
   const themeKey = 'fewgood-theme';
   const currentTheme = () => {
     const val = document.documentElement.dataset.theme;
@@ -81,7 +79,7 @@ const link = path => `${base}${path}`;
   const mobileGuest = mobileAccount?.querySelector('[data-side-account-guest]');
   const mobileUser = mobileAccount?.querySelector('[data-side-account-user]');
   const mobileUserAvatar = mobileAccount?.querySelector('[data-side-user-avatar]');
-  const mobileUserEmail = mobileAccount?.querySelector('[data-side-user-email]');
+  const mobileUserName = mobileAccount?.querySelector('[data-side-user-name]');
   const closeSidebar = () => document.querySelector('.menu-toggle[data-sidebar-close]')?.click();
   const paintMobileAccount = detail => {
     if (!mobileAccount || !mobileGuest || !mobileUser) return;
@@ -91,10 +89,10 @@ const link = path => `${base}${path}`;
     mobileUser.hidden = !signedIn;
     if (!signedIn) {
       if (mobileUserAvatar) mobileUserAvatar.replaceChildren();
-      if (mobileUserEmail) mobileUserEmail.textContent = '';
+      if (mobileUserName) mobileUserName.textContent = '';
       return;
     }
-    if (mobileUserEmail) mobileUserEmail.textContent = detail.email || '已登录用户';
+    if (mobileUserName) mobileUserName.textContent = detail.name || '已登录用户';
     if (mobileUserAvatar) {
       const fallback = () => {
         mobileUserAvatar.replaceChildren();
@@ -114,14 +112,11 @@ const link = path => `${base}${path}`;
     }
   };
   if (window.__fewgoodAuthState) paintMobileAccount(window.__fewgoodAuthState);
-  document.addEventListener('fewgood:auth-change', event => paintMobileAccount(event.detail));
+  document.addEventListener('fewgood:auth-change', event => paintMobileAccount(event.detail), { signal });
   mobileAccount?.querySelector('[data-side-login]')?.addEventListener('click', () => {
     closeSidebar();
     document.dispatchEvent(new Event('fewgood:open-auth'));
   });
-  mobileAccount?.querySelector('[data-side-signout]')?.addEventListener('click', () => {
-    closeSidebar();
-    document.dispatchEvent(new Event('fewgood:signout'));
   });
 </script>
 <style is:global>
@@ -129,4 +124,4 @@ const link = path => `${base}${path}`;
 .theme-control{margin-top:8px;padding:8px 12px}.theme-label{display:block;font-size:12px;color:#606060;margin-bottom:8px;font-weight:500}.theme-segmented{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:3px;border-radius:10px;background:#f2f2f2}.theme-segmented button{border:0;background:transparent;cursor:pointer;font:500 13px inherit;text-align:center;min-height:32px;padding:0 6px;border-radius:8px;color:#606060}.theme-segmented button:hover{color:#0f0f0f}.theme-segmented [aria-pressed="true"]{font-weight:600;background:#fff;color:#0f0f0f;box-shadow:0 1px 3px #00000018}html[data-theme="pale-green"] .theme-segmented{background:#C2E8D2}html[data-theme="pale-green"] .theme-segmented [aria-pressed="true"]{background:#49C987;color:#17221F}
 .side-pwa-install{width:100%;border:0;background:none;cursor:pointer;font:inherit;text-align:left}
 @media(max-width:767px){.site-sidebar{width:80vw;max-width:none;z-index:80;padding-bottom:calc(68px + env(safe-area-inset-bottom))}.sidebar-open .sidebar-backdrop{z-index:75}.site-sidebar .side-mobile-title{display:inline-block;color:var(--ink,#0f0f0f);font-family:var(--serif,Georgia,serif)}.site-sidebar .side-mobile-account{display:block;margin:2px 4px 10px;padding:12px;border:1px solid var(--line,#e5e5e5);border-radius:12px;background:var(--surface,#fff)}.site-sidebar .side-mobile-account[hidden]{display:none}.side-mobile-account-guest,.side-mobile-account-user{display:flex;align-items:center;gap:10px}.side-mobile-account-guest[hidden],.side-mobile-account-user[hidden]{display:none}.side-mobile-avatar{width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--chip,#f0ece2);color:var(--ink,#0f0f0f);overflow:hidden}.side-mobile-avatar.is-signed-in{background:#6b59c7;color:#fff;font-weight:700;font-size:14px}.side-mobile-avatar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.side-mobile-avatar img{width:100%;height:100%;object-fit:cover;display:block}.side-mobile-account-copy{min-width:0;flex:1;display:flex;flex-direction:column;gap:2px}.side-mobile-account-copy strong{font-size:14px;font-weight:600;color:var(--ink,#0f0f0f);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.side-mobile-account-copy span{font-size:12px;color:var(--muted,#606060);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.side-mobile-login-btn,.side-mobile-logout-btn{flex:none;height:32px;padding:0 12px;border-radius:999px;font:600 12.5px inherit;cursor:pointer;white-space:nowrap}.side-mobile-login-btn{border:0;background:var(--accent,#2e7d57);color:#fff}.side-mobile-logout-btn{border:1px solid var(--line,#d9d1bf);background:var(--chip,#f0ece2);color:var(--ink,#0f0f0f)}}
-</style>
+.side-account-chip{display:flex;flex-direction:row;align-items:center;justify-content:space-between;border:0;background:none;color:inherit;text-align:left;cursor:pointer;min-height:36px}</style>

@@ -151,15 +151,30 @@ assert.equal(isForeignLanguageVideo({ title: '纯粹的中文标题' }), false);
 
 // Existing site/detail contract assertions (mirrored from test_site.py)
 const detail = fs.readFileSync(new URL('../site/src/pages/v/[id].astro', import.meta.url), 'utf8');
-assert.ok(detail.includes('loadEmbed(detail, button.dataset.videoId, { autoplay: true })'));
+const player = fs.readFileSync(new URL('../site/src/scripts/watch-player.js', import.meta.url), 'utf8');
+const watchActions = fs.readFileSync(new URL('../site/src/scripts/watch-detail.js', import.meta.url), 'utf8');
+assert.ok(watchActions.includes("playButton.addEventListener('click', () => startPlayback())"));
 assert.ok(detail.includes('https://www.youtube.com/watch?v=${video.id}'));
 assert.ok(detail.includes('在 YouTube 打开'));
 assert.ok(!detail.includes('localStorage'));
 assert.ok(!detail.includes('youtube-nocookie.com'));
-assert.ok(detail.includes('const loadEmbed = (detail, videoId, { start, autoplay } = {})'));
-assert.ok(detail.includes('frame.src = embedSrc(videoId, { start, autoplay });'));
-assert.ok(detail.includes('else loadEmbed(detail, button.dataset.videoId, { start: seconds, autoplay: true });'));
-assert.ok(detail.includes('if (player && player.seekTo)'));
+assert.ok(player.includes('function playWatchVideo(id, title, start)'));
+assert.ok(player.includes("params.set('start', String(start))"));
+assert.ok(player.includes('playback.player.seekTo(start, true)'));
+assert.match(watchActions, /if \(more\.open\) more\.close\(\);\s+startPlayback\(start\);/);
+const readingBrief = detail.split('<div class="reading-brief">')[1].split('{hasOutline && hasViews')[0];
+assert.match(readingBrief, /renderTutorialDetailHtml\(video\)/);
+const { accountProfile } = await import('../site/src/lib/account-profile.mjs');
+const testEmail = 'fixture@example.invalid';
+const testAvatar = 'https://example.invalid/current-google-avatar.png';
+assert.deepEqual(accountProfile({
+  email: testEmail,
+  app_metadata: { provider: 'google' },
+  user_metadata: { full_name: '测试账号', avatar_url: 'https://example.invalid/old-avatar.png' },
+  identities: [{ provider: 'google', identity_data: { picture: testAvatar } }],
+}), { signedIn: true, name: '测试账号', email: testEmail, initial: '测', avatarSrc: testAvatar });
+assert.equal(accountProfile({ email: testEmail, user_metadata: { avatar_url: 'javascript:alert(1)' } }).avatarSrc, '');
+assert.equal(accountProfile({ email: testEmail, user_metadata: { name: testEmail } }).name, 'fixture');
 for (const rel of [
   '../site/src/components/VideoPage.astro',
   '../site/src/pages/v/[id].astro',

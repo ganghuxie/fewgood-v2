@@ -1,0 +1,55 @@
+---
+---
+<div class="watch-player" data-watch-player hidden>
+  <div class="watch-player-media" data-watch-player-media></div>
+  <a class="watch-player-open" data-watch-player-open aria-label="返回完整播放器"></a>
+  <button class="watch-player-close" type="button" data-watch-player-close aria-label="关闭迷你播放器">×</button>
+</div>
+<style is:global>
+  .watch-player { display: none; }
+  @media (max-width: 767px) {
+    .watch-player:not([hidden]) {
+      display: block;
+      position: fixed;
+      z-index: 45;
+      inset: var(--player-top) auto auto var(--player-left);
+      width: var(--player-width);
+      height: var(--player-height);
+      background: #14130f;
+      overflow: hidden;
+    }
+    .watch-player-media, .watch-player-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .watch-player-open, .watch-player-close { display: none; }
+    .watch-player[data-mini]:not([hidden]) {
+      inset: auto 12px calc(var(--mobile-nav-offset, 0px) + env(safe-area-inset-bottom) + 12px) auto;
+      width: clamp(200px, 52vw, 244px);
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border-radius: 10px;
+      box-shadow: var(--shadow);
+    }
+    .watch-player[data-mini] .watch-player-open { display: block; position: absolute; inset: 0; }
+    .watch-player[data-mini] .watch-player-media {
+      width: 384px;
+      height: 216px;
+      transform: scale(var(--mini-scale, .53));
+      transform-origin: top left;
+    }
+    .watch-player[data-mini] .watch-player-close {
+      display: grid;
+      place-items: center;
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 36px;
+      height: 36px;
+      border: 0;
+      border-radius: 50%;
+      background: #14130fdb;
+      color: #fff;
+      font-size: 23px;
+      cursor: pointer;
+    }
+    .watch-player-open:focus-visible { outline: 2px solid white; outline-offset: -4px; }
+  }
+</style>

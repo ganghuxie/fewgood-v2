@@ -63,7 +63,8 @@ const requestedCount = confirmedCount;
   </section>
   <details class="audio-method"><summary>关于收录与来源</summary><p>节目与单集元数据来自发布者官方 RSS；目录数量是本站已收录单集，不代表节目全部历史。音频使用官方 HTTPS enclosure，版权归原发布者所有。</p>{weeklyPicks.status === 'skipped' && <p class="audio-picks-status" role="status">周热度精选暂未启用：{weeklyPicks.reason}</p>}</details>
 </AudioPodcastLayout>
-<script is:inline>
+<script is:inline data-astro-rerun>
+(() => {
   const audioTabs = [...document.querySelectorAll('.audio-index-tabs [role="tab"]')];
   const chooseAudioTab = selected => {
     audioTabs.forEach(tab => {
@@ -104,8 +105,12 @@ const requestedCount = confirmedCount;
       if (empty) empty.hidden = visible > 0;
     });
   });
+})();
 </script>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
   import { applyAudioNewnessDots } from '../lib/audio-podcast-newness.mjs';
+  onPage(() => {
   applyAudioNewnessDots();
+  });
 </script>

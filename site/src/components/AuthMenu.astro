@@ -4,8 +4,7 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
 <div class="auth-menu" data-auth-menu data-dialog-brand={DIALOG_BRAND} hidden>
   <button class="auth-login" type="button" data-auth-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></svg><span>登录/注册</span></button>
   <div class="auth-user" hidden>
-    <button class="auth-avatar" type="button" aria-label="账户菜单" aria-expanded="false"><span class="auth-avatar-visual" data-auth-avatar-visual aria-hidden="true"></span></button>
-    <div class="auth-dropdown" hidden><small data-auth-email></small><button type="button" data-auth-signout>退出登录</button></div>
+    <button class="auth-avatar" type="button" data-account-open aria-haspopup="dialog"><span class="auth-avatar-visual" data-auth-avatar-visual aria-hidden="true"></span><span class="auth-account-name" data-auth-name></span></button>
   </div>
   <div class="auth-backdrop" data-auth-close hidden></div>
   <section class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
@@ -23,28 +22,36 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
 </div>
 <style>
 .auth-menu{display:flex;align-items:center;flex:none}:global(.auth-menu[hidden]),:global(.auth-menu [hidden]){display:none !important}.auth-login{height:36px;padding:0 13px;border:1px solid #ccc;border-radius:18px;background:#fff;color:#065fd4;display:flex;align-items:center;gap:7px;font:500 14px inherit;cursor:pointer;white-space:nowrap;flex-shrink:0}.auth-login:hover{background:#f2f7ff}.auth-login svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}.auth-user{position:relative}.auth-avatar{position:relative;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:#6b59c7;color:#fff;font-weight:600;cursor:pointer;overflow:visible}.auth-avatar-visual{display:grid;place-items:center;width:100%;height:100%;min-width:0;min-height:0;border-radius:50%;overflow:hidden;background:#6b59c7;color:#fff;line-height:1}.auth-avatar-visual :global(img){display:block;width:100%;height:100%;object-fit:cover}.auth-dropdown{position:absolute;right:0;top:42px;width:210px;padding:10px 0;background:#fff;border:1px solid #ddd;border-radius:10px;box-shadow:0 8px 24px #0002;z-index:60}.auth-dropdown small{display:block;padding:4px 14px 10px;color:#606060;overflow:hidden;text-overflow:ellipsis}.auth-dropdown button{width:100%;border:0;background:#fff;padding:10px 14px;text-align:left;font:inherit;cursor:pointer}.auth-dropdown button:hover{background:#f2f2f2}.auth-backdrop{position:fixed;inset:0;background:#0008;z-index:70}.auth-dialog{position:fixed;z-index:71;top:50%;left:50%;width:min(400px,calc(100vw - 32px));transform:translate(-50%,-50%);padding:28px;background:#fff;border-radius:12px;box-shadow:0 16px 48px #0004}.auth-dialog h2{margin:0 0 20px;font-size:21px}.auth-x{position:absolute;right:12px;top:9px;border:0;background:none;font-size:27px;color:#606060;cursor:pointer}.auth-fields{border:1px solid #d9d9d9;border-radius:6px;padding:0 14px}.auth-dialog label{position:relative;display:block;margin:0;padding:13px 0;font-size:13px;color:#606060}.auth-fields label+label{border-top:1px solid #e5e5e5}.auth-dialog label>span{display:block;margin-bottom:5px}.auth-dialog input{display:block;width:100%;height:36px;border:1px solid #bbb;border-radius:4px;padding:0 10px;font:16px inherit;box-sizing:border-box}.auth-password-wrap{position:relative}.auth-password-wrap input{padding-right:44px}.auth-password-toggle{position:absolute;right:2px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:34px;height:32px;border:0;border-radius:4px;background:transparent;color:#606060;cursor:pointer}.auth-password-toggle:hover{background:#f2f2f2}.auth-password-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.auth-forgot{display:block;margin:6px 0 0 auto;padding:0;border:0;background:none;color:#065fd4;font:13px inherit;cursor:pointer}.auth-actions{display:flex;gap:10px}.auth-primary,.auth-secondary{flex:1;height:40px;border-radius:20px;font:500 15px inherit;cursor:pointer}.auth-primary{border:0;background:#065fd4;color:#fff}.auth-secondary{border:1px solid #bbb;background:#fff;color:#333}.auth-recovery label{margin-bottom:8px}.auth-recovery .auth-primary{margin-top:8px}.auth-other{margin-top:22px;text-align:center}.auth-other-divider{display:flex;align-items:center;gap:10px;color:#999;font-size:12px}.auth-other-divider::before,.auth-other-divider::after{content:"";height:1px;flex:1;background:#e5e5e5}.auth-google{display:inline-flex;flex-direction:column;align-items:center;gap:5px;margin-top:12px;border:0;background:none;color:#606060;font:12px inherit;cursor:pointer}.auth-google svg{width:34px;height:34px;padding:7px;border:1px solid #ddd;border-radius:50%;box-sizing:border-box;background:#fff}.auth-message{min-height:18px;margin:10px 0;color:#d93025;font-size:13px}.auth-message.success{color:#188038}
+
+.auth-avatar{display:flex;gap:7px;align-items:center;width:auto;height:36px;padding:2px 8px 2px 2px;background:var(--chip);border:1px solid var(--line);color:var(--ink);border-radius:20px}
+.auth-avatar-visual{width:28px;height:28px;flex:none}
+.auth-account-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:10ch;font:600 13px var(--sans)}
 </style>
 <style is:global>
 .auth-dialog{max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain}
 </style>
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
   import { emailRedirectTo, getSupabase, safeRedirect, supabaseEnabled } from '../scripts/supabase.js';
   import { startSync } from '../scripts/sync.js';
   import { identify, reset, track } from '../scripts/analytics.js';
+  import { accountProfile } from '../lib/account-profile.mjs';
+  let syncStarted = false;
+  onPage(signal => {
   const root = document.querySelector('[data-auth-menu]');
   if (supabaseEnabled && root) {
     root.hidden = false;
     const dialogBrand = root.dataset.dialogBrand || 'fewgood.';
-    const db = getSupabase(), login = root.querySelector('[data-auth-open]'), user = root.querySelector('.auth-user'), avatar = user.querySelector('.auth-avatar'), dropdown = user.querySelector('.auth-dropdown'), dialog = root.querySelector('.auth-dialog'), backdrop = root.querySelector('.auth-backdrop'), closeButtons = root.querySelectorAll('[data-auth-close]'), message = root.querySelector('.auth-message'), form = root.querySelector('[data-auth-form]'), recoveryForm = root.querySelector('[data-auth-recovery-form]'), title = root.querySelector('#auth-title');
+    const db = getSupabase(), login = root.querySelector('[data-auth-open]'), user = root.querySelector('.auth-user'), avatar = user.querySelector('.auth-avatar'), dialog = root.querySelector('.auth-dialog'), backdrop = root.querySelector('.auth-backdrop'), closeButtons = root.querySelectorAll('[data-auth-close]'), message = root.querySelector('.auth-message'), form = root.querySelector('[data-auth-form]'), recoveryForm = root.querySelector('[data-auth-recovery-form]'), title = root.querySelector('#auth-title');
     document.body.append(backdrop, dialog);
     const subtitle = dialog.querySelector('[data-auth-subtitle]');
     const avatarVisual = avatar.querySelector('[data-auth-avatar-visual]');
+    const authName = user.querySelector('[data-auth-name]');
     let pendingOAuthMethod = null;
     let recoveryMode = false;
     const show = (open, recovery = false) => { recoveryMode = open && recovery; dialog.hidden = !open; backdrop.hidden = !open; form.hidden = recoveryMode; recoveryForm.hidden = !recoveryMode; if (subtitle) subtitle.hidden = recoveryMode; title.textContent = recoveryMode ? '设置新密码' : `登录 ${dialogBrand}`; if (open) (recoveryMode ? recoveryForm : form).querySelector('input')?.focus(); };
     const setMessage = (text, success = false) => { message.textContent = text; message.className = `auth-message${success ? ' success' : ''}`; };
     const friendlyError = error => { const original = error?.message || ''; const text = original.toLowerCase(); if (text.includes('invalid login credentials')) return '邮箱或密码不对；如果之前用 Google 登录过，请用 Google 登录或点“忘记密码”设置密码'; if (text.includes('user already registered')) return '这个邮箱已注册，请直接登录或点“忘记密码”'; if (text.includes('password') && (text.includes('6') || text.includes('short') || text.includes('weak'))) return '密码至少 6 位'; if (text.includes('email') && (text.includes('invalid') || text.includes('valid'))) return '邮箱格式不正确'; if (text.includes('rate limit') || text.includes('too many')) return '发信太频繁，请稍后再试'; return original; };
-    const closeDropdown = () => { dropdown.hidden = true; avatar.setAttribute('aria-expanded', 'false'); };
     const consumeRedirect = () => {
       const url = new URL(location.href);
       const requested = url.searchParams.get('redirect');
@@ -55,50 +62,36 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
       const current = `${url.pathname}${url.search}`;
       if (target !== current) location.replace(target);
     };
-    const avatarSrc = account => {
-      const values = [account?.user_metadata?.avatar_url, account?.user_metadata?.picture];
-      for (const identity of account?.identities || []) values.push(identity?.identity_data?.avatar_url, identity?.identity_data?.picture);
-      return values.find(value => typeof value === 'string' && /^https?:\/\//i.test(value.trim()))?.trim() || '';
-    };
-    const paintAvatar = account => {
-      const email = account?.email || '';
-      const name = account?.user_metadata?.full_name || account?.user_metadata?.name || email;
-      const initial = [...String(name).trim()][0]?.toUpperCase() || '?';
-      const src = avatarSrc(account);
-      const fallback = () => { avatarVisual.replaceChildren(); avatarVisual.textContent = initial; avatar.removeAttribute('data-avatar-src'); };
-      if (!src) { fallback(); return; }
-      const image = document.createElement('img');
-      image.alt = '';
-      image.loading = 'lazy';
-      image.referrerPolicy = 'no-referrer';
-      image.addEventListener('error', () => { if (image.isConnected) fallback(); }, { once: true });
-      image.src = src;
-      avatarVisual.replaceChildren(image);
-      avatar.dataset.avatarSrc = src;
-    };
     const AUTH_AVATAR_CACHE_KEY = 'fewgood:authAvatarCache';
-    const emitAuthState = (account, src = '') => {
-      const email = account?.email || '';
-      const name = account?.user_metadata?.full_name || account?.user_metadata?.name || email;
-      const initial = [...String(name).trim()][0]?.toUpperCase() || '?';
-      const detail = { signedIn: Boolean(account), email, name, initial, avatarSrc: src };
+    const paint = session => {
+      if (signal.aborted) return;
+      const { signedIn, email, name, initial, avatarSrc } = accountProfile(session?.user);
+      login.hidden = signedIn;
+      user.hidden = !signedIn;
+      authName.textContent = name;
+      const renderInitial = () => { avatarVisual.textContent = initial; };
+      if (avatarSrc) {
+        const image = document.createElement('img');
+        image.alt = '';
+        image.referrerPolicy = 'no-referrer';
+        image.addEventListener('error', () => { if (image.isConnected) renderInitial(); }, { once: true });
+        image.src = avatarSrc;
+        avatarVisual.replaceChildren(image);
+      } else renderInitial();
+      const detail = { signedIn, email, name, initial, avatarSrc };
       window.__fewgoodAuthState = detail;
       try {
-        if (detail.signedIn) localStorage.setItem(AUTH_AVATAR_CACHE_KEY, JSON.stringify(detail));
+        if (signedIn) localStorage.setItem(AUTH_AVATAR_CACHE_KEY, JSON.stringify({ signedIn, name, initial, avatarSrc }));
         else localStorage.removeItem(AUTH_AVATAR_CACHE_KEY);
       } catch {}
       document.dispatchEvent(new CustomEvent('fewgood:auth-change', { detail }));
     };
-    const paint = session => { const account = session?.user; const email = account?.email || ''; closeDropdown(); login.hidden = !!account; user.hidden = !account; if (account) { paintAvatar(account); user.querySelector('[data-auth-email]').textContent = email; emitAuthState(account, avatar.dataset.avatarSrc || avatarSrc(account)); } else { avatarVisual.replaceChildren(); avatar.removeAttribute('data-avatar-src'); user.querySelector('[data-auth-email]').textContent = ''; emitAuthState(null, ''); } };
     try {
       const cached = JSON.parse(localStorage.getItem(AUTH_AVATAR_CACHE_KEY) || 'null');
-      if (cached?.signedIn) window.__fewgoodAuthState = cached;
+      if (!window.__fewgoodAuthState && cached?.signedIn) window.__fewgoodAuthState = cached;
     } catch {}
-    document.addEventListener('fewgood:open-auth', () => show(true));
-    document.addEventListener('fewgood:signout', () => db.auth.signOut());
+    document.addEventListener('fewgood:open-auth', () => show(true), { signal });
     login.addEventListener('click', () => show(true)); closeButtons.forEach(button => button.addEventListener('click', () => show(false)));
-    document.addEventListener('keydown', event => { if (event.key !== 'Escape' || dropdown.hidden) return; closeDropdown(); avatar.focus(); event.preventDefault(); event.stopPropagation(); });
-    document.addEventListener('click', event => { if (!dropdown.hidden && !dropdown.contains(event.target) && !avatar.contains(event.target)) closeDropdown(); });
     form.addEventListener('submit', async event => { event.preventDefault(); const values = new FormData(event.currentTarget), email = values.get('email'), password = values.get('password'), mode = event.submitter?.dataset.authAction || 'login'; setMessage(''); const result = mode === 'login' ? await db.auth.signInWithPassword({ email, password }) : await db.auth.signUp({ email, password, options: { emailRedirectTo: emailRedirectTo() } }); if (result.error) { setMessage(friendlyError(result.error)); return; } if (mode === 'signup' && result.data?.user?.identities && result.data.user.identities.length === 0) { setMessage('这个邮箱已注册，请直接登录或点“忘记密码”'); return; } track(mode === 'login' ? 'login' : 'signup', { method: 'password' }); if (result.data?.session) { setMessage(mode === 'login' ? '登录成功' : '注册成功', true); show(false); } else if (mode === 'signup') setMessage('注册成功，请查收确认邮件', true); else { setMessage('登录成功', true); show(false); } });
     const passwordInput = dialog.querySelector('#auth-password'), passwordToggle = dialog.querySelector('[data-auth-password-toggle]');
     const paintPasswordVisibility = visible => { passwordInput.type = visible ? 'text' : 'password'; passwordToggle.setAttribute('aria-pressed', String(visible)); passwordToggle.setAttribute('aria-label', visible ? '隐藏密码' : '显示密码'); };
@@ -106,9 +99,9 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
     dialog.querySelector('[data-auth-forgot]').addEventListener('click', async () => { const email = dialog.querySelector('[name=email]').value.trim(); if (!email) { setMessage('请先填写邮箱'); return; } const { error } = await db.auth.resetPasswordForEmail(email, { redirectTo: new URL(import.meta.env.BASE_URL, location.origin).href }); if (error) setMessage(friendlyError(error)); else setMessage('重置密码邮件已发送，请去邮箱点击链接', true); });
     recoveryForm.addEventListener('submit', async event => { event.preventDefault(); const values = new FormData(event.currentTarget), password = values.get('new-password'), confirm = values.get('confirm-password'); if (password !== confirm) { setMessage('两次输入的密码不一致'); return; } const { error } = await db.auth.updateUser({ password }); if (error) { setMessage(friendlyError(error)); return; } setMessage('密码已更新', true); setTimeout(() => show(false), 700); });
     dialog.querySelectorAll('[data-auth-oauth]').forEach(button => button.addEventListener('click', async () => { setMessage(''); pendingOAuthMethod = button.dataset.authOauth; try { const { data, error } = await db.auth.signInWithOAuth({ provider: button.dataset.authOauth, options: { redirectTo: emailRedirectTo(), skipBrowserRedirect: true } }); if (error || !data?.url) { setMessage(friendlyError(error || new Error('暂时无法打开 Google 登录，请稍后重试'))); return; } location.assign(data.url); } catch (error) { setMessage(friendlyError(error)); } }));
-    avatar.addEventListener('click', () => { dropdown.hidden = !dropdown.hidden; avatar.setAttribute('aria-expanded', String(!dropdown.hidden)); });
-    root.querySelector('[data-auth-signout]').addEventListener('click', () => db.auth.signOut());
-    try { startSync(); } catch (error) { console.warn('Auth sync failed to start', error); }
-    db.auth.getSession().then(({ data }) => { paint(data.session); if (data.session) { identify(data.session.user.id); consumeRedirect(); } }); db.auth.onAuthStateChange((event, session) => { paint(session); if (event === 'PASSWORD_RECOVERY') show(true, true); if (session) { identify(session.user.id); if (event === 'SIGNED_IN') { consumeRedirect(); if (pendingOAuthMethod) { track('login', { method: pendingOAuthMethod }); pendingOAuthMethod = null; } } } if (event === 'SIGNED_OUT') reset(); });
+    try { if (!syncStarted) { startSync(); syncStarted = true; } } catch (error) { console.warn('Auth sync failed to start', error); }
+    db.auth.getSession().then(({ data }) => { paint(data.session); if (!signal.aborted && data.session) { identify(data.session.user.id); consumeRedirect(); } }); const { data: { subscription } } = db.auth.onAuthStateChange((event, session) => { paint(session); if (event === 'PASSWORD_RECOVERY') show(true, true); if (session) { identify(session.user.id); if (event === 'SIGNED_IN') { consumeRedirect(); if (pendingOAuthMethod) { track('login', { method: pendingOAuthMethod }); pendingOAuthMethod = null; } } } if (event === 'SIGNED_OUT') reset(); });
+    signal.addEventListener('abort', () => subscription.unsubscribe(), { once: true });
   }
+  });
 </script>

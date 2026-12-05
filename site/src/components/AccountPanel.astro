@@ -1,0 +1,90 @@
+---
+---
+<dialog class="account-panel" aria-labelledby="account-panel-title" data-account-panel>
+  <div class="account-panel-head">
+    <h2 id="account-panel-title" data-account-heading>账号</h2>
+    <form method="dialog"><button type="submit" class="account-panel-close" aria-label="关闭账号菜单" autofocus>×</button></form>
+  </div>
+  <p class="account-panel-identity"><strong data-account-name></strong><small data-account-email></small></p>
+  <button type="button" class="account-panel-row" data-account-manage>管理账号 <span aria-hidden="true">›</span></button>
+  <section data-account-management hidden>
+    <button type="button" class="account-panel-row" data-account-back>‹ 返回账号</button>
+    <button type="button" class="account-panel-row account-panel-signout" data-account-signout>退出登录</button>
+    <p class="auth-message" data-account-message aria-live="polite"></p>
+  </section>
+</dialog>
+<script>
+  import { onPage } from '../scripts/page-lifecycle.js';
+  import { getSupabase } from '../scripts/supabase.js';
+
+  onPage(signal => {
+    const panel = document.querySelector('[data-account-panel]');
+    if (!panel) return;
+    const heading = panel.querySelector('[data-account-heading]');
+    const manage = panel.querySelector('[data-account-manage]');
+    const management = panel.querySelector('[data-account-management]');
+    const back = panel.querySelector('[data-account-back]');
+    const signout = panel.querySelector('[data-account-signout]');
+    const message = panel.querySelector('[data-account-message]');
+    const showManagement = visible => {
+      heading.textContent = visible ? '管理账号' : '账号';
+      manage.hidden = visible;
+      management.hidden = !visible;
+      message.textContent = '';
+    };
+    document.addEventListener('click', event => {
+      const trigger = event.target.closest?.('[data-account-open]');
+      const account = window.__fewgoodAuthState;
+      if (!trigger || !account?.signedIn || panel.open) return;
+      panel.querySelector('[data-account-name]').textContent = account.name;
+      panel.querySelector('[data-account-email]').textContent = account.email;
+      showManagement(false);
+      panel.showModal();
+    }, { signal });
+    document.addEventListener('fewgood:auth-change', event => {
+      if (!event.detail?.signedIn && panel.open) panel.close();
+    }, { signal });
+    panel.addEventListener('close', () => { panel.querySelector('[data-account-email]').textContent = ''; });
+    manage.addEventListener('click', () => { showManagement(true); back.focus(); });
+    back.addEventListener('click', () => { showManagement(false); manage.focus(); });
+    signout.addEventListener('click', async () => {
+      if (signout.disabled) return;
+      const db = getSupabase();
+      if (!db) return;
+      signout.disabled = true;
+      try {
+        const { error } = await db.auth.signOut();
+        if (error) throw error;
+        if (panel.open) panel.close();
+      } catch {
+        message.textContent = '暂时无法退出登录，请重试。';
+      } finally {
+        signout.disabled = false;
+      }
+    });
+  });
+</script>
+<style>
+  .account-panel {
+    width: min(380px, calc(100vw - 28px));
+    max-height: calc(100dvh - 28px);
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--surface);
+    color: var(--ink);
+    box-shadow: var(--shadow);
+  }
+  .account-panel::backdrop { background: #14130f66; }
+  .account-panel-head { display: flex; align-items: center; justify-content: space-between; }
+  .account-panel-head h2 { margin: 0; font: 700 21px var(--serif); }
+  .account-panel button { color: inherit; font: inherit; cursor: pointer; }
+  .account-panel-close { background: var(--chip); border: 0; border-radius: 50%; width: 38px; height: 38px; }
+  .account-panel-identity { display: grid; margin: 12px 0; gap: 4px; overflow-wrap: anywhere; }
+  .account-panel-identity small { color: var(--muted); }
+  .account-panel-row { display: flex; width: 100%; justify-content: space-between; padding: 12px 0; background: transparent; border: 0; border-top: 1px solid var(--line); }
+  .account-panel-row:hover { color: var(--accent); }
+  .account-panel-row[hidden], .account-panel [hidden] { display: none; }
+  .account-panel-signout { font-weight: 700; }
+  [data-account-message]:empty { display: none; }
+</style>

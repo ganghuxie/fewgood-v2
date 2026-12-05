@@ -16,6 +16,7 @@ import channelsData from '../../data/channels.json';
 import { videoUrl } from '../../lib/pagination.mjs';
 import Layout from '../../components/Layout.astro';
 import ChannelAvatar from '../../components/ChannelAvatar.astro';
+import '../../styles/watch.css';
 import { SITE_NAME } from '../../lib/brand.mjs';
 import { heroThumbFor, humanizeRecommendSpan, shouldShowWhy, thumbFor } from '../../lib/format.mjs';
 import { formatSourceBadge } from '../../lib/source-badge.mjs';
@@ -79,23 +80,11 @@ const subscriberLabelFor = video => { const count = channelFor(video)?.subscribe
 const channelUrl = video => video.channel_id ? `${base.replace(/\/$/, '')}/channel/${video.channel_id}/` : undefined;
 const zhFor = (section, video) => (zhData.videos || {})[video.id] || null;
 const isCommunity = (section, video) => section === 'community' || (section === 'picks' && video.source === 'community');
-const titleFor = (section, video) => zhFor(section, video)?.title_zh || video.title;
+const titleFor = (section, video) => zhFor(section, video)?.title_zh
+  || (section === 'tutorials' && !/\p{Script=Han}/u.test(video.title || '') ? '暂无中文标题' : video.title);
 const bannedWhyGood = /本周新片|近30天播放|近 30 天同类|播放第/;
 const humanWhyGood = value => { const text = String(value || '').trim(); return text && !bannedWhyGood.test(text) ? text : ''; };
 const beijingDate = value => { if (!value) return ''; const date = new Date(value); if (Number.isNaN(date.getTime())) return ''; const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(date); const part = type => parts.find(item => item.type === type)?.value || ''; return `${part('year')}-${part('month')}-${part('day')}`; };
-const metaLine = (section, video) => {
-  const span = humanizeRecommendSpan(video.span_days);
-  const rec = Number(video.recommenders) || 0;
-  const lobstersScore = Number(video.lobsters_score) || 0;
-  const communityParts = [];
-  if (rec > 0) communityParts.push(`${rec}人推荐`);
-  if (lobstersScore > 0) communityParts.push(`Lobste.rs ${lobstersScore}赞`);
-  if (span) communityParts.push(span);
-  const body = isCommunity(section, video)
-    ? (communityParts.join(' · ') || formatCompactViews(video.view_count))
-    : formatCompactViews(video.view_count);
-  return [beijingDate(video.published_at), body, formatDurationWithTier(video.duration_seconds)].filter(Boolean).join(' · ');
-};
 const whyTextFor = (section, video) => {
   if (shouldShowWhy(video)) return `${video.pick_source ? `${video.pick_source} · ` : ''}${video.why_good}`;
   if (isCommunity(section, video)) {
@@ -124,16 +113,26 @@ const relatedSourceVideos = (section, video) => {
   }
   return feeds[section]?.videos || [];
 };
-const relatedFor = (section, video) => relatedSourceVideos(section, video).filter(v => v.id !== video.id).slice(0, 6).map(item => withLocalMedia(item, basePrefix)).map(v => ({ id: v.id, title: zhFor(section, v)?.title_zh || v.title, channel: v.channel, thumb: thumbFor(v), url: videoUrl(section, v.id, base) }));
 const primary = localizedEntries[0];
 const primaryZh = zhFor(primary.section, primary.video);
-const displayTitle = primaryZh?.title_zh || primary.video.title;
+const displayTitle = titleFor(primary.section, primary.video);
 const shareDescription = primaryZh?.blurb_zh || humanWhyGood(primary.video.why_good) || 'fewgood. 上的一条长视频';
 const shareImage = heroThumbFor(primary.video);
+const actionIcons = {
+  favorites: '<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9z"/>',
+  share: '<path d="m13 4 8 7-8 7v-4c-4.5 0-7.5 1-10 5 0-7 3.5-10 10-10z"/>',
+  watchLater: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  subtitles: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 10a2 2 0 1 0 0 4m7-4a2 2 0 1 0 0 4"/>',
+};
 ---
 <Layout title={`${displayTitle} · ${SITE_NAME}`} active={primary.section} description={shareDescription} ogTitle={displayTitle} ogDescription={shareDescription} ogImage={shareImage} immersive={true}>
 {localizedEntries.map(({ section, video }) => {
   const zh = zhFor(section, video);
+  const foreignVideo = isForeignLanguageVideo(video);
+  const tutorial = section === 'tutorials';
+  const title = titleFor(section, video);
+  const chineseTitle = tutorial ? title : (zh?.title_zh || (!foreignVideo && /\p{Script=Han}/u.test(video.title) ? video.title : '暂无中文标题'));
   const blurb = cleanBlurb(zh?.blurb_zh);
   const whyText = whyTextFor(section, video);
   const takeaway = !whyText && zh?.one_line_takeaway && zh.one_line_takeaway !== blurb ? `一句话收获：${zh.one_line_takeaway}` : '';
@@ -141,27 +140,27 @@ const shareImage = heroThumbFor(primary.video);
   const views = buildCommunityViews(video, zh);
   const hasOutline = outline.items.length > 0;
   const hasViews = views.items.length > 0;
-  const foreignVideo = isForeignLanguageVideo(video);
   const tierLabel = formatDurationWithTier(video.duration_seconds);
   const tierKey = durationTierKey(video.duration_seconds);
   const tierName = durationTier(video.duration_seconds);
   const communityRec = isCommunity(section, video) && Number(video.recommenders) > 0;
   const sourceBadge = formatSourceBadge(video, { isCommunity: isCommunity(section, video) });
   const posterBlurb = blurb || cleanBlurb(zh?.one_line_takeaway) || humanWhyGood(video.why_good) || '';
+  const readingId = `watch-reading-${section}`;
   return (
-    <section class="detail" data-source={section} data-video-json={JSON.stringify(snapshot(video))} data-next-json={JSON.stringify(relatedFor(section, video))}>
+    <section class="detail" data-source={section} hidden={section !== primary.section} data-video-json={JSON.stringify(snapshot(video))}>
       <div class="detail-workspace">
         <div class="detail-main">
           <div class="detail-expand-bar" data-reading-expand-bar hidden>
-            <button type="button" class="reading-expand-btn" data-reading-expand>展开导读与看点</button>
+            <button type="button" class="reading-expand-btn" data-reading-expand aria-controls={readingId} aria-expanded="false">展开导读与看点</button>
           </div>
-          <div class="player player-placeholder" data-player-id={`player-${section}`} data-player-title={video.title}>
+          <div class="player watch-stage" data-watch-stage data-video-id={video.id}>
             <img class="player-poster" src={heroThumbFor(video)} data-thumb-id={video.id} referrerpolicy="no-referrer" alt=""/>
-            <button class="player-play" type="button" data-player-load data-video-id={video.id} aria-label={`播放 ${video.title}`}>▶ 播放</button>
+            <button class="player-play" type="button" data-player-load aria-label={'播放 ' + title}>▶ 播放</button>
           </div>
           {foreignVideo && (
-            <aside class="subtitle-hint" data-subtitle-widget aria-label="中文字幕开启指引">
-              <div class="subtitle-hint-bar" data-subtitle-banner>
+            <aside class="subtitle-hint watch-desktop-only" data-subtitle-widget aria-label="中文字幕开启指引">
+              <div class="subtitle-hint-bar">
                 <span class="subtitle-hint-copy">英文原片 · 未自动显示中文字幕？</span>
                 <div class="subtitle-hint-actions">
                   <button type="button" class="subtitle-hint-btn" data-subtitle-toggle aria-expanded="false">查看 3 步开启指引</button>
@@ -169,122 +168,170 @@ const shareImage = heroThumbFor(primary.video);
                 </div>
               </div>
               <ol class="subtitle-hint-steps" data-subtitle-steps hidden>
-                <li>点击播放器右下角「字幕 CC」开启原片英文字幕。</li>
-                <li>点击旁边的「设置 ⚙」→「字幕」→「自动翻译」。</li>
-                <li>选择「中文（简体）」即可同步中文字幕。</li>
+                <li>点击播放器的「字幕 CC」开启原片字幕。</li>
+                <li>点击「设置」→「字幕」→「自动翻译」。</li>
+                <li>选择「中文（简体）」。</li>
               </ol>
             </aside>
           )}
-          <div class="detail-header">
-            <h1>{titleFor(section, video)}</h1>
-            {section === 'picks' && video.community_classic && <p class="community-classic-row"><span class="community-classic-badge">社区经典</span></p>}
-            {zh?.title_zh && <p class="original-title">{video.title}</p>}
-            {section === 'tutorials' && <div class="tutorial-detail" set:html={renderTutorialDetailHtml({ ...video, zh })} />}
-            <div class="owner-row">
-              <div class="owner">
-                <a class="owner-avatar" href={channelUrl(video)}>{channelFor(video) ? <ChannelAvatar channel={channelFor(video)} name={video.channel} /> : <ChannelAvatar name={video.channel} />}</a>
-                <div class="owner-info">
-                  <a class="owner-name" href={channelUrl(video)}>{video.channel}</a>
-                  {subscriberLabelFor(video) && <span class="subscriber-count">{subscriberLabelFor(video)}</span>}
-                </div>
+          <div class="watch-info">
+            <h1>{chineseTitle === title ? title : <><span class="watch-desktop-only">{video.title}</span><span class="watch-mobile-only">{chineseTitle}</span></>}</h1>
+            {!tutorial && foreignVideo && zh?.title_zh && <p class="original-title watch-desktop-only">{video.title}</p>}
+            <div class="watch-meta">
+              <a href={channelUrl(video)}>{video.channel}</a>
+              {formatCompactViews(video.view_count) && <span>· {formatCompactViews(video.view_count)}</span>}
+              {beijingDate(video.published_at) && <time datetime={video.published_at}>· {beijingDate(video.published_at)}</time>}
+              <button type="button" class="watch-mobile-only" data-watch-more aria-haspopup="dialog">更多</button>
+            </div>
+            <div class="watch-controls">
+              <a class="owner-avatar" href={channelUrl(video)} aria-label={video.channel}><ChannelAvatar channel={channelFor(video)} name={video.channel} /></a>
+              {video.channel_id && <button type="button" class="subscribe-btn" data-follow-channel data-channel={video.channel_id}>关注</button>}
+              <div class="watch-actions">
+                <button type="button" data-library-toggle="favorites" aria-pressed="false" aria-label="收藏" title="收藏"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.favorites}/><span class="watch-desktop-only" data-action-label>收藏</span></button>
+                <button type="button" data-share aria-label="分享" title="分享"
+                  data-share-id={video.id}
+                  data-share-title={title}
+                  data-share-blurb={posterBlurb}
+                  data-share-channel={video.channel}
+                  data-share-duration={video.duration_seconds > 0 ? tierLabel : ''}
+                  data-share-hn={communityRec ? String(video.recommenders) : ''}
+                  data-share-thumb={heroThumbFor(video)}
+                ><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.share}/><span class="watch-desktop-only">分享</span></button>
+                <button type="button" data-library-toggle="watchLater" aria-pressed="false" aria-label="稍后观看" title="稍后观看">
+                  <svg class="watch-later-clock" viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.watchLater}/>
+                  <svg class="watch-later-check" viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.check}/>
+                  <span class="watch-desktop-only" data-action-label>稍后观看</span>
+                </button>
+                <button type="button" class="watch-mobile-only" data-subtitle-open aria-haspopup="dialog" aria-label="字幕指引" title="字幕指引"><svg viewBox="0 0 24 24" aria-hidden="true" set:html={actionIcons.subtitles}/></button>
+                {foreignVideo && <button type="button" class="watch-desktop-only" data-subtitle-reopen hidden>字幕指引</button>}
+
               </div>
-              <button class="subscribe-btn" data-follow-channel data-channel={video.channel_id} data-channel-name={video.channel}>关注</button>
             </div>
-            <p class="meta">{metaLine(section, video)} · <a class="yt-open" href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">在 YouTube 打开</a></p>
-            <div class="actions">
-              <button data-library-toggle="favorites" data-id={video.id}>☆ 收藏</button>
-              <button data-library-toggle="watchLater" data-id={video.id}>◷ 稍后再看</button>
-              <button
-                class="share-btn"
-                type="button"
-                data-share
-                data-share-id={video.id}
-                data-share-title={titleFor(section, video)}
-                data-share-blurb={posterBlurb}
-                data-share-channel={video.channel}
-                data-share-duration={video.duration_seconds > 0 ? tierLabel : ''}
-                data-share-hn={communityRec ? String(video.recommenders) : ''}
-                data-share-thumb={heroThumbFor(video)}
-              >分享</button>
-              {foreignVideo && <button type="button" class="subtitle-reopen-btn" data-subtitle-reopen hidden>字幕指引</button>}
-            </div>
+            <a class="yt-open watch-source watch-desktop-only" href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">在 YouTube 打开 ↗</a>
           </div>
         </div>
 
-        <aside class="detail-reading" aria-label="观看前精读">
-          <div class="reading-brief">
-            <div class="reading-kicker">
-              <span class="reading-kicker-label">观看前导读</span>
-              {video.duration_seconds > 0 && <span class="reading-pill reading-pill-duration" data-tier={tierKey} aria-label={tierLabel}><span class="duration-clock">{formatClock(video.duration_seconds)}</span><span class="duration-tier">{tierName}</span></span>}
-              {sourceBadge && <span class={`reading-pill ${sourceBadge.kind === 'origin' ? 'reading-pill-source' : 'reading-pill-hn'}`}>{sourceBadge.text}</span>}
-              <button type="button" class="reading-collapse-btn" data-reading-collapse aria-expanded="true" title="收起导读栏，放大播放器">收起导读</button>
-            </div>
-            {blurb
-              ? <p class="reading-blurb">{blurb}</p>
-              : !(whyText || takeaway) && <p class="reading-blurb reading-blurb-muted">可先浏览下方{hasOutline ? '目录' : '信息'}判断是否值得投入时间，再点击播放。</p>}
-            {(whyText || takeaway) && <p class="why-good-detail">{whyText || takeaway}</p>}
-          </div>
-
-          {hasOutline && hasViews ? (
-            <div class="reading-tabs" role="tablist" aria-label="精读切换" data-reading-tabs>
-              <button type="button" class="reading-tab" role="tab" aria-selected="true" data-reading-tab="outline">{outline.label} ({outline.items.length})</button>
-              <button type="button" class="reading-tab" role="tab" aria-selected="false" tabindex="-1" data-reading-tab="views">{views.label} ({views.items.length})</button>
-            </div>
-          ) : (hasOutline || hasViews) && (
-            <h2 class="reading-panel-title">{hasOutline ? `${outline.label} (${outline.items.length})` : `${views.label} (${views.items.length})`}</h2>
-          )}
-
-          <div class="reading-body">
-            {hasOutline && (
-              <div class="reading-panel" role="tabpanel" data-reading-panel="outline">
-                {outline.mode === 'chapters' && <p class="outline-caption">自动提取自原片章节 · 点击任意时间点直跳播放</p>}
-                <ul class="outline-list">
-                  {outline.items.map(item => (
-                    <li>
-                      {item.start !== null ? (
-                        <button type="button" class="seek outline-item" data-seek={item.start} data-video-id={video.id}>
-                          <span class="outline-time">{formatClock(item.start)}</span>
-                          <span class="outline-text">{item.text}</span>
-                        </button>
-                      ) : (
-                        <span class="outline-item outline-item-static">
-                          <span class="outline-text">{item.text}</span>
-                        </span>
-                      )}
-                    </li>
-                  ))}
-                </ul>
+        <div class="watch-reading-column watch-desktop-only" data-reading-column>
+          <aside class="detail-reading" id={readingId} data-watch-reading aria-label="观看前精读">
+            <div class="reading-brief">
+              <div class="reading-kicker">
+                <span class="reading-kicker-label"><span class="watch-desktop-only">观看前导读</span><span class="watch-mobile-only">作品导读</span></span>
+                {video.duration_seconds > 0 && <span class="reading-pill reading-pill-duration" data-tier={tierKey} aria-label={tierLabel}><span class="duration-clock">{formatClock(video.duration_seconds)}</span><span class="duration-tier">{tierName}</span></span>}
+                {sourceBadge && <span class={`reading-pill ${sourceBadge.kind === 'origin' ? 'reading-pill-source' : 'reading-pill-hn'}`}>{sourceBadge.text}</span>}
+                <button type="button" class="reading-collapse-btn watch-desktop-only" data-reading-collapse aria-controls={readingId} aria-expanded="true">收起导读</button>
               </div>
+              {blurb
+                ? <p class="reading-blurb">{blurb}</p>
+                : !(whyText || takeaway) && <p class="reading-blurb reading-blurb-muted">暂无作品简介。</p>}
+              {(whyText || takeaway) && <p class="why-good-detail">{whyText || takeaway}</p>}
+              {tutorial && <Fragment set:html={renderTutorialDetailHtml(video)} />}
+            </div>
+
+            {hasOutline && hasViews ? (
+              <div class="reading-tabs" role="tablist" aria-label="精读切换" data-reading-tabs>
+                <button type="button" class="reading-tab" role="tab" aria-selected="true" data-reading-tab="outline">{outline.label} ({outline.items.length})</button>
+                <button type="button" class="reading-tab" role="tab" aria-selected="false" tabindex="-1" data-reading-tab="views">{views.label} ({views.items.length})</button>
+              </div>
+            ) : (hasOutline || hasViews) && (
+              <h2 class="reading-panel-title">{hasOutline ? `${outline.label} (${outline.items.length})` : `${views.label} (${views.items.length})`}</h2>
             )}
 
-            {hasViews && (
-              <div class="reading-panel" role="tabpanel" data-reading-panel="views" hidden={hasOutline}>
-                <div class="comment-list">
-                  {views.items.map(item => (
-                    <article class={`comment ${item.isLong ? 'is-collapsible' : ''}`}>
-                      <p class="comment-body">{item.text}</p>
-                      {item.isLong && <button type="button" class="comment-toggle" data-comment-toggle aria-expanded="false">展开全文</button>}
-                      <small>
-                        {item.meta}
-                        {item.url && <> · <a href={item.url} target="_blank" rel="noopener noreferrer">{item.sourceLabel || 'HN 原帖 ↗'}</a></>}
-                      </small>
-                    </article>
-                  ))}
+            <div class="reading-body">
+              {hasOutline && (
+                <div class="reading-panel" role="tabpanel" data-reading-panel="outline">
+                  {outline.mode === 'chapters' && <p class="outline-caption">自动提取自原片章节 · 点击任意时间点直跳播放</p>}
+                  <ul class="outline-list">
+                    {outline.items.map(item => (
+                      <li>
+                        {item.start !== null ? (
+                          <button type="button" class="seek outline-item" data-seek={item.start} data-video-id={video.id}>
+                            <span class="outline-time">{formatClock(item.start)}</span>
+                            <span class="outline-text">{item.text}</span>
+                          </button>
+                        ) : (
+                          <span class="outline-item outline-item-static">
+                            <span class="outline-text">{item.text}</span>
+                          </span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-              </div>
-            )}
+              )}
 
-            {!hasOutline && !hasViews && (
-              <p class="reading-empty">该视频暂无分段看点或社区摘录，可先参考上方导读直接播放。</p>
-            )}
-          </div>
-        </aside>
+              {hasViews && (
+                <div class="reading-panel" role="tabpanel" data-reading-panel="views" hidden={hasOutline}>
+                  <div class="comment-list">
+                    {views.items.map(item => (
+                      <article class={`comment ${item.isLong ? 'is-collapsible' : ''}`}>
+                        <p class="comment-body">{item.text}</p>
+                        {item.isLong && <button type="button" class="comment-toggle" data-comment-toggle aria-expanded="false">展开全文</button>}
+                        <small>
+                          {item.meta}
+                          {item.url && <> · <a href={item.url} target="_blank" rel="noopener noreferrer">{item.sourceLabel || 'HN 原帖 ↗'}</a></>}
+                        </small>
+                      </article>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {!hasOutline && !hasViews && (
+                <p class="reading-empty">该视频暂无分段看点或社区摘录，可先参考上方导读直接播放。</p>
+              )}
+            </div>
+
+          </aside>
+        </div>
       </div>
+
+      <dialog class="watch-sheet" data-watch-sheet aria-labelledby={'watch-title-' + section}>
+        <div class="watch-sheet-head">
+          <h2 id={'watch-title-' + section}>{title}</h2>
+          <form method="dialog"><button type="submit" class="watch-sheet-x" aria-label="关闭详情" autofocus>×</button></form>
+        </div>
+        <div class="watch-sheet-scroll">
+          <div class="watch-owner">
+            <a class="owner-avatar" href={channelUrl(video)}><ChannelAvatar channel={channelFor(video)} name={video.channel} /></a>
+            <div><a class="owner-name" href={channelUrl(video)}>{video.channel}</a>
+            {subscriberLabelFor(video) && <small class="subscriber-count">{subscriberLabelFor(video)}</small>}</div>
+          </div>
+          <dl class="watch-stats">
+            {formatCompactViews(video.view_count) && <div><dt>观看次数</dt><dd>{formatCompactViews(video.view_count)}</dd></div>}
+            {beijingDate(video.published_at) && <div><dt>发布日期</dt><dd><time datetime={video.published_at}>{beijingDate(video.published_at)}</time></dd></div>}
+          </dl>
+          <div data-reading-sheet-slot></div>
+          <a class="yt-open watch-source" href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noopener noreferrer">在 YouTube 打开 ↗</a>
+        </div>
+      </dialog>
+
+      <dialog class="watch-sheet" data-subtitle-sheet aria-labelledby={'subtitle-title-' + section}>
+        <div class="watch-sheet-head">
+          <h2 id={'subtitle-title-' + section}>字幕指引</h2>
+          <form method="dialog"><button type="submit" class="watch-sheet-x" aria-label="关闭字幕指引" autofocus>×</button></form>
+        </div>
+        <div class="watch-sheet-scroll">
+          <ol class="watch-subtitle-steps">
+            <li>点击播放器的「字幕 CC」开启原片字幕。</li>
+            <li>点击「设置」→「字幕」→「自动翻译」。</li>
+            <li>选择「中文（简体）」。</li>
+          </ol>
+        </div>
+      </dialog>
 
       <section class="related">
         <h2>{section === 'picks' ? '其他精选' : '同类视频'}</h2>
         <div class="related-grid">
-          {relatedSourceVideos(section, video).filter(v => v.id !== video.id).slice(0, 6).map(item => withLocalMedia(item, basePrefix)).map(v => <a href={videoUrl(section, v.id, base)}><img loading="lazy" src={thumbFor(v)} data-thumb-id={v.id} alt=""/><span><b>{zhFor(section, v)?.title_zh || v.title}</b><small>{v.channel}</small></span></a>)}
+          {[...new Map([...relatedSourceVideos(section, video), ...picks.videos].map(item => [item.id, item])).values()]
+            .filter(item => item.id !== video.id).slice(0, 6).map(item => withLocalMedia(item, basePrefix)).map(v => (
+              <a href={videoUrl(section, v.id, base)}>
+                <div class="watch-related-thumb">
+                  <img loading="lazy" src={thumbFor(v)} data-thumb-id={v.id} alt=""/>
+                  {v.duration_seconds > 0 && <span class="watch-related-duration">{formatClock(v.duration_seconds)}</span>}
+                </div>
+                <span><b>{titleFor(section, v)}</b><small>{v.channel}</small></span>
+              </a>
+            ))}
         </div>
       </section>
     </section>
@@ -292,32 +339,7 @@ const shareImage = heroThumbFor(primary.video);
 })}
 </Layout>
 <script>
- import { KEYS, addHistory, has, toggleChannel, toggleFavorite, toggleVideo } from '../../scripts/library.js';
- import { initShareModal } from '../../scripts/share-modal.js';
- import { track } from '../../scripts/analytics.js';
- import { focusPlayerAndHighlight, initDetailFlow } from '../../scripts/detail-flow.js';
- const source = new URLSearchParams(location.search).get('from'); const fromTopicId = source?.startsWith('topic:') ? source.slice('topic:'.length) : null; const sections = [...document.querySelectorAll('[data-source]')]; const selected = sections.some(el => el.dataset.source === source) ? source : sections[0]?.dataset.source; sections.forEach(el => el.hidden = el.dataset.source !== selected);
- const labels = { favorites: ['☆ 收藏', '★ 已收藏'], watchLater: ['◷ 稍后再看', '◷ 已加入稍后再看'] };
- const snapshotFor = button => JSON.parse(button.closest('[data-video-json]').dataset.videoJson);
- const paint = button => { const key = button.dataset.libraryToggle, id = button.dataset.id; button.textContent = labels[key][has(KEYS[key], id) ? 1 : 0]; };
- document.querySelectorAll('[data-library-toggle]').forEach(button => { paint(button); button.addEventListener('click', () => { const key = button.dataset.libraryToggle; const snapshot = snapshotFor(button); if (key === 'favorites') toggleFavorite(snapshot, fromTopicId ? { from_topic_id: fromTopicId } : {}); else toggleVideo(KEYS[key], snapshot); paint(button); }); });
- initShareModal();
- initDetailFlow(document);
- document.querySelectorAll('[data-follow-channel]').forEach(button => { if (!button.dataset.channel) { button.hidden = true; return; } const paintFollow = () => { const following = has(KEYS.following, button.dataset.channel); button.textContent = following ? '已关注' : '关注'; button.classList.toggle('is-following', following); }; paintFollow(); button.addEventListener('click', () => { const snap = snapshotFor(button); toggleChannel({ id: snap.channelId, title: snap.channel, thumbnail: snap.avatar }); paintFollow(); }); });
- const activeDetail = () => sections.find(el => el.dataset.source === selected) || sections[0];
- const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
- const players = new Map();
- const STANDARD_EMBED_HOST = 'www.youtube.com';
- const embedSrc = (videoId, { start, autoplay } = {}) => { const params = new URLSearchParams({ rel: '0', playsinline: '1', enablejsapi: '1', hl: 'zh-CN', cc_load_policy: '1', cc_lang_pref: 'zh-Hans' }); if (start !== undefined && start !== null && start !== '') params.set('start', String(start)); if (autoplay) params.set('autoplay', '1'); return `https://${STANDARD_EMBED_HOST}/embed/${videoId}?${params}`; };
- const replacePlayer = detail => { const player = detail?.querySelector('.player'); if (!player || player.dataset.ended === '1') return; player.dataset.ended = '1'; const next = document.createElement('div'); next.className = 'next-videos'; const heading = document.createElement('h3'); heading.textContent = '接下来看这几条'; next.append(heading); const grid = document.createElement('div'); grid.className = 'next-grid'; const items = JSON.parse(detail.dataset.nextJson || '[]'); items.forEach(v => { const link = document.createElement('a'); link.href = v.url; link.innerHTML = `<img loading="lazy" src="${esc(v.thumb)}" data-thumb-id="${esc(v.id)}" alt=""><span><b>${esc(v.title)}</b><small>${esc(v.channel)}</small></span>`; grid.append(link); }); next.append(grid); player.replaceWith(next); players.delete(detail); track('player_ended', { video_id: detail?.dataset.source }); };
- window.__fewgoodPlayerEnded = () => replacePlayer(activeDetail());
- const loadPlayerApi = callback => { if (window.YT && window.YT.Player) { callback(); return; } if (window.__fewgoodApiReady) { window.__fewgoodApiReady.push(callback); return; } window.__fewgoodApiReady = [callback]; window.onYouTubeIframeAPIReady = () => { const queue = window.__fewgoodApiReady || []; window.__fewgoodApiReady = []; queue.forEach(fn => fn()); }; const tag = document.createElement('script'); tag.src = 'https://www.youtube.com/iframe_api'; document.head.append(tag); };
- const ensurePlayer = detail => { const frame = detail?.querySelector('.player iframe'); if (!frame || !frame.id || frame.dataset.attached === '1') return; frame.dataset.attached = '1'; loadPlayerApi(() => { if (!frame.isConnected || detail?.querySelector('.player iframe') !== frame || !window.YT || !window.YT.Player) return; players.set(detail, new YT.Player(frame.id, { events: { onStateChange: event => { if (event.data === 0) replacePlayer(detail); } } })); }); };
- const loadEmbed = (detail, videoId, { start, autoplay } = {}) => { const player = detail?.querySelector('.player'); if (!player || player.dataset.ended === '1') return; const oldPlayer = players.get(detail); players.delete(detail); oldPlayer?.destroy?.(); const frame = document.createElement('iframe'); frame.id = player.dataset.playerId; frame.width = '1280'; frame.height = '720'; frame.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;'; frame.src = embedSrc(videoId, { start, autoplay }); frame.title = player.dataset.playerTitle || 'YouTube 视频'; frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'; frame.allowFullscreen = true; player.replaceChildren(frame); ensurePlayer(detail); };
- document.querySelectorAll('[data-player-load]').forEach(button => button.addEventListener('click', () => { const detail = button.closest('.detail'); loadEmbed(detail, button.dataset.videoId, { autoplay: true }); track('play_embed', { video_id: button.dataset.videoId }); }));
- document.querySelectorAll('[data-seek]').forEach(button => button.addEventListener('click', () => { const detail = button.closest('.detail'); const seconds = Math.floor(Number(button.dataset.seek)); const player = players.get(detail); if (player && player.seekTo) { player.seekTo(seconds, true); player.playVideo(); } else loadEmbed(detail, button.dataset.videoId, { start: seconds, autoplay: true }); focusPlayerAndHighlight(detail, button); track('zh_highlight_click', { video_id: button.dataset.videoId, t: seconds }); track('play_embed', { video_id: button.dataset.videoId }); }));
- if (sections[0]) addHistory(snapshotFor(sections[0].querySelector('[data-library-toggle]')));
+  import { initWatchDetail } from '../../scripts/watch-detail.js';
+  import { onPage } from '../../scripts/page-lifecycle.js';
+  onPage(initWatchDetail);
 </script>
-<style>
-.detail{max-width:1050px;margin:auto}.player{position:relative;width:100%;aspect-ratio:16/9;background:#0f0f0f;border-radius:12px;overflow:hidden}.player iframe,.player-poster{position:absolute;inset:0;border:0;width:100%;height:100%;display:block}.player-poster{object-fit:cover;z-index:1}.player-play{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:2;min-width:96px;height:44px;padding:0 22px;border:1px solid #ffffff38;border-radius:22px;background:#0f0f0fd9;backdrop-filter:blur(6px);color:#fff;font:inherit;font-weight:600;cursor:pointer;box-shadow:0 6px 20px #0000004d}.player-play:hover{background:#0f0f0f}.player-play:focus-visible{outline:2px solid #fff;outline-offset:3px}h1{font-size:22px;margin:16px 0 4px}.community-classic-row{margin:0 0 6px}.original-title{margin:0 0 8px;color:#606060;font-size:14px;line-height:1.4}.owner-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 8px}.owner{display:flex;align-items:center;gap:12px;min-width:0}.owner-avatar,.owner-name{color:#0f0f0f;text-decoration:none}.owner-avatar .channel-avatar-wrap,.owner-avatar .channel-avatar{width:40px;height:40px;display:block}.owner-info{display:flex;flex-direction:column;gap:2px}.owner-name{font-size:16px;font-weight:500}.subscriber-count{font-size:13px;color:#606060}.subscribe-btn{height:36px;padding:0 16px;border:0;border-radius:18px;background:#0f0f0f;color:#fff;font-weight:500;cursor:pointer;white-space:nowrap}.subscribe-btn.is-following{background:#f2f2f2;color:#0f0f0f}.meta{color:#606060;font-size:14px;margin:0}.yt-open{color:#606060;text-decoration:none}.yt-open:hover{color:#065fd4}.why-good-detail{margin:8px 0 0;color:#065fd4;font-size:14px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 30px}.actions button{display:inline-flex;align-items:center;justify-content:center;height:36px;border:0;border-radius:18px;background:#f2f2f2;padding:0 14px;line-height:1;font-weight:600;text-decoration:none;color:#0f0f0f;font-size:14px;cursor:pointer}.seek{border:0;background:none;padding:0;color:#065fd4;cursor:pointer;font:inherit;text-align:left}.comment{border-bottom:1px solid #eee;padding:10px 0}.comment p{margin:0 0 5px}.comment small{color:#606060}.next-videos{border-top:1px solid #e5e5e5;padding-top:20px;margin-bottom:24px}.next-videos h3{font-size:18px;margin:0 0 14px}.next-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.next-grid a{display:flex;gap:8px;text-decoration:none;color:inherit;font-size:13px}.next-grid img{width:120px;height:68px;object-fit:cover;border-radius:7px}.next-grid span{display:flex;flex-direction:column;gap:5px}.next-grid small{color:#606060}.related{border-top:1px solid #e5e5e5;padding-top:20px}.related h2{font-size:18px}.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.related-grid a{display:flex;gap:8px;text-decoration:none;color:inherit;font-size:13px}.related-grid img{width:120px;height:68px;object-fit:cover;border-radius:7px}.related-grid span{display:flex;flex-direction:column;gap:5px}.related-grid small{color:#606060}@media(max-width:700px){.related-grid,.next-grid{grid-template-columns:1fr}}
-</style>

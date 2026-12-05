@@ -54,7 +54,7 @@ const isExploreDefault = !isMeActive;
     <span class="mobile-bottom-label">我的</span>
   </a>
 </nav>
-<script is:inline>
+<script is:inline data-astro-rerun>
   (() => {
     try {
       const nav = document.querySelector('[data-mobile-bottom-nav]');
@@ -86,7 +86,21 @@ const isExploreDefault = !isMeActive;
 </script>
 
 <script>
+  import { onPage } from '../scripts/page-lifecycle.js';
+
+  onPage(signal => {
   const nav = document.querySelector('[data-mobile-bottom-nav]');
+  if (!nav) return;
+  const scrollPage = document.body.dataset.immersive === 'true' ||
+    document.querySelector('[data-explore-view], .video-grid, .search-page');
+  let previousY = Math.max(0, window.scrollY);
+  if (scrollPage) window.addEventListener('scroll', () => {
+    const y = Math.max(0, Math.min(window.scrollY, document.documentElement.scrollHeight - innerHeight));
+    if (y === previousY) return;
+    document.body.toggleAttribute('data-nav-hidden', y > previousY);
+    nav.inert = y > previousY;
+    previousY = y;
+  }, { passive: true, signal });
   const avatarHost = nav?.querySelector('[data-mobile-me-avatar]');
   const defaultSvg = '<svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6"/><path d="M5.2 19.8a7.2 7.2 0 0 1 13.6 0"/></svg>';
 
@@ -123,13 +137,17 @@ const isExploreDefault = !isMeActive;
   };
 
   if (window.__fewgoodAuthState) renderMeAvatar(window.__fewgoodAuthState);
-  document.addEventListener('fewgood:auth-change', event => renderMeAvatar(event.detail));
+  document.addEventListener('fewgood:auth-change', event => renderMeAvatar(event.detail), { signal });
+  });
 </script>
 
 <style is:global>
   .mobile-bottom-nav { display: none; }
   @media (max-width: 767px) {
-    body:not([data-immersive="true"]) .mobile-bottom-nav {
+    body { --mobile-nav-offset: 58px; }
+    body[data-nav-hidden] { --mobile-nav-offset: 0px; }
+    .mobile-bottom-nav {
+      transition: transform .16s ease;
       position: fixed;
       left: 0;
       right: 0;
@@ -145,6 +163,8 @@ const isExploreDefault = !isMeActive;
       -webkit-backdrop-filter: saturate(1.4) blur(12px);
       border-top: 1px solid var(--line, #d9d1bf);
     }
+    body[data-nav-hidden] .mobile-bottom-nav { transform: translateY(100%); }
+    @media (prefers-reduced-motion: reduce) { .mobile-bottom-nav { transition: none; } }
     .mobile-bottom-item {
       border: 0;
       background: transparent;
