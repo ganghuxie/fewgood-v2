@@ -46614,6 +46614,168 @@
       "youtube_comment_units": 0,
       "updated_at": "2026-11-30T04:26:55Z",
       "source_basis": "title+description"
+    },
+    "CODaDnHwe2M": {
+      "title_zh": "Grok Bot 入门工作坊：从单个 Bot 到协作团队",
+      "blurb_zh": "SpaceXSI 现场工程师带你把 Grok Bot 当队友用，并现场搭建一套多 Bot 协作演示。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "aEK0bvZDNFg": {
+      "title_zh": "Grok Bot 进阶：设计 Bot 并把工作流串起来",
+      "blurb_zh": "官方进阶课：像招人一样配置 Bot，再用技能、例程和交接把多个 Bot 连成工作流。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "MkVcHbviYOw": {
+      "title_zh": "Peter Yang：5 个立刻能用的 Grok Bot 场景",
+      "blurb_zh": "产品人 Peter Yang 手把手搭顾问、YouTube 调研、X 侦察、收件箱整理和出行管家五个实用 Bot。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "l6cr7gy5l9E": {
+      "title_zh": "用满 100+ 小时后：我每天还在用的 11 个 Grok Bot",
+      "blurb_zh": "在真实使用后沉淀的编排、工作与生活 Bot 组合，适合进阶配置参考。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "ifW-Aj9LOXQ": {
+      "title_zh": "Nat Eliason：从零搭起一整支 Grok Bot 团队",
+      "blurb_zh": "Founders School 的 Nat Eliason 讲解连接邮箱/日历、组建 AI 员工团队并把每个 Bot 用强。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "xBSLmwVTsRc": {
+      "title_zh": "Kevin Stratvert：Meta Muse 上手全流程",
+      "blurb_zh": "从注册、连接 Gmail/日历，到订餐厅、写邮件和设循环任务的初学者教程。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "1ruyEeWvEbY": {
+      "title_zh": "Allie K Miller：带小白从安装到完成第一批真实任务",
+      "blurb_zh": "AI 教育者带着零基础朋友完成安装，并当场完成订票、行程与省钱类任务演示。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "2ocXTWgzZk8": {
+      "title_zh": "Leslie Samuel：Meta AI Agent Muse 初学者指南",
+      "blurb_zh": "面向新手的 Meta Muse 使用指南，帮助理解这款会跨应用办事的个人 AI 代理。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "Lp3HxGLQBfk": {
+      "title_zh": "把 Meta Muse 配成真正的个人助理",
+      "blurb_zh": "用真实任务（找车、学校表格、家庭日历、订餐）演示如何正确设置和使用 Muse。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "px7XlbYgk7I": {
+      "title_zh": "OpenAI 官方：Codex 入门（CLI / IDE / AGENTS.md）",
+      "blurb_zh": "官方 onboarding：安装、登录、AGENTS.md、config、提示词习惯，以及 CLI 与 IDE 用法。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "7XzjQa8z0uc": {
+      "title_zh": "Kevin Stratvert：OpenAI Codex 逐步上手",
+      "blurb_zh": "用桌面端 Codex 从想法做出完整小项目的初学者教程，适合非硬核开发者也能跟。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "oBvuhcdSsuw": {
+      "title_zh": "Tech With Tim：一支视频吃透 Codex 常用能力",
+      "blurb_zh": "覆盖近期 Codex 变化与多数人没用到的能力，适合已经装好、想真正用深的开发者。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "o3CX_Y59_74": {
+      "title_zh": "freeCodeCamp：Codex 速成——构建并部署应用",
+      "blurb_zh": "从自动化、自定义技能到 Plan/Go 模式，边学边用 Codex 做出并部署一个完整小项目。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "6eBSHbLKuN0": {
+      "title_zh": "Anthropic 官方：30 分钟掌握 Claude Code",
+      "blurb_zh": "Claude Code 创建者 Boris 讲解环境设置、代码库问答、先计划再改动，以及可验证的工作流。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "gv0WHhKelSE": {
+      "title_zh": "Claude Code 最佳实践（Code w/ Claude）",
+      "blurb_zh": "Anthropic 工程师在 Code w/ Claude 分享上下文、验证与权限等实战最佳实践。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "ntDIxaeo3Wg": {
+      "title_zh": "Tech With Tim：Claude Code 零基础完整教程",
+      "blurb_zh": "从安装、模式、规划、Git 到 CLAUDE.md，按零基础路径完整走通 Claude Code。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "C2GpeepcmYs": {
+      "title_zh": "Traversy Media：给开发者的 Claude Code 速成课",
+      "blurb_zh": "一小时覆盖安装、VS Code、权限、上下文、skills、MCP 与子代理等开发者常用路径。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
+    },
+    "kZ-zzHVUrO4": {
+      "title_zh": "Matt Pocock：真实工程里怎么用 Claude Code",
+      "blurb_zh": "展示 plan mode、分阶段执行与把计划沉淀到 GitHub Issue 的实战工程工作流。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "source_basis": "tutorial_seed",
+      "updated_at": "2026-12-05T09:42:26Z"
     }
   },
   "stats": {

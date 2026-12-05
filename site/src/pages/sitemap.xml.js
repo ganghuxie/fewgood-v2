@@ -3,6 +3,7 @@ import trending from '../data/trending.json';
 import ai from '../data/ai.json';
 import podcast from '../data/podcast.json';
 import music from '../data/music.json';
+import tutorials from '../data/tutorials.json';
 import community from '../data/videos.json';
 import catalog from '../data/catalog.json';
 import hnPool from '../data/hn_pool.json';
@@ -31,7 +32,7 @@ export function GET() {
   };
 
   pushEntry('/', { lastmod: generatedAt, changefreq: 'daily', priority: '1.0' });
-  for (const path of ['/ai/', '/community/', '/community/newest/', '/podcast/', '/audio-podcast/', '/trending/', '/music/']) {
+  for (const path of ['/ai/', '/tutorials/', '/community/', '/community/newest/', '/podcast/', '/audio-podcast/', '/trending/', '/music/']) {
     pushEntry(path, { lastmod: generatedAt, changefreq: 'daily', priority: '0.9' });
   }
   pushEntry('/about/', { lastmod: generatedAt, changefreq: 'monthly', priority: '0.5' });
@@ -61,6 +62,7 @@ export function GET() {
     community.videos,
     trending.videos,
     music.videos,
+    tutorials.videos,
     catalog,
     hnPool.videos,
     myspaceFeed.videos,

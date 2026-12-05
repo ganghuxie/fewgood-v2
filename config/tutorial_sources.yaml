@@ -1,0 +1,326 @@
+# 工具教程 · 来源、筛选与种子校验集
+# 与「AI前沿」(config/ai_channels.yaml) 分开：这里只收能跟着做的 how-to。
+#
+# 刷新（需要 YOUTUBE_API_KEY，不会写入仓库）：
+#   python -m ytrec tutorials
+# 无密钥时只重放已审定种子（不访问 YouTube）：
+#   python -m ytrec tutorials --seed-only
+#
+# 配额：日常走白名单频道的公开 RSS（0 单位）。search.list 只在某个工具
+# 「当前」条目少于 keyword_search_min_current 时才用，且全局最多
+# keyword_search_cap 次（约 100 单位/次）。白名单外的频道只进 pending，不上线。
+
+label: 工具教程
+freshness_days: 365
+min_duration_seconds: 60
+max_per_tool: 6
+keyword_search_cap: 4
+keyword_search_min_current: 2
+pending_limit: 40
+
+tools:
+  - id: grok-bot
+    label: Grok Bot
+    keywords:
+      - Grok Bot tutorial
+    channels:
+      - name: Grok
+        handle: Grok
+        youtube_channel_id: UCxgo0OMZU9SiaYpJsuZKWkQ
+        role: official
+        weight: 100
+      - name: Peter Yang
+        handle: PeterYangYT
+        youtube_channel_id: UCnpBg7yqNauHtlNSpOl5-cg
+        role: expert
+        weight: 80
+        x: petergyang
+      - name: Founders School
+        handle: FoundersSchools
+        youtube_channel_id: UC_IfCaHEYlyTBq0D8zuQndA
+        role: expert
+        weight: 60
+
+  - id: muse
+    label: Muse
+    # 官方有产品账号，但没有以 Muse how-to 为主的 YouTube 频道。
+    region_note: Meta Muse 可能有地区限制，部分步骤无法在所有地区复现。
+    keywords:
+      - Meta Muse tutorial
+    channels:
+      - name: Kevin Stratvert
+        handle: KevinStratvert
+        youtube_channel_id: UCfJT_eYDTmDE-ovKaxVE1ig
+        role: expert
+        weight: 80
+      - name: Allie K Miller
+        handle: AKMofficial
+        youtube_channel_id: UCTVXt1spq1Vm4K-SyhS5KAQ
+        role: expert
+        weight: 80
+        note: "@AllieKMiller 已 404，现用 @AKMofficial"
+      - name: Leslie Samuel
+        handle: iamlesliesamuel
+        youtube_channel_id: UCPjHv3geImdJK7NMHI2VcJA
+        role: expert
+        weight: 60
+      - name: Tenex
+        handle: Tenex-Media
+        youtube_channel_id: UCt4j-YechMCKZrp6KgiZSIw
+        role: expert
+        weight: 60
+
+  - id: codex
+    label: Codex
+    # 2026-01 官方入门之后桌面端有明显升级：更早的 Codex 教程标「可能过时」。
+    outdated_before: "2026-06-01"
+    # 2021 模型科普整段丢弃，不入库。
+    obsolete_before: "2024-01-01"
+    keywords:
+      - OpenAI Codex tutorial
+    channels:
+      - name: OpenAI
+        handle: OpenAI
+        youtube_channel_id: UCXZCJLdBC09xxGZ6gcdrc6A
+        role: official
+        weight: 100
+      - name: Tech With Tim
+        handle: TechWithTim
+        youtube_channel_id: UC4JX40jDee_tINbkjycV4Sg
+        role: expert
+        weight: 80
+        x: TechwithTim
+      - name: Kevin Stratvert
+        handle: KevinStratvert
+        youtube_channel_id: UCfJT_eYDTmDE-ovKaxVE1ig
+        role: expert
+        weight: 80
+      - name: freeCodeCamp.org
+        handle: freecodecamp
+        youtube_channel_id: UC8butISFwT-Wl7EV0hUK0BQ
+        role: expert
+        weight: 80
+
+  - id: claude-code
+    label: Claude Code
+    keywords:
+      - Claude Code tutorial
+    channels:
+      - name: Anthropic
+        handle: anthropic-ai
+        youtube_channel_id: UCrDwWp7EBBv4NwvScIpBDOA
+        role: official
+        weight: 100
+      - name: Claude
+        handle: claude
+        youtube_channel_id: UCV03SRZXJEz-hchIAogeJOg
+        role: official
+        weight: 90
+      - name: Tech With Tim
+        handle: TechWithTim
+        youtube_channel_id: UC4JX40jDee_tINbkjycV4Sg
+        role: expert
+        weight: 80
+        x: TechwithTim
+      - name: Traversy Media
+        handle: TraversyMedia
+        youtube_channel_id: UC29ju8bIPH5as8OGnQzwJyA
+        role: expert
+        weight: 80
+        x: traversymedia
+      - name: Matt Pocock
+        handle: mattpocockuk
+        youtube_channel_id: UCswG6FSbgZjbWtdf_hMLaow
+        role: expert
+        weight: 80
+        x: mattpocockuk
+
+# 未审定创作者。刷新不会抓他们的上传；关键词搜索若撞上，只进 pending。
+pending_channels: []
+
+# 已审定的 18 条。仍在线、仍符合规则时必须留在频道里。不是频道的永久上限。
+seeds:
+  - id: CODaDnHwe2M
+    tool: grok-bot
+    title: Grok Bot 101
+    title_zh: Grok Bot 入门工作坊：从单个 Bot 到协作团队
+    blurb_zh: SpaceXSI 现场工程师带你把 Grok Bot 当队友用，并现场搭建一套多 Bot 协作演示。
+    channel: Grok
+    channel_id: UCxgo0OMZU9SiaYpJsuZKWkQ
+    duration_seconds: 3464
+    published_at: "2026-11-16T04:00:00Z"
+    view_count: 49141
+  - id: aEK0bvZDNFg
+    tool: grok-bot
+    title: Grok Bot 201
+    title_zh: Grok Bot 进阶：设计 Bot 并把工作流串起来
+    blurb_zh: 官方进阶课：像招人一样配置 Bot，再用技能、例程和交接把多个 Bot 连成工作流。
+    channel: Grok
+    channel_id: UCxgo0OMZU9SiaYpJsuZKWkQ
+    duration_seconds: 3492
+    published_at: "2026-11-18T04:00:00Z"
+    view_count: 41784
+  - id: MkVcHbviYOw
+    tool: grok-bot
+    title: "Grok Bot: 5 Must-Try Use Cases for Work and Life (Full Tutorial)"
+    title_zh: Peter Yang：5 个立刻能用的 Grok Bot 场景
+    blurb_zh: 产品人 Peter Yang 手把手搭顾问、YouTube 调研、X 侦察、收件箱整理和出行管家五个实用 Bot。
+    channel: Peter Yang
+    channel_id: UCnpBg7yqNauHtlNSpOl5-cg
+    duration_seconds: 1374
+    published_at: "2026-08-17T04:00:00Z"
+    view_count: 34717
+    x_source: https://x.com/petergyang/status/2089401696946634801
+    x_author: "@petergyang"
+  - id: l6cr7gy5l9E
+    tool: grok-bot
+    title: 11 Grok Bots I Use Every Day (After 100+ Hours)
+    title_zh: 用满 100+ 小时后：我每天还在用的 11 个 Grok Bot
+    blurb_zh: 在真实使用后沉淀的编排、工作与生活 Bot 组合，适合进阶配置参考。
+    channel: Peter Yang
+    channel_id: UCnpBg7yqNauHtlNSpOl5-cg
+    duration_seconds: 1251
+    published_at: "2026-09-14T04:00:00Z"
+    view_count: 40736
+    x_source: https://x.com/petergyang/status/2099502180378296394
+    x_author: "@petergyang"
+  - id: ifW-Aj9LOXQ
+    tool: grok-bot
+    title: The ONLY Grok Bot Tutorial You Need (Beginner to Genius)
+    title_zh: Nat Eliason：从零搭起一整支 Grok Bot 团队
+    blurb_zh: Founders School 的 Nat Eliason 讲解连接邮箱/日历、组建 AI 员工团队并把每个 Bot 用强。
+    channel: Founders School
+    channel_id: UC_IfCaHEYlyTBq0D8zuQndA
+    duration_seconds: 1584
+    published_at: "2026-10-25T04:00:00Z"
+    view_count: 249011
+  - id: xBSLmwVTsRc
+    tool: muse
+    title: How to Use Meta Muse
+    title_zh: Kevin Stratvert：Meta Muse 上手全流程
+    blurb_zh: 从注册、连接 Gmail/日历，到订餐厅、写邮件和设循环任务的初学者教程。
+    channel: Kevin Stratvert
+    channel_id: UCfJT_eYDTmDE-ovKaxVE1ig
+    duration_seconds: 478
+    published_at: "2026-10-12T04:00:00Z"
+    view_count: 159973
+  - id: 1ruyEeWvEbY
+    tool: muse
+    title: Meta Muse Lightning Demo for Absolute Beginners
+    title_zh: Allie K Miller：带小白从安装到完成第一批真实任务
+    blurb_zh: AI 教育者带着零基础朋友完成安装，并当场完成订票、行程与省钱类任务演示。
+    channel: Allie K Miller
+    channel_id: UCTVXt1spq1Vm4K-SyhS5KAQ
+    duration_seconds: 1371
+    published_at: "2026-10-05T04:00:00Z"
+    view_count: 30017
+  - id: 2ocXTWgzZk8
+    tool: muse
+    title: "How to Use Muse: A Beginner’s Guide to Meta’s AI Agent"
+    title_zh: Leslie Samuel：Meta AI Agent Muse 初学者指南
+    blurb_zh: 面向新手的 Meta Muse 使用指南，帮助理解这款会跨应用办事的个人 AI 代理。
+    channel: Leslie Samuel
+    channel_id: UCPjHv3geImdJK7NMHI2VcJA
+    duration_seconds: 617
+    published_at: "2026-10-06T04:00:00Z"
+    view_count: 39479
+  - id: Lp3HxGLQBfk
+    tool: muse
+    title: Set Up Meta Muse to Be Your Personal Assistant
+    title_zh: 把 Meta Muse 配成真正的个人助理
+    blurb_zh: 用真实任务（找车、学校表格、家庭日历、订餐）演示如何正确设置和使用 Muse。
+    channel: Tenex
+    channel_id: UCt4j-YechMCKZrp6KgiZSIw
+    duration_seconds: 1458
+    published_at: "2026-10-05T04:00:00Z"
+    view_count: 13825
+  - id: px7XlbYgk7I
+    tool: codex
+    title: Getting started with Codex
+    title_zh: OpenAI 官方：Codex 入门（CLI / IDE / AGENTS.md）
+    blurb_zh: 官方 onboarding：安装、登录、AGENTS.md、config、提示词习惯，以及 CLI 与 IDE 用法。
+    channel: OpenAI
+    channel_id: UCXZCJLdBC09xxGZ6gcdrc6A
+    duration_seconds: 3181
+    published_at: "2026-01-12T04:00:00Z"
+    view_count: 313477
+  - id: 7XzjQa8z0uc
+    tool: codex
+    title: How to Use OpenAI Codex (Step-by-Step Tutorial)
+    title_zh: Kevin Stratvert：OpenAI Codex 逐步上手
+    blurb_zh: 用桌面端 Codex 从想法做出完整小项目的初学者教程，适合非硬核开发者也能跟。
+    channel: Kevin Stratvert
+    channel_id: UCfJT_eYDTmDE-ovKaxVE1ig
+    duration_seconds: 1031
+    published_at: "2026-10-08T04:00:00Z"
+    view_count: 291966
+  - id: oBvuhcdSsuw
+    tool: codex
+    title: Learn 99% of Codex in One Video
+    title_zh: Tech With Tim：一支视频吃透 Codex 常用能力
+    blurb_zh: 覆盖近期 Codex 变化与多数人没用到的能力，适合已经装好、想真正用深的开发者。
+    channel: Tech With Tim
+    channel_id: UC4JX40jDee_tINbkjycV4Sg
+    duration_seconds: 2869
+    published_at: "2026-11-06T04:00:00Z"
+    view_count: 92734
+  - id: o3CX_Y59_74
+    tool: codex
+    title: OpenAI Codex Crash Course – Build & Deploy Apps with Autonomous AI
+    title_zh: freeCodeCamp：Codex 速成——构建并部署应用
+    blurb_zh: 从自动化、自定义技能到 Plan/Go 模式，边学边用 Codex 做出并部署一个完整小项目。
+    channel: freeCodeCamp.org
+    channel_id: UC8butISFwT-Wl7EV0hUK0BQ
+    duration_seconds: 2478
+    published_at: "2026-09-10T04:00:00Z"
+    view_count: 173166
+  - id: 6eBSHbLKuN0
+    tool: claude-code
+    title: Mastering Claude Code in 30 minutes
+    title_zh: Anthropic 官方：30 分钟掌握 Claude Code
+    blurb_zh: Claude Code 创建者 Boris 讲解环境设置、代码库问答、先计划再改动，以及可验证的工作流。
+    channel: Anthropic
+    channel_id: UCrDwWp7EBBv4NwvScIpBDOA
+    duration_seconds: 1687
+    published_at: "2025-05-22T04:00:00Z"
+    view_count: 1931537
+  - id: gv0WHhKelSE
+    tool: claude-code
+    title: Claude Code best practices | Code w/ Claude
+    title_zh: Claude Code 最佳实践（Code w/ Claude）
+    blurb_zh: Anthropic 工程师在 Code w/ Claude 分享上下文、验证与权限等实战最佳实践。
+    channel: Anthropic
+    channel_id: UCrDwWp7EBBv4NwvScIpBDOA
+    duration_seconds: 1553
+    published_at: "2025-07-31T04:00:00Z"
+    view_count: 614828
+  - id: ntDIxaeo3Wg
+    tool: claude-code
+    title: Claude Code - Full Tutorial for Beginners
+    title_zh: Tech With Tim：Claude Code 零基础完整教程
+    blurb_zh: 从安装、模式、规划、Git 到 CLAUDE.md，按零基础路径完整走通 Claude Code。
+    channel: Tech With Tim
+    channel_id: UC4JX40jDee_tINbkjycV4Sg
+    duration_seconds: 2148
+    published_at: "2026-02-27T04:00:00Z"
+    view_count: 2111441
+  - id: C2GpeepcmYs
+    tool: claude-code
+    title: Claude Code Crash Course For Developers
+    title_zh: Traversy Media：给开发者的 Claude Code 速成课
+    blurb_zh: 一小时覆盖安装、VS Code、权限、上下文、skills、MCP 与子代理等开发者常用路径。
+    channel: Traversy Media
+    channel_id: UC29ju8bIPH5as8OGnQzwJyA
+    duration_seconds: 3803
+    published_at: "2026-06-22T04:00:00Z"
+    view_count: 384628
+  - id: kZ-zzHVUrO4
+    tool: claude-code
+    title: How I use Claude Code for real engineering
+    title_zh: Matt Pocock：真实工程里怎么用 Claude Code
+    blurb_zh: 展示 plan mode、分阶段执行与把计划沉淀到 GitHub Issue 的实战工程工作流。
+    channel: Matt Pocock
+    channel_id: UCswG6FSbgZjbWtdf_hMLaow
+    duration_seconds: 611
+    published_at: "2025-10-27T04:00:00Z"
+    view_count: 345725

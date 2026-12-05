@@ -19,7 +19,7 @@ THUMBNAIL_KINDS = ('maxresdefault', 'hqdefault', 'mqdefault')
 DEFAULT_CACHE_PATH = 'data/thumbnails.json'
 PLACEHOLDER_MAX_WIDTH = 120
 READ_LIMIT = 512 * 1024
-FEED_NAMES = ('picks', 'trending', 'ai', 'podcast', 'music', 'videos', 'editorial')
+FEED_NAMES = ('picks', 'trending', 'ai', 'podcast', 'music', 'videos', 'editorial', 'tutorials')
 
 
 def thumbnail_url(video_id, kind='hqdefault'):

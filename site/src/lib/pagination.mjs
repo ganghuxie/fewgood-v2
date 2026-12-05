@@ -10,6 +10,7 @@ export function videoUrl(section, id, base = '') {
 export function pageUrl(section, page, base = '', sort = 'people') {
   let path;
   if (section === 'ai') path = '/ai/';
+  else if (section === 'tutorials') path = '/tutorials/';
   else if (section === 'podcast') path = '/podcast/';
   else if (section === 'music') path = '/music/';
   else if (section === 'community') path = sort === 'newest' ? '/community/newest/' : '/community/';
@@ -27,7 +28,7 @@ export function pageNumbers(page, pages) {
 
 export function sortVideos(videos, section, sort = 'people') {
   return [...videos].sort((a, b) => {
-    if (section === 'picks' || section === 'music') return 0;
+    if (section === 'picks' || section === 'music' || section === 'tutorials') return 0;
     if (section === 'community') return (sort === 'newest'
       ? b.selected_at - a.selected_at || b.last - a.last
       : b.recommenders - a.recommenders || b.months - a.months) || a.id.localeCompare(b.id);

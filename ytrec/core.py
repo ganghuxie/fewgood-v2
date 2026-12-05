@@ -1926,7 +1926,7 @@ def music_feed(client=None, output='site/src/data', quota_limit=8000):
 
 def _feed_channel_ids(root='site/src/data'):
     ids = set()
-    for name in ('trending', 'ai', 'podcast', 'music', 'videos'):
+    for name in ('trending', 'ai', 'podcast', 'music', 'videos', 'tutorials'):
         path = Path(root) / f'{name}.json'
         if not path.exists():
             continue
