@@ -342,6 +342,100 @@ def test_refresh_pins_seeds_and_does_not_search_when_the_tool_is_full(tmp_path, 
     assert json.loads((output / 'tutorials.json').read_text(encoding='utf8'))['videos']
 
 
+def test_refresh_keeps_published_tutorials_missing_from_rss(tmp_path, monkeypatch):
+    """A lesson that has left the latest RSS page stays until it fails screening."""
+    config = {
+        'label': '工具教程',
+        'freshness_days': 365,
+        'min_duration_seconds': 60,
+        'max_per_tool': 6,
+        'keyword_search_cap': 0,
+        'keyword_search_min_current': 2,
+        'tools': [{
+            'id': 'grok-bot',
+            'label': 'Grok Bot',
+            'keywords': ['Grok Bot tutorial'],
+            'channels': [{
+                'name': 'Grok',
+                'handle': 'Grok',
+                'youtube_channel_id': 'UCxgo0OMZU9SiaYpJsuZKWkQ',
+                'role': 'official',
+                'weight': 100,
+            }],
+        }],
+        'pending_channels': [],
+        'seeds': [],
+    }
+    config_path = tmp_path / 'tutorial_sources.yaml'
+    config_path.write_text(yaml.safe_dump(config, allow_unicode=True), encoding='utf8')
+    output = tmp_path / 'data'
+    output.mkdir()
+
+    def published(video_id, title, fetched_at):
+        return {
+            'id': video_id,
+            'title': title,
+            'description': 'Follow along.',
+            'channel': 'Grok',
+            'channel_id': 'UCxgo0OMZU9SiaYpJsuZKWkQ',
+            'published_at': '2026-10-01T04:00:00Z',
+            'duration_seconds': 900,
+            'view_count': 40,
+            'tool': 'grok-bot',
+            'tool_label': 'Grok Bot',
+            'source_type': '官方',
+            'source_weight': 100,
+            'freshness': 'current',
+            'seed': False,
+            '_metadata_fetched_at': fetched_at,
+        }
+
+    (output / 'tutorials.json').write_text(json.dumps({
+        'generated_at': '2026-12-04T00:00:00Z',
+        'videos': [
+            published('keptfresh111', 'Grok Bot tutorial that left the RSS page', '2026-12-04T00:00:00Z'),
+            published('keptstale111', 'Grok Bot walkthrough with expired metadata', '2025-01-01T00:00:00Z'),
+            published('goneoffline1', 'Grok Bot guide that went offline', '2025-01-01T00:00:00Z'),
+        ],
+    }), encoding='utf8')
+    requested = []
+
+    class FakeClient:
+        def get(self, url, params, youtube=True):
+            assert not url.endswith('search')
+            ids = [video_id for video_id in (params.get('id') or '').split(',') if video_id]
+            requested.extend(ids)
+            items = []
+            if 'keptstale111' in ids:
+                items.append({
+                    'id': 'keptstale111',
+                    'snippet': {
+                        'title': 'Grok Bot walkthrough with expired metadata',
+                        'description': 'Follow along.',
+                        'channelTitle': 'Grok',
+                        'channelId': 'UCxgo0OMZU9SiaYpJsuZKWkQ',
+                        'publishedAt': '2026-10-01T04:00:00Z',
+                    },
+                    'contentDetails': {'duration': 'PT15M'},
+                    'statistics': {'viewCount': '41'},
+                    'status': {'privacyStatus': 'public', 'uploadStatus': 'processed', 'embeddable': True},
+                })
+            return {'items': items}
+
+    monkeypatch.setenv('YOUTUBE_API_KEY', 'test-key')
+    payload = tutorials_feed(
+        config_path, client=FakeClient(), output=output, rss_fetcher=lambda _channel: [],
+        now=NOW, sync_zh=False,
+    )
+    ids = {video['id'] for video in payload['videos']}
+    assert 'keptfresh111' in ids
+    assert 'keptstale111' in ids
+    assert 'goneoffline1' not in ids
+    assert 'keptfresh111' not in requested
+    assert 'keptstale111' in requested
+    assert 'goneoffline1' in requested
+
+
 def test_keyword_search_sends_unknown_channels_to_pending(tmp_path, monkeypatch):
     config = {
         'label': '工具教程',

@@ -537,6 +537,17 @@ def sync_seed_zh(config, *, paths=('site/src/data/zh.json', 'site/public/zh.json
     return written
 
 
+def _published_records(root):
+    """Return every tutorial already written to the feed, fresh or stale."""
+    path = Path(root) / f'{FEED_NAME}.json'
+    try:
+        payload = json.loads(path.read_text(encoding='utf8'))
+    except (OSError, json.JSONDecodeError, TypeError):
+        return []
+    videos = payload.get('videos') if isinstance(payload, dict) else None
+    return [dict(video) for video in videos or [] if isinstance(video, dict) and video.get('id')]
+
+
 def _live_channels(config):
     seen = set()
     channels = []
@@ -644,7 +655,14 @@ def tutorials_feed(config_path=DEFAULT_CONFIG, client=None, output='site/src/dat
     for seed in seed_records(config):
         discovered.setdefault(seed['id'], seed)
 
+    # RSS only lists the latest uploads. A lesson already on the channel can
+    # fall off that page, or have been found by search, and must be screened
+    # again instead of disappearing. Fresh metadata is reused; expired
+    # records are refreshed with videos.list below.
     cached = load_fresh_feed_records(FEED_NAME, root=output)
+    for record in _published_records(output):
+        discovered.setdefault(record['id'], record)
+
     to_fetch = [video_id for video_id in discovered if video_id not in cached]
     raws = youtube_videos(client, key, to_fetch) if to_fetch else []
     units += (len(to_fetch) + 49) // 50 if to_fetch else 0
@@ -685,11 +703,16 @@ def tutorials_feed(config_path=DEFAULT_CONFIG, client=None, output='site/src/dat
             searches += 1
             units += 100
             for hit in hits:
-                if hit['id'] in discovered or hit['id'] in cached:
+                if hit['id'] in discovered:
                     continue
                 if hit.get('channel_id') in channels:
-                    extra_ids.append(hit)
-                    discovered[hit['id']] = hit
+                    if hit['id'] in cached:
+                        # Already paid for this metadata. Screen the cached record.
+                        discovered[hit['id']] = cached[hit['id']]
+                        candidates.append(dict(cached[hit['id']]))
+                    else:
+                        extra_ids.append(hit)
+                        discovered[hit['id']] = hit
                 else:
                     search_pending.append(_pending_record(hit, 'unknown_channel'))
         if extra_ids:
