@@ -83,6 +83,7 @@ def test_video_podcast_nav_label_preserves_audio_label_and_routes():
         'picks': '精选',
         'trending': '趋势',
         'ai': 'AI前沿',
+        'tutorials': '工具教程',
         'podcast': '视频播客',
         'music': '音乐',
         'community': '社区推荐',

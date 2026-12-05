@@ -4,6 +4,7 @@ import trending from '../../data/trending.json';
 import ai from '../../data/ai.json';
 import podcast from '../../data/podcast.json';
 import music from '../../data/music.json';
+import tutorials from '../../data/tutorials.json';
 import editorial from '../../data/editorial.json';
 import community from '../../data/videos.json';
 import catalog from '../../data/catalog.json';
@@ -18,6 +19,7 @@ import ChannelAvatar from '../../components/ChannelAvatar.astro';
 import { SITE_NAME } from '../../lib/brand.mjs';
 import { heroThumbFor, humanizeRecommendSpan, shouldShowWhy, thumbFor } from '../../lib/format.mjs';
 import { formatSourceBadge } from '../../lib/source-badge.mjs';
+import { renderTutorialDetailHtml } from '../../lib/tutorial-labels.mjs';
 import { localAvatarFor, withLocalMedia } from '../../lib/media.mjs';
 import {
   buildCommunityViews,
@@ -30,9 +32,9 @@ import {
   formatDurationWithTier,
   isForeignLanguageVideo,
 } from '../../lib/detail-flow.mjs';
-const feeds = { picks, trending, ai, podcast, music, editorial, community };
+const feeds = { picks, trending, ai, podcast, music, editorial, community, tutorials };
 export function getStaticPaths() {
-  const sources = { picks, trending, ai, podcast, music, community };
+  const sources = { picks, trending, ai, podcast, music, community, tutorials };
   const byId = new Map();
   const add = (video, section) => {
     if (!video?.id) return;
@@ -177,6 +179,7 @@ const shareImage = heroThumbFor(primary.video);
             <h1>{titleFor(section, video)}</h1>
             {section === 'picks' && video.community_classic && <p class="community-classic-row"><span class="community-classic-badge">社区经典</span></p>}
             {zh?.title_zh && <p class="original-title">{video.title}</p>}
+            {section === 'tutorials' && <div class="tutorial-detail" set:html={renderTutorialDetailHtml({ ...video, zh })} />}
             <div class="owner-row">
               <div class="owner">
                 <a class="owner-avatar" href={channelUrl(video)}>{channelFor(video) ? <ChannelAvatar channel={channelFor(video)} name={video.channel} /> : <ChannelAvatar name={video.channel} />}</a>

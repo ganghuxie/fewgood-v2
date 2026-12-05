@@ -87,9 +87,9 @@ assert.ok(source.includes('<VideoPage {...pageProps} />'));
 const builder = source.split('export function getStaticPaths() {')[1].split('const { redirectTo, ...pageProps }')[0];
 assert.ok(builder, 'Astro must expose getStaticPaths');
 const empty = { videos: [] };
-const paths = new Function('picks', 'trending', 'ai', 'podcast', 'music', 'community',
+const paths = new Function('picks', 'trending', 'ai', 'podcast', 'music', 'tutorials', 'community',
   'paginate', 'pageUrl', 'sortVideos', 'buildHomeSections', 'return (function() {' + builder + ')();')(
-    empty, empty, empty, empty, music, empty, paginate, pageUrl, sortVideos, buildHomeSections);
+    empty, empty, empty, empty, music, empty, empty, paginate, pageUrl, sortVideos, buildHomeSections);
 const page = paths.find(p => p.params.path === 'music');
 assert.ok(page, 'getStaticPaths must build /music/');
 assert.equal(page.props.section, 'music');

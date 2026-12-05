@@ -44,7 +44,7 @@ const websiteJsonLd = isHomePage
   (() => {
     const prefetched = new Set();
     const wiredCategoryLinks = new WeakSet();
-    const categoryPaths = ['/', '/ai/', '/podcast/', '/audio-podcast/', '/community/'];
+    const categoryPaths = ['/', '/ai/', '/tutorials/', '/podcast/', '/audio-podcast/', '/community/'];
     let categoryIdleScheduled = false;
     const canPrefetch = () => !navigator.connection?.saveData && navigator.connection?.effectiveType !== 'slow-2g';
     const normalizePath = pathname => pathname.endsWith('/') ? pathname : `${pathname}/`;

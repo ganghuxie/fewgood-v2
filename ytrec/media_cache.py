@@ -16,7 +16,7 @@ DEFAULT_DATA_ROOT = Path('site/src/data')
 DEFAULT_MEDIA_ROOT = Path('site/public/media')
 DEFAULT_MANIFEST_PATH = Path('site/src/data/media_manifest.json')
 DEFAULT_PUBLIC_MANIFEST_PATH = Path('site/public/media-manifest.json')
-VISIBLE_FEEDS = ('picks', 'ai', 'podcast', 'videos', 'editorial', 'music', 'trending', 'catalog')
+VISIBLE_FEEDS = ('picks', 'ai', 'podcast', 'videos', 'editorial', 'music', 'trending', 'catalog', 'tutorials')
 
 _VIDEO_ID_RE = re.compile(r'^[A-Za-z0-9_-]{11}$')
 _CHANNEL_ID_RE = re.compile(r'^[A-Za-z0-9_-]+$')

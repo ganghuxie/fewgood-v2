@@ -47,7 +47,10 @@ def refresh():
         print(f'=== refresh {datetime.now(timezone.utc).isoformat()} ===')
         config = yaml.safe_load(Path('config.yaml').read_text())
         limit = daily_limit(config)
-        trending_feed(quota_limit=limit); ai_feed(quota_limit=limit); curated_podcast_feed(quota_limit=limit); curated_music_feed(quota_limit=limit); channels_feed(quota_limit=limit); curated_editorial_feed(quota_limit=limit)
+        trending_feed(quota_limit=limit); ai_feed(quota_limit=limit); curated_podcast_feed(quota_limit=limit); curated_music_feed(quota_limit=limit)
+        from .tutorials import tutorials_feed
+        tutorials_feed(quota_limit=limit)
+        channels_feed(quota_limit=limit); curated_editorial_feed(quota_limit=limit)
         from .myspace_feed import curated_myspace_feed, sync_myspace_feed_into_topics
         try:
             curated_myspace_feed(quota_limit=limit)
@@ -138,7 +141,7 @@ def refresh():
 
 def main():
     parser = argparse.ArgumentParser(description='HN → repeated YouTube recommendations')
-    parser.add_argument('command', choices=['crawl','extract','aggregate','enrich','enrich-zh','report','build-site','all','trending','ai','podcast','music','channels','refresh','weekly-topics','weekly-audio-picks','resolve-ai-channels','fewgood-r3-fetch','fewgood-r3-select','fewgood-zh-fetch','fewgood-zh-select','fewgood-podcast-estimate','fewgood-podcast-resolve','fewgood-podcast-fetch','fewgood-podcast-select','hn-backfill','build-topics','backfill-playability','ingest-audio-podcasts','ingest-sources','cache-media','myspace-feed'])
+    parser.add_argument('command', choices=['crawl','extract','aggregate','enrich','enrich-zh','report','build-site','all','trending','ai','podcast','music','tutorials','channels','refresh','weekly-topics','weekly-audio-picks','resolve-ai-channels','fewgood-r3-fetch','fewgood-r3-select','fewgood-zh-fetch','fewgood-zh-select','fewgood-podcast-estimate','fewgood-podcast-resolve','fewgood-podcast-fetch','fewgood-podcast-select','hn-backfill','build-topics','backfill-playability','ingest-audio-podcasts','ingest-sources','cache-media','myspace-feed'])
     parser.add_argument('--config', default='config.yaml')
     parser.add_argument('--start', help='Inclusive UTC ISO date')
     parser.add_argument('--end', help='Exclusive UTC ISO date (default now)')
@@ -155,6 +158,8 @@ def main():
     parser.add_argument('--estimate', action='store_true', help='R3 fetch plan only')
     parser.add_argument('--unit-cap', type=int, default=250, help='R3 non-search unit cap')
     parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--seed-only', action='store_true',
+                        help='tutorials: rebuild the feed from the approved seed without calling YouTube')
     parser.add_argument('--no-rebuild', action='store_true')
     parser.add_argument('--days', type=int, default=7, help='weekly-topics HN lookback days')
     parser.add_argument('--no-commit', action='store_true', help='write artifacts but do not commit')
@@ -326,6 +331,11 @@ def main():
         return
     if args.command == 'ai':
         try: ai_feed(quota_limit=limit)
+        except RuntimeError as error: parser.exit(1, f'{error}\n')
+        return
+    if args.command == 'tutorials':
+        from .tutorials import tutorials_feed
+        try: tutorials_feed(quota_limit=limit, seed_only=args.seed_only)
         except RuntimeError as error: parser.exit(1, f'{error}\n')
         return
     if args.command in ('podcast', 'music', 'channels', 'refresh'):

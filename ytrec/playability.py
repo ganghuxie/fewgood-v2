@@ -24,7 +24,7 @@ PLAYABILITY_REASONS = (
     'region_restricted',
 )
 DEFAULT_CACHE_PATH = 'data/playability.json'
-FEED_NAMES = ('picks', 'trending', 'ai', 'podcast', 'music', 'videos', 'editorial')
+FEED_NAMES = ('picks', 'trending', 'ai', 'podcast', 'music', 'videos', 'editorial', 'tutorials')
 REPORT_IDS = ('Pb5olIPO62g',)
 
 

@@ -31,7 +31,7 @@ def raw_video(video_id, duration_iso):
     return {
         'id': video_id,
         'snippet': {
-            'publishedAt': '2026-11-01T00:00:00Z',
+            'publishedAt': '2026-12-01T00:00:00Z',
             'title': f'Title {video_id}',
             'channelTitle': 'Channel',
             'channelId': 'UC1',
@@ -55,7 +55,7 @@ def test_curated_music_feed_keeps_only_in_range_tracks(tmp_path, monkeypatch):
 
     def rss_fetcher(channel_id):
         rss_calls.append(channel_id)
-        return [{'id': vid, 'published_at': '2026-11-01T00:00:00Z'} for vid in ('short', 'long', 'ok')]
+        return [{'id': vid, 'published_at': '2026-12-01T00:00:00Z'} for vid in ('short', 'long', 'ok')]
 
     class YT:
         def get(self, url, params, youtube=False):

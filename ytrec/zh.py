@@ -522,7 +522,7 @@ def _has_usable_zh(entry):
 SUPPORTED_FEEDS = ('community', 'topics', 'visible', 'catalog', 'search', 'channels', 'all')
 VISIBLE_FEED_FILES = (
     'picks.json', 'trending.json', 'ai.json', 'music.json', 'podcast.json',
-    'videos.json', 'editorial.json', 'catalog.json',
+    'videos.json', 'editorial.json', 'catalog.json', 'tutorials.json',
 )
 FALLBACK_BLURB = '根据标题整理，未使用其他来源。'
 PLACEHOLDER_BLURBS = ('精彩内容不容错过', '不容错过的精彩内容', '精彩内容，不容错过', '值得一看', '不容错过')

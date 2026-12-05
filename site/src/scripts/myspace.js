@@ -61,6 +61,7 @@ if (enabled && shell && explore && space) {
     switch (column.source) {
       case 'picks': return `${base}/?mode=explore`;
       case 'ai': return `${base}/ai/`;
+      case 'tutorials': return `${base}/tutorials/`;
       case 'community:people': return `${base}/community/`;
       case 'community:newest': return `${base}/community/newest/`;
       case 'podcast': return `${base}/podcast/`;
