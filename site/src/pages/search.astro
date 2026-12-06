@@ -12,6 +12,8 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
  const root = document.querySelector('.search-page');
  if (!root) return;
  const base = root.dataset.base, query = new URLSearchParams(location.search).get('q')?.trim() || '';
+ const headerSearchInput = document.querySelector('.site-header .search input[name="q"]');
+ if (headerSearchInput && query) headerSearchInput.value = query;
  const results = root.querySelector('[data-results]'), channelsEl = root.querySelector('[data-channels]'), summary = root.querySelector('[data-summary]'), channelSection = root.querySelector('[data-channel-section]'), videoSection = root.querySelector('[data-video-section]'), moreButton = root.querySelector('[data-channel-more]');
  const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
  const normalize = value => String(value || '').normalize('NFKC').toLocaleLowerCase();

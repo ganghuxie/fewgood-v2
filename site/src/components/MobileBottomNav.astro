@@ -94,6 +94,10 @@ const isExploreDefault = !isMeActive;
   const scrollPage = document.body.dataset.immersive === 'true' ||
     document.body.dataset.active === 'audio-podcast' ||
     document.querySelector('[data-explore-view], .video-grid, .search-page');
+  if (!scrollPage) {
+    document.body.removeAttribute('data-nav-hidden');
+    nav.inert = false;
+  }
   let previousY = Math.max(0, window.scrollY);
   if (scrollPage) window.addEventListener('scroll', () => {
     const y = Math.max(0, Math.min(window.scrollY, document.documentElement.scrollHeight - innerHeight));

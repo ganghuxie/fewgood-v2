@@ -45,11 +45,13 @@ def test_stage1_library_tabs_use_existing_storage_and_independent_routes():
 def test_stage1_space_copy_and_avatar_shortcuts_are_present():
     myspace = read('site/src/scripts/myspace.js')
     auth = read('site/src/components/AuthMenu.astro')
+    account = read('site/src/components/AccountPanel.astro')
     about = read('site/src/pages/about.astro')
     assert '我的空间' not in myspace.split('toolbar.innerHTML =', 1)[1].split(';', 1)[0]
     assert 'data-myspace-toolbar' in myspace and 'data-myspace-manage' in myspace
     assert 'href="/watch-later/"' not in auth
-    assert 'data-auth-signout' in auth
+    assert 'data-account-open' in auth
+    assert 'data-account-signout' in account
     assert '本设备' not in auth and '订阅' in about
 
 

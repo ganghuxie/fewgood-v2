@@ -22,23 +22,26 @@
     .watch-player-open, .watch-player-close { display: none; }
     .watch-player[data-mini]:not([hidden]) {
       inset: auto 12px calc(var(--mobile-nav-offset, 0px) + env(safe-area-inset-bottom) + 12px) auto;
+      z-index: 45;
       width: clamp(200px, 52vw, 244px);
       height: auto;
       aspect-ratio: 16 / 9;
       border-radius: 10px;
       box-shadow: var(--shadow);
-      contain: paint;
+      overflow: hidden;
+      overflow: clip;
+      clip-path: inset(0 round 10px);
+      isolation: isolate;
       pointer-events: none;
     }
-    .watch-player[data-mini] .watch-player-open { display: block; position: absolute; inset: 0; pointer-events: auto; }
-    /* Keep the iframe viewport large enough for YouTube. */
+    .watch-player[data-mini] .watch-player-open { display: block; position: absolute; inset: 0; z-index: 2; pointer-events: auto; }
     .watch-player[data-mini] .watch-player-media,
     .watch-player[data-mini] iframe { pointer-events: none; }
     .watch-player[data-mini] .watch-player-media {
-      width: 384px;
-      height: 216px;
-      transform: scale(var(--mini-scale, .53));
-      transform-origin: top left;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      transform: none;
     }
     .watch-player[data-mini][data-native-controls] .watch-player-media,
     .watch-player[data-mini][data-native-controls] iframe { pointer-events: auto; }
@@ -59,17 +62,19 @@
       display: grid;
       place-items: center;
       position: absolute;
+      z-index: 3;
       top: 4px;
       right: 4px;
       width: 36px;
       height: 36px;
-      border: 0;
+      border: 1px solid rgba(255, 255, 255, 0.22);
       border-radius: 50%;
       background: #14130fdb;
       color: #fff;
       font-size: 23px;
       cursor: pointer;
       pointer-events: auto;
+      transform: translateZ(0);
     }
     .watch-player-open:focus-visible { outline: 2px solid white; outline-offset: -4px; }
   }

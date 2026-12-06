@@ -82,13 +82,15 @@ assert.equal(JSON.parse(saved).filter(item => item.id === 'expired').length, 1);
 
 def test_auth_paints_real_avatar_without_destroying_badge_and_keeps_dialog_bindings_on_dialog():
     auth = read('site/src/components/AuthMenu.astro')
+    profile_lib = read('site/src/lib/account-profile.mjs')
     script = re.search(r'<script>(.*?)</script>', auth, flags=re.DOTALL).group(1)
     after_append = script.split('document.body.append(backdrop, dialog);', 1)[1]
 
     assert 'avatarVisual.replaceChildren' in script
     assert 'avatar.textContent' not in script
-    assert 'user_metadata?.avatar_url' in script and 'user_metadata?.picture' in script
-    assert 'identity_data?.avatar_url' in script and 'identity_data?.picture' in script
+    assert 'publishAuthSession' in script
+    assert 'profile?.avatar_url' in profile_lib and 'profile?.picture' in profile_lib
+    assert 'identity.identity_data' in profile_lib
     assert "addEventListener('error'" in script and 'fallback()' in script
     assert 'data-auth-avatar-visual' in auth
     assert 'data-library-count="watchLater"' not in auth

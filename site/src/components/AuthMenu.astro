@@ -11,17 +11,17 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
     <button class="auth-x" type="button" aria-label="关闭" data-auth-close>×</button>
     <h2 id="auth-title">登录 {DIALOG_BRAND}</h2>
     <p class="auth-subtitle" data-auth-subtitle>登录后可跨设备同步收藏、稍后再看与我的空间。</p>
-    <form class="auth-form" data-auth-form>
+    <form class="auth-form" data-auth-form novalidate>
       <div class="auth-fields"><label><span>账号</span><input id="auth-email" name="email" type="email" autocomplete="username" placeholder="请输入邮箱" required></label><label><span>密码</span><div class="auth-password-wrap"><input id="auth-password" name="password" type="password" autocomplete="current-password" minlength="6" placeholder="请输入密码" required><button class="auth-password-toggle" type="button" data-auth-password-toggle aria-controls="auth-password" aria-label="显示密码" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"/><circle cx="12" cy="12" r="2.7"/></svg></button></div><button class="auth-forgot" type="button" data-auth-forgot>忘记密码？</button></label></div>
       <p class="auth-message" aria-live="polite"></p>
-      <div class="auth-actions"><button class="auth-secondary" type="submit" data-auth-action="signup">注册</button><button class="auth-primary" type="submit" data-auth-action="login">登录</button></div>
+      <div class="auth-actions"><button class="auth-secondary" type="button" data-auth-action="signup">注册</button><button class="auth-primary" type="submit" data-auth-action="login">登录</button></div>
     </form>
     <form class="auth-recovery" data-auth-recovery-form hidden><label><span>新密码</span><input name="new-password" type="password" autocomplete="new-password" minlength="6" placeholder="请输入新密码" required></label><label><span>确认密码</span><input name="confirm-password" type="password" autocomplete="new-password" minlength="6" placeholder="请再次输入新密码" required></label><button class="auth-primary" type="submit">保存新密码</button></form>
     {import.meta.env.PUBLIC_AUTH_OAUTH === 'true' && <div class="auth-other"><div class="auth-other-divider">其他方式登录</div><button class="auth-google" type="button" data-auth-oauth="google" aria-label="使用 Google 登录"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.35 12.23c0-.72-.06-1.42-.18-2.09H12v3.96h5.24a4.48 4.48 0 0 1-1.94 2.94v2.45h3.14c1.84-1.7 2.91-4.2 2.91-7.26Z"/><path fill="#34A853" d="M12 21.5c2.63 0 4.84-.87 6.46-2.36l-3.14-2.45c-.87.58-1.98.92-3.32.92-2.55 0-4.71-1.72-5.49-4.03H3.27v2.53A9.75 9.75 0 0 0 12 21.5Z"/><path fill="#FBBC05" d="M6.51 13.58A5.86 5.86 0 0 1 6.2 12c0-.55.11-1.08.31-1.58V7.89H3.27A9.75 9.75 0 0 0 2.25 12c0 1.57.38 3.05 1.02 4.11l3.24-2.53Z"/><path fill="#EA4335" d="M12 6.39c1.43 0 2.71.49 3.72 1.45l2.79-2.79C16.84 3.46 14.63 2.5 12 2.5a9.75 9.75 0 0 0-8.73 5.39l3.24 2.53C6.29 8.11 8.45 6.39 12 6.39Z"/></svg><span>Google</span></button></div>}
   </section>
 </div>
 <style>
-.auth-menu{display:flex;align-items:center;flex:none}:global(.auth-menu[hidden]),:global(.auth-menu [hidden]){display:none !important}.auth-login{height:36px;padding:0 13px;border:1px solid #ccc;border-radius:18px;background:#fff;color:#065fd4;display:flex;align-items:center;gap:7px;font:500 14px inherit;cursor:pointer;white-space:nowrap;flex-shrink:0}.auth-login:hover{background:#f2f7ff}.auth-login svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}.auth-user{position:relative}.auth-avatar{position:relative;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:#6b59c7;color:#fff;font-weight:600;cursor:pointer;overflow:visible}.auth-avatar-visual{display:grid;place-items:center;width:100%;height:100%;min-width:0;min-height:0;border-radius:50%;overflow:hidden;background:#6b59c7;color:#fff;line-height:1}.auth-avatar-visual :global(img){display:block;width:100%;height:100%;object-fit:cover}.auth-dropdown{position:absolute;right:0;top:42px;width:210px;padding:10px 0;background:#fff;border:1px solid #ddd;border-radius:10px;box-shadow:0 8px 24px #0002;z-index:60}.auth-dropdown small{display:block;padding:4px 14px 10px;color:#606060;overflow:hidden;text-overflow:ellipsis}.auth-dropdown button{width:100%;border:0;background:#fff;padding:10px 14px;text-align:left;font:inherit;cursor:pointer}.auth-dropdown button:hover{background:#f2f2f2}.auth-backdrop{position:fixed;inset:0;background:#0008;z-index:70}.auth-dialog{position:fixed;z-index:71;top:50%;left:50%;width:min(400px,calc(100vw - 32px));transform:translate(-50%,-50%);padding:28px;background:#fff;border-radius:12px;box-shadow:0 16px 48px #0004}.auth-dialog h2{margin:0 0 20px;font-size:21px}.auth-x{position:absolute;right:12px;top:9px;border:0;background:none;font-size:27px;color:#606060;cursor:pointer}.auth-fields{border:1px solid #d9d9d9;border-radius:6px;padding:0 14px}.auth-dialog label{position:relative;display:block;margin:0;padding:13px 0;font-size:13px;color:#606060}.auth-fields label+label{border-top:1px solid #e5e5e5}.auth-dialog label>span{display:block;margin-bottom:5px}.auth-dialog input{display:block;width:100%;height:36px;border:1px solid #bbb;border-radius:4px;padding:0 10px;font:16px inherit;box-sizing:border-box}.auth-password-wrap{position:relative}.auth-password-wrap input{padding-right:44px}.auth-password-toggle{position:absolute;right:2px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:34px;height:32px;border:0;border-radius:4px;background:transparent;color:#606060;cursor:pointer}.auth-password-toggle:hover{background:#f2f2f2}.auth-password-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.auth-forgot{display:block;margin:6px 0 0 auto;padding:0;border:0;background:none;color:#065fd4;font:13px inherit;cursor:pointer}.auth-actions{display:flex;gap:10px}.auth-primary,.auth-secondary{flex:1;height:40px;border-radius:20px;font:500 15px inherit;cursor:pointer}.auth-primary{border:0;background:#065fd4;color:#fff}.auth-secondary{border:1px solid #bbb;background:#fff;color:#333}.auth-recovery label{margin-bottom:8px}.auth-recovery .auth-primary{margin-top:8px}.auth-other{margin-top:22px;text-align:center}.auth-other-divider{display:flex;align-items:center;gap:10px;color:#999;font-size:12px}.auth-other-divider::before,.auth-other-divider::after{content:"";height:1px;flex:1;background:#e5e5e5}.auth-google{display:inline-flex;flex-direction:column;align-items:center;gap:5px;margin-top:12px;border:0;background:none;color:#606060;font:12px inherit;cursor:pointer}.auth-google svg{width:34px;height:34px;padding:7px;border:1px solid #ddd;border-radius:50%;box-sizing:border-box;background:#fff}.auth-message{min-height:18px;margin:10px 0;color:#d93025;font-size:13px}.auth-message.success{color:#188038}
+.auth-menu{display:flex;align-items:center;flex:none}:global(.auth-menu[hidden]),:global(.auth-menu [hidden]){display:none !important}.auth-login{height:36px;padding:0 13px;border:1px solid #ccc;border-radius:18px;background:#fff;color:#065fd4;display:flex;align-items:center;gap:7px;font:500 14px inherit;cursor:pointer;white-space:nowrap;flex-shrink:0}.auth-login:hover{background:#f2f7ff}.auth-login svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}.auth-user{position:relative}.auth-avatar{position:relative;display:grid;place-items:center;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:#6b59c7;color:#fff;font-weight:600;cursor:pointer;overflow:visible}.auth-avatar-visual{display:grid;place-items:center;width:100%;height:100%;min-width:0;min-height:0;border-radius:50%;overflow:hidden;background:#6b59c7;color:#fff;line-height:1}.auth-avatar-visual :global(img){display:block;width:100%;height:100%;object-fit:cover}.auth-dropdown{position:absolute;right:0;top:42px;width:210px;padding:10px 0;background:#fff;border:1px solid #ddd;border-radius:10px;box-shadow:0 8px 24px #0002;z-index:60}.auth-dropdown small{display:block;padding:4px 14px 10px;color:#606060;overflow:hidden;text-overflow:ellipsis}.auth-dropdown button{width:100%;border:0;background:#fff;padding:10px 14px;text-align:left;font:inherit;cursor:pointer}.auth-dropdown button:hover{background:#f2f2f2}.auth-backdrop{position:fixed;inset:0;background:#0008;z-index:70}.auth-dialog{position:fixed;z-index:71;top:50%;left:50%;width:min(400px,calc(100vw - 32px));transform:translate(-50%,-50%);padding:28px;background:#fff;border-radius:12px;box-shadow:0 16px 48px #0004}.auth-dialog h2{margin:0 0 20px;font-size:21px}.auth-x{position:absolute;right:12px;top:9px;border:0;background:none;font-size:27px;color:#606060;cursor:pointer}.auth-fields{border:1px solid #d9d9d9;border-radius:6px;padding:0 14px}.auth-dialog label{position:relative;display:block;margin:0;padding:13px 0;font-size:13px;color:#606060}.auth-fields label+label{border-top:1px solid #e5e5e5}.auth-dialog label>span{display:block;margin-bottom:5px}.auth-dialog input{display:block;width:100%;height:36px;border:1px solid #bbb;border-radius:4px;padding:0 10px;font:16px inherit;box-sizing:border-box}.auth-password-wrap{position:relative}.auth-password-wrap input{padding-right:44px}.auth-password-toggle{position:absolute;right:2px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:34px;height:32px;border:0;border-radius:4px;background:transparent;color:#606060;cursor:pointer}.auth-password-toggle:hover{background:#f2f2f2}.auth-password-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.auth-forgot{display:block;margin:6px 0 0 auto;padding:0;border:0;background:none;color:#065fd4;font:13px inherit;cursor:pointer}.auth-actions{display:flex;gap:10px}.auth-primary,.auth-secondary{flex:1;height:40px;border-radius:20px;font:500 15px inherit;cursor:pointer}.auth-primary:disabled,.auth-secondary:disabled{opacity:.6;cursor:wait}.auth-primary{border:0;background:#065fd4;color:#fff}.auth-secondary{border:1px solid #bbb;background:#fff;color:#333}.auth-recovery label{margin-bottom:8px}.auth-recovery .auth-primary{margin-top:8px}.auth-other{margin-top:22px;text-align:center}.auth-other-divider{display:flex;align-items:center;gap:10px;color:#999;font-size:12px}.auth-other-divider::before,.auth-other-divider::after{content:"";height:1px;flex:1;background:#e5e5e5}.auth-google{display:inline-flex;flex-direction:column;align-items:center;gap:5px;margin-top:12px;border:0;background:none;color:#606060;font:12px inherit;cursor:pointer}.auth-google svg{width:34px;height:34px;padding:7px;border:1px solid #ddd;border-radius:50%;box-sizing:border-box;background:#fff}.auth-message{min-height:18px;margin:10px 0;color:#d93025;font-size:13px}.auth-message.success{color:#188038}
 
 .auth-avatar{display:flex;gap:7px;align-items:center;width:auto;height:36px;padding:2px 8px 2px 2px;background:var(--chip);border:1px solid var(--line);color:var(--ink);border-radius:20px}
 .auth-avatar-visual{width:28px;height:28px;flex:none}
@@ -33,10 +33,8 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
 <script>
   import { onPage } from '../scripts/page-lifecycle.js';
   import { emailRedirectTo, getSupabase, safeRedirect, supabaseEnabled } from '../scripts/supabase.js';
-  import { startSync } from '../scripts/sync.js';
+  import { ensureSyncStarted, friendlyAuthError, publishAuthSession, readCachedAuth } from '../scripts/auth-session.js';
   import { identify, reset, track } from '../scripts/analytics.js';
-  import { accountProfile } from '../lib/account-profile.mjs';
-  let syncStarted = false;
   onPage(signal => {
   const root = document.querySelector('[data-auth-menu]');
   if (supabaseEnabled && root) {
@@ -47,11 +45,15 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
     const subtitle = dialog.querySelector('[data-auth-subtitle]');
     const avatarVisual = avatar.querySelector('[data-auth-avatar-visual]');
     const authName = user.querySelector('[data-auth-name]');
+    const emailInput = dialog.querySelector('#auth-email');
+    const loginBtn = form.querySelector('[data-auth-action="login"]');
+    const signupBtn = form.querySelector('[data-auth-action="signup"]');
     let pendingOAuthMethod = null;
     let recoveryMode = false;
+    let submitting = false;
     const show = (open, recovery = false) => { recoveryMode = open && recovery; dialog.hidden = !open; backdrop.hidden = !open; form.hidden = recoveryMode; recoveryForm.hidden = !recoveryMode; if (subtitle) subtitle.hidden = recoveryMode; title.textContent = recoveryMode ? '设置新密码' : `登录 ${dialogBrand}`; if (open) (recoveryMode ? recoveryForm : form).querySelector('input')?.focus(); };
     const setMessage = (text, success = false) => { message.textContent = text; message.className = `auth-message${success ? ' success' : ''}`; };
-    const friendlyError = error => { const original = error?.message || ''; const text = original.toLowerCase(); if (text.includes('invalid login credentials')) return '邮箱或密码不对；如果之前用 Google 登录过，请用 Google 登录或点“忘记密码”设置密码'; if (text.includes('user already registered')) return '这个邮箱已注册，请直接登录或点“忘记密码”'; if (text.includes('password') && (text.includes('6') || text.includes('short') || text.includes('weak'))) return '密码至少 6 位'; if (text.includes('email') && (text.includes('invalid') || text.includes('valid'))) return '邮箱格式不正确'; if (text.includes('rate limit') || text.includes('too many')) return '发信太频繁，请稍后再试'; return original; };
+    const friendlyError = friendlyAuthError;
     const consumeRedirect = () => {
       const url = new URL(location.href);
       const requested = url.searchParams.get('redirect');
@@ -62,45 +64,110 @@ import { DIALOG_BRAND } from '../lib/brand.mjs';
       const current = `${url.pathname}${url.search}`;
       if (target !== current) location.replace(target);
     };
-    const AUTH_AVATAR_CACHE_KEY = 'fewgood:authAvatarCache';
     const paint = session => {
       if (signal.aborted) return;
-      const { signedIn, email, name, initial, avatarSrc } = accountProfile(session?.user);
+      const { signedIn, name, initial, avatarSrc } = publishAuthSession(session);
       login.hidden = signedIn;
       user.hidden = !signedIn;
       authName.textContent = name;
-      const renderInitial = () => { avatarVisual.textContent = initial; };
+      const fallback = () => { avatarVisual.textContent = initial; };
       if (avatarSrc) {
         const image = document.createElement('img');
         image.alt = '';
         image.referrerPolicy = 'no-referrer';
-        image.addEventListener('error', () => { if (image.isConnected) renderInitial(); }, { once: true });
+        image.addEventListener('error', () => { if (image.isConnected) fallback(); }, { once: true });
         image.src = avatarSrc;
         avatarVisual.replaceChildren(image);
-      } else renderInitial();
-      const detail = { signedIn, email, name, initial, avatarSrc };
-      window.__fewgoodAuthState = detail;
-      try {
-        if (signedIn) localStorage.setItem(AUTH_AVATAR_CACHE_KEY, JSON.stringify({ signedIn, name, initial, avatarSrc }));
-        else localStorage.removeItem(AUTH_AVATAR_CACHE_KEY);
-      } catch {}
-      document.dispatchEvent(new CustomEvent('fewgood:auth-change', { detail }));
+      } else fallback();
     };
-    try {
-      const cached = JSON.parse(localStorage.getItem(AUTH_AVATAR_CACHE_KEY) || 'null');
-      if (!window.__fewgoodAuthState && cached?.signedIn) window.__fewgoodAuthState = cached;
-    } catch {}
+    const cached = readCachedAuth();
+    if (!window.__fewgoodAuthState && cached) window.__fewgoodAuthState = cached;
     document.addEventListener('fewgood:open-auth', () => show(true), { signal });
     login.addEventListener('click', () => show(true)); closeButtons.forEach(button => button.addEventListener('click', () => show(false)));
-    form.addEventListener('submit', async event => { event.preventDefault(); const values = new FormData(event.currentTarget), email = values.get('email'), password = values.get('password'), mode = event.submitter?.dataset.authAction || 'login'; setMessage(''); const result = mode === 'login' ? await db.auth.signInWithPassword({ email, password }) : await db.auth.signUp({ email, password, options: { emailRedirectTo: emailRedirectTo() } }); if (result.error) { setMessage(friendlyError(result.error)); return; } if (mode === 'signup' && result.data?.user?.identities && result.data.user.identities.length === 0) { setMessage('这个邮箱已注册，请直接登录或点“忘记密码”'); return; } track(mode === 'login' ? 'login' : 'signup', { method: 'password' }); if (result.data?.session) { setMessage(mode === 'login' ? '登录成功' : '注册成功', true); show(false); } else if (mode === 'signup') setMessage('注册成功，请查收确认邮件', true); else { setMessage('登录成功', true); show(false); } });
     const passwordInput = dialog.querySelector('#auth-password'), passwordToggle = dialog.querySelector('[data-auth-password-toggle]');
     const paintPasswordVisibility = visible => { passwordInput.type = visible ? 'text' : 'password'; passwordToggle.setAttribute('aria-pressed', String(visible)); passwordToggle.setAttribute('aria-label', visible ? '隐藏密码' : '显示密码'); };
     passwordToggle.addEventListener('click', () => paintPasswordVisibility(passwordInput.type === 'password'));
-    dialog.querySelector('[data-auth-forgot]').addEventListener('click', async () => { const email = dialog.querySelector('[name=email]').value.trim(); if (!email) { setMessage('请先填写邮箱'); return; } const { error } = await db.auth.resetPasswordForEmail(email, { redirectTo: new URL(import.meta.env.BASE_URL, location.origin).href }); if (error) setMessage(friendlyError(error)); else setMessage('重置密码邮件已发送，请去邮箱点击链接', true); });
-    recoveryForm.addEventListener('submit', async event => { event.preventDefault(); const values = new FormData(event.currentTarget), password = values.get('new-password'), confirm = values.get('confirm-password'); if (password !== confirm) { setMessage('两次输入的密码不一致'); return; } const { error } = await db.auth.updateUser({ password }); if (error) { setMessage(friendlyError(error)); return; } setMessage('密码已更新', true); setTimeout(() => show(false), 700); });
-    dialog.querySelectorAll('[data-auth-oauth]').forEach(button => button.addEventListener('click', async () => { setMessage(''); pendingOAuthMethod = button.dataset.authOauth; try { const { data, error } = await db.auth.signInWithOAuth({ provider: button.dataset.authOauth, options: { redirectTo: emailRedirectTo(), skipBrowserRedirect: true } }); if (error || !data?.url) { setMessage(friendlyError(error || new Error('暂时无法打开 Google 登录，请稍后重试'))); return; } location.assign(data.url); } catch (error) { setMessage(friendlyError(error)); } }));
-    try { if (!syncStarted) { startSync(); syncStarted = true; } } catch (error) { console.warn('Auth sync failed to start', error); }
-    db.auth.getSession().then(({ data }) => { paint(data.session); if (!signal.aborted && data.session) { identify(data.session.user.id); consumeRedirect(); } }); const { data: { subscription } } = db.auth.onAuthStateChange((event, session) => { paint(session); if (event === 'PASSWORD_RECOVERY') show(true, true); if (session) { identify(session.user.id); if (event === 'SIGNED_IN') { consumeRedirect(); if (pendingOAuthMethod) { track('login', { method: pendingOAuthMethod }); pendingOAuthMethod = null; } } } if (event === 'SIGNED_OUT') reset(); });
+    const submitAuth = async mode => {
+      if (submitting) return;
+      const values = new FormData(form);
+      const email = String(values.get('email') || '').trim();
+      const password = String(values.get('password') || '');
+      if (!email) { setMessage('请输入邮箱'); emailInput?.focus(); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { setMessage('邮箱格式不正确'); emailInput?.focus(); return; }
+      if (!password) { setMessage('请输入密码'); passwordInput?.focus(); return; }
+      if (password.length < 6) { setMessage('密码至少需要 6 位'); passwordInput?.focus(); return; }
+      submitting = true;
+      if (loginBtn) loginBtn.disabled = true;
+      if (signupBtn) signupBtn.disabled = true;
+      setMessage(mode === 'login' ? '正在登录…' : '正在注册…', true);
+      try {
+        const result = mode === 'login'
+          ? await db.auth.signInWithPassword({ email, password })
+          : await db.auth.signUp({ email, password, options: { emailRedirectTo: emailRedirectTo() } });
+        if (result.error) {
+          const msg = friendlyError(result.error);
+          setMessage(msg);
+          if (msg.includes('直接点击「登录」')) loginBtn?.focus();
+          return;
+        }
+        if (mode === 'signup' && result.data?.user?.identities && result.data.user.identities.length === 0) {
+          setMessage('该邮箱已注册，请直接点击「登录」');
+          loginBtn?.focus();
+          return;
+        }
+        track(mode === 'login' ? 'login' : 'signup', { method: 'password' });
+        if (result.data?.session) {
+          paint(result.data.session);
+          setMessage(mode === 'login' ? '登录成功' : '注册成功', true);
+          show(false);
+        } else if (mode === 'signup') {
+          setMessage('注册成功，请查收确认邮件后再登录', true);
+        } else {
+          setMessage('登录失败，请重试');
+        }
+      } catch (error) {
+        setMessage(friendlyError(error));
+      } finally {
+        submitting = false;
+        if (loginBtn) loginBtn.disabled = false;
+        if (signupBtn) signupBtn.disabled = false;
+      }
+    };
+    form.addEventListener('submit', event => { event.preventDefault(); submitAuth('login'); });
+    signupBtn?.addEventListener('click', () => submitAuth('signup'));
+    dialog.querySelector('[data-auth-forgot]').addEventListener('click', async () => {
+      const email = dialog.querySelector('[name=email]').value.trim();
+      if (!email) { setMessage('请先填写邮箱'); emailInput?.focus(); return; }
+      setMessage('正在发送重置邮件…', true);
+      try {
+        const { error } = await db.auth.resetPasswordForEmail(email, { redirectTo: new URL(import.meta.env.BASE_URL, location.origin).href });
+        if (error) setMessage(friendlyError(error));
+        else setMessage('重置密码邮件已发送，请去邮箱点击链接', true);
+      } catch (error) {
+        setMessage(friendlyError(error));
+      }
+    });
+    recoveryForm.addEventListener('submit', async event => {
+      event.preventDefault();
+      const values = new FormData(event.currentTarget);
+      const password = String(values.get('new-password') || '');
+      const confirm = String(values.get('confirm-password') || '');
+      if (password.length < 6) { setMessage('密码至少需要 6 位'); return; }
+      if (password !== confirm) { setMessage('两次输入的密码不一致'); return; }
+      setMessage('正在保存…', true);
+      try {
+        const { error } = await db.auth.updateUser({ password });
+        if (error) { setMessage(friendlyError(error)); return; }
+        setMessage('密码已更新', true);
+        setTimeout(() => show(false), 700);
+      } catch (error) {
+        setMessage(friendlyError(error));
+      }
+    });
+    dialog.querySelectorAll('[data-auth-oauth]').forEach(button => button.addEventListener('click', async () => { setMessage('正在跳转 Google 登录…', true); pendingOAuthMethod = button.dataset.authOauth; try { const { data, error } = await db.auth.signInWithOAuth({ provider: button.dataset.authOauth, options: { redirectTo: emailRedirectTo(), skipBrowserRedirect: true } }); if (error || !data?.url) { setMessage(friendlyError(error || new Error('暂时无法打开 Google 登录，请稍后重试'))); return; } location.assign(data.url); } catch (error) { setMessage(friendlyError(error)); } }));
+    ensureSyncStarted();
+    db.auth.getSession().then(({ data }) => { paint(data.session); if (!signal.aborted && data.session) { identify(data.session.user.id); consumeRedirect(); } }).catch(() => paint(null));
+    const { data: { subscription } } = db.auth.onAuthStateChange((event, session) => { paint(session); if (event === 'PASSWORD_RECOVERY') show(true, true); if (session) { identify(session.user.id); if (event === 'SIGNED_IN') { consumeRedirect(); if (pendingOAuthMethod) { track('login', { method: pendingOAuthMethod }); pendingOAuthMethod = null; } } } if (event === 'SIGNED_OUT') reset(); });
     signal.addEventListener('abort', () => subscription.unsubscribe(), { once: true });
   }
   });

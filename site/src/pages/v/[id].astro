@@ -73,7 +73,7 @@ export function getStaticPaths() {
 const { entries } = Astro.props; const base = import.meta.env.BASE_URL;
 const basePrefix = base.replace(/\/$/, '');
 const localizedEntries = entries.map(({ section, video }) => ({ section, video: withLocalMedia(video, basePrefix) }));
-const snapshot = video => ({ id: video.id, title: video.title, thumbnail: thumbFor(video), channelId: video.channel_id, channel: video.channel, avatar: video.channel_id ? (localAvatarFor(video.channel_id, basePrefix) || (channelsData.channels || []).find(c => c.id === video.channel_id)?.thumbnail || video.channel_thumbnail || '') : '', duration: video.duration_seconds, views: video.view_count, published_at: video.published_at, why_good: video.why_good, pick_source: video.pick_source, source: video.source, recommenders: video.recommenders, months: video.months, span_days: video.span_days, community_classic: video.community_classic });
+const snapshot = (section, video) => ({ id: video.id, title: section === 'tutorials' ? chineseWatchTitle(video, zhFor(section, video)) : titleFor(section, video), thumbnail: thumbFor(video), channelId: video.channel_id, channel: video.channel, avatar: video.channel_id ? (localAvatarFor(video.channel_id, basePrefix) || (channelsData.channels || []).find(c => c.id === video.channel_id)?.thumbnail || video.channel_thumbnail || '') : '', duration: video.duration_seconds, views: video.view_count, published_at: video.published_at, why_good: video.why_good, pick_source: video.pick_source, source: video.source, recommenders: video.recommenders, months: video.months, span_days: video.span_days, community_classic: video.community_classic });
 const compact = n => new Intl.NumberFormat('zh-CN', { notation: 'compact', maximumFractionDigits: 1 }).format(n || 0);
 const topicPoolVideos = new Map([...(hnPool.videos || []), ...(myspaceFeed.videos || []), ...(music.videos || [])].filter(v => v?.id).map(v => [v.id, v]));
 const channelFor = video => (channelsData.channels || []).find(channel => channel.id === video.channel_id) || (video.channel_thumbnail ? { id: video.channel_id, title: video.channel, thumbnail: video.channel_thumbnail } : undefined);
@@ -147,7 +147,7 @@ const actionIcons = {
   const posterBlurb = blurb || cleanBlurb(zh?.one_line_takeaway) || humanWhyGood(video.why_good) || '';
   const readingId = `watch-reading-${section}`;
   return (
-    <section class="detail" data-source={section} hidden={section !== primary.section} data-video-json={JSON.stringify(snapshot(video))}>
+    <section class="detail" data-source={section} hidden={section !== primary.section} data-video-json={JSON.stringify(snapshot(section, video))}>
       <div class="detail-workspace">
         <div class="detail-main">
           <div class="detail-expand-bar" data-reading-expand-bar hidden>

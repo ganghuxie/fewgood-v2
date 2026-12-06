@@ -1,7 +1,7 @@
 import { KEYS, has, toggleVideo } from './library.js';
 
 export const watchLaterIcon = checked => checked
-  ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>'
+  ? '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="currentColor" stroke="none"/><path d="M12 7.5V12l3 2" stroke="#14130f" stroke-width="2.2"/></svg>'
   : '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>';
 const snapshot = button => ({ id: button.dataset.id, title: button.dataset.title, channel: button.dataset.channel, duration: Number(button.dataset.duration) || 0, published_at: button.dataset.publishedAt || '' });
 const buttonsIn = root => [...(root instanceof Element && root.matches('[data-watch-later]') ? [root] : []), ...(root.querySelectorAll?.('[data-watch-later]') || [])];

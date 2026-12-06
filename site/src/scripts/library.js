@@ -111,7 +111,9 @@ export function toggleFavorite(snapshot, options = {}) {
     import('./affinity.js').then(({ recordFavoriteFromTopic }) => recordFavoriteFromTopic(options.from_topic_id)).catch(() => {});
   }
   import('./prompts.js').then(({ showPrompt }) => {
-    if (favoriteCount() === 3) showPrompt('已收藏 3 个。注册后收藏会永久保存，清缓存也不会丢。', { ttl: 0 });
+    if (favoriteCount() === 3 && !window.__fewgoodAuthState?.signedIn) {
+      showPrompt('已收藏 3 个。注册后收藏会永久保存，清缓存也不会丢。', { ttl: 0 });
+    }
   }).catch(() => {});
   return true;
 }

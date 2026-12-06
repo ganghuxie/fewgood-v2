@@ -4,6 +4,7 @@
    and the older per-theme rules without needing !important. */
 
 :root {
+  color-scheme: light;
   --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, "Times New Roman", serif;
   --sans: Roboto, "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
   --bg: #faf8f3;
@@ -25,6 +26,7 @@
   --shadow: 0 1px 2px rgba(31, 29, 26, .06), 0 6px 20px rgba(31, 29, 26, .06);
 }
 :root[data-theme="dark"] {
+  color-scheme: dark;
   --bg: #14130f;
   --surface: #1c1b16;
   --ink: #f2efe8;
@@ -301,47 +303,63 @@
   .myspace-templates {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 8px;
+    gap: 6px;
+  }
+  .myspace-editor {
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .myspace-row {
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
   }
   .myspace-editor-presets {
-    margin: 0 0 14px;
-    padding: 10px;
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    background: var(--chip);
+    margin: 0 0 12px;
+    padding: 0 0 12px;
+    border: 0;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
   }
   .myspace-editor-presets h3 {
     margin: 0 0 8px;
-    color: var(--ink);
-    font-size: 15px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .04em;
   }
   .myspace-template-btn {
-    display: grid;
-    align-content: start;
-    gap: 5px;
-    text-align: left;
-    min-height: 44px;
-    padding: 7px 4px;
-    border-radius: 8px;
-    border: 1px solid var(--line);
-    background: var(--surface);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 34px;
+    min-height: 34px;
+    padding: 0 6px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+    background: var(--chip);
     color: var(--ink);
-    font: 500 13px/1.4 var(--sans);
-    cursor: pointer;
-  }
-  .myspace-toolbar .myspace-template-btn { padding: 8px 4px; }
-  .myspace-template-btn strong { font-size: 11px; white-space: nowrap; }
-  .myspace-editor-presets .myspace-template-btn {
-    place-content: center;
+    font: 500 11.5px/1 var(--sans);
     text-align: center;
+    cursor: pointer;
+    transition: background .15s, border-color .15s, color .15s;
+  }
+  .myspace-toolbar .myspace-template-btn { padding: 0 8px; }
+  .myspace-template-btn strong {
+    font-size: 11.5px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .myspace-template-btn span { font-size: 12px; color: var(--muted); }
-  .myspace-template-btn:hover { border-color: var(--accent); }
+  .myspace-template-btn:hover { background: var(--chip-hover); border-color: var(--line); }
   .myspace-template-btn.is-active {
-    background: var(--accent-soft);
-    border-color: var(--accent);
-    color: var(--accent);
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--bg);
   }
+  .myspace-template-btn.is-active strong { font-weight: 600; }
   .myspace-add-section { margin-top: 14px; }
   .myspace-accordion { display: grid; gap: 8px; }
   .myspace-acc-group {
@@ -1177,6 +1195,9 @@
   :root:root body .library-list .duration { font-size: 10.5px; right: 4px; bottom: 4px; }
   :root:root body .library-list .duration-clock,
   :root:root body .library-list .duration-tier { padding: 1.5px 4px; }
+  :root:root body .library-list .video-info { padding: 0 36px 0 0; gap: 0; grid-template-columns: 1fr; }
+  :root:root body .library-list .video-copy { min-width: 0; }
+  :root:root body .library-list .remove { top: 0; right: 0; }
   :root:root body .site-footer-desktop { display: none; }
   :root:root body .site-footer-mobile { display: inline; }
 }
@@ -1202,3 +1223,5 @@
   :root:root body .thumbnail img, :root:root body .sr-thumbnail img { transition: none; }
   :root:root body .video-card:hover .thumbnail img { transform: none; }
 }
+:root[data-theme="dark"] body .auth-message { color: #f87171; }
+:root[data-theme="dark"] body .auth-message.success { color: #5bd39b; }

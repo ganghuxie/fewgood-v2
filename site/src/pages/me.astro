@@ -16,7 +16,7 @@ const link = path => `${basePrefix}${path}`;
         </div>
         <p class="me-auth-sub" data-me-auth-subtitle>登录后可跨设备同步收藏、观看历史、已关注与我的空间。</p>
 
-        <form class="me-auth-form" data-me-auth-form>
+        <form class="me-auth-form" data-me-auth-form novalidate>
           <div class="auth-fields">
             <label>
               <span>账号</span>
@@ -35,7 +35,7 @@ const link = path => `${basePrefix}${path}`;
           </div>
           <p class="auth-message" data-me-auth-message aria-live="polite"></p>
           <div class="auth-actions">
-            <button class="auth-secondary" type="submit" data-auth-action="signup">注册</button>
+            <button class="auth-secondary" type="button" data-auth-action="signup">注册</button>
             <button class="auth-primary" type="submit" data-auth-action="login">登录</button>
           </div>
         </form>
@@ -82,7 +82,7 @@ const link = path => `${basePrefix}${path}`;
       </header>
 
       <section class="me-section" aria-labelledby="me-history-heading">
-        <a class="me-section-head" href={link('/history/')}>
+        <a class="me-section-head" href={link('/history/?from=me')}>
           <h2 id="me-history-heading">历史记录</h2>
           <span>查看全部 ›</span>
         </a>
@@ -91,15 +91,15 @@ const link = path => `${basePrefix}${path}`;
       </section>
 
       <section class="me-settings" aria-label="偏好设置与快捷入口">
-        <a class="me-row" href={link('/favorites/')}>
+        <a class="me-row" href={link('/favorites/?from=me')}>
           <span class="me-row-label">收藏</span>
           <span class="me-row-chevron" aria-hidden="true">›</span>
         </a>
-        <a class="me-row" href={link('/following/')}>
+        <a class="me-row" href={link('/following/?from=me')}>
           <span class="me-row-label">已关注频道</span>
           <span class="me-row-chevron" aria-hidden="true">›</span>
         </a>
-        <a class="me-row" href={link('/watch-later/')}>
+        <a class="me-row" href={link('/watch-later/?from=me')}>
           <span class="me-row-label">稍后观看</span>
           <span class="me-row-right">
             <span class="me-row-count" data-me-watchlater-count hidden></span>
@@ -147,7 +147,8 @@ const link = path => `${basePrefix}${path}`;
   import { KEYS, list, watchLaterItems } from '../scripts/library.js';
   import { CARD_THUMB_SIZES, thumbFallbackAttr, thumbFor, thumbSrcset } from '../lib/format.mjs';
   import { renderDurationBadgeHtml } from '../lib/detail-flow.mjs';
-  import { emailRedirectTo, getSupabase, supabaseEnabled } from '../scripts/supabase.js';
+  import { emailRedirectTo, supabaseEnabled } from '../scripts/supabase.js';
+  import { friendlyAuthError, initAuthSession, publishAuthSession, readCachedAuth } from '../scripts/auth-session.js';
   import { track } from '../scripts/analytics.js';
 
   onPage(signal => {
@@ -174,16 +175,20 @@ const link = path => `${basePrefix}${path}`;
     const authMessage = root.querySelector('[data-me-auth-message]');
     const recoveryMessage = root.querySelector('[data-me-recovery-message]');
     const authSubtitle = root.querySelector('[data-me-auth-subtitle]');
+    const emailInput = root.querySelector('#me-auth-email');
     const passwordInput = root.querySelector('#me-auth-password');
     const passwordToggle = root.querySelector('[data-me-password-toggle]');
     const forgotButton = root.querySelector('[data-me-forgot]');
+    const loginButton = authForm?.querySelector('[data-auth-action="login"]');
+    const signupButton = authForm?.querySelector('[data-auth-action="signup"]');
     const oauthButtons = root.querySelectorAll('[data-me-oauth]');
 
     const esc = value => String(value ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
     const withBasePath = value => (value && value.startsWith('/') && base && !value.startsWith(`${base}/`)) ? `${base}${value}` : value;
 
-    let currentAuth = window.__fewgoodAuthState || { signedIn: false };
+    let currentAuth = window.__fewgoodAuthState || readCachedAuth() || { signedIn: false };
     let guestSkipped = false;
+    let zhMap = {};
     try { guestSkipped = sessionStorage.getItem(GUEST_SKIP_KEY) === '1'; } catch {}
 
     const showProfile = () => {
@@ -270,13 +275,14 @@ const link = path => `${basePrefix}${path}`;
       const thumb = withBasePath(thumbFor(item));
       const srcset = thumbSrcset(item);
       const durationHtml = renderDurationBadgeHtml(item.duration || 0);
+      const displayTitle = zhMap[item.id]?.title_zh || item.title || item.id;
       return `<a class="me-rail-card" href="${base}/v/${encodeURIComponent(item.id)}/">
         <div class="thumbnail me-rail-thumb">
-          <span class="thumb-fallback" aria-hidden="true"><span class="thumb-fallback-channel">${esc(item.channel || '')}</span><strong class="thumb-fallback-title">${esc(item.title || item.id)}</strong></span>
+          <span class="thumb-fallback" aria-hidden="true"><span class="thumb-fallback-channel">${esc(item.channel || '')}</span><strong class="thumb-fallback-title">${esc(displayTitle)}</strong></span>
           <img loading="lazy" src="${esc(thumb)}"${srcset ? ` srcset="${esc(srcset)}" sizes="${CARD_THUMB_SIZES}"` : ''} ${thumbFallbackAttr(item.id)} alt="">
           ${durationHtml}
         </div>
-        <strong class="me-rail-title">${esc(item.title || item.id)}</strong>
+        <strong class="me-rail-title">${esc(displayTitle)}</strong>
         <span class="me-rail-meta">${esc(item.channel || '')}</span>
       </a>`;
     };
@@ -300,6 +306,11 @@ const link = path => `${basePrefix}${path}`;
     };
 
     renderLibrarySections();
+    fetch(`${base}/zh.json`, { signal }).then(r => r.ok ? r.json() : null).then(data => {
+      if (signal.aborted || !data?.videos) return;
+      zhMap = data.videos;
+      renderLibrarySections();
+    }).catch(() => {});
     document.addEventListener('youtuber:library-change', renderLibrarySections, { signal });
     window.addEventListener('storage', renderLibrarySections, { signal });
 
@@ -335,16 +346,6 @@ const link = path => `${basePrefix}${path}`;
       el.textContent = text;
       el.className = `auth-message${success ? ' success' : ''}`;
     };
-    const friendlyError = error => {
-      const original = error?.message || '';
-      const text = original.toLowerCase();
-      if (text.includes('invalid login credentials')) return '邮箱或密码不对；如果之前用 Google 登录过，请用 Google 登录或点“忘记密码”设置密码';
-      if (text.includes('user already registered')) return '这个邮箱已注册，请直接登录或点“忘记密码”';
-      if (text.includes('password') && (text.includes('6') || text.includes('short') || text.includes('weak'))) return '密码至少 6 位';
-      if (text.includes('email') && (text.includes('invalid') || text.includes('valid'))) return '邮箱格式不正确';
-      if (text.includes('rate limit') || text.includes('too many')) return '发信太频繁，请稍后再试';
-      return original;
-    };
 
     passwordToggle?.addEventListener('click', () => {
       const visible = passwordInput.type === 'password';
@@ -353,91 +354,155 @@ const link = path => `${basePrefix}${path}`;
       passwordToggle.setAttribute('aria-label', visible ? '隐藏密码' : '显示密码');
     });
 
-    if (supabaseEnabled) {
-      const db = getSupabase();
-      let pendingOAuth = null;
+    let pendingOAuth = null;
+    const db = initAuthSession(signal, {
+      onRecovery: () => showLoginGate(true),
+      onSignedIn: () => {
+        if (pendingOAuth) {
+          track('login', { method: pendingOAuth });
+          pendingOAuth = null;
+        }
+      },
+    });
 
-      authForm?.addEventListener('submit', async event => {
-        event.preventDefault();
-        const values = new FormData(event.currentTarget);
-        const email = values.get('email');
-        const password = values.get('password');
-        const action = event.submitter?.dataset.authAction || 'login';
-        setMsg(authMessage, '');
+    let submitting = false;
+    const setSubmitting = busy => {
+      submitting = busy;
+      if (loginButton) loginButton.disabled = busy;
+      if (signupButton) signupButton.disabled = busy;
+    };
+
+    const submitAuth = async action => {
+      if (submitting || !authForm) return;
+      const values = new FormData(authForm);
+      const email = String(values.get('email') || '').trim();
+      const password = String(values.get('password') || '');
+      if (!email) {
+        setMsg(authMessage, '请输入邮箱');
+        emailInput?.focus();
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        setMsg(authMessage, '邮箱格式不正确');
+        emailInput?.focus();
+        return;
+      }
+      if (!password) {
+        setMsg(authMessage, '请输入密码');
+        passwordInput?.focus();
+        return;
+      }
+      if (password.length < 6) {
+        setMsg(authMessage, '密码至少需要 6 位');
+        passwordInput?.focus();
+        return;
+      }
+      if (!supabaseEnabled || !db) {
+        setMsg(authMessage, `当前预览环境未连接 ${dialogBrand} 云端账号服务，请点下方按钮使用本机模式。`);
+        return;
+      }
+
+      setSubmitting(true);
+      setMsg(authMessage, action === 'login' ? '正在登录…' : '正在注册…', true);
+      try {
         const result = action === 'login'
           ? await db.auth.signInWithPassword({ email, password })
           : await db.auth.signUp({ email, password, options: { emailRedirectTo: emailRedirectTo() } });
         if (result.error) {
-          setMsg(authMessage, friendlyError(result.error));
+          const msg = friendlyAuthError(result.error);
+          setMsg(authMessage, msg);
+          if (msg.includes('直接点击「登录」')) loginButton?.focus();
           return;
         }
         if (action === 'signup' && result.data?.user?.identities && result.data.user.identities.length === 0) {
-          setMsg(authMessage, '这个邮箱已注册，请直接登录或点“忘记密码”');
+          setMsg(authMessage, '该邮箱已注册，请直接点击「登录」');
+          loginButton?.focus();
           return;
         }
         track(action === 'login' ? 'login' : 'signup', { method: 'password' });
         if (result.data?.session) {
+          publishAuthSession(result.data.session);
           setMsg(authMessage, action === 'login' ? '登录成功' : '注册成功', true);
           showProfile();
         } else if (action === 'signup') {
-          setMsg(authMessage, '注册成功，请查收确认邮件', true);
+          setMsg(authMessage, '注册成功，请查收确认邮件后再登录', true);
         } else {
-          setMsg(authMessage, '登录成功', true);
-          showProfile();
+          setMsg(authMessage, '登录失败，请重试');
         }
-      });
+      } catch (error) {
+        setMsg(authMessage, friendlyAuthError(error));
+      } finally {
+        setSubmitting(false);
+      }
+    };
 
-      forgotButton?.addEventListener('click', async () => {
-        const email = authForm?.querySelector('[name=email]')?.value.trim();
-        if (!email) { setMsg(authMessage, '请先填写邮箱'); return; }
+    authForm?.addEventListener('submit', event => {
+      event.preventDefault();
+      submitAuth('login');
+    });
+    signupButton?.addEventListener('click', () => submitAuth('signup'));
+
+    forgotButton?.addEventListener('click', async () => {
+      const email = String(emailInput?.value || '').trim();
+      if (!email) {
+        setMsg(authMessage, '请先填写邮箱');
+        emailInput?.focus();
+        return;
+      }
+      if (!supabaseEnabled || !db) {
+        setMsg(authMessage, `当前预览环境未连接 ${dialogBrand} 云端账号服务。`);
+        return;
+      }
+      setMsg(authMessage, '正在发送重置邮件…', true);
+      try {
         const { error } = await db.auth.resetPasswordForEmail(email, { redirectTo: new URL(import.meta.env.BASE_URL, location.origin).href });
-        if (error) setMsg(authMessage, friendlyError(error));
+        if (error) setMsg(authMessage, friendlyAuthError(error));
         else setMsg(authMessage, '重置密码邮件已发送，请去邮箱点击链接', true);
-      });
+      } catch (error) {
+        setMsg(authMessage, friendlyAuthError(error));
+      }
+    });
 
-      recoveryForm?.addEventListener('submit', async event => {
-        event.preventDefault();
-        const values = new FormData(event.currentTarget);
-        const password = values.get('new-password');
-        const confirm = values.get('confirm-password');
-        if (password !== confirm) { setMsg(recoveryMessage, '两次输入的密码不一致'); return; }
+    recoveryForm?.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (!supabaseEnabled || !db) return;
+      const values = new FormData(event.currentTarget);
+      const password = String(values.get('new-password') || '');
+      const confirm = String(values.get('confirm-password') || '');
+      if (password.length < 6) { setMsg(recoveryMessage, '密码至少需要 6 位'); return; }
+      if (password !== confirm) { setMsg(recoveryMessage, '两次输入的密码不一致'); return; }
+      setMsg(recoveryMessage, '正在保存…', true);
+      try {
         const { error } = await db.auth.updateUser({ password });
-        if (error) { setMsg(recoveryMessage, friendlyError(error)); return; }
+        if (error) { setMsg(recoveryMessage, friendlyAuthError(error)); return; }
         setMsg(recoveryMessage, '密码已更新', true);
         setTimeout(showProfile, 700);
-      });
+      } catch (error) {
+        setMsg(recoveryMessage, friendlyAuthError(error));
+      }
+    });
 
-      oauthButtons.forEach(button => button.addEventListener('click', async () => {
-        setMsg(authMessage, '');
-        pendingOAuth = button.dataset.meOauth;
-        try {
-          const { data, error } = await db.auth.signInWithOAuth({
-            provider: pendingOAuth,
-            options: { redirectTo: emailRedirectTo(), skipBrowserRedirect: true },
-          });
-          if (error || !data?.url) {
-            setMsg(authMessage, friendlyError(error || new Error('暂时无法打开 Google 登录，请稍后重试')));
-            return;
-          }
-          location.assign(data.url);
-        } catch (error) {
-          setMsg(authMessage, friendlyError(error));
+    oauthButtons.forEach(button => button.addEventListener('click', async () => {
+      if (!supabaseEnabled || !db) {
+        setMsg(authMessage, `当前预览环境未连接 ${dialogBrand} 云端账号服务。`);
+        return;
+      }
+      setMsg(authMessage, '正在跳转 Google 登录…', true);
+      pendingOAuth = button.dataset.meOauth;
+      try {
+        const { data, error } = await db.auth.signInWithOAuth({
+          provider: pendingOAuth,
+          options: { redirectTo: emailRedirectTo(), skipBrowserRedirect: true },
+        });
+        if (error || !data?.url) {
+          setMsg(authMessage, friendlyAuthError(error || new Error('暂时无法打开 Google 登录，请稍后重试')));
+          return;
         }
-      }));
-
-      db.auth.onAuthStateChange((event, session) => {
-        if (event === 'PASSWORD_RECOVERY') showLoginGate(true);
-        if (session && event === 'SIGNED_IN' && pendingOAuth) {
-          track('login', { method: pendingOAuth });
-          pendingOAuth = null;
-        }
-      });
-    } else {
-      authForm?.addEventListener('submit', event => {
-        event.preventDefault();
-        setMsg(authMessage, `当前预览环境未连接 ${dialogBrand} 云端账号服务，请点下方按钮体验本机功能。`);
-      });
-    }
+        location.assign(data.url);
+      } catch (error) {
+        setMsg(authMessage, friendlyAuthError(error));
+      }
+    }));
   }
   });
 </script>
@@ -583,6 +648,12 @@ const link = path => `${basePrefix}${path}`;
   .me-auth-card .auth-message.success {
     color: #188038;
   }
+  :global(html[data-theme="dark"]) .me-auth-card .auth-message {
+    color: #f87171;
+  }
+  :global(html[data-theme="dark"]) .me-auth-card .auth-message.success {
+    color: #5bd39b;
+  }
   .me-auth-card .auth-actions {
     display: flex;
     gap: 10px;
@@ -594,6 +665,11 @@ const link = path => `${basePrefix}${path}`;
     border-radius: 20px;
     font: 500 15px inherit;
     cursor: pointer;
+  }
+  .me-auth-card .auth-primary:disabled,
+  .me-auth-card .auth-secondary:disabled {
+    opacity: 0.6;
+    cursor: wait;
   }
   .me-auth-card .auth-primary {
     border: 0;
@@ -738,9 +814,9 @@ const link = path => `${basePrefix}${path}`;
     white-space: nowrap;
   }
   .me-hero-btn.is-primary {
-    border-color: var(--accent);
-    background: var(--accent);
-    color: #fff;
+    border-color: var(--ink);
+    background: var(--ink);
+    color: var(--bg);
   }
   .me-hero-btn[hidden] {
     display: none;
@@ -799,6 +875,9 @@ const link = path => `${basePrefix}${path}`;
   }
   :global(.me-rail-thumb) {
     border-radius: 10px;
+  }
+  :global(.me-rail-thumb .thumb-fallback) {
+    padding: 8px 9px 22px;
   }
   :global(.me-rail-thumb .duration) {
     font-size: 10.5px;

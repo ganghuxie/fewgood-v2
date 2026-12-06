@@ -151,8 +151,8 @@ onPage(signal => {
       ? state.columns.map(column => column.id === id ? { ...column, enabled: checked } : column)
       : [...state.columns, newColumn(id)];
     const saved = save(columns);
-    if (saved && checked && activeColumns().length === 3 && !editor.open) {
-      showPrompt('这 3 个订阅栏目目前只存在这台电脑的浏览器里。注册后换手机也能看。', { ttl: 0 });
+    if (saved && checked && activeColumns().length === 3 && !editor.open && !window.__fewgoodAuthState?.signedIn) {
+      showPrompt('这 3 个订阅栏目目前只存在当前设备的浏览器里。注册后换手机也能看。', { ttl: 0 });
     }
     return saved;
   }
@@ -197,7 +197,13 @@ onPage(signal => {
     if (inGroup) openEditorGroups.add(inGroup.dataset.accGroup);
     if (!toggleColumn(input.dataset.enable, input.checked)) {
       input.checked = !input.checked;
-      if (activeColumns().length >= MAX_ACTIVE_COLUMNS) editor.querySelector('.myspace-editor-warn').hidden = false;
+      if (activeColumns().length >= MAX_ACTIVE_COLUMNS) {
+        const warn = editor.querySelector('.myspace-editor-warn');
+        if (warn) {
+          warn.hidden = false;
+          warn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
     } else {
       const next = inGroup
         ? [...editor.querySelectorAll('[data-acc-group][open] [data-enable]')].find(item => item.dataset.enable === input.dataset.enable)
@@ -206,7 +212,20 @@ onPage(signal => {
     }
   });
 
+  const isEditorBackdrop = event => {
+    if (event.target !== editor) return false;
+    const { left, right, top, bottom } = editor.getBoundingClientRect();
+    return event.clientX < left || event.clientX >= right || event.clientY < top || event.clientY >= bottom;
+  };
+  let pressedEditorBackdrop = false;
+  editor.addEventListener('pointerdown', event => { pressedEditorBackdrop = isEditorBackdrop(event); });
   editor.addEventListener('click', event => {
+    if (pressedEditorBackdrop && isEditorBackdrop(event)) {
+      editor.close();
+      pressedEditorBackdrop = false;
+      return;
+    }
+    pressedEditorBackdrop = false;
     if (event.target.closest('[data-editor-close]')) editor.close();
     const preset = event.target.closest('[data-template]');
     if (preset) {

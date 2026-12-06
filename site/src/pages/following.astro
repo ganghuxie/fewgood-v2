@@ -4,7 +4,10 @@ import { SITE_NAME } from '../lib/brand.mjs';
 ---
 <Layout title={`已关注 · ${SITE_NAME}`} active="library" noindex={true}>
   <section class="following" data-base={import.meta.env.BASE_URL.replace(/\/$/, '')}>
-    <h1>已关注</h1>
+    <div class="following-head">
+      <a class="library-back" href={import.meta.env.BASE_URL || '/'} aria-label="返回">‹ 返回</a>
+      <h1>已关注</h1>
+    </div>
     <p class="empty" data-empty hidden>还没有关注的频道。去看看喜欢的视频吧。</p>
     <div class="video-grid" id="following-feed"></div>
     <div class="infinite-sentinel" data-infinite-sentinel aria-hidden="true"></div>
@@ -26,6 +29,20 @@ import { SITE_NAME } from '../lib/brand.mjs';
   const spinner = root.querySelector('[data-infinite-spinner]');
   const esc = value => String(value || '').replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
   const withBasePath = value => (value && value.startsWith('/') && base && !value.startsWith(`${base}/`)) ? `${base}${value}` : value;
+  const backLink = root.querySelector('.library-back');
+  const fromMe = new URLSearchParams(location.search).get('from') === 'me';
+  if (backLink && fromMe) backLink.setAttribute('href', `${base}/me/`);
+  backLink?.addEventListener('click', event => {
+    if (fromMe) return;
+    try {
+      if (document.referrer && new URL(document.referrer).origin === location.origin && document.referrer !== location.href) {
+        event.preventDefault();
+        history.back();
+      }
+    } catch {}
+  });
+  let zhMap = {};
+  let catalogIds = new Set();
   const cardAvatar = channel => {
     const title = channel.title || '频道';
     const letter = [...title.trim()][0] || '频';
@@ -36,23 +53,43 @@ import { SITE_NAME } from '../lib/brand.mjs';
     const img = thumb ? `<img class="channel-avatar" loading="lazy" referrerpolicy="no-referrer" onerror="this.hidden=true;" src="${esc(thumb)}" alt="">` : '';
     return `<span class="channel-avatar-wrap">${fallback}${img}</span>`;
   };
-  const card = item => { const meta = videoMetaHtml({ channel: item.channel.title, views: item.video.view_count, publishedAt: item.video.published_at }); const video = item.local_thumb ? item.video : item.video; return `<article class="video-card"><a class="card-link" href="https://www.youtube.com/watch?v=${esc(item.video.id)}" target="_blank" rel="noopener noreferrer"><div class="thumbnail"><span class="thumb-fallback" aria-hidden="true"><span class="thumb-fallback-channel">${esc(item.channel.title || '')}</span><strong class="thumb-fallback-title">${esc(item.video.title || item.video.id)}</strong></span><img loading="lazy" src="${esc(thumbFor(video))}" srcset="${esc(thumbSrcset(video))}" sizes="${CARD_THUMB_SIZES}" ${thumbFallbackAttr(item.video.id)} alt="">${renderDurationBadgeHtml(item.video.duration_seconds, { hideZero: true })}</div><div class="video-info">${cardAvatar(item.channel)}<div class="video-copy"><h2 class="video-title">${esc(item.video.title || item.video.id)}</h2><p class="video-meta">${meta}</p></div></div></a><button class="watch-later-action" type="button" data-watch-later data-id="${esc(item.video.id)}" data-title="${esc(item.video.title || item.video.id)}" data-channel="${esc(item.channel.title)}" data-duration="${Number(item.video.duration_seconds) || 0}" data-published-at="${esc(item.video.published_at || '')}" aria-label="添加到稍后观看" aria-pressed="false"></button></article>`; };
+  const card = item => {
+    const meta = videoMetaHtml({ channel: item.channel.title, views: item.video.view_count, publishedAt: item.video.published_at });
+    const video = item.video;
+    const displayTitle = zhMap[video.id]?.title_zh || video.title || video.id;
+    const inCatalog = catalogIds.has(video.id);
+    const href = inCatalog ? `${base}/v/${encodeURIComponent(video.id)}/` : `https://www.youtube.com/watch?v=${esc(video.id)}`;
+    const targetAttrs = inCatalog ? '' : ' target="_blank" rel="noopener noreferrer"';
+    return `<article class="video-card"><a class="card-link" href="${href}"${targetAttrs}><div class="thumbnail"><span class="thumb-fallback" aria-hidden="true"><span class="thumb-fallback-channel">${esc(item.channel.title || '')}</span><strong class="thumb-fallback-title">${esc(displayTitle)}</strong></span><img loading="lazy" src="${esc(thumbFor(video))}" srcset="${esc(thumbSrcset(video))}" sizes="${CARD_THUMB_SIZES}" ${thumbFallbackAttr(video.id)} alt="">${renderDurationBadgeHtml(video.duration_seconds, { hideZero: true })}</div><div class="video-info">${cardAvatar(item.channel)}<div class="video-copy"><h2 class="video-title">${esc(displayTitle)}</h2><p class="video-meta">${meta}</p></div></div></a><button class="watch-later-action" type="button" data-watch-later data-id="${esc(video.id)}" data-title="${esc(displayTitle)}" data-channel="${esc(item.channel.title)}" data-duration="${Number(video.duration_seconds) || 0}" data-published-at="${esc(video.published_at || '')}" aria-label="添加到稍后观看" aria-pressed="false"></button></article>`;
+  };
   let all = [];
   let shown = 0;
   const renderMore = () => { const next = all.slice(shown, shown + 20); if (!next.length) return; feed.insertAdjacentHTML('beforeend', next.map(card).join('')); shown += next.length; document.dispatchEvent(new Event('youtuber:library-change')); };
   const render = channels => {
     const map = Object.fromEntries(channels.map(channel => [channel.id, channel]));
     const followed = libraryList(KEYS.following).map(saved => ({ ...map[saved.id], ...saved })).filter(channel => channel.id);
-    empty.hidden = followed.length > 0;
     all = followed.flatMap(channel => (channel.videos || []).map(video => ({ channel, video }))).sort((a, b) => Date.parse(b.video.published_at || '') - Date.parse(a.video.published_at || ''));
+    empty.textContent = followed.length ? '已关注的频道暂时还没有最新视频。' : '还没有关注的频道。去看看喜欢的视频吧。';
+    empty.hidden = all.length > 0;
     feed.innerHTML = ''; shown = 0; renderMore();
   };
-  fetch(`${base}/channels.json`).then(response => response.json()).then(data => { migrate(KEYS.following, [], data); render(data.channels || []); }).catch(() => render([]));
+  Promise.all([
+    fetch(`${base}/channels.json`, { signal }).then(response => response.json()),
+    fetch(`${base}/catalog.json`, { signal }).then(response => response.ok ? response.json() : []).catch(() => []),
+    fetch(`${base}/zh.json`, { signal }).then(response => response.ok ? response.json() : { videos: {} }).catch(() => ({ videos: {} })),
+  ]).then(([data, catalogData, zhData]) => {
+    if (signal.aborted) return;
+    const catalogItems = Array.isArray(catalogData) ? catalogData : (catalogData?.videos || []);
+    catalogIds = new Set(catalogItems.map(video => video.id).filter(Boolean));
+    zhMap = zhData?.videos || {};
+    migrate(KEYS.following, [], data);
+    render(data.channels || []);
+  }).catch(() => render([]));
   const observer = new IntersectionObserver(entries => { if (entries.some(entry => entry.isIntersecting)) { spinner.hidden = false; requestAnimationFrame(() => { renderMore(); spinner.hidden = true; }); } }, { rootMargin: '500px' });
   observer.observe(sentinel);
   signal.addEventListener('abort', () => observer.disconnect(), { once: true });
   });
 </script>
 <style>
-.following h1{font-size:26px;margin:0 0 22px}.empty{color:#606060;padding:30px 0}.infinite-sentinel{height:1px}.infinite-spinner{text-align:center;color:#606060;padding:20px}
+.following-head{display:flex;align-items:center;gap:12px;margin:0 0 22px}.library-back{color:var(--ink,#0f0f0f);text-decoration:none;font-size:14px}.following h1{font-family:var(--serif);font-size:26px;margin:0}.empty{color:var(--muted,#606060);padding:30px 0}.infinite-sentinel{height:1px}.infinite-spinner{text-align:center;color:var(--muted,#606060);padding:20px}
 </style>

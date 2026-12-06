@@ -113,9 +113,11 @@ def test_watch_later_card_controls_are_thumbnail_scoped_hover_controls():
 
 def test_detail_watch_later_remains_a_text_pill_with_detail_copy():
     detail = read('site/src/pages/v/[id].astro')
+    actions = read('site/src/scripts/watch-detail.js')
     assert 'data-library-toggle="watchLater"' in detail
-    assert '◷ 稍后再看</button>' in detail
-    assert "'◷ 已加入稍后再看'" in detail
+    assert 'watch-later-clock' in detail
+    assert '稍后观看</span>' in detail
+    assert "'已加入稍后观看'" in actions
     assert 'watch-later-action' not in detail
     assert 'width:26px' not in detail
 
