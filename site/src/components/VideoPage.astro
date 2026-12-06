@@ -3,6 +3,8 @@ import { pageUrl, videoUrl, PAGE_SIZE } from '../lib/pagination.mjs';
 import { CARD_THUMB_SIZES, humanizeRecommendSpan, thumbFor, thumbSrcset, videoMetaHtml } from '../lib/format.mjs';
 import { chineseWatchTitle, renderDurationBadgeHtml } from '../lib/detail-flow.mjs';
 import Layout from './Layout.astro';
+import AudioPodcastIndex from './AudioPodcastIndex.astro';
+import { loadAudioPodcastData } from '../lib/audio-podcast.mjs';
 import ChannelAvatar from './ChannelAvatar.astro';
 import channelData from '../data/channels.json';
 import zhData from '../data/zh.json';
@@ -12,7 +14,7 @@ import { SITE_NAME, SECTION_LABELS, COMMUNITY_SUBSOURCES } from '../lib/brand.mj
 import { formatSourceBadge } from '../lib/source-badge.mjs';
 import { topicSubscribeLabel, topicSubscribeTitle } from '../lib/topic-labels.mjs';
 import { localAvatarFor, localThumbFor, withBase } from '../lib/media.mjs';
-const { videos, total, page, section, sort, feed, allVideos = videos, homeSections = null } = Astro.props;
+const { videos, total, page, section, sort, feed, allVideos = videos, homeSections = null, myspaceFeedOrder = null } = Astro.props;
 const channels = Object.fromEntries((channelData.channels || []).map(channel => [channel.id, channel]));
 const base = import.meta.env.BASE_URL;
 const basePrefix = base.replace(/\/$/, '');
@@ -35,6 +37,7 @@ const pageVideos = videos.map(enrich);
 const weeklyVideos = isBoundedHome ? homeSections.weeklyPicks.videos.map(enrich) : [];
 const communityVideos = isBoundedHome ? homeSections.communityPicks.videos.map(enrich) : [];
 const updatedLabel = lastUpdated(feed?.generated_at || feed?.summary?.generated_at || '');
+const audioData = isBoundedHome ? loadAudioPodcastData() : null;
 ---
 <Layout title={`${label} · ${SITE_NAME}`} active={section} updatedAt={feed?.generated_at || feed?.summary?.generated_at || ''}>
   <div data-explore-view>
@@ -115,7 +118,13 @@ const updatedLabel = lastUpdated(feed?.generated_at || feed?.summary?.generated_
     </>
   )}
   </div>
-  <section data-myspace-view hidden></section>
+  <section data-myspace-view hidden>
+    <div data-myspace-toolbar></div>
+    <dialog class="myspace-editor" data-myspace-editor aria-label="管理订阅栏目"></dialog>
+    <div class="myspace-columns" data-myspace-columns></div>
+    {audioData && <div data-myspace-audio hidden><AudioPodcastIndex data={audioData} embedded /></div>}
+    {myspaceFeedOrder && <script type="application/json" data-myspace-feed-order set:html={JSON.stringify(myspaceFeedOrder).replace(/</g, '\\u003c')}></script>}
+  </section>
 </Layout>
 <script type="application/json" id="feed-data" set:html={JSON.stringify(feedData).replace(/</g, '\\u003c')}></script>
 <script>import '../scripts/myspace.js';</script>

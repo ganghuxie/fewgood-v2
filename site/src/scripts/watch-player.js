@@ -40,7 +40,7 @@ document.addEventListener('astro:before-swap', event => {
 function positionPlayer() {
   if (!mobileWatch.matches || host.hidden) return;
   if (host.hasAttribute('data-mini')) {
-    host.style.setProperty('--mini-scale', String(host.clientWidth / 384));
+    host.style.setProperty('--mini-scale', String(host.getBoundingClientRect().width / 384));
     return;
   }
   if (!stage?.isConnected || !stage.getClientRects().length) return;
@@ -70,6 +70,7 @@ function renderPlayer() {
   }
   if (stage && mobileWatch.matches) observing.observe(stage);
   const expanded = playback && stage?.dataset.videoId === playback.id;
+  if (playback?.ended && !expanded) stopPlayback();
   const floating = Boolean(playback?.mobile && mobileWatch.matches);
   stage?.toggleAttribute('data-playing', Boolean(expanded));
   host.hidden = !floating;
@@ -98,11 +99,14 @@ function playerApi() {
 }
 
 export function playWatchVideo(id, title, start) {
-  if (stage?.dataset.videoId !== id || !stage.isConnected) return;
-  if (playback?.id === id && playback.ready && start !== undefined) {
-    playback.player.seekTo(start, true);
-    playback.player.playVideo();
-    return;
+  if (stage?.dataset.videoId !== id || !stage.isConnected) return false;
+  if (playback?.id === id) {
+    if (start === undefined) return false;
+    if (playback.ready) {
+      playback.player.seekTo(start, true);
+      playback.player.playVideo();
+      return true;
+    }
   }
   stopPlayback();
   const frame = document.createElement('iframe');
@@ -125,14 +129,18 @@ export function playWatchVideo(id, title, start) {
       events: {
         onReady: () => { current.ready = true; },
         onStateChange: event => {
-          if (playback === current && event.data === 0) {
-            stopPlayback();
+          if (playback !== current) return;
+          if (event.data === 1) current.ended = false;
+          if (event.data === 0) {
+            current.ended = true;
+            if (host.hasAttribute('data-mini')) stopPlayback();
             track('player_ended', { video_id: id });
           }
         },
       },
     });
   });
+  return true;
 }
 
 export function syncWatchPlayer() {
@@ -141,9 +149,13 @@ export function syncWatchPlayer() {
 
 host.querySelector('[data-watch-player-close]').addEventListener('click', stopPlayback);
 mobileWatch.addEventListener('change', () => {
-  if (playback && playback.mobile !== mobileWatch.matches) stopPlayback();
+  const previous = playback;
+  const resume = previous && previous.mobile !== mobileWatch.matches && stage?.dataset.videoId === previous.id;
+  const start = resume ? Math.floor(previous.player?.getCurrentTime?.() || 0) : undefined;
+  if (previous && previous.mobile !== mobileWatch.matches) stopPlayback();
   observing.disconnect();
   renderPlayer();
+  if (resume) playWatchVideo(previous.id, previous.frame.title, start);
 });
 document.addEventListener('astro:page-load', renderPlayer);
 window.addEventListener('scroll', positionPlayer, { passive: true });

@@ -11,7 +11,7 @@ export const KEYS = {
 const raw = key => { try { const value = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(value) ? value : []; } catch { return []; } };
 const first = (...values) => values.find(value => value !== undefined && value !== null && value !== '');
 const incompleteTitle = (title, id) => !title || title === id;
-const video = (item, catalog = {}, channels = {}) => {
+const video = (item, catalog = {}, channels = {}, defaultSavedAt = Date.now()) => {
   const source = typeof item === 'string' ? { id: item } : (item || {});
   const id = source.id || source.videoId;
   const channelId = first(source.channelId, source.channel_id, catalog.channelId, catalog.channel_id);
@@ -34,7 +34,7 @@ const video = (item, catalog = {}, channels = {}) => {
     duration: Number(first(source.duration, source.duration_seconds, catalog.duration, catalog.duration_seconds, 0)) || 0,
     views: Number(first(source.views, source.view_count, catalog.views, catalog.view_count, 0)) || 0,
     published_at: first(source.published_at, source.publishedAt, catalog.published_at, catalog.publishedAt, ''),
-    saved_at: first(source.saved_at, source.savedAt, Date.now()),
+    saved_at: first(source.saved_at, source.savedAt, defaultSavedAt),
     ...(source.watchedAt ? { watchedAt: source.watchedAt } : {}),
     ...(first(source.from_topic_id, source.fromTopicId) ? { from_topic_id: first(source.from_topic_id, source.fromTopicId) } : {}),
   };
@@ -62,12 +62,12 @@ export function migrate(key, catalog = [], channels = []) {
   const channelMap = Object.fromEntries((Array.isArray(channels) ? channels : channels.channels || []).map(item => [item.id, item]));
   const migrated = entries.map(item => key === KEYS.following
     ? channel(item, channelMap[item?.id || item] || {})
-    : video(item, catalogMap.get(item?.id || item) || {}, channelMap));
+    : video(item, catalogMap.get(item?.id || item) || {}, channelMap, key === KEYS.watchLater ? null : Date.now()));
   localStorage.setItem(key, JSON.stringify(migrated));
   return migrated;
 }
 export function get(key) {
-  return raw(key).map(item => key === KEYS.following ? channel(item) : video(item));
+  return raw(key).map(item => key === KEYS.following ? channel(item) : video(item, {}, {}, key === KEYS.watchLater ? null : Date.now()));
 }
 export function list(key) { return get(key); }
 export function set(key, value) {
@@ -75,7 +75,7 @@ export function set(key, value) {
   updateBadges();
   document.dispatchEvent(new CustomEvent('youtuber:library-change', { detail: { key } }));
 }
-export function ids(key) { return get(key).map(item => item.id).filter(Boolean); }
+export function ids(key) { return (key === KEYS.watchLater ? watchLaterItems() : get(key)).map(item => item.id).filter(Boolean); }
 export function has(key, id) { return ids(key).includes(id); }
 export function remove(key, id) {
   set(key, get(key).filter(item => item.id !== id));
@@ -88,8 +88,11 @@ export function toggleVideo(key, snapshot) {
   if (present) remove(key, item.id);
   else {
     // Newly added watch-later items are unseen (no seen_at).
-    if (key === KEYS.watchLater) delete item.seen_at;
-    set(key, [item, ...get(key)]);
+    if (key === KEYS.watchLater) {
+      item.saved_at = Date.now();
+      delete item.seen_at;
+    }
+    set(key, [item, ...get(key).filter(existing => existing.id !== item.id)]);
     if (key === KEYS.favorites) track('favorite_add', { video_id: item.id });
     if (key === KEYS.watchLater) track('watch_later_add', { video_id: item.id });
   }
@@ -151,8 +154,15 @@ export function isWatchLaterUnseen(item) {
   return !item?.seen_at;
 }
 const hasRenderableId = item => item?.id !== undefined && item?.id !== null && String(item.id).trim() !== '';
-export function watchLaterItems() {
-  return get(KEYS.watchLater).filter(hasRenderableId);
+const WATCH_LATER_AGE_MS = 7 * 24 * 60 * 60 * 1000;
+const savedTimestamp = item => Number(item.saved_at) || Date.parse(item.saved_at);
+const isRecentWatchLater = (item, now) => {
+  const time = savedTimestamp(item);
+  return time >= now - WATCH_LATER_AGE_MS && time <= now;
+};
+export function watchLaterItems(now = Date.now()) {
+  return get(KEYS.watchLater).filter(item => hasRenderableId(item) && isRecentWatchLater(item, now))
+    .sort((a, b) => savedTimestamp(b) - savedTimestamp(a));
 }
 export function unseenWatchLaterCount() {
   return watchLaterItems().filter(isWatchLaterUnseen).length;
@@ -160,11 +170,12 @@ export function unseenWatchLaterCount() {
 export function markWatchLaterSeen(id) {
   if (!id) return false;
   const items = get(KEYS.watchLater);
+  const now = Date.now();
   let changed = false;
   const next = items.map(item => {
-    if (item.id !== id || item.seen_at) return item;
+    if (item.id !== id || item.seen_at || !isRecentWatchLater(item, now)) return item;
     changed = true;
-    return { ...item, seen_at: Date.now() };
+    return { ...item, seen_at: now };
   });
   if (changed) set(KEYS.watchLater, next);
   return changed;

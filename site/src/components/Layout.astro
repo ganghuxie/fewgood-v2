@@ -127,10 +127,13 @@ const websiteJsonLd = isHomePage
   .site-header .library-cluster{grid-area:library;margin:0;flex:none}
   .site-header .libraries{gap:0}.site-header .libraries .lib-item:not([data-lib-kind="watchLater"]){display:none}
   .site-header .libraries .lib-trigger{padding:4px 3px}
-  body.is-myspace .site-header .chipbar,html[data-initial-mode="myspace"] .site-header .chipbar,body[data-active="me"] .site-header .chipbar{display:none!important}
+  body[data-active="me"] [data-explore-chipbar]{display:none!important}
   body:not([data-immersive="true"]) .site-footer{padding-bottom:calc(82px + env(safe-area-inset-bottom))}
   body:not([data-immersive="true"]) .soft-prompt{bottom:calc(70px + env(safe-area-inset-bottom))}
 }
+.site-header .chipbar[hidden],html[data-initial-mode="myspace"] [data-explore-chipbar]{display:none!important}
+body[data-active="me"] .header-row .library-cluster{margin-inline-start:auto}
+@media(max-width:767px){body[data-active="me"] .header-row{grid-template-areas:"logo . library"}}
 html[data-initial-mode="myspace"] [data-explore-view]{display:none!important}
 html[data-initial-mode="myspace"] [data-myspace-view]{display:block!important}
 html[data-initial-mode="myspace"] .mode-switch button[data-mode="explore"]{background:transparent!important;color:#606060!important;box-shadow:none!important}

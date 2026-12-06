@@ -5,7 +5,7 @@ import { latestEpisodeMarker } from '../lib/audio-podcast-newness.mjs';
 import { CARD_COVER_SIZES, CARD_COVER_WIDTHS, coverDisplayUrl, coverSrcset } from '../lib/audio-podcast-covers.mjs';
 import { relativePublishedTime } from '../lib/format.mjs';
 import weeklyPicks from '../data/audio_weekly_picks.json';
-const { data } = Astro.props;
+const { data, embedded = false } = Astro.props;
 const base = import.meta.env.BASE_URL;
 const EXCLUDED_CATEGORIES = new Set(['搞笑', '生活']);
 const shows = (data.shows || []).filter(show => !EXCLUDED_CATEGORIES.has(show.category));
@@ -18,7 +18,7 @@ const confirmedCount = shows.length;
 const requestedCount = confirmedCount;
 // 周热度精选待可靠单集热度源：仅在“关于收录与来源”中低强调说明，不作为主内容提示。
 ---
-<AudioPodcastLayout title="音频播客 · fewgood." description="发现最值得听的播客。" updatedAt={data.generated_at || ''}>
+<AudioPodcastLayout title="音频播客 · fewgood." description="发现最值得听的播客。" updatedAt={data.generated_at || ''} embedded={embedded}>
   {data.available === false && <p class="audio-empty" role="status">{data.unavailable_message}</p>}
   <div class="audio-index-tabs" role="tablist" aria-label="音频播客内容">
     <button id="recent-tab" type="button" role="tab" aria-selected="true" aria-controls="recent-panel">近期精选</button>

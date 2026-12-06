@@ -68,12 +68,12 @@ def test_player_copy_tabs_and_scoped_390_chip_scroll():
     assert 'this.src=original' in show
     assert 'else{this.hidden=true;}' in show
     # Execute the actual inline layout script with clipped 390px geometry.
-    script = layout.split('<script is:inline>')[1].split('</script>')[0]
+    script = layout.split('<script is:inline data-astro-rerun>')[1].split('</script>')[0]
     subprocess.run(['node', '--input-type=module', '-e', '''
 import assert from 'node:assert/strict';
 const chip = {getBoundingClientRect:()=>({left:350,right:438,width:88})};
 const bar = {scrollLeft:0,getBoundingClientRect:()=>({left:0,right:390,width:390}),querySelector:()=>chip};
-globalThis.document = {querySelector:s=>s === '.audio-preview' ? {} : bar};
+globalThis.document = {body: {dataset: {active: 'audio-podcast'}}, querySelector:()=>bar};
 const frames = [];
 const events = {};
 globalThis.requestAnimationFrame = fn => frames.push(fn);
@@ -90,7 +90,8 @@ assert.equal(bar.scrollLeft, 0);
 flush();
 assert.equal(bar.scrollLeft, 199);
 bar.scrollLeft=0;
-document.querySelector=()=>null;
-revealAudioChip();
+document.body.dataset.active = 'picks';
+events.load();
+flush();
 assert.equal(bar.scrollLeft,0);
 '''], cwd=ROOT, check=True)

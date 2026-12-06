@@ -46,7 +46,7 @@ def test_stage1_space_copy_and_avatar_shortcuts_are_present():
     myspace = read('site/src/scripts/myspace.js')
     auth = read('site/src/components/AuthMenu.astro')
     about = read('site/src/pages/about.astro')
-    assert '我的空间' not in myspace.split('space.innerHTML =', 1)[1].split(';', 1)[0]
+    assert '我的空间' not in myspace.split('toolbar.innerHTML =', 1)[1].split(';', 1)[0]
     assert 'data-myspace-toolbar' in myspace and 'data-myspace-manage' in myspace
     assert 'href="/watch-later/"' not in auth
     assert 'data-auth-signout' in auth

@@ -294,8 +294,8 @@ def test_mobile_bottom_nav_and_immersive_detail_contract():
     assert me_page.count('class="me-section"') == 1
     assert '关于 fewgood' not in me_page and 'data-me-signout' not in me_page
     assert '按兴趣，订阅内容栏目' in myspace
-    assert '每栏精选 4 条' in myspace
-    assert 'data-acc-toggle' in myspace
+    assert '每栏精选 4 条' not in myspace
+    assert 'data-acc-group' in myspace
 
 
 def test_watch_player_and_account_controls_have_one_shared_host_each():

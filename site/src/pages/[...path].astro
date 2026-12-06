@@ -9,9 +9,14 @@ import community from '../data/videos.json';
 import VideoPage from '../components/VideoPage.astro';
 import { paginate, pageUrl, sortVideos } from '../lib/pagination.mjs';
 import { buildHomeSections } from '../lib/home-sections.mjs';
+import { MYSPACE_SOURCES } from '../lib/brand.mjs';
 export function getStaticPaths() {
   const feeds = { picks, trending, ai, podcast, music, tutorials, community };
   const homeSections = buildHomeSections({ picks, ai, podcast, community });
+  const myspaceFeedOrder = Object.fromEntries(MYSPACE_SOURCES.filter(source => feeds[source.id]).map(source => [
+    source.id, sortVideos(feeds[source.id].videos, source.id).map(video => video.id),
+  ]));
+  myspaceFeedOrder.communityNewest = sortVideos(community.videos, 'community', 'newest').map(video => video.id);
   const definitions = [['picks', 'people'], ['trending', 'people'], ['ai', 'people'], ['tutorials', 'people'], ['podcast', 'people'], ['music', 'people'], ['community', 'people'], ['community', 'newest']];
   return definitions.flatMap(([section, sort]) => paginate(feeds[section].videos, section, sort).map(props => {
     const path = pageUrl(section, props.page, '', sort).replace(/^\/|\/$/g, '') || undefined;
@@ -23,6 +28,7 @@ export function getStaticPaths() {
           allVideos: sortVideos(feeds[section].videos, section, sort),
           feed: feeds[section],
           homeSections: section === 'picks' ? homeSections : null,
+          myspaceFeedOrder: section === 'picks' ? myspaceFeedOrder : null,
         },
       };
     }

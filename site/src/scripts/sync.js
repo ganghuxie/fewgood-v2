@@ -57,7 +57,7 @@ async function pushKind(user, kind) {
 function readLocalColumns() {
   try {
     const state = JSON.parse(localStorage.getItem(MYSPACE_KEY) || 'null');
-    return state && Array.isArray(state.columns) ? state.columns.map(column => ({ ...column })) : null;
+    return validateState(state, MYSPACE_SOURCES, null)?.columns ?? null;
   } catch { return null; }
 }
 
@@ -71,19 +71,19 @@ async function syncMySpaceColumns(user) {
     .eq('user_id', user.id).order('position');
   if (error) return; // table not available in this environment
   const local = readLocalColumns();
-  const cloud = (rows || []).map(row => ({ id: row.column_id, source: row.source, kind: row.kind, topic_id: row.topic_id, label: row.label, enabled: row.enabled }));
-  if (!local && !cloud.length) return;
-  const merged = mergeColumns(local, cloud);
+  const cloud = validateState({
+    version: MYSPACE_VERSION,
+    columns: (rows || []).map(row => ({ id: row.column_id, source: row.source, kind: row.kind, topic_id: row.topic_id, label: row.label, enabled: row.enabled })),
+  }, MYSPACE_SOURCES, null);
+  if (local === null && cloud?.columns.length) {
+    localStorage.setItem(MYSPACE_KEY, JSON.stringify(cloud));
+    document.dispatchEvent(new CustomEvent('fewgood:myspace-merged'));
+  }
+  const merged = mergeColumns(local, cloud?.columns);
+  if (!merged.length) return;
   const payload = merged.map((column, index) => ({ user_id: user.id, column_id: column.id, source: column.source, kind: column.kind, topic_id: column.topic_id || null, label: column.label || null, enabled: column.enabled, position: index }));
   const { error: upsertError } = await db.from('user_topics').upsert(payload, { onConflict: 'user_id,column_id' });
-  if (upsertError) return warn(upsertError);
-  if (!local && !localStorage.getItem(MYSPACE_KEY)) {
-    const state = validateState({ version: MYSPACE_VERSION, columns: cloud }, MYSPACE_SOURCES, null);
-    if (state) {
-      localStorage.setItem(MYSPACE_KEY, JSON.stringify(state));
-      document.dispatchEvent(new CustomEvent('fewgood:myspace-merged'));
-    }
-  }
+  if (upsertError) warn(upsertError);
 }
 
 async function pullAndMerge(user) {

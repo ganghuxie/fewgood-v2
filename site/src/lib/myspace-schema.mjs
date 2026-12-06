@@ -3,9 +3,11 @@ export const MYSPACE_VERSION = 2;
 export const MAX_ACTIVE_COLUMNS = 5;
 
 export const TOPIC_GROUPS = {
-  brain: ['business-investing', 'maker', 'curiosity-science', 'how-things-work', 'tech-history'],
-  lifestyle: ['world-lens', 'documentary', 'ninth-art', 'comedy-talk', 'wanderlust', 'nature-wild', 'live-music'],
+  brain: ['maker', 'curiosity-science', 'how-things-work', 'tech-history'],
+  lifestyle: ['wanderlust', 'nature-wild', 'live-music', 'comedy-talk', 'ninth-art', 'documentary'],
 };
+
+export const isManualTopic = id => TOPIC_GROUPS.brain.includes(id) || TOPIC_GROUPS.lifestyle.includes(id);
 
 export const TOPIC_LABELS_FALLBACK = {
   'business-investing': '商业与投资',
@@ -35,43 +37,19 @@ export const LEGACY_TOPIC_MIGRATION = {
   games: 'ninth-art',
 };
 
-export const DEFAULT_COLUMNS = [
-  { kind: 'feed', source: 'ai' },
-  { kind: 'topic', topic_id: 'business-investing', label: '商业与投资' },
-  { kind: 'topic', topic_id: 'maker', label: '极客造物' },
-  { kind: 'topic', topic_id: 'wanderlust', label: '漫游世界' },
-  { kind: 'topic', topic_id: 'comedy-talk', label: '脱口秀与喜剧' },
-];
-
 export const topicColumnId = topicId => `topic:${topicId}`;
 export const isTopicColumn = column => column?.kind === 'topic' || Boolean(column?.topic_id);
 
-export function defaultState(topics = []) {
-  const topicById = new Map((topics || []).map(topic => [topic.id, topic]));
-  return {
-    version: MYSPACE_VERSION,
-    columns: DEFAULT_COLUMNS.map(def => {
-      if (def.kind === 'topic') {
-        const tid = def.topic_id;
-        return {
-          id: topicColumnId(tid),
-          source: tid,
-          kind: 'topic',
-          topic_id: tid,
-          label: topicById.get(tid)?.name_zh || def.label || TOPIC_LABELS_FALLBACK[tid] || tid,
-          enabled: true,
-        };
-      }
-      return { id: def.source, source: def.source, kind: 'feed', topic_id: null, label: null, enabled: true };
-    }),
-  };
+export function defaultState() {
+  return { version: MYSPACE_VERSION, columns: [] };
 }
 
-function normalizeColumn(column, sources, topicById) {
+const legacyCommunitySources = new Set(['community:people', 'community:newest']);
+
+function normalizeColumn(column, sourceIds, topicById) {
   if (!column || typeof column.id !== 'string' || typeof column.source !== 'string' || typeof column.enabled !== 'boolean') {
     return { column: null, migrated: false, malformed: true };
   }
-  const sourceIds = new Set(sources.map(source => source.id));
   const wantsTopic = column.kind === 'topic' || column.topic_id;
   if (wantsTopic) {
     const rawTopicId = column.topic_id || column.source;
@@ -80,13 +58,12 @@ function normalizeColumn(column, sources, topicById) {
     }
     let resolvedId = rawTopicId;
     let migrated = false;
-    if (topicById && !topicById.has(resolvedId)) {
-      const targetId = LEGACY_TOPIC_MIGRATION[rawTopicId];
-      if (!targetId || !topicById.has(targetId)) {
-        return { column: null, migrated: true, malformed: false };
-      }
-      resolvedId = targetId;
+    if (!topicById?.has(resolvedId) && LEGACY_TOPIC_MIGRATION[rawTopicId]) {
+      resolvedId = LEGACY_TOPIC_MIGRATION[rawTopicId];
       migrated = true;
+    }
+    if (topicById && !topicById.has(resolvedId) && !Object.hasOwn(TOPIC_LABELS_FALLBACK, resolvedId)) {
+      return { column: null, migrated: true, malformed: false };
     }
     const topic = topicById?.get(resolvedId);
     const label = topic?.name_zh
@@ -105,19 +82,21 @@ function normalizeColumn(column, sources, topicById) {
       malformed: false,
     };
   }
-  if (!sourceIds.has(column.source)) {
+  const migrated = legacyCommunitySources.has(column.source);
+  const source = migrated ? 'community' : column.source;
+  if (!sourceIds.has(source)) {
     return { column: null, migrated: true, malformed: false };
   }
   return {
     column: {
-      id: column.id,
-      source: column.source,
+      id: migrated ? source : column.id,
+      source,
       kind: 'feed',
       topic_id: null,
       label: null,
       enabled: column.enabled,
     },
-    migrated: false,
+    migrated,
     malformed: false,
   };
 }
@@ -127,32 +106,38 @@ export function validateState(value, sources, topics = []) {
   if (value.version !== 1 && value.version !== MYSPACE_VERSION) return null;
   // A null catalog means topic membership cannot be checked yet.
   const topicById = topics === null ? null : new Map(topics.map(topic => [topic.id, topic]));
-  const seen = new Set();
-  const columns = [];
-  let hadLegacyChange = false;
+  const sourceIds = new Set(sources.map(source => source.id));
+  const seen = new Map();
   for (const column of value.columns) {
     let result;
     if (value.version === 1) {
       // v1 states force id === source and only knew the old feeds.
       if (!column || typeof column.id !== 'string' || typeof column.source !== 'string' || typeof column.enabled !== 'boolean') return null;
       if (column.id !== column.source) return null;
-      result = normalizeColumn({ ...column, kind: 'feed' }, sources, topicById);
+      result = normalizeColumn({ ...column, kind: 'feed' }, sourceIds, topicById);
     } else {
-      result = normalizeColumn(column, sources, topicById);
+      result = normalizeColumn(column, sourceIds, topicById);
     }
     if (result.malformed) return null;
-    if (result.migrated) hadLegacyChange = true;
     if (!result.column) continue;
-    if (seen.has(result.column.id)) {
-      if (result.migrated || hadLegacyChange) continue;
-      return null;
+    const prior = seen.get(result.column.id);
+    if (prior) {
+      if (!prior.migrated && !result.migrated) return null;
+      // A canonical community row may reflect a later explicit disable.
+      if (result.column.source === 'community' && prior.migrated !== result.migrated) {
+        if (prior.migrated) seen.set(result.column.id, result);
+      } else {
+        prior.column.enabled ||= result.column.enabled;
+      }
+    } else {
+      seen.set(result.column.id, result);
     }
-    seen.add(result.column.id);
-    columns.push(result.column);
   }
-  const activeCount = columns.filter(column => column.enabled).length;
-  if (!columns.length || activeCount > MAX_ACTIVE_COLUMNS) return null;
-  if (hadLegacyChange && activeCount === 0) return null;
+  let activeCount = 0;
+  const columns = [...seen.values()].map(({ column }) => {
+    if (column.enabled && ++activeCount > MAX_ACTIVE_COLUMNS) column.enabled = false;
+    return column;
+  });
   return { version: MYSPACE_VERSION, columns };
 }
 

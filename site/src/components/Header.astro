@@ -1,5 +1,5 @@
 ---
-import { SITE_NAME, SECTION_LABELS, TAGLINE } from '../lib/brand.mjs';
+import { SITE_NAME, EXPLORE_SOURCES, TAGLINE } from '../lib/brand.mjs';
 import AuthMenu from './AuthMenu.astro';
 const { active = 'trending', updatedAt = '', immersive = false } = Astro.props;
 const updatedDate = typeof updatedAt === 'number' && updatedAt < 1e12 ? updatedAt * 1000 : updatedAt;
@@ -12,7 +12,7 @@ const link = path => `${base.replace(/\/$/, '')}${path}`;
     <button class="menu-toggle" type="button" aria-label="导览" aria-controls="site-sidebar" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
     <a class="logo" href={link('/')} aria-label={`${SITE_NAME} 首页`} title={TAGLINE}><img class="logo-mark" src={`${base}logo-mark.svg`} alt="" width="28" height="28"/><span>{SITE_NAME}</span></a>
     <section class="mode-switch" data-header-mode-switch aria-label="内容模式"><button type="button" data-mode="explore" aria-pressed="true">探索世界</button><button type="button" data-mode="myspace" aria-pressed="false">我的空间</button></section>
-    <form class="search" action={link('/search/')} role="search"><input name="q" type="search" placeholder="搜索精选池" aria-label="搜索精选池"/><button aria-label="搜索">⌕</button></form>
+    {active !== 'me' && <form class="search" action={link('/search/')} role="search"><input name="q" type="search" placeholder="搜索精选池" aria-label="搜索精选池"/><button aria-label="搜索">⌕</button></form>}
     <div class="library-cluster">
       <nav class="libraries" aria-label="个人视频库">
         <div class="lib-item" data-lib-kind="watchLater"><a class="lib-trigger" href={link('/watch-later/')} data-lib-trigger aria-label="稍后观看" title="稍后观看"><svg class="library-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v6l3.5 2"/><path d="M5.2 8.5A8 8 0 1 1 4 13"/><path d="M4 5v4h4"/></svg><b data-library-count="watchLater" hidden></b></a></div>
@@ -24,7 +24,12 @@ const link = path => `${base.replace(/\/$/, '')}${path}`;
     </div>
     <AuthMenu />
   </div>
-{!immersive && <div class="chipbar"><nav aria-label="视频分类"><a class:list={{ active: active === 'picks' }} data-nav-picks href={link('/?mode=explore')}>{SECTION_LABELS.picks}</a><a class:list={{ active: active === 'ai' }} href={link('/ai/')}>{SECTION_LABELS.ai}</a><a class:list={{ active: active === 'community' }} href={link('/community/')}>{SECTION_LABELS.community}</a><a class:list={{ active: active === 'podcast' }} href={link('/podcast/')}>{SECTION_LABELS.podcast}</a><a class:list={{ active: active === 'audio-podcast' }} href={link('/audio-podcast/')}>音频播客</a></nav></div>}
+{!immersive && <>
+    <div class="chipbar" data-explore-chipbar><nav aria-label="视频分类">
+      {EXPLORE_SOURCES.map(({ id, label }) => <a class:list={{ active: active === id }} data-nav-picks={id === 'picks' || undefined} href={link(id === 'picks' ? '/?mode=explore' : `/${id}/`)}>{label}</a>)}
+    </nav></div>
+    {active === 'picks' && <div class="chipbar" data-myspace-chipbar hidden><nav aria-label="已订阅栏目"></nav></div>}
+  </>}
 </header>
 <style>
 @media (max-width: 767px) { .site-header.immersive-header { display: none; } }
@@ -93,7 +98,7 @@ html[data-theme="pale-green"]{color:#17221F;background:#D6F1E2}html[data-theme="
   const metaTime = (item, kind) => {
     const ts = kind === 'history' ? item.watchedAt : item.saved_at;
     if (!ts) return '';
-    const date = new Date(Number(ts));
+    const date = new Date(Number(ts) || Date.parse(ts));
     const sameDay = date.getTime() >= startOfToday();
     const hh = String(date.getHours()).padStart(2, '0');
     const mm = String(date.getMinutes()).padStart(2, '0');
@@ -124,13 +129,13 @@ html[data-theme="pale-green"]{color:#17221F;background:#D6F1E2}html[data-theme="
   const libraries = document.querySelector('.library-cluster');
   const panel = libraries?.querySelector('[data-panel]');
   const footer = panel?.querySelector('[data-panel-footer]');
-  const chipbar = document.querySelector('.site-header .chipbar');
   const mobile = () => matchMedia('(max-width: 767px)').matches;
   const paths = { watchLater: '/watch-later/' };
   let activeKind = 'watchLater'; let openTimer; let closeTimer;
   const setKind = kind => { activeKind = kind; footer.href = `${base}${paths[kind]}`; renderPanel(kind); };
   const positionPanel = () => {
     if (!libraries || !panel) return;
+    const chipbar = document.querySelector('.site-header .chipbar:not([hidden])');
     const anchor = Math.max(libraries.getBoundingClientRect().bottom, chipbar?.getBoundingClientRect().bottom || 0);
     panel.style.setProperty('--lib-panel-top', `${Math.max(0, Math.round(anchor + 8))}px`);
   };

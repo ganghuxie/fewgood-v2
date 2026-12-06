@@ -27,8 +27,13 @@
       aspect-ratio: 16 / 9;
       border-radius: 10px;
       box-shadow: var(--shadow);
+      contain: paint;
+      pointer-events: none;
     }
-    .watch-player[data-mini] .watch-player-open { display: block; position: absolute; inset: 0; }
+    .watch-player[data-mini] .watch-player-open { display: block; position: absolute; inset: 0; pointer-events: auto; }
+    /* Keep the iframe viewport large enough for YouTube. Only the overlays are interactive. */
+    .watch-player[data-mini] .watch-player-media,
+    .watch-player[data-mini] iframe { pointer-events: none; }
     .watch-player[data-mini] .watch-player-media {
       width: 384px;
       height: 216px;
@@ -49,6 +54,7 @@
       color: #fff;
       font-size: 23px;
       cursor: pointer;
+      pointer-events: auto;
     }
     .watch-player-open:focus-visible { outline: 2px solid white; outline-offset: -4px; }
   }

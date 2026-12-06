@@ -106,7 +106,7 @@ def test_templates_reference_known_topics_with_six_videos():
     topics = {topic['id']: topic for topic in _topics()['topics']}
     templates = _templates()['templates']
     assert len(templates) == 3
-    assert [template['id'] for template in templates] == ['ai-business', 'geek-maker', 'curiosity-world']
+    assert [template['id'] for template in templates] == ['ai-business', 'curiosity-world', 'geek-maker']
     for template in templates:
         columns = template['columns']
         assert len(columns) == 5, template['id']

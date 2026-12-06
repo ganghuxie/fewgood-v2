@@ -14,7 +14,7 @@ import {readFileSync} from 'node:fs';
 
 const index = readFileSync('site/src/components/AudioPodcastIndex.astro', 'utf8');
 const layout = readFileSync('site/src/components/AudioPodcastLayout.astro', 'utf8');
-const inline = index.match(/<script is:inline>([\s\S]*?)<\/script>/)?.[1];
+const inline = index.match(/<script is:inline\b[^>]*>([\s\S]*?)<\/script>/)?.[1];
 assert.ok(inline, 'audio index inline behavior is present');
 assert.match(layout, /\.audio-preview \[hidden\]\{display:none !important\}/);
 

@@ -156,7 +156,6 @@ const actionIcons = {
           <div class="watch-pinned" data-watch-pinned>
             <div class="player watch-stage" data-watch-stage data-video-id={video.id}>
               <img class="player-poster" src={heroThumbFor(video)} data-thumb-id={video.id} referrerpolicy="no-referrer" alt=""/>
-              <button class="player-play" type="button" data-player-load aria-label={'播放 ' + title}>▶ 播放</button>
             </div>
             {foreignVideo && (
               <aside class="subtitle-hint watch-desktop-only" data-subtitle-widget aria-label="中文字幕开启指引">
@@ -311,9 +310,9 @@ const actionIcons = {
         </div>
         <div class="watch-sheet-scroll">
           <ol class="watch-subtitle-steps">
-            <li>点击播放器的「字幕 CC」开启原片字幕。</li>
-            <li>点击「设置」→「字幕」→「自动翻译」。</li>
-            <li>选择「中文（简体）」。</li>
+            <li>点击播放器的 <strong>字幕 CC</strong>，开启原片字幕。</li>
+            <li>进入 <strong>设置 → 字幕 → 自动翻译</strong>。</li>
+            <li>选择 <strong>中文（简体）</strong>。</li>
           </ol>
         </div>
       </dialog>

@@ -14,7 +14,6 @@ export function initWatchDetail(signal) {
   const snapshot = JSON.parse(detail.dataset.videoJson);
   const stage = detail.querySelector('[data-watch-stage]');
   const pinned = detail.querySelector('[data-watch-pinned]');
-  const playButton = stage.querySelector('[data-player-load]');
   const more = detail.querySelector('[data-watch-sheet]');
   const subtitle = detail.querySelector('[data-subtitle-sheet]');
   const reading = detail.querySelector('[data-watch-reading]');
@@ -81,10 +80,9 @@ export function initWatchDetail(signal) {
   paint();
 
   const startPlayback = start => {
-    playWatchVideo(snapshot.id, playButton.getAttribute('aria-label'), start);
-    track('play_embed', { video_id: snapshot.id });
+    if (playWatchVideo(snapshot.id, snapshot.title, start)) track('play_embed', { video_id: snapshot.id });
   };
-  playButton.addEventListener('click', () => startPlayback());
+  startPlayback();
   detail.querySelectorAll('[data-seek]').forEach(button => button.addEventListener('click', () => {
     const start = Math.floor(Number(button.dataset.seek));
     if (more.open) more.close();

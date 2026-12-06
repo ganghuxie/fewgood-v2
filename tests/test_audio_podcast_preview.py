@@ -90,12 +90,9 @@ def test_video_podcast_nav_label_preserves_audio_label_and_routes():
     }
 
     header = (ROOT / 'site/src/components/Header.astro').read_text(encoding='utf8')
-    for route in ("'/'", "'/ai/'", "'/podcast/'", "'/community/'"):
-        assert route in header
-    assert "href={link('/podcast/')}>{SECTION_LABELS.podcast}</a>" in header
-    assert "href={link('/audio-podcast/')}" in header
-    assert '>音频播客</a>' in header
-    assert "active === 'audio-podcast'" in header
+    assert "EXPLORE_SOURCES.map(({ id, label })" in header
+    assert "href={link(id === 'picks' ? '/?mode=explore' : `/${id}/`)}>{label}</a>" in header
+    assert "active === id" in header
     assert 'audio-podcast-preview' not in header
 
 

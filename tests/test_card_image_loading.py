@@ -49,14 +49,15 @@ def test_small_avatars_and_media_preconnects_are_low_priority():
     assert '<link rel="preconnect" href="https://yt3.ggpht.com"/>' in layout
 
 
-def test_click_to_play_and_audio_filter_newness_sources_remain_wired():
+def test_autoplay_and_audio_filter_newness_sources_remain_wired():
     detail = (ROOT / 'site/src/pages/v/[id].astro').read_text(encoding='utf-8')
+    player = (ROOT / 'site/src/scripts/watch-player.js').read_text(encoding='utf-8')
     audio_index = (ROOT / 'site/src/components/AudioPodcastIndex.astro').read_text(encoding='utf-8')
     audio_newness = (ROOT / 'site/src/lib/audio-podcast-newness.mjs').read_text(encoding='utf-8')
     initial_html = detail.split('</Layout>', 1)[0]
-    assert 'data-player-load' in detail
+    assert 'data-player-load' not in detail
     assert '<iframe' not in initial_html
-    assert "const STANDARD_EMBED_HOST = 'www.youtube.com';" in detail
+    assert 'https://www.youtube.com/embed/' in player
     assert 'data-category-filters' in audio_index
     assert 'data-audio-newness-dot' in audio_index
     assert 'applyAudioNewnessDots' in audio_index

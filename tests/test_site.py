@@ -48,6 +48,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { paginate, pageUrl, sortVideos } from './site/src/lib/pagination.mjs';
 import { buildHomeSections } from './site/src/lib/home-sections.mjs';
+import { MYSPACE_SOURCES } from './site/src/lib/brand.mjs';
 
 const videos = [
   { id: 'npr-1', channel: 'NPR', view_count: 1000 },
@@ -88,8 +89,8 @@ const builder = source.split('export function getStaticPaths() {')[1].split('con
 assert.ok(builder, 'Astro must expose getStaticPaths');
 const empty = { videos: [] };
 const paths = new Function('picks', 'trending', 'ai', 'podcast', 'music', 'tutorials', 'community',
-  'paginate', 'pageUrl', 'sortVideos', 'buildHomeSections', 'return (function() {' + builder + ')();')(
-    empty, empty, empty, empty, music, empty, empty, paginate, pageUrl, sortVideos, buildHomeSections);
+  'paginate', 'pageUrl', 'sortVideos', 'buildHomeSections', 'MYSPACE_SOURCES', 'return (function() {' + builder + ')();')(
+    empty, empty, empty, empty, music, empty, empty, paginate, pageUrl, sortVideos, buildHomeSections, MYSPACE_SOURCES);
 const page = paths.find(p => p.params.path === 'music');
 assert.ok(page, 'getStaticPaths must build /music/');
 assert.equal(page.props.section, 'music');
@@ -413,7 +414,7 @@ assert.ok(!JSON.stringify(intents).includes('localhost'));
 '''], cwd=root, check=True)
 
 
-def test_detail_click_to_play_uses_standard_embed_only_after_user_action():
+def test_detail_requests_autoplay_with_the_standard_embed():
     site = Path(__file__).resolve().parents[1] / 'site/src'
     detail = (site / 'pages/v/[id].astro').read_text(encoding='utf-8')
     player = (site / 'scripts/watch-player.js').read_text(encoding='utf-8')
@@ -421,11 +422,11 @@ def test_detail_click_to_play_uses_standard_embed_only_after_user_action():
     initial_html = detail.split('</Layout>', 1)[0]
     assert '<iframe' not in initial_html
     assert 'youtube-nocookie.com/embed' not in detail
-    assert 'data-player-load' in detail
-    assert '>▶ 播放</button>' in detail
+    assert 'data-player-load' not in detail
+    assert '>▶ 播放</button>' not in detail
     assert 'https://www.youtube.com/embed/${encodeURIComponent(id)}' in player
     assert "autoplay: '1'" in player
-    assert "playButton.addEventListener('click', () => startPlayback())" in actions
+    assert '\n  startPlayback();' in actions
     assert 'https://www.youtube.com/watch?v=${video.id}' in detail
     assert '在 YouTube 打开' in detail
     assert 'localStorage' not in detail
@@ -476,11 +477,10 @@ assert.equal(button.attrs['aria-pressed'], 'false');
     assert "chip.className = 'topic-chip'" not in page
     assert 'data-watch-later' in myspace or 'data-watch-later' in page
     assert '<h2>管理订阅栏目</h2>' in myspace
-    assert 'aria-label="添加订阅栏目"' in myspace
-    assert 'data-acc-toggle' in myspace
-    assert '兴趣预设：' in myspace
+    assert 'data-acc-group' in myspace
+    assert '<h3>兴趣预设</h3>' in myspace
     assert '职业模板：' not in myspace
-    assert '全站分类' in myspace
+    assert "label: '探索世界'" in myspace
     assert '干货脑洞' in myspace
     assert '生活湿润' in myspace
     assert 'aria-label="管理订阅栏目" title="管理订阅栏目"' in myspace

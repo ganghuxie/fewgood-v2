@@ -1,10 +1,10 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { MYSPACE_SOURCES } from '../site/src/lib/brand.mjs';
+import { EXPLORE_SOURCES, MYSPACE_SOURCES } from '../site/src/lib/brand.mjs';
 import {
-  DEFAULT_COLUMNS,
   LEGACY_TOPIC_MIGRATION,
   TOPIC_GROUPS,
+  isManualTopic,
   defaultState,
   mergeColumns,
   topicColumnId,
@@ -19,8 +19,7 @@ const sources = [
   { id: 'podcast' },
   { id: 'audio-podcast' },
   { id: 'music' },
-  { id: 'community:people' },
-  { id: 'community:newest' },
+  { id: 'community' },
 ];
 const topics = [
   { id: 'business-investing', name_zh: '商业与投资', video_ids: Array.from({ length: 8 }, (_, i) => `bi${i}`) },
@@ -37,20 +36,28 @@ const topics = [
   { id: 'live-music', name_zh: '音乐现场', video_ids: Array.from({ length: 8 }, (_, i) => `lm${i}`) },
 ];
 
-assert.equal(TOPIC_GROUPS.brain.length, 5);
-assert.equal(TOPIC_GROUPS.lifestyle.length, 7);
-assert.ok(TOPIC_GROUPS.lifestyle.includes('comedy-talk'));
-assert.equal(DEFAULT_COLUMNS.length, 5);
+assert.deepEqual(EXPLORE_SOURCES.map(source => source.id), ['picks', 'ai', 'podcast', 'audio-podcast', 'community']);
+assert.deepEqual(TOPIC_GROUPS.brain, ['maker', 'curiosity-science', 'how-things-work', 'tech-history']);
+assert.deepEqual(TOPIC_GROUPS.lifestyle, ['wanderlust', 'nature-wild', 'live-music', 'comedy-talk', 'ninth-art', 'documentary']);
+assert.equal(isManualTopic('business-investing'), false);
+assert.equal(isManualTopic('world-lens'), false);
 
-const validatedDefault = validateState(defaultState(topics), sources, topics);
-assert.equal(validatedDefault.columns.length, 5);
-assert.deepEqual(
-  validatedDefault.columns.map(column => column.id),
-  ['ai', 'topic:business-investing', 'topic:maker', 'topic:wanderlust', 'topic:comedy-talk'],
-);
+assert.deepEqual(defaultState(), { version: 2, columns: [] });
+assert.deepEqual(validateState(defaultState(), sources, topics), defaultState());
+assert.deepEqual(validateState({ version: 1, columns: [] }, sources, topics), defaultState());
 assert.equal(validateState({ version: 3, columns: [] }, sources, topics), null);
-assert.equal(validateState({ version: 1, columns: [{ id: 'bad', source: 'bad', enabled: true }] }, sources, topics), null);
-assert.equal(validateState({ version: 1, columns: Array.from({ length: 6 }, (_, i) => ({ id: String(i), source: 'trending', enabled: true })) }, sources, topics), null);
+assert.equal(validateState({ version: 1, columns: [{ id: 'ai', source: 'picks', enabled: true }] }, sources, topics), null);
+
+const feed = (id, enabled = true) => ({ id, source: id, kind: 'feed', topic_id: null, label: null, enabled });
+const checked = (columns, version = 2) => validateState({ version, columns }, MYSPACE_SOURCES, null);
+assert.deepEqual(checked([feed('community:people')], 1).columns, [feed('community')]);
+assert.deepEqual(checked([feed('community:newest')]).columns, [feed('community')]);
+const bothOld = [feed('picks'), feed('community:people', false), feed('ai'), feed('community:newest'), feed('podcast'), feed('audio-podcast')];
+assert.deepEqual(checked(bothOld).columns, [feed('picks'), feed('community'), feed('ai'), feed('podcast'), feed('audio-podcast')]);
+assert.deepEqual(checked([feed('community:people'), feed('community', false)]).columns, [feed('community', false)]);
+assert.deepEqual(checked([feed('community:people', false), feed('community:newest', false)]).columns, [feed('community', false)]);
+assert.equal(checked(MYSPACE_SOURCES.map(source => feed(source.id))).columns.filter(column => column.enabled).length, 5);
+assert.equal(checked(MYSPACE_SOURCES.map(source => feed(source.id))).columns.length, MYSPACE_SOURCES.length);
 
 // v1 stays backward compatible and is migrated to v2.
 const migrated = validateState({ version: 1, columns: [{ id: 'trending', source: 'trending', enabled: true }] }, sources, topics);
@@ -61,7 +68,7 @@ assert.equal(migrated.columns[0].kind, 'feed');
 const topicColumn = { id: topicColumnId('maker'), source: 'maker', kind: 'topic', topic_id: 'maker', label: '极客造物', enabled: true };
 const withTopic = validateState({ version: 2, columns: [topicColumn] }, sources, topics);
 assert.equal(withTopic.columns[0].label, '极客造物');
-assert.equal(validateState({ version: 2, columns: [topicColumn] }, sources, []), null);
+assert.deepEqual(validateState({ version: 2, columns: [topicColumn] }, sources, []).columns, [topicColumn]);
 
 // Legacy topics migrate smoothly and collapse duplicates cleanly; retired topics drop safely.
 assert.equal(LEGACY_TOPIC_MIGRATION.science, 'curiosity-science');
@@ -77,15 +84,15 @@ const legacyMixed = validateState({
 assert.deepEqual(legacyMixed.columns.map(c => c.id), ['topic:curiosity-science', 'topic:world-lens']);
 assert.deepEqual(legacyMixed.columns.map(c => c.label), ['好奇心实验室', '世界观察']);
 
-// When every stored column was retired, validateState returns null so caller falls back to new defaults.
-assert.equal(validateState({
+// Retired columns leave a valid empty state.
+assert.deepEqual(validateState({
   version: 2,
   columns: [
     { id: 'topic:clojure', source: 'clojure', kind: 'topic', topic_id: 'clojure', label: '函数式编程', enabled: true },
     { id: 'topic:cpp', source: 'cpp', kind: 'topic', topic_id: 'cpp', label: 'C++ 与系统编程', enabled: true },
     { id: 'topic:mit', source: 'mit', kind: 'topic', topic_id: 'mit', label: '高校公开课', enabled: true },
   ],
-}, sources, topics), null);
+}, sources, topics), defaultState());
 
 // Merge semantics.
 assert.deepEqual(mergeColumns([], [{ id: 'a', label: 'Cloud', enabled: true }]), [{ id: 'a', label: 'Cloud', enabled: true }]);
@@ -124,17 +131,30 @@ assert.equal(templateColumnsReady(mixedTemplate, templateSources, topics, aiCata
 assert.equal(templateColumnsReady(mixedTemplate, templateSources, topics, aiCatalog.slice(0, 5), [{ id: 'ep1' }]), false);
 
 const readData = name => JSON.parse(readFileSync(new URL(`../site/src/data/${name}.json`, import.meta.url), 'utf8'));
-const aiBusiness = readData('templates').templates.find(template => template.id === 'ai-business');
+const templates = readData('templates').templates;
 const presetTopics = readData('topics').topics;
-const aiBusinessColumns = templateToColumns(aiBusiness, MYSPACE_SOURCES, presetTopics);
-assert.deepEqual(aiBusinessColumns.map(column => column.id), [
-  'ai', 'topic:business-investing', 'podcast', 'topic:world-lens', 'tutorials',
+assert.deepEqual(templates.map(template => template.id), ['ai-business', 'curiosity-world', 'geek-maker']);
+const appliedPresets = templates.map(template => templateToColumns(template, MYSPACE_SOURCES, presetTopics));
+assert.deepEqual(appliedPresets.map(columns => columns.map(column => column.id)), [
+  ['ai', 'topic:business-investing', 'podcast', 'tutorials', 'topic:world-lens'],
+  ['topic:wanderlust', 'topic:nature-wild', 'topic:world-lens', 'audio-podcast', 'topic:documentary'],
+  ['topic:maker', 'topic:curiosity-science', 'topic:how-things-work', 'topic:ninth-art', 'topic:live-music'],
 ]);
-const tutorialColumn = aiBusinessColumns.at(-1);
-assert.deepEqual(tutorialColumn, { id: 'tutorials', source: 'tutorials', kind: 'feed', topic_id: null, label: null, enabled: true });
-assert.deepEqual(validateState({ version: 2, columns: aiBusinessColumns }, MYSPACE_SOURCES, presetTopics)?.columns, aiBusinessColumns);
-assert.deepEqual(validateState({ version: 2, columns: aiBusinessColumns }, MYSPACE_SOURCES, null)?.columns, aiBusinessColumns);
-assert.equal(templateColumnsReady(aiBusiness, MYSPACE_SOURCES, presetTopics, readData('catalog')), true);
+const previousAiBusiness = [...appliedPresets[0]];
+[previousAiBusiness[3], previousAiBusiness[4]] = [previousAiBusiness[4], previousAiBusiness[3]];
+assert.deepEqual(checked(previousAiBusiness).columns, previousAiBusiness);
+const previousDefaults = [
+  feed('ai'),
+  ...['business-investing', 'maker', 'wanderlust', 'comedy-talk'].map(id => ({
+    id: topicColumnId(id), source: id, topic_id: id, kind: 'topic', label: topics.find(topic => topic.id === id).name_zh, enabled: true,
+  })),
+];
+assert.deepEqual(checked(previousDefaults).columns, previousDefaults);
+for (const columns of appliedPresets) {
+  assert.deepEqual(validateState({ version: 2, columns }, MYSPACE_SOURCES, presetTopics).columns, columns);
+  assert.deepEqual(checked(columns).columns, columns);
+}
+assert.equal(templateColumnsReady(templates[0], MYSPACE_SOURCES, presetTopics, readData('catalog')), true);
 
 // Audio podcast feed column validates cleanly.
 const withAudio = validateState({ version: 2, columns: [{ id: 'audio-podcast', source: 'audio-podcast', kind: 'feed', topic_id: null, label: null, enabled: true }] }, sources, topics);

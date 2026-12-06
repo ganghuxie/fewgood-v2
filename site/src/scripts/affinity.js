@@ -1,4 +1,4 @@
-import { MYSPACE_KEY, isTopicColumn } from '../lib/myspace-schema.mjs';
+import { MYSPACE_KEY, isTopicColumn, isManualTopic } from '../lib/myspace-schema.mjs';
 import { showPrompt, dismissPrompt } from './prompts.js';
 
 const AFFINITY_KEY = 'fewgood:affinity';
@@ -25,7 +25,7 @@ const write = value => { try { localStorage.setItem(AFFINITY_KEY, JSON.stringify
 const subscribedTopicIds = () => {
   try {
     const state = JSON.parse(localStorage.getItem(MYSPACE_KEY) || 'null');
-    return new Set((state?.columns || []).filter(isTopicColumn).map(column => column.topic_id || column.source));
+    return new Set((state?.columns || []).filter(column => column.enabled && isTopicColumn(column)).map(column => column.topic_id || column.source));
   } catch { return new Set(); }
 };
 
@@ -55,7 +55,7 @@ function suggest(topicId) {
 }
 
 export function recordFavoriteFromTopic(topicId) {
-  if (!topicId) return;
+  if (!isManualTopic(topicId)) return;
   const store = read();
   store.counts[topicId] = (Number(store.counts[topicId]) || 0) + 1;
   write(store);

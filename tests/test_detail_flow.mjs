@@ -153,7 +153,7 @@ assert.equal(isForeignLanguageVideo({ title: '纯粹的中文标题' }), false);
 const detail = fs.readFileSync(new URL('../site/src/pages/v/[id].astro', import.meta.url), 'utf8');
 const player = fs.readFileSync(new URL('../site/src/scripts/watch-player.js', import.meta.url), 'utf8');
 const watchActions = fs.readFileSync(new URL('../site/src/scripts/watch-detail.js', import.meta.url), 'utf8');
-assert.ok(watchActions.includes("playButton.addEventListener('click', () => startPlayback())"));
+assert.ok(watchActions.includes('\n  startPlayback();'));
 assert.ok(detail.includes('https://www.youtube.com/watch?v=${video.id}'));
 assert.ok(detail.includes('在 YouTube 打开'));
 assert.ok(!detail.includes('localStorage'));

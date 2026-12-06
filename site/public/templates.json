@@ -18,38 +18,12 @@
           "source": "podcast"
         },
         {
-          "kind": "topic",
-          "topic_id": "world-lens"
-        },
-        {
           "kind": "feed",
           "source": "tutorials"
-        }
-      ]
-    },
-    {
-      "id": "geek-maker",
-      "name_zh": "极客与造物",
-      "columns": [
-        {
-          "kind": "topic",
-          "topic_id": "maker"
         },
         {
           "kind": "topic",
-          "topic_id": "how-things-work"
-        },
-        {
-          "kind": "topic",
-          "topic_id": "curiosity-science"
-        },
-        {
-          "kind": "topic",
-          "topic_id": "ninth-art"
-        },
-        {
-          "kind": "topic",
-          "topic_id": "live-music"
+          "topic_id": "world-lens"
         }
       ]
     },
@@ -57,10 +31,6 @@
       "id": "curiosity-world",
       "name_zh": "好奇心与世界",
       "columns": [
-        {
-          "kind": "topic",
-          "topic_id": "documentary"
-        },
         {
           "kind": "topic",
           "topic_id": "wanderlust"
@@ -76,6 +46,36 @@
         {
           "kind": "feed",
           "source": "audio-podcast"
+        },
+        {
+          "kind": "topic",
+          "topic_id": "documentary"
+        }
+      ]
+    },
+    {
+      "id": "geek-maker",
+      "name_zh": "极客与造物",
+      "columns": [
+        {
+          "kind": "topic",
+          "topic_id": "maker"
+        },
+        {
+          "kind": "topic",
+          "topic_id": "curiosity-science"
+        },
+        {
+          "kind": "topic",
+          "topic_id": "how-things-work"
+        },
+        {
+          "kind": "topic",
+          "topic_id": "ninth-art"
+        },
+        {
+          "kind": "topic",
+          "topic_id": "live-music"
         }
       ]
     }

@@ -43,12 +43,41 @@ def test_watch_later_badge_and_rendered_queue_share_renderable_items_without_wip
     tabs = read('site/src/components/LibraryTabs.astro')
     source = library.split('const hasRenderableId', 1)[1].split('export function unseenWatchLaterCount', 1)[0]
 
-    assert 'return get(KEYS.watchLater).filter(hasRenderableId);' in source
     assert 'localStorage' not in source
     assert 'localStorage.removeItem' not in library
     assert 'return watchLaterItems().filter(isWatchLaterUnseen).length;' in library
     assert "kind === 'watchLater' ? watchLaterItems() : libraryList(key)" in page
     assert "kind === 'watchLater' ? watchLaterItems() : list(KEYS[kind])" in tabs
+    subprocess.run(['node', '--input-type=module', '-e', r"""
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+const source = readFileSync('./site/src/scripts/library.js', 'utf8')
+  .replace("import { track } from './analytics.js';", 'const track = () => {};')
+  .replace('../lib/format.mjs', new URL('./site/src/lib/format.mjs', import.meta.url).href);
+const { KEYS, has, migrate, toggleVideo, unseenWatchLaterCount, watchLaterItems } =
+  await import('data:text/javascript,' + encodeURIComponent(source));
+const now = Date.now();
+Date.now = () => now;
+const week = 7 * 24 * 60 * 60 * 1000;
+let saved = JSON.stringify([
+  'unknown-age',
+  { id: 'expired', saved_at: now - week - 1 },
+  { id: 'cutoff', saved_at: now - week },
+  { id: 'recent', savedAt: new Date(now - 1000).toISOString(), seen_at: now },
+  { id: 'future', saved_at: now + 1000 },
+  { id: 'invalid', saved_at: 'invalid' },
+]);
+globalThis.localStorage = { getItem: () => saved, setItem: (_, value) => { saved = value; } };
+globalThis.document = { querySelectorAll: () => [], dispatchEvent: () => {} };
+migrate(KEYS.watchLater);
+assert.deepEqual(watchLaterItems().map(item => item.id), ['recent', 'cutoff']);
+assert.equal(unseenWatchLaterCount(), 1);
+assert.equal(JSON.parse(saved).length, 6);
+assert.equal(has(KEYS.watchLater, 'expired'), false);
+assert.equal(toggleVideo(KEYS.watchLater, { id: 'expired' }), true);
+assert.deepEqual(watchLaterItems().map(item => item.id), ['expired', 'recent', 'cutoff']);
+assert.equal(JSON.parse(saved).filter(item => item.id === 'expired').length, 1);
+"""], cwd=ROOT, check=True)
 
 
 def test_auth_paints_real_avatar_without_destroying_badge_and_keeps_dialog_bindings_on_dialog():

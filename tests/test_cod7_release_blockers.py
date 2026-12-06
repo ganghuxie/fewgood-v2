@@ -6,19 +6,19 @@ import subprocess
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_click_to_play_samples_keep_no_initial_iframe_and_dynamic_fill_style():
+def test_autoplay_samples_keep_no_initial_iframe_and_dynamic_fill_style():
     detail = (ROOT / 'site/src/pages/v/[id].astro').read_text(encoding='utf-8')
     player = (ROOT / 'site/src/scripts/watch-player.js').read_text(encoding='utf-8')
     player_host = (ROOT / 'site/src/components/WatchPlayer.astro').read_text(encoding='utf-8')
     initial_html = detail.split('</Layout>', 1)[0]
     catalog = json.loads((ROOT / 'site/src/data/catalog.json').read_text(encoding='utf-8'))
     assert '<iframe' not in initial_html
-    assert 'data-player-load' in detail
+    assert 'data-player-load' not in detail
     assert '<iframe' not in player_host
     assert 'inset: 0; width: 100%; height: 100%; border: 0;' in player_host
     assert "document.createElement('iframe')" in player and "autoplay: '1'" in player
     sample_videos = [video for video in catalog if isinstance(video, dict) and video.get('id')][:2]
-    assert len(sample_videos) == 2, 'catalog should provide current click-to-play samples'
+    assert len(sample_videos) == 2, 'catalog should provide current video samples'
     assert all(isinstance(video['id'], str) and video['id'] for video in sample_videos)
     assert 'data-video-id={video.id}' in detail
 
