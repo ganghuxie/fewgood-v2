@@ -13,24 +13,68 @@ const paint = button => {
   button.setAttribute('aria-pressed', String(added));
 };
 document.addEventListener('click', event => {
-  const button = event.target.closest('[data-watch-later]');
+  const button = event.target.closest?.('[data-watch-later]');
   if (!button) return;
   event.preventDefault(); event.stopPropagation();
   if (has(KEYS.watchLater, button.dataset.id)) return;
   toggleVideo(KEYS.watchLater, snapshot(button));
   // The check is persistent; matching cards repaint through the library event.
   paint(button);
-});
+}, { capture: true });
 const style = document.createElement('style');
-style.textContent = `.thumbnail .watch-later-action,.sr-thumbnail .watch-later-action{position:absolute!important;right:8px!important;top:8px!important;z-index:4;border:0!important;border-radius:7px!important;height:28px!important;width:28px!important;max-width:calc(100% - 16px)!important;padding:0 7px!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:6px!important;overflow:hidden!important;background:rgb(15 15 15 / .82)!important;color:#fff!important;cursor:pointer;white-space:nowrap!important;transition:width .16s ease!important}.thumbnail .watch-later-action svg,.sr-thumbnail .watch-later-action svg{width:14px!important;height:14px!important;min-width:14px!important;fill:none!important;stroke:currentColor!important;stroke-width:2!important;stroke-linecap:round!important;stroke-linejoin:round!important}.watch-later-label{display:block;font-size:12px;line-height:1;font-weight:500;opacity:0;transition:opacity .1s ease}.thumbnail .watch-later-action:hover,.thumbnail .watch-later-action:focus-visible,.sr-thumbnail .watch-later-action:hover,.sr-thumbnail .watch-later-action:focus-visible{width:92px!important}.thumbnail .watch-later-action:hover .watch-later-label,.thumbnail .watch-later-action:focus-visible .watch-later-label,.sr-thumbnail .watch-later-action:hover .watch-later-label,.sr-thumbnail .watch-later-action:focus-visible .watch-later-label{opacity:1}@media(hover:hover) and (min-width:376px){.thumbnail .watch-later-action,.sr-thumbnail .watch-later-action{opacity:0;pointer-events:none}.video-card:hover .thumbnail .watch-later-action,.thumbnail:hover .watch-later-action,.sr-video-card:hover .sr-thumbnail .watch-later-action,.sr-thumbnail:hover .watch-later-action,.thumbnail .watch-later-action:focus,.sr-thumbnail .watch-later-action:focus{opacity:1;pointer-events:auto}}@media(max-width:375px),(hover:none){.thumbnail .watch-later-action,.sr-thumbnail .watch-later-action{opacity:1;pointer-events:auto}}`;
+style.textContent = `
+  :is(.video-card, .sr-video-card) > .watch-later-action {
+    position: absolute;
+    inset: 8px var(--watch-later-right, 8px) auto var(--watch-later-left, auto);
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 28px;
+    height: 28px;
+    padding: 0 7px;
+    border: 0;
+    border-radius: 7px;
+    overflow: hidden;
+    background: rgb(15 15 15 / .82);
+    color: #fff;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: width .16s ease;
+  }
+  .watch-later-action svg {
+    width: 14px;
+    height: 14px;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .watch-later-label { font-size: 12px; line-height: 1; font-weight: 500; opacity: 0; transition: opacity .1s ease; }
+  @media (min-width: 768px) and (hover: hover) {
+    :is(.video-card, .sr-video-card) > .watch-later-action { opacity: 0; pointer-events: none; }
+    :is(.video-card, .sr-video-card):hover > .watch-later-action,
+    :is(.video-card, .sr-video-card) > .watch-later-action:focus { opacity: 1; pointer-events: auto; }
+    :is(.video-card, .sr-video-card) > .watch-later-action:is(:hover, :focus-visible) { width: 92px; }
+    .watch-later-action:is(:hover, :focus-visible) .watch-later-label { opacity: 1; }
+  }
+  @media (max-width: 767px), (hover: none) {
+    :is(.video-card, .sr-video-card) > .watch-later-action {
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      padding: 0;
+      border-radius: 50%;
+      opacity: .92;
+    }
+    .watch-later-action .watch-later-label { display: none; }
+  }
+`;
 style.dataset.watchRuntime = '';
 style.dataset.astroTransitionPersist = 'watch-later-style';
 document.head.append(style);
-const responsiveStyle = document.createElement('style');
-responsiveStyle.textContent = '@media (max-width:767px),(hover:none){.thumbnail .watch-later-action,.sr-thumbnail .watch-later-action{width:30px!important;height:30px!important;justify-content:center!important;padding:0!important;border-radius:50%!important;opacity:.92!important;pointer-events:auto!important}.thumbnail .watch-later-action .watch-later-label,.sr-thumbnail .watch-later-action .watch-later-label{display:none!important}}';
-responsiveStyle.dataset.watchRuntime = '';
-responsiveStyle.dataset.astroTransitionPersist = 'watch-later-responsive-style';
-document.head.append(responsiveStyle);
 const enhance = (root = document) => buttonsIn(root).forEach(paint);
 document.addEventListener('youtuber:library-change', () => enhance());
 new MutationObserver(records => records.forEach(record => record.addedNodes.forEach(node => { if (node instanceof Element) enhance(node); }))).observe(document.documentElement, { childList: true, subtree: true });

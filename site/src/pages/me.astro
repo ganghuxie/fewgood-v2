@@ -446,7 +446,18 @@ const link = path => `${basePrefix}${path}`;
   .me-page {
     max-width: 720px;
     margin: 0 auto;
-    padding-bottom: 16px;
+  }
+  :global(:root:root body[data-active="me"] .site-footer) {
+    margin-top: 12px;
+    padding-top: 12px;
+  }
+  @media (max-width: 767px) {
+    :global(:root:root body[data-active="me"] main) {
+      padding-top: calc(10px + env(safe-area-inset-top));
+    }
+    :global(body[data-active="me"]:not([data-immersive="true"]) .site-footer) {
+      padding-bottom: calc(var(--mobile-nav-offset, 56px) + env(safe-area-inset-bottom) + 8px);
+    }
   }
   .me-auth-gate {
     display: flex;
@@ -654,14 +665,14 @@ const link = path => `${basePrefix}${path}`;
   .me-hero {
     display: flex;
     align-items: center;
-    gap: 14px;
-    padding: 8px 2px 18px;
+    gap: 10px;
+    padding: 4px 2px 12px;
     border-bottom: 1px solid var(--line);
-    margin-bottom: 22px;
+    margin-bottom: 12px;
   }
   .me-hero-avatar {
-    width: 56px;
-    height: 56px;
+    width: 48px;
+    height: 48px;
     border-radius: 50%;
     flex: none;
     display: grid;
@@ -736,7 +747,7 @@ const link = path => `${basePrefix}${path}`;
   }
 
   .me-section {
-    margin-bottom: 24px;
+    margin-bottom: 12px;
   }
   .me-section-head {
     display: flex;
@@ -744,7 +755,7 @@ const link = path => `${basePrefix}${path}`;
     justify-content: space-between;
     text-decoration: none;
     color: var(--ink);
-    margin: 0 0 12px;
+    margin: 0 0 8px;
   }
   .me-section-head h2 {
     margin: 0;
@@ -760,7 +771,7 @@ const link = path => `${basePrefix}${path}`;
   .me-video-rail,
   .me-following-rail {
     display: flex;
-    gap: 12px;
+    gap: 8px;
     overflow-x: auto;
     overflow-y: hidden;
     scrollbar-width: none;
@@ -776,14 +787,15 @@ const link = path => `${basePrefix}${path}`;
   .me-empty[hidden] {
     display: none;
   }
+  .me-empty { margin: 0; font-size: 13px; color: var(--muted); }
   :global(.me-rail-card) {
-    flex: 0 0 156px;
-    width: 156px;
+    flex: 0 0 136px;
+    width: 136px;
     text-decoration: none;
     color: var(--ink);
     display: flex;
     flex-direction: column;
-    gap: 6px;
+    gap: 4px;
   }
   :global(.me-rail-thumb) {
     border-radius: 10px;
@@ -826,8 +838,8 @@ const link = path => `${basePrefix}${path}`;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    min-height: 50px;
-    padding: 10px 14px;
+    min-height: 44px;
+    padding: 6px 12px;
     border: 0;
     border-top: 1px solid var(--line);
     background: transparent;

@@ -294,6 +294,8 @@ def test_mobile_bottom_nav_and_immersive_detail_contract():
     assert me_page.count('class="me-section"') == 1
     assert '关于 fewgood' not in me_page and 'data-me-signout' not in me_page
     assert '按兴趣，订阅内容栏目' in myspace
+    assert 'presetButtons(true)' not in myspace
+    assert 'showColumns' not in myspace
     assert '每栏精选 4 条' not in myspace
     assert 'data-acc-group' in myspace
 
@@ -448,9 +450,9 @@ def test_library_flyout_is_positioned_below_the_measured_chipbar_so_it_cannot_ca
 
 def test_watch_later_control_expands_left_inside_its_own_bar():
     source = read('site/src/scripts/search-watch-later.js')
-    assert 'right:8px!important;top:8px!important' in source
-    assert 'width:92px!important' in source
+    assert 'inset: 8px var(--watch-later-right, 8px) auto var(--watch-later-left, auto)' in source
+    assert 'width: 92px' in source
     assert 'watch-later-label' in source
-    assert 'background:rgb(15 15 15 / .82)!important' in source
+    assert 'background: rgb(15 15 15 / .82)' in source
     assert '::after' not in source
     assert 'data-tooltip-side' not in source

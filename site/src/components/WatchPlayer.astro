@@ -31,7 +31,7 @@
       pointer-events: none;
     }
     .watch-player[data-mini] .watch-player-open { display: block; position: absolute; inset: 0; pointer-events: auto; }
-    /* Keep the iframe viewport large enough for YouTube. Only the overlays are interactive. */
+    /* Keep the iframe viewport large enough for YouTube. */
     .watch-player[data-mini] .watch-player-media,
     .watch-player[data-mini] iframe { pointer-events: none; }
     .watch-player[data-mini] .watch-player-media {
@@ -40,6 +40,21 @@
       transform: scale(var(--mini-scale, .53));
       transform-origin: top left;
     }
+    .watch-player[data-mini][data-native-controls] .watch-player-media,
+    .watch-player[data-mini][data-native-controls] iframe { pointer-events: auto; }
+    .watch-player[data-mini][data-native-controls] .watch-player-open {
+      inset: 4px auto auto 4px;
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #14130fdb;
+      color: #fff;
+      font-size: 20px;
+      text-decoration: none;
+    }
+    .watch-player[data-mini][data-native-controls] .watch-player-open::before { content: '↗'; }
     .watch-player[data-mini] .watch-player-close {
       display: grid;
       place-items: center;

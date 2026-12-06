@@ -4,16 +4,19 @@ import { track } from './analytics.js';
 const host = document.querySelector('[data-watch-player]');
 const media = host.querySelector('[data-watch-player-media]');
 const open = host.querySelector('[data-watch-player-open]');
+const sessionKey = 'fewgood:miniplayer:v1';
 export const mobileWatch = matchMedia('(max-width: 767px)');
 const observing = new ResizeObserver(positionPlayer);
 let playback;
 let stage;
 let apiPromise;
+let restorePending = true;
 
 // Keep the mobile iframe attached to the same body so navigation can minimize
 // it without reloading playback. The desktop iframe belongs to the outgoing page.
 document.addEventListener('astro:before-swap', event => {
   const next = event.newDocument;
+  savePlayback();
   if (!mobileWatch.matches || !next.querySelector('[data-watch-player]')) stopPlayback();
   if (!next.querySelector('[data-watch-player]')) return;
   event.swap = () => {
@@ -54,11 +57,49 @@ function positionPlayer() {
 function stopPlayback() {
   const previous = playback;
   playback = undefined;
+  if (previous?.mobile) clearSavedPlayback();
   previous?.player?.destroy?.();
   previous?.frame.remove();
   stage?.removeAttribute('data-playing');
   host.hidden = true;
   host.removeAttribute('data-mini');
+  host.removeAttribute('data-native-controls');
+}
+
+function clearSavedPlayback() {
+  try { sessionStorage.removeItem(sessionKey); } catch {}
+}
+
+function savePlayback() {
+  if (!playback?.mobile || playback.ended) return;
+  if (playback.started) {
+    const time = playback.player?.getCurrentTime?.();
+    if (Number.isFinite(time) && time >= 0) playback.currentTime = time;
+  }
+  const { id, title, href, currentTime } = playback;
+  try { sessionStorage.setItem(sessionKey, JSON.stringify({ id, title, href, currentTime })); } catch {}
+}
+
+function restorePlayback() {
+  let saved;
+  try {
+    saved = JSON.parse(sessionStorage.getItem(sessionKey));
+    if (!saved) return;
+    const { id, title, href, currentTime } = saved;
+    const base = document.documentElement.dataset.base || '';
+    const url = new URL(href, location.origin);
+    if (!id || typeof id !== 'string' || typeof title !== 'string' ||
+        url.origin !== location.origin || url.pathname.replace(/\/$/, '') !== `${base}/v/${encodeURIComponent(id)}` ||
+        !Number.isFinite(currentTime) || currentTime < 0) {
+      clearSavedPlayback();
+      return;
+    }
+  } catch {
+    clearSavedPlayback();
+    return;
+  }
+  const { id, title, currentTime, href } = saved;
+  startPlayback(id, title, Math.floor(currentTime), href, true);
 }
 
 function renderPlayer() {
@@ -72,14 +113,18 @@ function renderPlayer() {
   const expanded = playback && stage?.dataset.videoId === playback.id;
   if (playback?.ended && !expanded) stopPlayback();
   const floating = Boolean(playback?.mobile && mobileWatch.matches);
+  const mini = floating && !expanded;
+  const nativeControls = mini && playback.nativeControls;
   stage?.toggleAttribute('data-playing', Boolean(expanded));
   host.hidden = !floating;
-  host.toggleAttribute('data-mini', floating && !expanded);
-  media.inert = floating && !expanded;
+  host.toggleAttribute('data-mini', mini);
+  host.toggleAttribute('data-native-controls', Boolean(nativeControls));
+  media.inert = mini && !nativeControls;
   if (!floating) return;
   if (expanded) playback.href = location.href;
   else open.href = playback.href;
   positionPlayer();
+  savePlayback();
 }
 
 function playerApi() {
@@ -108,6 +153,12 @@ export function playWatchVideo(id, title, start) {
       return true;
     }
   }
+  startPlayback(id, title, start);
+  return true;
+}
+
+function startPlayback(id, title, start, href = location.href, restored = false) {
+  restorePending = false;
   stopPlayback();
   const frame = document.createElement('iframe');
   const params = new URLSearchParams({
@@ -119,7 +170,7 @@ export function playWatchVideo(id, title, start) {
   frame.title = title;
   frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
   frame.allowFullscreen = true;
-  const current = { id, href: location.href, frame, mobile: mobileWatch.matches };
+  const current = { id, title, href, currentTime: start ?? 0, frame, mobile: mobileWatch.matches, nativeControls: restored };
   playback = current;
   (current.mobile ? media : stage).append(frame);
   renderPlayer();
@@ -128,11 +179,22 @@ export function playWatchVideo(id, title, start) {
     current.player = new YT.Player(frame, {
       events: {
         onReady: () => { current.ready = true; },
+        onAutoplayBlocked: () => {
+          if (playback !== current) return;
+          current.nativeControls = true;
+          renderPlayer();
+        },
         onStateChange: event => {
           if (playback !== current) return;
-          if (event.data === 1) current.ended = false;
+          if (event.data === 1) {
+            current.started = true;
+            current.ended = false;
+            current.nativeControls = false;
+            renderPlayer();
+          }
           if (event.data === 0) {
             current.ended = true;
+            if (current.mobile) clearSavedPlayback();
             if (host.hasAttribute('data-mini')) stopPlayback();
             track('player_ended', { video_id: id });
           }
@@ -140,11 +202,15 @@ export function playWatchVideo(id, title, start) {
       },
     });
   });
-  return true;
 }
 
 export function syncWatchPlayer() {
   renderPlayer();
+  if (!restorePending || !mobileWatch.matches) return;
+  // Detail sections are initially hidden until watch-detail chooses the source.
+  if (!stage && document.querySelector('.detail [data-watch-stage]')) return;
+  restorePending = false;
+  if (!playback) restorePlayback();
 }
 
 host.querySelector('[data-watch-player-close]').addEventListener('click', stopPlayback);
@@ -154,9 +220,12 @@ mobileWatch.addEventListener('change', () => {
   const start = resume ? Math.floor(previous.player?.getCurrentTime?.() || 0) : undefined;
   if (previous && previous.mobile !== mobileWatch.matches) stopPlayback();
   observing.disconnect();
-  renderPlayer();
+  syncWatchPlayer();
   if (resume) playWatchVideo(previous.id, previous.frame.title, start);
 });
-document.addEventListener('astro:page-load', renderPlayer);
+document.addEventListener('astro:page-load', syncWatchPlayer);
+window.setInterval(savePlayback, 5000);
+window.addEventListener('pagehide', savePlayback);
+window.addEventListener('beforeunload', savePlayback);
 window.addEventListener('scroll', positionPlayer, { passive: true });
 window.addEventListener('resize', positionPlayer);

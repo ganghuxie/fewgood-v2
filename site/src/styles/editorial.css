@@ -320,8 +320,8 @@
     align-content: start;
     gap: 5px;
     text-align: left;
-    min-height: 38px;
-    padding: 7px 6px;
+    min-height: 44px;
+    padding: 7px 4px;
     border-radius: 8px;
     border: 1px solid var(--line);
     background: var(--surface);
@@ -329,16 +329,12 @@
     font: 500 13px/1.4 var(--sans);
     cursor: pointer;
   }
-  .myspace-toolbar .myspace-template-btn { padding: 10px; }
+  .myspace-toolbar .myspace-template-btn { padding: 8px 4px; }
+  .myspace-template-btn strong { font-size: 11px; white-space: nowrap; }
   .myspace-editor-presets .myspace-template-btn {
     place-content: center;
     text-align: center;
-    font-size: 12px;
   }
-  .myspace-preset-details { margin-top: 8px; font-size: 12px; color: var(--muted); }
-  .myspace-preset-details summary { cursor: pointer; }
-  .myspace-preset-details dt { margin-top: 6px; font-weight: 700; color: var(--ink); }
-  .myspace-preset-details dd { margin: 2px 0 0; }
   .myspace-template-btn span { font-size: 12px; color: var(--muted); }
   .myspace-template-btn:hover { border-color: var(--accent); }
   .myspace-template-btn.is-active {

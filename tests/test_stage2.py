@@ -87,7 +87,7 @@ def test_list_cards_keep_duration_on_thumbnail_and_use_expanding_watch_later_con
         assert 'data-watch-later' in source
     assert '稍后观看</button>' not in '\n'.join(read(path) for path in files)
     action = read('site/src/scripts/search-watch-later.js')
-    for token in ('width:28px', 'height:28px', 'right:8px', 'top:8px', 'watch-later-label'):
+    for token in ('width: 28px', 'height: 28px', 'inset: 8px var(--watch-later-right, 8px)', 'watch-later-label'):
         assert token in action
     assert '::after' not in action
     assert "'已添加'" in action
@@ -100,16 +100,13 @@ def test_list_cards_keep_duration_on_thumbnail_and_use_expanding_watch_later_con
 
 def test_watch_later_card_controls_are_thumbnail_scoped_hover_controls():
     action = read('site/src/scripts/search-watch-later.js')
-    assert '.thumbnail .watch-later-action,.sr-thumbnail .watch-later-action' in action
-    assert '@media(hover:hover) and (min-width:376px)' in action
-    assert '.thumbnail .watch-later-action,.sr-thumbnail .watch-later-action{opacity:0;pointer-events:none}' in action
-    assert '.video-card:hover .thumbnail .watch-later-action' in action
-    assert '.thumbnail .watch-later-action:focus' in action
-    assert '@media(max-width:375px)' in action
-    assert '@media(max-width:375px),(hover:none)' in action
-    assert 'responsiveStyle' in action
-    assert '@media (max-width:767px),(hover:none)' in action
-    assert 'opacity:.92!important' in action
+    assert ':is(.video-card, .sr-video-card) > .watch-later-action' in action
+    assert '@media (min-width: 768px) and (hover: hover)' in action
+    assert 'opacity: 0; pointer-events: none' in action
+    assert ':is(.video-card, .sr-video-card):hover > .watch-later-action' in action
+    assert '> .watch-later-action:focus' in action
+    assert '@media (max-width: 767px), (hover: none)' in action
+    assert 'border-radius: 50%' in action
     assert 'new MutationObserver' in action
     assert "document.addEventListener('youtuber:library-change'" in action
 

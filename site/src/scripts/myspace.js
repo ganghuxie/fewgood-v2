@@ -115,13 +115,12 @@ onPage(signal => {
     return templateToColumns(template, MYSPACE_SOURCES, [...topicsById.values()]).slice(0, MAX_ACTIVE_COLUMNS);
   }
 
-  function presetButtons(showColumns = false) {
+  function presetButtons() {
     const signature = activeColumns().map(column => column.id).join(',');
     return `<div class="myspace-templates">${presets.templates.map(template => {
       const columns = templateColumns(template);
       const selected = signature === columns.map(column => column.id).join(',');
-      const description = showColumns ? `<span>${esc(columns.map(columnLabel).join('、'))}</span>` : '';
-      return `<button type="button" class="myspace-template-btn${selected ? ' is-active' : ''}" data-template="${esc(template.id)}" aria-pressed="${selected}"><strong>${esc(template.name_zh)}</strong>${description}</button>`;
+      return `<button type="button" class="myspace-template-btn${selected ? ' is-active' : ''}" data-template="${esc(template.id)}" aria-pressed="${selected}"><strong>${esc(template.name_zh)}</strong></button>`;
     }).join('')}</div>`;
   }
 
@@ -161,15 +160,10 @@ onPage(signal => {
   function renderEditor() {
     const active = activeColumns();
     const activeIds = new Set(active.map(column => column.id));
-    const showPresetDetails = editor.querySelector('.myspace-preset-details')?.open;
     editor.innerHTML = `<div class="myspace-editor-inner">
       <div class="myspace-editor-title"><h2>管理订阅栏目</h2><button class="myspace-editor-close" type="button" data-editor-close aria-label="关闭">×</button></div>
       <section class="myspace-editor-presets">
         <h3>兴趣预设</h3>${presetButtons()}
-        <details class="myspace-preset-details" ${showPresetDetails ? 'open' : ''}>
-          <summary>查看预设包含的栏目</summary>
-          <dl>${presets.templates.map(template => `<dt>${esc(template.name_zh)}</dt><dd>${esc(templateColumns(template).map(columnLabel).join('、'))}</dd>`).join('')}</dl>
-        </details>
       </section>
       <p class="myspace-editor-note">已启用 <strong>${active.length} / ${MAX_ACTIVE_COLUMNS}</strong> 个栏目，按下列顺序显示在顶部。</p>
       <p class="myspace-editor-warn" role="alert" hidden>最多同时显示 ${MAX_ACTIVE_COLUMNS} 个栏目，请先取消勾选其他栏目。</p>
@@ -300,7 +294,6 @@ onPage(signal => {
         <h1 class="myspace-toolbar-title">按兴趣，订阅内容栏目</h1>
         <button type="button" class="myspace-manage-btn" data-myspace-manage aria-label="管理订阅栏目" title="管理订阅栏目">管理栏目</button>
       </div>
-      ${activeColumns().length ? '' : presetButtons(true)}
     </div>`;
     renderColumns();
     if (editor.open) renderEditor();
