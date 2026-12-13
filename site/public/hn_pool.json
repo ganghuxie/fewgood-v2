@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T04:18:00Z",
+  "generated_at": "2026-12-13T05:57:16Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 703,
+  "count": 753,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -17703,44 +17703,6 @@
       "thumb_verified": true
     },
     {
-      "id": "GqmsQeSzMdw",
-      "title": "Constraints Liberate, Liberties Constrain — Runar Bjarnason",
-      "channel": "Scala World",
-      "channel_id": "UCc0j7uOItUDh7vEvPb-TeCg",
-      "published_at": "2016-01-04T11:09:25Z",
-      "duration_seconds": 3100,
-      "default_audio_language": "en",
-      "default_language": "en",
-      "view_count": 44310,
-      "like_count": 892,
-      "recommenders": 17,
-      "months": 16,
-      "span_days": 3479.162638888889,
-      "first": 1464985100,
-      "last": 1765584752,
-      "quotes": [
-        {
-          "author": "harveywi",
-          "text": "> Constraints provide freedom. For a great video on this, see Runar Bjarnason's talk \"Constraints Liberate, Liberties Constrain\" ( https://www.youtube.com/watch?v=GqmsQeSzMdw ).",
-          "url": "https://news.ycombinator.com/item?id=11832943"
-        },
-        {
-          "author": "bjz_",
-          "text": "Came across this Dijkstra quote via https://www.youtube.com/watch?v=GqmsQeSzMdw > The purpose of abstraction is not to be vague, but to create a new semantic level in which one can be absolutely precise By taking away all the non-essential things and leaving only on what you need, it allows you to truly understand the structures that you are studying. Defini",
-          "url": "https://news.ycombinator.com/item?id=12193313"
-        },
-        {
-          "author": "sakoht",
-          "text": "Constraints Liberate, Liberties Constrain",
-          "url": "https://news.ycombinator.com/item?id=12475646"
-        }
-      ],
-      "classic_speech": false,
-      "thumb": "https://i.ytimg.com/vi/GqmsQeSzMdw/maxresdefault.jpg",
-      "thumb_kind": "maxresdefault",
-      "thumb_verified": true
-    },
-    {
       "id": "yG1OZ69H_-o",
       "title": "CppCon 2016: Chandler Carruth “Garbage In, Garbage Out: Arguing about Undefined Behavior...\"",
       "channel": "CppCon",
@@ -26551,6 +26513,1457 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/Mdj-EeFIKZc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "DZTgLBZ9Zuc",
+      "title": "NAZA | Watch the official documentary",
+      "channel": "The Guardian",
+      "channel_id": "UCHpw8xwDNhU9gdohEcJu4aA",
+      "published_at": "2026-12-07T13:50:12Z",
+      "duration_seconds": 4674,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 6627383,
+      "like_count": 185490,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 3.4261689814814815,
+      "first": 1796658928,
+      "last": 1796954949,
+      "quotes": [
+        {
+          "author": "hebelehubele",
+          "text": "Also available on YouTube: https://youtu.be/DZTgLBZ9Zuc",
+          "url": "https://news.ycombinator.com/item?id=50796722"
+        },
+        {
+          "author": "pier25",
+          "text": "NAZA – Full Documentary [video]",
+          "url": "https://news.ycombinator.com/item?id=50800629"
+        },
+        {
+          "author": "ignoramous",
+          "text": "> And they didn't exactly elect a dove either At least, Gadi is closer to Gandhi than Nitay is to Na... https://youtube.com/watch?v=DZTgLBZ9Zuc&t=4110",
+          "url": "https://news.ycombinator.com/item?id=50847637"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/DZTgLBZ9Zuc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "XJ351LOvpf0",
+      "title": "I just wanted a router. It escalated.",
+      "channel": "Made By Dennis",
+      "channel_id": "UCm0Qrdkyz89LX1lrsWEIuLQ",
+      "published_at": "2026-12-08T16:01:58Z",
+      "duration_seconds": 3620,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 624261,
+      "like_count": 14351,
+      "recommenders": 3,
+      "months": 1,
+      "span_days": 0.5519444444444445,
+      "first": 1796814692,
+      "last": 1796862380,
+      "quotes": [
+        {
+          "author": "Joel_Mckay",
+          "text": "There are great kits around with fabric IP, but the price is not hobby budget friendly: https://www.amd.com/en/products/adaptive-socs-and-fpgas/eval... Yet some have integrated their own solution: https://www.youtube.com/watch?v=XJ351LOvpf0 Personally, I would look at a Tomaž Zaman build when ready. =3 https://www.youtube.com/watch?v=3D5q3NWEMZY https://www.",
+          "url": "https://news.ycombinator.com/item?id=50821170"
+        },
+        {
+          "author": "enronmusk",
+          "text": "I just wanted a router. It escalated: 100Gbps Ethernet, 20Gbps WiFi 7 DIY router [video]",
+          "url": "https://news.ycombinator.com/item?id=50823524"
+        },
+        {
+          "author": "guiambros",
+          "text": "I just wanted a router; it escalated",
+          "url": "https://news.ycombinator.com/item?id=50831495"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/XJ351LOvpf0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/XJ351LOvpf0.jpg"
+    },
+    {
+      "id": "PprsZgA-kxs",
+      "title": "The Fascinating History of the Marine Aquarium Screensaver - An LGR Retrospective",
+      "channel": "LGR",
+      "channel_id": "UCLx053rWZxCiYWsBETgdKrQ",
+      "published_at": "2025-01-24T20:00:16Z",
+      "duration_seconds": 991,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 354346,
+      "like_count": 22151,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796532082,
+      "last": 1796532082,
+      "quotes": [
+        {
+          "author": "gregsadetsky",
+          "text": "The Marine Aquarium Screensaver [video]",
+          "url": "https://news.ycombinator.com/item?id=50781043"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/PprsZgA-kxs/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "wWyB3UKfO0c",
+      "title": "Easily understand two-photon microscopy with this unique \"mesoscope\"",
+      "channel": "Applied Science",
+      "channel_id": "UCivA7_KLKWo43tFcCkFvydw",
+      "published_at": "2026-12-02T04:54:20Z",
+      "duration_seconds": 1604,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 200819,
+      "like_count": 6766,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796532992,
+      "last": 1796532992,
+      "quotes": [
+        {
+          "author": "fhn",
+          "text": "Associated video, \"Easily understand two-photon microscopy with this unique \"mesoscope\"\" https://www.youtube.com/watch?v=wWyB3UKfO0c",
+          "url": "https://news.ycombinator.com/item?id=50781119"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/wWyB3UKfO0c/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ns-lhQZEj80",
+      "title": "Easy Morning, Chill Vibes w/ DJ Gungun | Sarika Sessions 001",
+      "channel": "Sarika サリカ",
+      "channel_id": "UCVGCxIOUr0eWPwQAx9bt_iw",
+      "published_at": "2026-11-10T20:06:25Z",
+      "duration_seconds": 2885,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 409720,
+      "like_count": 1930,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796562496,
+      "last": 1796562496,
+      "quotes": [
+        {
+          "author": "RedGreenBlack",
+          "text": "Its not only YouTube videos about local AI by the way. Check this one fx: https://www.youtube.com/watch?v=ns-lhQZEj80",
+          "url": "https://news.ycombinator.com/item?id=50783509"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ns-lhQZEj80/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "pnTf2uwQYzE",
+      "title": "Scientists Found The Last of Us Fungus and It Is Everywhere",
+      "channel": "Astrum Earth",
+      "channel_id": "UCWBtLCE-BnzZx3DneqDiXWQ",
+      "published_at": "2026-10-26T17:03:32Z",
+      "duration_seconds": 1744,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 140547,
+      "like_count": 2488,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796584062,
+      "last": 1796584062,
+      "quotes": [
+        {
+          "author": "Bender",
+          "text": "Scientists Found the Last of Us Fungus and It Is Everywhere [video]",
+          "url": "https://news.ycombinator.com/item?id=50786607"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/pnTf2uwQYzE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "NPuPgV54WFg",
+      "title": "I'm scared for my daughter.",
+      "channel": "Looking Glass Universe",
+      "channel_id": "UCFk__1iexL3T5gvGcMpeHNA",
+      "published_at": "2026-12-05T10:40:20Z",
+      "duration_seconds": 1057,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 97107,
+      "like_count": 3967,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796590126,
+      "last": 1796590126,
+      "quotes": [
+        {
+          "author": "josh-wrale",
+          "text": "Video: \"I'm scared for my daughter.\" [video]",
+          "url": "https://news.ycombinator.com/item?id=50787571"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/NPuPgV54WFg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "lSVgeMoXJTs",
+      "title": "The Code Inside Everything (That Gets Zero Credit)",
+      "channel": "Coding with Lewis",
+      "channel_id": "UCWI-ohtRu8eEeDj93hmUsUQ",
+      "published_at": "2026-04-30T14:34:52Z",
+      "duration_seconds": 1746,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 347964,
+      "like_count": 13998,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796591764,
+      "last": 1796591764,
+      "quotes": [
+        {
+          "author": "Fr0styMatt88",
+          "text": "Great video for those that haven’t seen it: https://youtu.be/lSVgeMoXJTs",
+          "url": "https://news.ycombinator.com/item?id=50787844"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/lSVgeMoXJTs/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "AmUoQXmXOe0",
+      "title": "Bandy Bandy Shows Defensive Display (LOOPS)",
+      "channel": "Hervey Bay Snake Catchers",
+      "channel_id": "UCI_h4NEbxLgT0rALO8PfZkg",
+      "published_at": "2022-11-11T09:36:27Z",
+      "duration_seconds": 586,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 1052,
+      "like_count": 33,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796600967,
+      "last": 1796600967,
+      "quotes": [
+        {
+          "author": "anenefan",
+          "text": "The myth of the hoop snake in Australia itself as I've just read, is certainly something I wasn't aware of. The closest I'd ever heard to that, was where my uncle decades ago, had witnessed a rat run across a road and an Eastern Brown had looped over and over and looked like it was rolling along [1] following the rat. I'd be unsure if it was following the ra",
+          "url": "https://news.ycombinator.com/item?id=50789158"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/AmUoQXmXOe0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "J7h9V4aKlJw",
+      "title": "Birriliburu Rangers back on country in West Australian desert (extended)",
+      "channel": "Bush Heritage Australia",
+      "channel_id": "UCTxNy6wukO_0X1IrDso8_CQ",
+      "published_at": "2016-06-11T01:29:39Z",
+      "duration_seconds": 522,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 11650,
+      "like_count": 52,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796607293,
+      "last": 1796607293,
+      "quotes": [
+        {
+          "author": "defrost",
+          "text": "Always nice to see people that spend a day or more outside :-) I spent a few field days assisting others set up monitoring for (feral) cat / fox / dingo interactions and impacts on bilbies and other native animals. Cull the foxes too hard all at once and cat numbers climb rapidly leading to more native species killed, and a bit of vice versa- feral cats also",
+          "url": "https://news.ycombinator.com/item?id=50789929"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/J7h9V4aKlJw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "b8xwqchICS4",
+      "title": "Samoan Comedian (Chief Sielu Avea) 1995 Polynesian Cultural Center, Laie, Oahu, Hawaii",
+      "channel": "Clark Hathaway",
+      "channel_id": "UCK5_NNUyV5laS_PGchTMQmQ",
+      "published_at": "2022-01-13T19:11:22Z",
+      "duration_seconds": 1575,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 8196428,
+      "like_count": 198887,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796616976,
+      "last": 1796616976,
+      "quotes": [
+        {
+          "author": "hbarka",
+          "text": "That’s funny but the classic one is Chief Sielu Avea. Here it is enshrined in best of YT: https://youtu.be/b8xwqchICS4",
+          "url": "https://news.ycombinator.com/item?id=50790993"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/b8xwqchICS4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "4VrLQXR7mKU",
+      "title": "“I’m Not a Robot” (2025 Academy Award Winner) | The New Yorker Screening Room",
+      "channel": "The New Yorker",
+      "channel_id": "UCsD-Qms-AkXDrsU962OicLw",
+      "published_at": "2024-11-15T17:00:03Z",
+      "duration_seconds": 1350,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 2534273,
+      "like_count": 54566,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796620782,
+      "last": 1796620782,
+      "quotes": [
+        {
+          "author": "the_af",
+          "text": "There's a quite good scifi short on YouTube with exactly this theme, \"I Am Not a Robot\". Recommended! https://youtu.be/4VrLQXR7mKU?si=DUCKMlhslQFMLNlg",
+          "url": "https://news.ycombinator.com/item?id=50791412"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/4VrLQXR7mKU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "HIsCYHpCfVc",
+      "title": "This game is so weird, and has so much potential... introducing ASCIICKER",
+      "channel": "Connor \"Bluedrake42\" Hill",
+      "channel_id": "UCNSwcDEUfIEzYdAPscXo6ZA",
+      "published_at": "2019-09-11T21:35:32Z",
+      "duration_seconds": 597,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 616602,
+      "like_count": 32933,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796642121,
+      "last": 1796642121,
+      "quotes": [
+        {
+          "author": "batat",
+          "text": "If that’s sarcasm, hold up a sign please, I'm bad at it :) At this point it's just, \"oh, yet another, so pretty, whatever\": https://www.youtube.com/watch?v=E-KhW3qnucQ https://www.youtube.com/watch?v=4rT8e5K0nhM https://www.youtube.com/watch?v=IQtHYIbBomU https://www.youtube.com/watch?v=VJIbclOFzp4 https://www.youtube.com/watch?v=_dwo8mLqXXM https://www.yout",
+          "url": "https://news.ycombinator.com/item?id=50793859"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/HIsCYHpCfVc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "CEyVljrFAYQ",
+      "title": "What Bach Wanted Every Musician to Learn",
+      "channel": "Robert Costin",
+      "channel_id": "UCctFHvoKUm2QKJhL87BSGQg",
+      "published_at": "2026-07-28T11:00:07Z",
+      "duration_seconds": 808,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 92007,
+      "like_count": 2316,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796725838,
+      "last": 1796725838,
+      "quotes": [
+        {
+          "author": "djtango",
+          "text": "This isn't really what you've asked for - you've been quite clear that you want to learn fundamentals through a top down approach. But nevertheless for you or anyone who is reading, I found this video exploration into JS Bach as a teacher to be very thought provoking if one is classical-inclined (or Baroque if you want to be precise) https://youtu.be/CEyVljr",
+          "url": "https://news.ycombinator.com/item?id=50806502"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/CEyVljrFAYQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "WYzpFz3M1Vw",
+      "title": "10 Years with Hayao Miyazaki - 01 - Ponyo is Here",
+      "channel": "Cayde365",
+      "channel_id": "UCUY9kMZRnCKIzOA0WFwBuXA",
+      "published_at": "2026-08-09T09:39:42Z",
+      "duration_seconds": 2862,
+      "default_audio_language": "en",
+      "default_language": "it",
+      "view_count": 13568,
+      "like_count": 371,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796788752,
+      "last": 1796788752,
+      "quotes": [
+        {
+          "author": "joebig",
+          "text": "10 Years with Hayao Miyazaki – 01 – Ponyo Is Here (2007) [video]",
+          "url": "https://news.ycombinator.com/item?id=50818223"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/WYzpFz3M1Vw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "lO-EL0Rj8ZA",
+      "title": "Making the World's First Watch That Runs on Air",
+      "channel": "Works By Design",
+      "channel_id": "UC0G7e3uCtTyKQy2vZbRaKxg",
+      "published_at": "2026-12-06T04:20:28Z",
+      "duration_seconds": 1621,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 894955,
+      "like_count": 31694,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796804362,
+      "last": 1796804362,
+      "quotes": [
+        {
+          "author": "hakonjdjohnsen",
+          "text": "Making a watch powered by the air [video]",
+          "url": "https://news.ycombinator.com/item?id=50820000"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/lO-EL0Rj8ZA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3D5q3NWEMZY",
+      "title": "$1m server vs $600 router",
+      "channel": "Jeff Geerling",
+      "channel_id": "UCR-DXc1voovS8nhAvccRZhg",
+      "published_at": "2026-01-02T15:00:06Z",
+      "duration_seconds": 997,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 315840,
+      "like_count": 11830,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796814692,
+      "last": 1796814692,
+      "quotes": [
+        {
+          "author": "Joel_Mckay",
+          "text": "There are great kits around with fabric IP, but the price is not hobby budget friendly: https://www.amd.com/en/products/adaptive-socs-and-fpgas/eval... Yet some have integrated their own solution: https://www.youtube.com/watch?v=XJ351LOvpf0 Personally, I would look at a Tomaž Zaman build when ready. =3 https://www.youtube.com/watch?v=3D5q3NWEMZY https://www.",
+          "url": "https://news.ycombinator.com/item?id=50821170"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3D5q3NWEMZY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "T7otq1M6b-s",
+      "title": "Nintendo and the Minnesota State Lottery",
+      "channel": "The Video Game History Foundation",
+      "channel_id": "UCicVsS0zrUPrA3RaOJO5oBg",
+      "published_at": "2026-12-03T20:00:21Z",
+      "duration_seconds": 1692,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 147636,
+      "like_count": 4536,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796845076,
+      "last": 1796845076,
+      "quotes": [
+        {
+          "author": "CharlesW",
+          "text": "Nintendo and the Minnesota State Lottery [video]",
+          "url": "https://news.ycombinator.com/item?id=50827637"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/T7otq1M6b-s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "5x8nyw7-9QE",
+      "title": "Golf Courses for the Homeless | George Carlin | Jammin' in New York (1992)",
+      "channel": "Official George Carlin",
+      "channel_id": "UCth1JdU_n065AJjWomYXmWg",
+      "published_at": "2025-09-06T14:00:07Z",
+      "duration_seconds": 562,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 403044,
+      "like_count": 10108,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796853417,
+      "last": 1796853417,
+      "quotes": [
+        {
+          "author": "cpursley",
+          "text": "Guess who likes golf? That’s right, politicians and their larger donors. Classic: https://youtu.be/5x8nyw7-9QE",
+          "url": "https://news.ycombinator.com/item?id=50829549"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/5x8nyw7-9QE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "0I7C8mhPLvQ",
+      "title": "I filmed the Sky for 3 Years to watch the Solar System move",
+      "channel": "Norman Revere",
+      "channel_id": "UCmWW_cXiSjGw4hhSBbh2PeQ",
+      "published_at": "2026-12-05T19:00:14Z",
+      "duration_seconds": 1298,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 413539,
+      "like_count": 17132,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796866381,
+      "last": 1796866381,
+      "quotes": [
+        {
+          "author": "natebc",
+          "text": "3 Years of Looking Up",
+          "url": "https://news.ycombinator.com/item?id=50832113"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/0I7C8mhPLvQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "7AN4JSfKW8g",
+      "title": "Sovereign Wealth Fund Adoption of Bitcoin and the Death of Energy Misinformation",
+      "channel": "Daniel Batten",
+      "channel_id": "UC7X49FlSvpOkHv14wUhsTzA",
+      "published_at": "2024-10-14T19:19:48Z",
+      "duration_seconds": 1629,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 4899,
+      "like_count": 256,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796887435,
+      "last": 1796887435,
+      "quotes": [
+        {
+          "author": "oskardenandre",
+          "text": "The environmental debate with regards to Bitcoin, is wildly misunderstood. tl;dr Bitcoin could quickly become highly beneficial due to several factors. I do recommend watching this talk in full: https://youtu.be/7AN4JSfKW8g",
+          "url": "https://news.ycombinator.com/item?id=50834766"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/7AN4JSfKW8g/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "viqXlfkbWmQ",
+      "title": "Heilung - Traust LIVE  |  LIFA Iotungard",
+      "channel": "Heilung",
+      "channel_id": "UC3Jvz7FpBsY73_wEjFV67wQ",
+      "published_at": "2024-05-29T17:00:27Z",
+      "duration_seconds": 592,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 2157186,
+      "like_count": 46487,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796905124,
+      "last": 1796905124,
+      "quotes": [
+        {
+          "author": "bordercontrol",
+          "text": "Grógaldr is one of my favourite Old Icelandic poems. It shares a surprising number of motifs with what would later become the European Cinderella tradition, particularly the Brothers Grimm's Aschenputtel. An evil stepmother, a seemingly impossible task, a dead mother who, before her death, tells her child to seek help at her grave, supernatural assistance fr",
+          "url": "https://news.ycombinator.com/item?id=50837174"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/viqXlfkbWmQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "zQHTSML_rsY",
+      "title": "Hunter (1991) - Exploring the FIRST \"GTA-Like\" Open World Game | Low Poly City Tour",
+      "channel": "NeoGamer - The Video Game Archive",
+      "channel_id": "UCDC7X5gNh2LxQ2PnN_OKD5g",
+      "published_at": "2025-06-29T15:15:06Z",
+      "duration_seconds": 893,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 4543,
+      "like_count": 207,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796908306,
+      "last": 1796908306,
+      "quotes": [
+        {
+          "author": "d--b",
+          "text": "GTA 6 roots: Hunter for Amiga in 1991 [video]",
+          "url": "https://news.ycombinator.com/item?id=50837758"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/zQHTSML_rsY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "8dyCQvourQ4",
+      "title": "I Worked For Larry Ellison: What I Saw At Oracle Will Shock You",
+      "channel": "More Perfect Union",
+      "channel_id": "UCehBVAPy-bxmnbNARF-_tvA",
+      "published_at": "2026-12-08T17:44:58Z",
+      "duration_seconds": 1096,
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "view_count": 981529,
+      "like_count": 23292,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796923430,
+      "last": 1796923430,
+      "quotes": [
+        {
+          "author": "Bender",
+          "text": "I Worked for Larry Ellison: What I Saw at Oracle [video]",
+          "url": "https://news.ycombinator.com/item?id=50841115"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/8dyCQvourQ4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "kGBeT8lwbo0",
+      "title": "Wanix: The Spirit of Plan 9 in Wasm",
+      "channel": "Jeff Lindsay",
+      "channel_id": "UCoej7Lrz8ugDp1ZHmYyjOsg",
+      "published_at": "2025-04-25T20:00:06Z",
+      "duration_seconds": 1190,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 14828,
+      "like_count": 560,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796935847,
+      "last": 1796935847,
+      "quotes": [
+        {
+          "author": "bmacho",
+          "text": "Wanix: The Spirit of Plan 9 in WASM [video]",
+          "url": "https://news.ycombinator.com/item?id=50844225"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/kGBeT8lwbo0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "l4I2ktcWdJM",
+      "title": "Micro Men - 10th Anniversary - The Chat After the Film",
+      "channel": "The Centre for Computing History",
+      "channel_id": "UCnw4p95EOWghQNP4vOv8VHw",
+      "published_at": "2019-10-08T21:05:53Z",
+      "duration_seconds": 1655,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 32414,
+      "like_count": 1073,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796976475,
+      "last": 1796976475,
+      "quotes": [
+        {
+          "author": "zoenolan",
+          "text": "Micro Men. A dramatisation of the race for home computer supremacy in the 1980s. https://youtu.be/XXBxV6-zamM Christopher Curry, Steve Furber and Hermann Hauser reminisce about the early days of Acorn Computers and their thoughts on the film Micro Men. https://youtu.be/l4I2ktcWdJM",
+          "url": "https://news.ycombinator.com/item?id=50850017"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/l4I2ktcWdJM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "PE-_rJqvDhQ",
+      "title": "Breadboarding tips",
+      "channel": "Ben Eater",
+      "channel_id": "UCS0N5baNlQWJCUrhCEo8WlA",
+      "published_at": "2021-01-02T15:59:44Z",
+      "duration_seconds": 1216,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 549155,
+      "like_count": 21154,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796996318,
+      "last": 1796996318,
+      "quotes": [
+        {
+          "author": "tonyedgecombe",
+          "text": "Ben Eater has a good video on this: https://www.youtube.com/watch?v=PE-_rJqvDhQ",
+          "url": "https://news.ycombinator.com/item?id=50852793"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/PE-_rJqvDhQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "yaonVYOTSsk",
+      "title": "Micro Men - 10th Anniversary - With Chris Curry, Steve Furber and Hermann Hauser",
+      "channel": "The Centre for Computing History",
+      "channel_id": "UCnw4p95EOWghQNP4vOv8VHw",
+      "published_at": "2019-10-08T20:00:12Z",
+      "duration_seconds": 5218,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 48969,
+      "like_count": 1344,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797115888,
+      "last": 1797115888,
+      "quotes": [
+        {
+          "author": "timrichard",
+          "text": "It's a good movie, but I enjoyed even more the 10th anniversary showing with commentary from Chris Curry, Hermann Hauser and Steve Furber : https://www.youtube.com/watch?v=yaonVYOTSsk ..and here's another good interview with Chris Curry by the Centre for Computing History : https://www.youtube.com/watch?v=KrTmvqwpZF8",
+          "url": "https://news.ycombinator.com/item?id=50870705"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/yaonVYOTSsk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "oLSf0BqEix4",
+      "title": "Investigating the \"Fake It Till You Make It\" Startup",
+      "channel": "Vanessa Wingårdh",
+      "channel_id": "UC2Bm4qXVUx9Md-hmHz3WuXw",
+      "published_at": "2026-12-11T13:00:24Z",
+      "duration_seconds": 1969,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 155278,
+      "like_count": 3923,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797129093,
+      "last": 1797129093,
+      "quotes": [
+        {
+          "author": "dataflow",
+          "text": "Investigating the \"Fake It Till You Make It\" Startup [video]",
+          "url": "https://news.ycombinator.com/item?id=50872253"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/oLSf0BqEix4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "2zNqSz9XH3s",
+      "title": "Photographing a Nebula for 1 Hour vs 100 Hours",
+      "channel": "Ian Lauer Astro",
+      "channel_id": "UCKmp0RwvfcTm4ohmqNviIkA",
+      "published_at": "2026-02-15T23:11:07Z",
+      "duration_seconds": 705,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 142021,
+      "like_count": 3988,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796578830,
+      "last": 1796578830,
+      "quotes": [
+        {
+          "author": "bhouston",
+          "text": "> Past certain base uncertainty threshold more data doesn't add more definition. When a trait is already fully defined by an existing piece of data, new ones only incorporate their own noise, without adding more certainty. This is why in astrophotography the data is aggressively culled to retain only the best frames. As someone who has done this a fair bit (",
+          "url": "https://news.ycombinator.com/item?id=50785737"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/2zNqSz9XH3s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "7dRjhtsELvc",
+      "title": "SHOVELWARE on the PS5 (PlayStation Store Slop)",
+      "channel": "qzeqLIVE",
+      "channel_id": "UC4z8FHK-5ddarYBqR3h9Ocw",
+      "published_at": "2025-04-20T16:15:03Z",
+      "duration_seconds": 1451,
+      "default_audio_language": "en",
+      "default_language": "en-GB",
+      "view_count": 201824,
+      "like_count": 4863,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796583939,
+      "last": 1796583939,
+      "quotes": [
+        {
+          "author": "watusername",
+          "text": "AI slop games are already flooding the Xbox Store, and surprisingly the PlayStation Store too where I thought had a higher degree of curation. The issue has been covered by various YouTubers [0] [1] so at least the slop is serving as a (twisted) form of entertainment... [0] https://youtube.com/watch?v=nI2T2mfTvDY [1] https://youtube.com/watch?v=7dRjhtsELvc",
+          "url": "https://news.ycombinator.com/item?id=50786587"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/7dRjhtsELvc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "dViecB76yco",
+      "title": "Broadcasters To Encrypt Emergency Messages with DRM..",
+      "channel": "Lon.TV",
+      "channel_id": "UCymYq4Piq0BrhnM18aQzTlg",
+      "published_at": "2026-11-09T23:45:05Z",
+      "duration_seconds": 588,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 24430,
+      "like_count": 804,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796605407,
+      "last": 1796605407,
+      "quotes": [
+        {
+          "author": "bilegeek",
+          "text": "Broadcasters to Encrypt Emergency Messages with DRM [video]",
+          "url": "https://news.ycombinator.com/item?id=50789717"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/dViecB76yco/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "E-KhW3qnucQ",
+      "title": "~ swaggerfall ~ first person ascii rpg in the terminal",
+      "channel": "holonaut",
+      "channel_id": "UCGh41cUtmItgMMoiFNCkuEg",
+      "published_at": "2026-08-22T02:19:26Z",
+      "duration_seconds": 1786,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 26095,
+      "like_count": 809,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796642121,
+      "last": 1796642121,
+      "quotes": [
+        {
+          "author": "batat",
+          "text": "If that’s sarcasm, hold up a sign please, I'm bad at it :) At this point it's just, \"oh, yet another, so pretty, whatever\": https://www.youtube.com/watch?v=E-KhW3qnucQ https://www.youtube.com/watch?v=4rT8e5K0nhM https://www.youtube.com/watch?v=IQtHYIbBomU https://www.youtube.com/watch?v=VJIbclOFzp4 https://www.youtube.com/watch?v=_dwo8mLqXXM https://www.yout",
+          "url": "https://news.ycombinator.com/item?id=50793859"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/E-KhW3qnucQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "APxY9VqpQyM",
+      "title": "The Astronomical Revolution That Happened a Few Hours Ago",
+      "channel": "Cambridge University Astronomy",
+      "channel_id": "UCa7e55mYI2xQAoV_0hRmL-g",
+      "published_at": "2026-12-03T08:01:04Z",
+      "duration_seconds": 2320,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 593834,
+      "like_count": 7737,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796657231,
+      "last": 1796657231,
+      "quotes": [
+        {
+          "author": "layer8",
+          "text": "The Astronomical Revolution That Happened a Few Hours Ago",
+          "url": "https://news.ycombinator.com/item?id=50796350"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/APxY9VqpQyM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ZA_wn5wsjqs",
+      "title": "Dan Carlin’s Hardcore History 63 - Supernova in the East 2",
+      "channel": "Dan Carlin",
+      "channel_id": "UC3RcjbuyF5M1U4R62zjE3hg",
+      "published_at": "2019-01-15T02:54:52Z",
+      "duration_seconds": 14516,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 967276,
+      "like_count": 10524,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796667033,
+      "last": 1796667033,
+      "quotes": [
+        {
+          "author": "Bloating",
+          "text": "Dan Carlin on Pearl Harbor [video]",
+          "url": "https://news.ycombinator.com/item?id=50798366"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ZA_wn5wsjqs/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "nsKOBtUgBfo",
+      "title": "Killer Instinct 1 on original N64 hardware",
+      "channel": "CRT Retro Ambience",
+      "channel_id": "UCcoPNKTABdL6saqK6FTgEtw",
+      "published_at": "2026-11-29T04:08:10Z",
+      "duration_seconds": 1062,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 28568,
+      "like_count": 884,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796670708,
+      "last": 1796670708,
+      "quotes": [
+        {
+          "author": "laphlaw",
+          "text": "Killer Instinct 1 on original N64 hardware",
+          "url": "https://news.ycombinator.com/item?id=50799167"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/nsKOBtUgBfo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "RXCfNFGdhns",
+      "title": "Gaza documentary streams worldwide for free after backlash from Israeli government",
+      "channel": "LBC World News",
+      "channel_id": "UC3LdaBGMHtCUTf86bsH0hNg",
+      "published_at": "2026-12-07T14:10:42Z",
+      "duration_seconds": 1193,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 452278,
+      "like_count": 9948,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796762409,
+      "last": 1796762409,
+      "quotes": [
+        {
+          "author": "burnt-resistor",
+          "text": "There's an interview explaining the rationale for the timing. https://youtu.be/RXCfNFGdhns",
+          "url": "https://news.ycombinator.com/item?id=50814256"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/RXCfNFGdhns/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Offv5BW7Mm4",
+      "title": "Australian School Life vs The US: What I’ve Noticed in Brisbane",
+      "channel": "Lex in Wonderland",
+      "channel_id": "UC4qZXqI5RSwSB1KMpUUHLQw",
+      "published_at": "2026-11-16T07:30:00Z",
+      "duration_seconds": 621,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 227281,
+      "like_count": 3307,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796812342,
+      "last": 1796812342,
+      "quotes": [
+        {
+          "author": "defrost",
+          "text": "Some US parents opted to move to Australia: https://www.youtube.com/watch?v=Offv5BW7Mm4",
+          "url": "https://news.ycombinator.com/item?id=50820890"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Offv5BW7Mm4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "jqqFdn_EB6E",
+      "title": "Daniela Amodei on Jacob Coxon, Jensen Huang, and Where She Differs From Dario",
+      "channel": "Nicholas Thompson",
+      "channel_id": "UCz9wYvDKycD7CgYxJICU_Aw",
+      "published_at": "2026-12-09T10:00:28Z",
+      "duration_seconds": 3382,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 11337,
+      "like_count": 176,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796818816,
+      "last": 1796818816,
+      "quotes": [
+        {
+          "author": "hasheddan",
+          "text": "Daniela Amodei on Encryption Fears",
+          "url": "https://news.ycombinator.com/item?id=50821708"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/jqqFdn_EB6E/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "vYXu-bLGhBo",
+      "title": "Sleep Is About to Have Its GLP-1 Moment | Plain English",
+      "channel": "Plain English with Derek Thompson",
+      "channel_id": "UCoOUW7SiXzLbc_O3nSDOBYA",
+      "published_at": "2026-12-08T11:00:09Z",
+      "duration_seconds": 3893,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 8458,
+      "like_count": 136,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796882162,
+      "last": 1796882162,
+      "quotes": [
+        {
+          "author": "ram1500natrluvr",
+          "text": "Relevant timestamp from an interview with the research head of Eli Lilly: https://youtu.be/vYXu-bLGhBo?t=3213",
+          "url": "https://news.ycombinator.com/item?id=50834097"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/vYXu-bLGhBo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Om5BiG1LgKI",
+      "title": "I went back to my old job to tear down their new 3D printer",
+      "channel": "Stuff Made Here",
+      "channel_id": "UCj1VqrHhDte54oLgPG4xpuQ",
+      "published_at": "2026-12-08T22:10:59Z",
+      "duration_seconds": 3223,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1618751,
+      "like_count": 35360,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796898046,
+      "last": 1796898046,
+      "quotes": [
+        {
+          "author": "_CMA_",
+          "text": "Form Studio 1 – Resin Printer Teardown by Stuff Made Here and Its Lead Engineer [video]",
+          "url": "https://news.ycombinator.com/item?id=50836110"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Om5BiG1LgKI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/Om5BiG1LgKI.jpg"
+    },
+    {
+      "id": "KMbeK_6ATxQ",
+      "title": "Itzhak Bentov ~ From Atom To Cosmos",
+      "channel": "nndmtube",
+      "channel_id": "UC_KLhPPkNtITxoggL-I6C3g",
+      "published_at": "2012-09-14T16:41:58Z",
+      "duration_seconds": 6477,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 501599,
+      "like_count": 15718,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796937956,
+      "last": 1796937956,
+      "quotes": [
+        {
+          "author": "avonmach",
+          "text": "Itzhak Bentov – From Atom to Cosmos [video]",
+          "url": "https://news.ycombinator.com/item?id=50844764"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/KMbeK_6ATxQ/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Co57SfcT-h0",
+      "title": "Supersonic Trebuchet",
+      "channel": "Tom Stanton",
+      "channel_id": "UC67gfx2Fg7K2NSHqoENVgwA",
+      "published_at": "2026-08-07T16:00:05Z",
+      "duration_seconds": 1316,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 5645231,
+      "like_count": 154959,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796941118,
+      "last": 1796941118,
+      "quotes": [
+        {
+          "author": "amelius",
+          "text": "Or use a purely mechanical contraption: https://www.youtube.com/watch?v=Co57SfcT-h0",
+          "url": "https://news.ycombinator.com/item?id=50845494"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Co57SfcT-h0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "e7sSePDH8Os",
+      "title": "The NanoVNA Game Has Changed FOREVER! (Free Firmware)",
+      "channel": "Dude Tested",
+      "channel_id": "UCCS3bLYRlUQmN1xLZCoidKw",
+      "published_at": "2026-12-10T21:43:27Z",
+      "duration_seconds": 605,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 93642,
+      "like_count": 3021,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796996965,
+      "last": 1796996965,
+      "quotes": [
+        {
+          "author": "topspin",
+          "text": "So there is a tool called NanoVNA that comes in a plethora of implementations. It's a low cost lab tool that is very popular among RF folks. Someone has reimplemented the UI it[1] for multiple models, including one for which no source code exists, making it into a handheld antenna analyzer for field use. It could always do antenna analysis, but the optimal U",
+          "url": "https://news.ycombinator.com/item?id=50852978"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/e7sSePDH8Os/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "OC0j7A2hn3A",
+      "title": "Odin Just Broke Its ABI (On Purpose)",
+      "channel": "gingerBill",
+      "channel_id": "UCUSck1dOH7VKmG4lRW7tZXg",
+      "published_at": "2026-12-03T19:04:24Z",
+      "duration_seconds": 2090,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 67492,
+      "like_count": 1876,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797005715,
+      "last": 1797005715,
+      "quotes": [
+        {
+          "author": "ksec",
+          "text": "Odin Just Broke Its ABI (On Purpose) [video]",
+          "url": "https://news.ycombinator.com/item?id=50855091"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/OC0j7A2hn3A/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/OC0j7A2hn3A.jpg"
+    },
+    {
+      "id": "qdwlP6V3Rdo",
+      "title": "Taming of the shrew, Shakespeare Retold BBC",
+      "channel": "firtss miragg",
+      "channel_id": "UCSQQoAOZMWjMo5KwXCG-K2g",
+      "published_at": "2020-07-01T09:08:31Z",
+      "duration_seconds": 5133,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 206686,
+      "like_count": 2463,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797046244,
+      "last": 1797046244,
+      "quotes": [
+        {
+          "author": "defrost",
+          "text": "Season One was a Shakespearean relationship drama (hence Rufus Sewell *), after that the show runners allowed the writing quality to drop. * https://www.youtube.com/watch?v=qdwlP6V3Rdo",
+          "url": "https://news.ycombinator.com/item?id=50862347"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/qdwlP6V3Rdo/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Z2FbzCyiNr4",
+      "title": "Hidden ETHERNET at home using FIBER",
+      "channel": "apalrd's adventures",
+      "channel_id": "UCIgNWXsJcFwvFptmUic6wSw",
+      "published_at": "2026-01-13T15:15:04Z",
+      "duration_seconds": 1010,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 602523,
+      "like_count": 15793,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797071425,
+      "last": 1797071425,
+      "quotes": [
+        {
+          "author": "VBprogrammer",
+          "text": "I haven't done anything similar but I remembered this video and thought it might be useful to you: https://youtu.be/Z2FbzCyiNr4?is=oM_NgS6ditKElWvr",
+          "url": "https://news.ycombinator.com/item?id=50864415"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Z2FbzCyiNr4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "wDhnjEQyuDk",
+      "title": "Merik Voswinkel - Smalltalk and Self Hardware - 29 June 2022",
+      "channel": "Daily Bit News | Economy , Finance , Crypto",
+      "channel_id": "UClDKFAKZGm-PjrpqbmDknAA",
+      "published_at": "2022-10-01T01:14:47Z",
+      "duration_seconds": 16603,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 415,
+      "like_count": 15,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797077996,
+      "last": 1797077996,
+      "quotes": [
+        {
+          "author": "morphle",
+          "text": "edit: https://www.youtube.com/watch?v=wDhnjEQyuDk The presentation is about making WSI with trillions of transistors. It could act as a petabit/s switch connecting whole fiber bundles together without SFPs.",
+          "url": "https://news.ycombinator.com/item?id=50864995"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/wDhnjEQyuDk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "KrTmvqwpZF8",
+      "title": "Chris Curry talks about Clive Sinclair, Sinclair Radionics and Acorn Computers",
+      "channel": "The Centre for Computing History",
+      "channel_id": "UCnw4p95EOWghQNP4vOv8VHw",
+      "published_at": "2016-06-08T12:50:38Z",
+      "duration_seconds": 3148,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 139978,
+      "like_count": 2645,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797115888,
+      "last": 1797115888,
+      "quotes": [
+        {
+          "author": "timrichard",
+          "text": "It's a good movie, but I enjoyed even more the 10th anniversary showing with commentary from Chris Curry, Hermann Hauser and Steve Furber : https://www.youtube.com/watch?v=yaonVYOTSsk ..and here's another good interview with Chris Curry by the Centre for Computing History : https://www.youtube.com/watch?v=KrTmvqwpZF8",
+          "url": "https://news.ycombinator.com/item?id=50870705"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/KrTmvqwpZF8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "KKTa54UikgE",
+      "title": "Acorn Archimedes - A Technical Introduction -  1987 BBC VHS Video",
+      "channel": "The Centre for Computing History",
+      "channel_id": "UCnw4p95EOWghQNP4vOv8VHw",
+      "published_at": "2015-06-18T10:59:16Z",
+      "duration_seconds": 1592,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 72128,
+      "like_count": 1333,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797121774,
+      "last": 1797121774,
+      "quotes": [
+        {
+          "author": "hn_thrw",
+          "text": "You could say the major innovation was RISC, which was invented by IBM. Here's Sophie Wilson on the subject : https://youtu.be/KKTa54UikgE?si=p65a8cnLit1K7KS5&t=670",
+          "url": "https://news.ycombinator.com/item?id=50871465"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/KKTa54UikgE/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "4NEI6P9yuG4",
+      "title": "The Techstars Co-Founder on What NZ Gets Right",
+      "channel": "TechMates",
+      "channel_id": "UCz29-86i14QGwysu5RQcjog",
+      "published_at": "2026-11-01T22:30:07Z",
+      "duration_seconds": 4752,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 498,
+      "like_count": 14,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797134688,
+      "last": 1797134688,
+      "quotes": [
+        {
+          "author": "mooreds",
+          "text": "The Techstars Co-Founder on What NZ Gets Right [video]",
+          "url": "https://news.ycombinator.com/item?id=50872737"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/4NEI6P9yuG4/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
