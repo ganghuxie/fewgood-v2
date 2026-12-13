@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T05:57:16Z",
+  "generated_at": "2026-12-13T23:29:34Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 753,
+  "count": 774,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -26552,7 +26552,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/DZTgLBZ9Zuc/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/DZTgLBZ9Zuc.jpg"
     },
     {
       "id": "XJ351LOvpf0",
@@ -27964,6 +27965,597 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/4NEI6P9yuG4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "J1UWxP6eYUk",
+      "title": "I Remade GTA 6 as a Retro Game",
+      "channel": "Grenzo",
+      "channel_id": "UCxSov7igoOYrwEOtclsQUZQ",
+      "published_at": "2026-12-07T02:16:37Z",
+      "duration_seconds": 1075,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1065105,
+      "like_count": 29400,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796645069,
+      "last": 1796645069,
+      "quotes": [
+        {
+          "author": "inatreecrown2",
+          "text": "GTA 6 as a Retro Game [video]",
+          "url": "https://news.ycombinator.com/item?id=50794230"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/J1UWxP6eYUk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9cqs3oTzpac",
+      "title": "FreeCAD 1.1 Ultimate Beginners Crash Course in 1 hour for 3D printing CAD Lesson / Tutorial",
+      "channel": "MangoJelly Solutions for FreeCAD",
+      "channel_id": "UCUWhaOxsRk_5oPPq00_Y7Dw",
+      "published_at": "2026-05-30T07:39:26Z",
+      "duration_seconds": 3914,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 342864,
+      "like_count": 6175,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796654098,
+      "last": 1796654098,
+      "quotes": [
+        {
+          "author": "SophonSoft",
+          "text": "https://www.youtube.com/watch?v=9cqs3oTzpac",
+          "url": "https://news.ycombinator.com/item?id=50795702"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9cqs3oTzpac/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "iVI7DV9NW_8",
+      "title": "I made a time travel game with consistent timelines. Nothing is scripted.",
+      "channel": "PacoVideoLectures",
+      "channel_id": "UCmQVuFb0GU6nSbahy9wm3ig",
+      "published_at": "2026-12-02T14:35:51Z",
+      "duration_seconds": 1505,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 553565,
+      "like_count": 15961,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796715391,
+      "last": 1796715391,
+      "quotes": [
+        {
+          "author": "chii",
+          "text": "I made a time travel game with consistent timelines. Nothing is scripted [video]",
+          "url": "https://news.ycombinator.com/item?id=50805335"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/iVI7DV9NW_8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "VR3pgkE6YLA",
+      "title": "Death of a Game: FarmVille",
+      "channel": "nerdSlayer Studios",
+      "channel_id": "UCiwFcYaaqDSkzaA0CipV2BA",
+      "published_at": "2026-11-26T00:00:34Z",
+      "duration_seconds": 1635,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 198851,
+      "like_count": 2703,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796777727,
+      "last": 1796777727,
+      "quotes": [
+        {
+          "author": "yallpendantools",
+          "text": "Death of a Game: FarmVille [video]",
+          "url": "https://news.ycombinator.com/item?id=50816949"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/VR3pgkE6YLA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hQX4pG3n220",
+      "title": "The Ultimate Guide to Firmware",
+      "channel": "Tomaž Zaman",
+      "channel_id": "UCdm6_F2Izi0PcVh-Vgxoh8g",
+      "published_at": "2026-09-29T15:54:14Z",
+      "duration_seconds": 2068,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 155486,
+      "like_count": 2691,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796814692,
+      "last": 1796814692,
+      "quotes": [
+        {
+          "author": "Joel_Mckay",
+          "text": "There are great kits around with fabric IP, but the price is not hobby budget friendly: https://www.amd.com/en/products/adaptive-socs-and-fpgas/eval... Yet some have integrated their own solution: https://www.youtube.com/watch?v=XJ351LOvpf0 Personally, I would look at a Tomaž Zaman build when ready. =3 https://www.youtube.com/watch?v=3D5q3NWEMZY https://www.",
+          "url": "https://news.ycombinator.com/item?id=50821170"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hQX4pG3n220/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "JVuSYB9iqwo",
+      "title": "Are we Creating Alien Beings? - Geoffrey Hinton",
+      "channel": "CUPS - Cambridge University Physics Society",
+      "channel_id": "UC0l-LimaD7Va2ouCcnhF4NA",
+      "published_at": "2026-11-20T00:07:02Z",
+      "duration_seconds": 3477,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 535109,
+      "like_count": 5640,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796831872,
+      "last": 1796831872,
+      "quotes": [
+        {
+          "author": "Orochikaku",
+          "text": "This reminded me of Geoffrey Hinton's talk \"Are we Creating Alien Beings?\" [0]. Where he talked about how LLMs may be capable of communicating in the order of 1e12 bits of information whereas a human sentance communicates on average a mere 1e2 bits of information. [0] https://youtu.be/JVuSYB9iqwo?t=1099 relevant portion being from 18:19 - 20:17",
+          "url": "https://news.ycombinator.com/item?id=50824211"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/JVuSYB9iqwo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ayDSfkBsrQE",
+      "title": "The Fire, pgm 1, February 1975",
+      "channel": "Evan Doorbell",
+      "channel_id": "UC8bzrhr0AXUsGb2BS8r6Utw",
+      "published_at": "2025-05-16T16:57:47Z",
+      "duration_seconds": 2064,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 1873,
+      "like_count": 73,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796853310,
+      "last": 1796853310,
+      "quotes": [
+        {
+          "author": "thaack",
+          "text": "Related YouTube series about the 1975 NY CO fire mentioned in the article: https://www.youtube.com/watch?v=ayDSfkBsrQE&list=PLvH8JN7nTi...",
+          "url": "https://news.ycombinator.com/item?id=50829525"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ayDSfkBsrQE/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "K7F6ohcBJus",
+      "title": "Watch: Anthropic CEO Dario Amodei From World Economic Forum | WSJ",
+      "channel": "The Wall Street Journal",
+      "channel_id": "UCK7tptUDHh-RYDsdxO1-5QQ",
+      "published_at": "2026-01-20T16:35:33Z",
+      "duration_seconds": 1928,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 192052,
+      "like_count": 2639,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796911875,
+      "last": 1796911875,
+      "quotes": [
+        {
+          "author": "steinwinde",
+          "text": "From what I can tell, the sentence you cite comes from an Axios interview. Here's the Axios article: https://www.axios.com/2025/05/28/ai-jobs-white-collar-unempl... (He makes this point again and again, e.g. https://www.youtube.com/watch?v=K7F6ohcBJus ) When you compare this to the way other CEOs treat the topic, Amodei is much more clear the impact will be ",
+          "url": "https://news.ycombinator.com/item?id=50838443"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/K7F6ohcBJus/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "WJZ_6sJQtSY",
+      "title": "A Proof Nobody Has Read: How to Trust What You Can't Understand",
+      "channel": "Stochastic Parrot",
+      "channel_id": "UCrkC8Y7gXhGPlQooFps366w",
+      "published_at": "2026-12-11T09:00:09Z",
+      "duration_seconds": 1084,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 186,
+      "like_count": 4,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796979678,
+      "last": 1796979678,
+      "quotes": [
+        {
+          "author": "StochasticParro",
+          "text": "On 20 November 2026, mathematician Levent Alpöge posted a four-page note saying that, working with the AI model Claude, he had found a proof of the Riemann Hypothesis, the most famous open problem in mathematics. There was no paper: only 17 M lines of code written in lean Lean. A day later the Lean and Mathlib organisations certified it. No human had read it",
+          "url": "https://news.ycombinator.com/item?id=50850453"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/WJZ_6sJQtSY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ZoSwlxvhJMU",
+      "title": "Memory prices just started dropping for real",
+      "channel": "TechAltar",
+      "channel_id": "UCtZO3K2p8mqFwiKWb9k7fXA",
+      "published_at": "2026-12-10T13:08:22Z",
+      "duration_seconds": 522,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 340661,
+      "like_count": 6005,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797004101,
+      "last": 1797004101,
+      "quotes": [
+        {
+          "author": "mgh2",
+          "text": "Data centers, factories, IPOs canceled: https://www.youtube.com/watch?v=ZoSwlxvhJMU",
+          "url": "https://news.ycombinator.com/item?id=50854679"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ZoSwlxvhJMU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "B_N7qbd0GqQ",
+      "title": "Using an Undocumented Chinese Military CPU",
+      "channel": "Inkbox",
+      "channel_id": "UCBciYThS5hOiuQ4aOxw4hHg",
+      "published_at": "2026-12-09T10:02:11Z",
+      "duration_seconds": 1537,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 340093,
+      "like_count": 5381,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797010285,
+      "last": 1797010285,
+      "quotes": [
+        {
+          "author": "fortran77",
+          "text": "Programming a Rare Chinese Military CPU [video]",
+          "url": "https://news.ycombinator.com/item?id=50856229"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/B_N7qbd0GqQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "qB8gPdv33Z4",
+      "title": "CHERI and Arm Morello: mitigating the terrible legacy of memory-safety security issues, in practice",
+      "channel": "Electromagnetic Field",
+      "channel_id": "UC3vBPQIJzgAfEpSl9RKmj4g",
+      "published_at": "2024-08-31T13:48:04Z",
+      "duration_seconds": 1835,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 224,
+      "like_count": 6,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797030358,
+      "last": 1797030358,
+      "quotes": [
+        {
+          "author": "leoc",
+          "text": "(Not an expert.) You could fairly reasonably think of CHERI machine code as hardware-accelerated Fil-C object code, in fact. But that's nearer the opposite of safe Rust. Safe Rust code avoids doing checks at run time by having it verified* at compile time that the code is safe and won't need them: the price of that is that the code is restricted to a set of ",
+          "url": "https://news.ycombinator.com/item?id=50860538"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/qB8gPdv33Z4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "vDKEXEowAJA",
+      "title": "Andreas Karlsson, Joel Jacobson: Designing a new SQL language feature: Key joins",
+      "channel": "PostgreSQL Europe",
+      "channel_id": "UCiOSEHQe91goxYNJDjj2rLw",
+      "published_at": "2026-12-11T17:26:18Z",
+      "duration_seconds": 2930,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 98,
+      "like_count": 6,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797069553,
+      "last": 1797069553,
+      "quotes": [
+        {
+          "author": "JoelJacobson",
+          "text": "Designing a new SQL language feature: Key joins [video]",
+          "url": "https://news.ycombinator.com/item?id=50864261"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/vDKEXEowAJA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "DXmAwx8Imxw",
+      "title": "Austin coder builds timeless cob home using precise patterns",
+      "channel": "Kirsten Dirksen",
+      "channel_id": "UCDsElQQt_gCZ9LgnW-7v-cQ",
+      "published_at": "2014-08-04T19:52:00Z",
+      "duration_seconds": 757,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 1110112,
+      "like_count": 26859,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797150595,
+      "last": 1797150595,
+      "quotes": [
+        {
+          "author": "tttdrdt",
+          "text": "Absolutely agree! The coder Gary Zuker built a house using this book. And you can see it works: https://youtu.be/DXmAwx8Imxw",
+          "url": "https://news.ycombinator.com/item?id=50873960"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/DXmAwx8Imxw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "1IzJ4Bbxyys",
+      "title": "Christopher Curry",
+      "channel": "Archives of IT",
+      "channel_id": "UCS3bFhs3Cd8WJJ5uhXAqDkA",
+      "published_at": "2023-08-23T18:13:18Z",
+      "duration_seconds": 7458,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 3436,
+      "like_count": 109,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797152647,
+      "last": 1797152647,
+      "quotes": [
+        {
+          "author": "mesrik",
+          "text": "..and also Christopher Curry, Archives of IT interview made 2016 and released 3 years ago: https://www.youtube.com/watch?v=1IzJ4Bbxyys",
+          "url": "https://news.ycombinator.com/item?id=50874157"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/1IzJ4Bbxyys/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "SgHKrR-PfFY",
+      "title": "I Simulated a Flat Earth in C++ With Real Gravity",
+      "channel": "CodingWalaXD",
+      "channel_id": "UCX5iHhtQsXTb4DIq84x3hLw",
+      "published_at": "2026-12-10T14:26:59Z",
+      "duration_seconds": 601,
+      "default_audio_language": "en-IN",
+      "default_language": "en",
+      "view_count": 582770,
+      "like_count": 12146,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797169105,
+      "last": 1797169105,
+      "quotes": [
+        {
+          "author": "stared",
+          "text": "I Simulated a Flat Earth in C++ with Real Gravity [video]",
+          "url": "https://news.ycombinator.com/item?id=50876239"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/SgHKrR-PfFY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "wFaHArkYLsM",
+      "title": "WHAT ON EARTH! | Full Animated Film | National Film Board of Canada",
+      "channel": "NFB",
+      "channel_id": "UCeihXBww7ckKsKDF3JX13gA",
+      "published_at": "2013-08-14T14:27:02Z",
+      "duration_seconds": 579,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 232265,
+      "like_count": 5700,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797173868,
+      "last": 1797173868,
+      "quotes": [
+        {
+          "author": "heresie-dabord",
+          "text": "That metaphor is disturbingly apt. Here is a satirical short film that supports the comparison: https://www.youtube.com/watch?v=wFaHArkYLsM",
+          "url": "https://news.ycombinator.com/item?id=50877142"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/wFaHArkYLsM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "N3bJnKmeNJY",
+      "title": "How To Make Infrared Cooling Paint (Electricity Free Air Conditioning)",
+      "channel": "NightHawkInLight",
+      "channel_id": "UCFtc3XdXgLFwhlDajMGK69w",
+      "published_at": "2022-07-09T11:08:21Z",
+      "duration_seconds": 1534,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 1205686,
+      "like_count": 56152,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797173937,
+      "last": 1797173937,
+      "quotes": [
+        {
+          "author": "ankshilp",
+          "text": "NightHawkInLight has done full series on radiative cooling using home made items. https://www.youtube.com/watch?v=N3bJnKmeNJY&list=PL1a2HkcVbm...",
+          "url": "https://news.ycombinator.com/item?id=50877154"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/N3bJnKmeNJY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "bjc6MgUY0BE",
+      "title": "Now There's a Helium Shortage and It Affects More Than Balloons | Odd Lots",
+      "channel": "Bloomberg Podcasts",
+      "channel_id": "UChF5O40UBqAc82I7-i5ig6A",
+      "published_at": "2026-03-27T08:11:36Z",
+      "duration_seconds": 3160,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 11342,
+      "like_count": 222,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797175284,
+      "last": 1797175284,
+      "quotes": [
+        {
+          "author": "throw0101d",
+          "text": "> New helium comes, in trace amounts, from hydrocarbon reservoirs, whose production will decline Currently helium comes through oil and gas exploration and production, but that's because that's the easiest / cheapest way to do it. That doesn't mean there aren't other ways of finding reserves. Helium-focused — versus O&G-focused — exploration and production c",
+          "url": "https://news.ycombinator.com/item?id=50877459"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/bjc6MgUY0BE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ysjVSo15Meg",
+      "title": "Alan Kay: Living Organisms Can't Survive in Their Own Waste Products",
+      "channel": "Taylor Hodge",
+      "channel_id": "UCGA1YXPfsqcmhQxgbN7Ovag",
+      "published_at": "2025-05-29T20:30:19Z",
+      "duration_seconds": 9662,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 101,
+      "like_count": 0,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797190575,
+      "last": 1797190575,
+      "quotes": [
+        {
+          "author": "d_tr",
+          "text": "https://www.youtube.com/watch?v=ysjVSo15Meg It just got a lot worse now.",
+          "url": "https://news.ycombinator.com/item?id=50880183"
+        }
+      ],
+      "classic_speech": true,
+      "classic_speech_reasons": [
+        "C_speaker_duration"
+      ],
+      "thumb": "https://i.ytimg.com/vi/ysjVSo15Meg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "uqGVHgV7Eg0",
+      "title": "Horror in the Congo: The Nightmare Begins | Part 1",
+      "channel": "The Rest Is History",
+      "channel_id": "UCUYK0BJZF3yNb2fw1EdAXUQ",
+      "published_at": "2025-02-10T13:00:36Z",
+      "duration_seconds": 3623,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 642488,
+      "like_count": 10482,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797203690,
+      "last": 1797203690,
+      "quotes": [
+        {
+          "author": "GeekyBear",
+          "text": "> seems not to examine colonialism too critically This seems quite critical: > Nightmare in the Congo... From that pit of depravity, in which the Congolese people endured unimaginable suffering at the hands of their dehumanising western drivers... As the curtain is lifted from the Congo’s formerly obscuring unknowability, her people's grotesque future of abo",
+          "url": "https://news.ycombinator.com/item?id=50882727"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/uqGVHgV7Eg0/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
