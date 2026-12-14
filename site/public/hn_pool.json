@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T23:29:34Z",
+  "generated_at": "2026-12-14T23:34:56Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 774,
+  "count": 793,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -28556,6 +28556,543 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/uqGVHgV7Eg0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "_zkN09POnm4",
+      "title": "The invention of Serial ATA",
+      "channel": "The Serial Port",
+      "channel_id": "UCgbw0F-frjDxvQjzruGRJwg",
+      "published_at": "2026-12-12T00:34:16Z",
+      "duration_seconds": 2746,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 318171,
+      "like_count": 6896,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.5495601851851852,
+      "first": 1797216485,
+      "last": 1797263967,
+      "quotes": [
+        {
+          "author": "theandrewbailey",
+          "text": "The invention of Serial ATA [video]",
+          "url": "https://news.ycombinator.com/item?id=50884417"
+        },
+        {
+          "author": "throw0101c",
+          "text": "The invention of Serial ATA [video]",
+          "url": "https://news.ycombinator.com/item?id=50891874"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/_zkN09POnm4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Bmj2PaxX24E",
+      "title": "Watch CNBC's full interview with GameStop CEO Ryan Cohen",
+      "channel": "CNBC Television",
+      "channel_id": "UCrp_UI8XtuYfpiqluWLD7Lw",
+      "published_at": "2026-05-04T11:53:18Z",
+      "duration_seconds": 1003,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 293571,
+      "like_count": 3905,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796793377,
+      "last": 1796793377,
+      "quotes": [
+        {
+          "author": "__s",
+          "text": "I've taken to replying to recruiters with \"half cash, half stock\" it's a great filter https://m.youtube.com/watch?v=Bmj2PaxX24E",
+          "url": "https://news.ycombinator.com/item?id=50818718"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Bmj2PaxX24E/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "aDeMg96q3wE",
+      "title": "Bioshock 2 - Sofia Lamb's Speech (COMPLETE)",
+      "channel": "AIRLINE500",
+      "channel_id": "UCOnQ-ftH3muEA-U_4YuD9WA",
+      "published_at": "2014-10-26T00:44:57Z",
+      "duration_seconds": 546,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 87393,
+      "like_count": 1379,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796848415,
+      "last": 1796848415,
+      "quotes": [
+        {
+          "author": "stared",
+          "text": "I like the quotation „it is the protagonist’s syndrome of which we are all afflicted” by the fictional Sophie Lamb from Bioshock 2, https://www.youtube.com/watch?v=aDeMg96q3wE .",
+          "url": "https://news.ycombinator.com/item?id=50828384"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/aDeMg96q3wE/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "_SGloEchcog",
+      "title": "Why Nobody Made C Memory Safe, Until Now (with Filip Pizlo)",
+      "channel": "Developer Voices",
+      "channel_id": "UC-0fWjosItIOD4ThhS6oyfA",
+      "published_at": "2026-12-09T15:08:59Z",
+      "duration_seconds": 5635,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 34992,
+      "like_count": 677,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796907227,
+      "last": 1796907227,
+      "quotes": [
+        {
+          "author": "sgt",
+          "text": "Fil-C Fixes C's Biggest Safety Problems (With Filip Pizlo) [video]",
+          "url": "https://news.ycombinator.com/item?id=50837554"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/_SGloEchcog/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "N624i4X1UDw",
+      "title": "Sculpt OS - A Dynamic General-Purpose OS Powered by Genode on seL4- Alexander Boettcher, Genode Labs",
+      "channel": "The seL4 Microkernel",
+      "channel_id": "UCIqVY1XFPOPIZ1z2A9TrmMA",
+      "published_at": "2025-09-13T00:37:40Z",
+      "duration_seconds": 1659,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 2960,
+      "like_count": 47,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796988705,
+      "last": 1796988705,
+      "quotes": [
+        {
+          "author": "snvzz",
+          "text": "Today, it seems Genode[0]'s Sculpt[1] with seL4 backend is a better fit[2] for your use cases than LionsOS. 0. https://genode.org/ 1. https://genode.org/documentation/articles/sculpt-26-10 2. https://www.youtube.com/watch?v=N624i4X1UDw",
+          "url": "https://news.ycombinator.com/item?id=50851571"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/N624i4X1UDw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Ax_q6vp5FqU",
+      "title": "Rolling Stones Doc - Gimme Shelter - (1970) [HD]",
+      "channel": "Justin Robertson",
+      "channel_id": "UCAlxS2XdxRR-ZsQ8l30Gtyg",
+      "published_at": "2019-05-22T10:42:11Z",
+      "duration_seconds": 5505,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 175841,
+      "like_count": 2287,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797013707,
+      "last": 1797013707,
+      "quotes": [
+        {
+          "author": "fuzzfactor",
+          "text": "There was a Stones tour film that ended at Altamont: https://www.youtube.com/watch?v=Ax_q6vp5FqU This was on a lot of peoples' minds when American Pie was written.",
+          "url": "https://news.ycombinator.com/item?id=50857021"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Ax_q6vp5FqU/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "nJv94FPRddA",
+      "title": "Star Wars Longplay (Arcade) [4K]",
+      "channel": "AL82 Retrogaming Longplays",
+      "channel_id": "UCzoMKoGaZXlfLhRkYIOpYlA",
+      "published_at": "2021-09-17T13:15:40Z",
+      "duration_seconds": 1484,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 388906,
+      "like_count": 4911,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797097152,
+      "last": 1797097152,
+      "quotes": [
+        {
+          "author": "rzzzt",
+          "text": "A port of the Star Wars arcade game? https://youtu.be/nJv94FPRddA",
+          "url": "https://news.ycombinator.com/item?id=50867545"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/nJv94FPRddA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6Thc0rNiAsk",
+      "title": "Tango Down - Update 4 - Reworked UI, Guns, Planning and Mission - Beta Testers Wanted",
+      "channel": "tomaytotomato",
+      "channel_id": "UCDQSEJ0IJFWMOYgpwQENETg",
+      "published_at": "2026-12-13T23:19:57Z",
+      "duration_seconds": 823,
+      "default_audio_language": "en",
+      "default_language": "en-GB",
+      "view_count": 102,
+      "like_count": 3,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797205652,
+      "last": 1797205652,
+      "quotes": [
+        {
+          "author": "tomaytotomato",
+          "text": "I'm trying to make a Tactical Shooter game reminiscent of Rainbow Six, SWAT or Ghost Recon in Java, using OpenGL and JmonkeyEngine Just pushed an update demo video here https://www.youtube.com/watch?v=6Thc0rNiAsk If you like Tactical Shooters, standby for a demo and beta test soon! Here is the site: https://tangodowngame.github.io/",
+          "url": "https://news.ycombinator.com/item?id=50882999"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6Thc0rNiAsk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "8XbxQ1Epi5w",
+      "title": "GopherCon 2023: Build Your Own Distributed System Using Go - Philip O'Toole",
+      "channel": "Gopher Academy",
+      "channel_id": "UCx9QVEApa5BKLw9r8cnOFEA",
+      "published_at": "2024-05-13T18:04:02Z",
+      "duration_seconds": 2552,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 21199,
+      "like_count": 621,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797215350,
+      "last": 1797215350,
+      "quotes": [
+        {
+          "author": "otoolep",
+          "text": "Storing control plane data is the canonical example -- data that tells the system itself how the system is configured. I have worked on many such systems myself. See https://youtu.be/8XbxQ1Epi5w?t=2305",
+          "url": "https://news.ycombinator.com/item?id=50884276"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/8XbxQ1Epi5w/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3n115MgLFz0",
+      "title": "The Largest Tweetable Number — Lectures on Infinity (Lecture 4)",
+      "channel": "Ergo",
+      "channel_id": "UC2N2VVLUDfpaQ-m_K91T7cA",
+      "published_at": "2026-08-12T13:00:36Z",
+      "duration_seconds": 2966,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 5340,
+      "like_count": 148,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797227104,
+      "last": 1797227104,
+      "quotes": [
+        {
+          "author": "seanhunter",
+          "text": "Kolmogorov complexity is undecidable in the general case because it is isomorphic in some sense to the halting problem which is also undecidable in general (as Turing proved). This is a structural feature of the definition. The standard proof is pretty easy to read, so it’s worth checking out the wiki page[1] as it’s presented nicely there. The demonstration",
+          "url": "https://news.ycombinator.com/item?id=50885817"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3n115MgLFz0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3Y8-3f8afsM",
+      "title": "I Couldn’t Buy This SSD, so I Built One",
+      "channel": "dosdude1",
+      "channel_id": "UCBPLij8RWsQrMxl_bjk-R8w",
+      "published_at": "2026-12-12T04:53:29Z",
+      "duration_seconds": 2541,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 206313,
+      "like_count": 4911,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797259416,
+      "last": 1797259416,
+      "quotes": [
+        {
+          "author": "fortran77",
+          "text": "I couldn’t buy this SSD so I built one",
+          "url": "https://news.ycombinator.com/item?id=50890655"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3Y8-3f8afsM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "dJfeACP000Y",
+      "title": "All our reports on Havana Syndrome | 60 Minutes Full Episodes",
+      "channel": "60 Minutes",
+      "channel_id": "UCsN32BtMd0IoByjJRNF12cw",
+      "published_at": "2026-10-10T11:00:18Z",
+      "duration_seconds": 5677,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 116648,
+      "like_count": 887,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797272025,
+      "last": 1797272025,
+      "quotes": [
+        {
+          "author": "ck2",
+          "text": "it's wild to come across a comment that I was ready to make myself the (old, quality) 60 Minutes who did a huge segment on Havana Syndrome and the people are extremely creditable and not seeking attention or some kind of payout * https://www.youtube.com/watch?v=dJfeACP000Y if anything, it's the official denials that seem to have an agenda for some inexplicab",
+          "url": "https://news.ycombinator.com/item?id=50894222"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/dJfeACP000Y/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "U1SX6BSuiJE",
+      "title": "Klangphonics - House & Techno Live Set | From our Garden Studio",
+      "channel": "Klangphonics",
+      "channel_id": "UC3_9M27BalxsXuRyfKvPiEA",
+      "published_at": "2024-10-13T14:30:23Z",
+      "duration_seconds": 1945,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 845994,
+      "like_count": 23767,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797272108,
+      "last": 1797272108,
+      "quotes": [
+        {
+          "author": "tim333",
+          "text": "I hadn't heard of them so googled. Seems very good eg. https://youtu.be/U1SX6BSuiJE?t=242 I like the way you see all instrumentalists, a bit like how the do classical where it's not the done thing to replace the violin section with a tape or similar.",
+          "url": "https://news.ycombinator.com/item?id=50894242"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/U1SX6BSuiJE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "QWewooUXMIA",
+      "title": "TellyBoy Part 2: Television From a USB Chip - the CH559",
+      "channel": "Duke Dougal",
+      "channel_id": "UCQpKhmkRp3cLZzYe79R3BCw",
+      "published_at": "2026-12-14T12:01:39Z",
+      "duration_seconds": 1710,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1099,
+      "like_count": 26,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797273949,
+      "last": 1797273949,
+      "quotes": [
+        {
+          "author": "andrewstuart",
+          "text": "Show HN: Television from a USB Chip – The CH559",
+          "url": "https://news.ycombinator.com/item?id=50894736"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/QWewooUXMIA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "zhQlcMHhF3w",
+      "title": "Reefer Madness (1936)",
+      "channel": "Inter-Pathé",
+      "channel_id": "UCcTdoj4SNNo5pRgPcbJhCSw",
+      "published_at": "2015-04-11T00:58:41Z",
+      "duration_seconds": 4099,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 967229,
+      "like_count": 9890,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797274869,
+      "last": 1797274869,
+      "quotes": [
+        {
+          "author": "bookofjoe",
+          "text": "\"Reefer Madness\" (1936) https://youtu.be/zhQlcMHhF3w?si=Qpezq59y5kx4Dl5j",
+          "url": "https://news.ycombinator.com/item?id=50894985"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/zhQlcMHhF3w/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "D9kGSuBCQdQ",
+      "title": "Color TV on (Almost) Any Microcontroller - TellyBoy Part One.",
+      "channel": "Duke Dougal",
+      "channel_id": "UCQpKhmkRp3cLZzYe79R3BCw",
+      "published_at": "2026-11-30T12:16:25Z",
+      "duration_seconds": 894,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 16712,
+      "like_count": 407,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797280463,
+      "last": 1797280463,
+      "quotes": [
+        {
+          "author": "andrewstuart",
+          "text": "And Color TV on (Almost) Any Microcontroller - TellyBoy Part One. https://youtu.be/D9kGSuBCQdQ",
+          "url": "https://news.ycombinator.com/item?id=50896673"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/D9kGSuBCQdQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "dRwq9HrkTI0",
+      "title": "Grateful Dead - He's Gone (Foxboro, MA 7/2/89) (Official Live Video)",
+      "channel": "Grateful Dead",
+      "channel_id": "UCPuuuhmMW7jh6roOrIV9yRw",
+      "published_at": "2016-04-29T21:33:11Z",
+      "duration_seconds": 836,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 4762156,
+      "like_count": 24864,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797284662,
+      "last": 1797284662,
+      "quotes": [
+        {
+          "author": "metalman",
+          "text": "https://www.youtube.com/watch?v=dRwq9HrkTI0",
+          "url": "https://news.ycombinator.com/item?id=50897618"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/dRwq9HrkTI0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3RQ9VEo8dKc",
+      "title": "ARM, Acorn and the Next Computing Revolution with Hermann Hauser",
+      "channel": "The Retro Collective",
+      "channel_id": "UCLEoyoOKZK0idGqSc6Pi23w",
+      "published_at": "2026-07-24T14:00:18Z",
+      "duration_seconds": 4627,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 11131,
+      "like_count": 538,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797288256,
+      "last": 1797288256,
+      "quotes": [
+        {
+          "author": "hnlmorg",
+          "text": "Maybe I’m misremembering some details then. But Steve Furber presented a talk and during that he went on a tangential rant about how little investment the UK made and how (I think it was American) investors made a killing. I think it was this one: https://youtu.be/W2yDnrYrhR0?si=-hjzdiWZnZxtUZuM Edit: no, it was Hermann Hauser around 50mins in https://youtu.",
+          "url": "https://news.ycombinator.com/item?id=50898324"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3RQ9VEo8dKc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "W2yDnrYrhR0",
+      "title": "From Acorn to ARM with Professor Steve Furber CBE",
+      "channel": "The Retro Collective",
+      "channel_id": "UCLEoyoOKZK0idGqSc6Pi23w",
+      "published_at": "2025-11-11T18:10:26Z",
+      "duration_seconds": 3258,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 18547,
+      "like_count": 1163,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797288256,
+      "last": 1797288256,
+      "quotes": [
+        {
+          "author": "hnlmorg",
+          "text": "Maybe I’m misremembering some details then. But Steve Furber presented a talk and during that he went on a tangential rant about how little investment the UK made and how (I think it was American) investors made a killing. I think it was this one: https://youtu.be/W2yDnrYrhR0?si=-hjzdiWZnZxtUZuM Edit: no, it was Hermann Hauser around 50mins in https://youtu.",
+          "url": "https://news.ycombinator.com/item?id=50898324"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/W2yDnrYrhR0/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

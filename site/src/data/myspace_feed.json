@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-13T23:29:01Z",
+  "generated_at": "2026-12-14T23:34:24Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
   "channels_ok": 30,
   "channels_failed": [],
-  "dropped_short": 20,
+  "dropped_short": 19,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 9,
+  "dropped_content_type": 11,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
-  "final_count": 138,
+  "final_count": 136,
   "topics": {
     "business-investing": [
       "Y75duRIVflM",
@@ -51,35 +51,34 @@
       "9Hl5PPdIfAo",
       "hhjW4PhSxOk",
       "7RfUyaoSEks",
-      "_lwfeiTxKiM",
-      "fqu0lK5aizk"
+      "_lwfeiTxKiM"
     ],
     "how-things-work": [
-      "smdGqiV2oyk",
+      "KGX3NoVxPEM",
       "vDwLVl_A_Sk",
       "A2jVyZbmw7A",
       "AbNJtcEoqL8",
       "FcbwVXk83U8",
-      "tE0sz0p2DiY",
+      "smdGqiV2oyk",
       "aa6YISbAJEA",
       "_wpj-7r_Exs",
       "rj-G_gmFWtE",
       "0r6DrlY6Yqw",
-      "of60wacXiTQ",
+      "tE0sz0p2DiY",
       "N_6k_jd5pnA",
       "6B96xetwrqI",
       "-17mPnFxi30",
       "KtQ9nt2ZeGM",
-      "sdORrH7d2ug",
+      "of60wacXiTQ",
       "TfhL5kBiQVI",
       "xod_mCN-K38",
       "3YvwqMDDb3k",
       "I1rlK3BKmyA",
-      "0V-4lQYNugA",
+      "sdORrH7d2ug",
       "_qpdUNMt2yg",
       "Ku_ockR2t44",
       "_KWdCqpXB7A",
-      "NBXu6Z9Fw_M",
+      "0V-4lQYNugA",
       "rCM6dvK2Hjg",
       "5_B1Mq02wcI",
       "KnUFH5GX_fI"
@@ -98,16 +97,15 @@
       "XD4jvdjAMA8",
       "1MNtfa4Vz3A",
       "cQO2XTP7QDw",
-      "Y10q9EQp2NU",
+      "HpTq9XRGzh8",
       "26P1KyvrmjI",
       "XEspOD1NHr0",
       "UkQfhwrlfJ4",
       "dXIkUkwzTQU",
-      "stc_mAbYoZw",
+      "Y10q9EQp2NU",
       "UQ6ueTe8KQM",
       "PXuV_YCt8g4",
       "WsPHBD5NsS0",
-      "HpTq9XRGzh8",
       "4VnCJdYImb8",
       "eIBEK-_NMJc",
       "aXfTgCCsRSg",
@@ -117,22 +115,22 @@
     "nature-wild": [
       "gPcONI3FNIU",
       "bObwpL68f-M",
-      "a3HCRS1vsNU",
       "_X3i1bxm9yU",
+      "a3HCRS1vsNU",
       "A1xI2dPoXTs",
       "tRkuVSfhvGo",
-      "lLTVjVoLnV4",
       "ro_9CKmnkM8",
+      "lLTVjVoLnV4",
       "bVbdM9yjj2Q",
       "c9XpGXEA-bI",
       "47sPJSEgk8I",
       "Ug5j2HRdo90",
       "d2gCv6PNffk",
-      "xJ9_I1JtV-w",
+      "MGWxPFAm8ig",
       "A4ucnFSjDrU",
       "LiHI1h-FEU8",
-      "MGWxPFAm8ig",
-      "5xdZNHf5T2k"
+      "5xdZNHf5T2k",
+      "aHuLeiTBR_U"
     ],
     "wanderlust": [
       "uR9z5Ph3LRc",
@@ -148,19 +146,19 @@
       "3LEi3rvQ9Fk",
       "8B9M6Bzc4Us",
       "20CgG5pUv9Q",
-      "v_HfR_MS-gQ",
+      "86dSixZOtFo",
       "g-gIX8qD8Xc",
       "TMQ31DQjjWg",
       "YPRpDVqMgio",
-      "86dSixZOtFo",
+      "dKS-CESxL5A",
       "UO4X2oKmi68",
       "dpHpKeXm-B0",
       "3xkbMQC3DAU",
-      "dKS-CESxL5A",
+      "il2-GI1w7I0",
       "2d3NsFfWVGo",
       "66BDqIsByUE",
       "KayeBeE6hrs",
-      "il2-GI1w7I0",
+      "bf8WxJw1uWk",
       "eo0N-G-yEtM"
     ]
   },
@@ -183,26 +181,6 @@
       "description": "I asked if I could visit and tear down the latest and greatest 3D printer made by my old team at Formlabs. I ended up spending several hours pulling the printer apart while having a lot of candid technical discussion with the tech lead (Alec Rudd). I've compressed the footage from that into about an hour of maximum technical density for your enjoyment. This is a rare peek behind the curtain which I hope you enjoy. Big thanks to Formlabs and Alec for sharing so much interesting information. \n\nAlso, this video is NOT sponsored and I'm intentionally not using affiliate links.\n\nThe printer we're tearing down is the Form Studio 1: https://formlabs.com/3d-printers/form-studio-1/\nTwo years ago I did a similar teardown of the Form 4: https://youtu.be/cbm03jtWWL0",
       "myspace_topics": [
         "maker"
-      ]
-    },
-    {
-      "id": "smdGqiV2oyk",
-      "title": "My two worst fears, in one place.",
-      "channel": "Tom Scott",
-      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
-      "published_at": "2026-12-07T16:00:10Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 972,
-      "view_count": 1261266,
-      "like_count": 27048,
-      "comment_count": 907,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "At the RNLI's Sea Survival Centre, and face my fears of cold water and falling from height, as I do basic sea survival training. | AD: 🏠 Get a smart home that doesn't need a monthly subscription with Homey: https://homey.app/?utm_source=yt&utm_medium=im&utm_content=tomscott\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler \n\nOnline Editor \nJamie MacLeod\n\nAssistant Editor\nBethan Leadley\nDaniel Vamosi\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
-      "myspace_topics": [
-        "how-things-work"
       ]
     },
     {
@@ -263,6 +241,26 @@
       "description": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark!\n\nBitcoin fell about 30% in three days after the NSA warned that AI labs had found weaknesses in \"some cryptography currently in use.\" Patrick Boyle looks at what actually happened, how the math that protects Bitcoin, online banking and the internet really works, and what happens when a lock everyone assumed was unpickable starts to look less secure.\n\nThe story starts in 1851, when an American locksmith named Alfred Hobbs picked a London padlock that had sat unbeaten in a Piccadilly shop window for sixty years. From there, Patrick explains public-key cryptography, elliptic curves, P versus NP, and why almost everything we trust online rests on math problems that have never been proven hard. He covers the Bangladesh Bank heist, the private key that turned out to be the number 4, the Venona codebreakers, and the original \"harvest now, decrypt later.\"\n\nHe also looks at who can change the locks: why banks can upgrade their encryption quietly while Bitcoin needs millions of holders to agree, what to do about Satoshi Nakamoto's 1.1 million coins, and how Michael Saylor's Strategy, Bitcoin ETF investors and Trump Media were hit when the scare met leverage.\n\n#Bitcoin #Cryptography #Encryption #AI #PatrickBoyle\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
       "myspace_topics": [
         "business-investing"
+      ]
+    },
+    {
+      "id": "KGX3NoVxPEM",
+      "title": "45 tonnes, 2000rpm, no brakes.",
+      "channel": "Tom Scott",
+      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
+      "published_at": "2026-12-14T16:00:21Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1415,
+      "view_count": 441770,
+      "like_count": 12098,
+      "comment_count": 609,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-14T23:34:19Z",
+      "description": "With a storm approaching, a take the jump seat on board the Isle of Wight's hovercraft. | 🔐 AD: Keep your personal data safe with Incogni: https://incogni.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler \n\nOnline Editor \nJamie MacLeod\n\nAssistant Editor\nBethan Leadley\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
+      "myspace_topics": [
+        "how-things-work"
       ]
     },
     {
@@ -583,26 +581,6 @@
       "description": "Timothy Olyphant explains his penchant for stealing his on-set wardrobe and the pitch for his new podcast. \n\nSPONSOR\nT-Mobile\n250 reasons to join T-Mobile this summer. Find yours on America’s Best Network according to Ookla® Speedtest®\n\nWatch the full episode: https://youtu.be/h3amNfnSC-I\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on Twitter https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on Twitter https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
       "myspace_topics": [
         "comedy-talk"
-      ]
-    },
-    {
-      "id": "a3HCRS1vsNU",
-      "title": "Riding Horses Across Kyrgyzstan (My First Time on a Horse)",
-      "channel": "Kraig Adams",
-      "channel_id": "UCpnuadQ_w3r6f4Q_NRlqd-w",
-      "published_at": "2026-12-07T14:46:24Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1333,
-      "view_count": 38768,
-      "like_count": 834,
-      "comment_count": 47,
-      "has_captions": false,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "I joined a week-long horseback trek across the mountains of Kyrgyzstan—and I had never been on a horse before. Starting right after finishing my solo hike on the Ak-Suu Traverse, we rode across green highland pastures to Song-Köl Lake (3,016 m), crossed glacial rivers, climbed passes over 12,000 feet, and pushed into the borderland near China to reach Kel-Suu Lake.\n\nCHECK OUT BLACK SADDLE RIDING SAFARIS (Emma's rides around the world):\nhttps://black-saddle.com/rides\n(Emma hosted me on this Kyrgyzstan departure.)\n\nMY FREE TRAIL GUIDES & GPX ROUTES:\n• Ak-Suu Traverse Guide (the solo hike right before this ride): https://followthehiker.com/hikes/ak-suu/kraig-adams\n• All my free hike guides & GPX tracks: https://followthehiker.com/kraig-adams\n\nWATCH THE REST OF THE KYRGYZSTAN SERIES:\n• Hiking Alone in Kyrgyzstan (Ak-Suu Traverse): https://www.youtube.com/watch?v=LbTJan-zHjw\n• How I Planned the Ak-Suu Traverse: https://www.youtube.com/watch?v=biAjdTRqUgk\n• 12 Days in Kyrgyzstan (Full Ambient Cut): https://www.youtube.com/watch?v=rPSgLjkPIIs\n\nMY GEAR & FILMING KIT:\n• Full gear list: https://kraigadams.com/kit\n• Drone (DJI Mini 5 Pro): https://geni.us/5BLrr\n• Pocket camera (DJI Osmo Pocket 4): https://geni.us/f7Ae5\n• Shell jacket (Arc'teryx Beta AR): https://geni.us/Z8bam6k\n• Water filter (Katadyn BeFree 1L): https://geni.us/mCg6YWA\n• Offline maps (AllTrails+ 30% off, code kraigadams30): https://geni.us/GxUYfx\n• Travel eSIM (Airalo $3 off): https://geni.us/HZzwGp\n• Music library for my other films (Artlist — 2 extra months free): https://geni.us/qlA7fpW\n\nCHAPTERS:\n00:00 Never Been on a Horse\n01:34 The Route & Kyzart Village\n03:28 Day 2 — Riding to Song-Köl Lake\n06:55 Day 3 — Swimming Horses & Kok-Boru\n09:23 Day 4 — Song-Köl South Pass to Naryn\n11:38 Day 5 — Into the China Borderland\n13:16 Day 6 — Glacial River & 12,488-ft Pass\n15:49 Day 7 — Wild Goats & Kel-Suu Lake\n19:02 Days 8–9 — Storm Exit & Bishkek\n\n*Some links above are affiliate links, which help support the channel at no extra cost to you.",
-      "myspace_topics": [
-        "nature-wild"
       ]
     },
     {
@@ -1034,6 +1012,26 @@
       ]
     },
     {
+      "id": "smdGqiV2oyk",
+      "title": "My two worst fears, in one place.",
+      "channel": "Tom Scott",
+      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
+      "published_at": "2026-12-07T16:00:10Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 972,
+      "view_count": 1261266,
+      "like_count": 27048,
+      "comment_count": 907,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "At the RNLI's Sea Survival Centre, and face my fears of cold water and falling from height, as I do basic sea survival training. | AD: 🏠 Get a smart home that doesn't need a monthly subscription with Homey: https://homey.app/?utm_source=yt&utm_medium=im&utm_content=tomscott\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler \n\nOnline Editor \nJamie MacLeod\n\nAssistant Editor\nBethan Leadley\nDaniel Vamosi\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "7mD_ZMv9TZQ",
       "title": "How Economists Finally Cracked Warren Buffett",
       "channel": "Patrick Boyle",
@@ -1119,30 +1117,6 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "business-investing"
-      ]
-    },
-    {
-      "id": "v_HfR_MS-gQ",
-      "title": "Can our bus make it through Tajikistan? (Mongol Rally Ep.11)",
-      "channel": "Kara and Nate",
-      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
-      "published_at": "2026-11-14T16:00:23+00:00",
-      "description": "Join us as we drive our bus across the gorgeous, mountainous countries of Tajikistan and Kyrgyzstan! Mongol Rally days 36-38! Sponsored by BetterHelp. Visit https://betterhelp.com/kandn For members in the US, therapy may now cost less. With insurance, many members pay $15 or less. Some pay $0. If you don't have insurance or you don't live in the United States, you can still get 20% off your first month. *Insurance availability, coverage, and cost may vary by state, plan, provider network, therapist availability, and deductible status.*\n\nEpisode 1,006 | Filmed August 2026 | Ep. 11: Tajikistan & Kyrgyzstan\n\nWatch the entire Mongol Rally series here!: https://www.youtube.com/playlist?list=PLBhDyZyjEDEQ\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n0:00 Mongol Rally Recap\n2:10 day 36 Tajikistan border (country #13!)\n6:50 crazy mountain roads!\n11:43 finding camp in the dark\n13:57 day 37 :)\n17:33 Uzbekistan-Tajikistan border crossing\n21:07 day 38 our FAV country :)\n23:37 Kyrgyzstan border crossing!\n27:55 country #14\n29:36 Local delicacy tasting lol\n31:45 goodbye muffler….\n36:32 FINALE\n37:31 bloops",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2341,
-      "view_count": 1033976,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": true,
-      "thumb": "https://i.ytimg.com/vi/v_HfR_MS-gQ/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mpCv-nGurUMcHMNljVnKPO6g7bF79U6Bn1N9klH5Uq6ZY=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "wanderlust"
       ]
     },
     {
@@ -1482,54 +1456,6 @@
       ]
     },
     {
-      "id": "Y10q9EQp2NU",
-      "title": "How the Chevy Bolt is Made",
-      "channel": "Strange Parts",
-      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
-      "published_at": "2026-11-14T19:14:57+00:00",
-      "description": "Thank you to  @GeneralMotors  for sponsoring this video, and showing us all the things they do to innovate while keeping their workers safe.\nHow do you do go from a bare sheet metal car body to a finished electric vehicle you can drive off the line? General Motors let me into their Fairfax Assembly Plant in Kansas City, Kansas, where they build the Chevy Bolt. We got to see the entire process, starting from blank sheet metal to a finished car. In this second part, we'll take the finished body through paint and final assembly, before taking on a test drive!\n\nIf you missed part 1, you can watch it here: https://youtu.be/HpTq9XRGzh8\n\nIf your company builds something genuinely interesting - whether it's a factory, a lab, a workshop, or a manufacturing process you'd love to share with the world - we'd love to hear from you.  Go to http://strangeparts.com/story\n\nGet exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/strangeparts\n\nOther ways to connect with Strange Parts:\nhttp://discord.gg/strangeparts\nhttp://twitter.com/strangepartscom\nhttp://instagram.com/strangeparts_com\nhttp://facebook.com/strangepartscom\nhttp://twitch.tv/strangeparts\nhttp://tiktok.com/@strangeparts\nhttp://mastodon.strangeparts.com/@strangeparts\n\nCredits:\nScotty Allen - Producer/Host\nKatie Resendiz - Producer\nNoah Meisner - Producer\nEd Rhee - Director of Photography\nAlex Robinson - Editor/Thumbnails\nBenjami Grau - Thumbnails\nAndrii Matirko - Assistant Editor\nKevin Diaz - Assistant Editor\n\n#Sponsored #GeneralMotors",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2779,
-      "view_count": 76693,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/Y10q9EQp2NU/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l9pBsZErKn9ErMEoYE3J8h8C1uA0AzCLcb6Fl9O0ATZ9s=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "maker"
-      ]
-    },
-    {
-      "id": "xJ9_I1JtV-w",
-      "title": "Mexico's Wild Side: The Heart of the Wild | Free Documentary Nature",
-      "channel": "Free Documentary - Nature",
-      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
-      "published_at": "2026-11-14T12:59:47+00:00",
-      "description": "Mexico's Wild Side: The Heart of the Wild | Free Documentary Nature\nMexico's Wild Side: Life in the Untamed Wilderness | Free Documentary Nature\nMexico's Wild Side: The Wild Heart of Mexico | Free Documentary Nature\n\nEnter the untamed wilderness of Mexico, where every day is a battle for survival. Witness powerful jaguars stalking their prey, deadly snakes striking in the desert, and magnificent harpy eagles hunting high above the jungle floor. From scorching deserts to tropical rainforests, discover extraordinary predators, incredible survival strategies, and the relentless struggle between hunter and hunted.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\n\n#FreeDocumentaryNature #Documentary #wildlife #mexico \r\n▬▬▬▬▬▬▬▬▬\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2885,
-      "view_count": 74814,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/xJ9_I1JtV-w/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/6kgN5uo3fzAOOQFJHpbKOI8n2-6rAOwsTHlG0guKXK7G8X8NsY6LuL3nu_aBjgiM8ly-k--L=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
       "id": "qV-JDd4V41k",
       "title": "Why Xbox is Dying",
       "channel": "ColdFusion",
@@ -1618,23 +1544,43 @@
       ]
     },
     {
-      "id": "fqu0lK5aizk",
-      "title": "'Tis The Season for Holiday Movies | Bley's Arcade",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-04T22:00:28Z",
-      "default_audio_language": "en-US",
+      "id": "aHuLeiTBR_U",
+      "title": "The Banda Sea: The Deepest Sea on Earth | Free Documentary Nature",
+      "channel": "Free Documentary - Nature",
+      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
+      "published_at": "2026-12-02T12:59:48Z",
+      "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 2807,
-      "view_count": 46668,
-      "like_count": 440,
-      "comment_count": 114,
+      "duration_seconds": 3021,
+      "view_count": 45667,
+      "like_count": 392,
+      "comment_count": 33,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-14T23:34:19Z",
+      "description": "Flores: The Wild Waters of the Banda Sea | Free Documentary Nature\nThe Banda Sea: Life Beneath the Volcanoes | Free Documentary Nature\nThe Banda Sea: Life in the Deepest Sea on Earth | Free Documentary Nature\nThe Banda Sea: The Deepest Sea on Earth | Free Documentary Nature\n\nWe travel to Flores, Indonesia, where towering volcanoes and the deep waters of the Banda Sea have created an extraordinary home for marine life. Encounter schools of hammerhead sharks, discover strange creatures hidden on the seabed and witness spectacular spawning rituals in reefs shaped by the forces of fire and water.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife #asia #indonesia \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
+      "myspace_topics": [
+        "nature-wild"
+      ]
+    },
+    {
+      "id": "a3HCRS1vsNU",
+      "title": "Riding Horses Across Kyrgyzstan (My First Time on a Horse)",
+      "channel": "Kraig Adams",
+      "channel_id": "UCpnuadQ_w3r6f4Q_NRlqd-w",
+      "published_at": "2026-12-07T14:46:24Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1333,
+      "view_count": 38768,
+      "like_count": 834,
+      "comment_count": 47,
       "has_captions": false,
       "has_chapters": true,
       "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Now that Thanksgiving is behind us, it's officially the beginning of the holiday season - which means it's time to count down the best holiday movies of all time! From Home Alone to Jingle All The Way to Eyes Wide Shut, Aaron Bleyaert, Andrew Gruss and Eduardo Perez discuss their holiday favorites, the magic of Hallmark movies, Bley's GTA VI obsession, and Eduardo's run in with Arnold Schwarzenegger! What would the holidays be without a little arguing? Leave your #1 holiday classic in the comments below and we'll get to it on a future episode!\n\nListen to Bley's Arcade LIVE every Thursday at 10am PT / 1pm ET on Sirius XM Channel 104 \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast  https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT BLEY'S ARCADE\n\"Bley's Arcade\" is the live call-in show where Aaron Bleyaert from Conan O’Brien's \"Clueless Gamer\" series leads deep dives into the TV and movie moments we obsess over, argue about, and endlessly rewatch.  \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley.\n\nChapters: \n0:00 - Bley's GTA VI Update\n7:43 -  Arcade Rules: What's a \"Holiday\" movie? \n12:07 - #3 - National Lampoon Xmas vacation, Nightmare Before Xmas, Jingle All The Way\n23:25 - #2: A Muppet Xmas Carol, A Charlie Brown Xmas, The Office Holiday Episodes\n32:10 - #1: Scrooged, Home Alone\n40:00 - Honorable Mentions: Black Xmas, It's a Wonderful Life, a Christmas Story, Love Actually, Die Hard, A Miracle on 34th Street, Elf, Ernest Saves Xmas\n42:28 - Viewer Mailbag\n46:37 - [Easter Egg]",
+      "description": "I joined a week-long horseback trek across the mountains of Kyrgyzstan—and I had never been on a horse before. Starting right after finishing my solo hike on the Ak-Suu Traverse, we rode across green highland pastures to Song-Köl Lake (3,016 m), crossed glacial rivers, climbed passes over 12,000 feet, and pushed into the borderland near China to reach Kel-Suu Lake.\n\nCHECK OUT BLACK SADDLE RIDING SAFARIS (Emma's rides around the world):\nhttps://black-saddle.com/rides\n(Emma hosted me on this Kyrgyzstan departure.)\n\nMY FREE TRAIL GUIDES & GPX ROUTES:\n• Ak-Suu Traverse Guide (the solo hike right before this ride): https://followthehiker.com/hikes/ak-suu/kraig-adams\n• All my free hike guides & GPX tracks: https://followthehiker.com/kraig-adams\n\nWATCH THE REST OF THE KYRGYZSTAN SERIES:\n• Hiking Alone in Kyrgyzstan (Ak-Suu Traverse): https://www.youtube.com/watch?v=LbTJan-zHjw\n• How I Planned the Ak-Suu Traverse: https://www.youtube.com/watch?v=biAjdTRqUgk\n• 12 Days in Kyrgyzstan (Full Ambient Cut): https://www.youtube.com/watch?v=rPSgLjkPIIs\n\nMY GEAR & FILMING KIT:\n• Full gear list: https://kraigadams.com/kit\n• Drone (DJI Mini 5 Pro): https://geni.us/5BLrr\n• Pocket camera (DJI Osmo Pocket 4): https://geni.us/f7Ae5\n• Shell jacket (Arc'teryx Beta AR): https://geni.us/Z8bam6k\n• Water filter (Katadyn BeFree 1L): https://geni.us/mCg6YWA\n• Offline maps (AllTrails+ 30% off, code kraigadams30): https://geni.us/GxUYfx\n• Travel eSIM (Airalo $3 off): https://geni.us/HZzwGp\n• Music library for my other films (Artlist — 2 extra months free): https://geni.us/qlA7fpW\n\nCHAPTERS:\n00:00 Never Been on a Horse\n01:34 The Route & Kyzart Village\n03:28 Day 2 — Riding to Song-Köl Lake\n06:55 Day 3 — Swimming Horses & Kok-Boru\n09:23 Day 4 — Song-Köl South Pass to Naryn\n11:38 Day 5 — Into the China Borderland\n13:16 Day 6 — Glacial River & 12,488-ft Pass\n15:49 Day 7 — Wild Goats & Kel-Suu Lake\n19:02 Days 8–9 — Storm Exit & Bishkek\n\n*Some links above are affiliate links, which help support the channel at no extra cost to you.",
       "myspace_topics": [
-        "comedy-talk"
+        "nature-wild"
       ]
     },
     {
@@ -2445,30 +2391,6 @@
       ]
     },
     {
-      "id": "NBXu6Z9Fw_M",
-      "title": "It's getting harder to balance the power grid. Here's why.",
-      "channel": "Tom Scott",
-      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
-      "published_at": "2026-11-02T16:05:24+00:00",
-      "description": "The team at Britain's National Energy System Operator have a job that's quite different to just a few years ago. | ▶️ Watch the next episode right now on Nebula: https://nebula.tv/videos/tomscott-why-you-cant-touch-stonehenge  | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nBethan Leadley\n\nOnline Editor\nJamie MacLeod\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 980,
-      "view_count": 3316388,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/NBXu6Z9Fw_M/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/WxHs0Jf1Jp_4ZU84wxnRL0owNHkzaLUEiD-GIfgCrVjZ0JhgriPTdPfGrkf-U7zwIs5zQl9ccg=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ]
-    },
-    {
       "id": "KnUFH5GX_fI",
       "title": "Nobody understands the point of hybrid cars",
       "channel": "Technology Connections",
@@ -2822,6 +2744,26 @@
       "has_chapters": true,
       "_metadata_fetched_at": "2026-12-13T03:52:43Z",
       "description": "Please join us for the CRAZIEST and most dramatic experience of our whole trip 😂 Take your personal data back with Incogni! Use code KARAANDNATE at the link below and get 60% off an annual plan: https://incogni.com/karaandnate\n\nEpisode 1,003 | Filmed August 2026 | Azerbaijan + Caspian Sea\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n0:00 Azerbaijan drama\n2:12 PART 1: THE PORT…\n10:00 We were robbed\n13:52 “Prison” #1 \n21:58 day 27 ugh\n26:16 “Prison” #2\n32:55 PART 2: THE FERRY…\n37:51 day 28 onboard\n47:46 day 29 onboard\n50:40 our breaking point\n59:14 Turkmenistan immigration\n1:01:54 Bloops",
+      "myspace_topics": [
+        "wanderlust"
+      ]
+    },
+    {
+      "id": "bf8WxJw1uWk",
+      "title": "Denied Entry at The Moldova Border (Mongol Rally Ep. 2)",
+      "channel": "Kara and Nate",
+      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
+      "published_at": "2026-09-05T15:00:09Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2375,
+      "view_count": 1657962,
+      "like_count": 35771,
+      "comment_count": 1221,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-14T23:34:19Z",
+      "description": "Join us for ep. 2 of the Mongol Rally - our biggest adventure EVER! We drive through Romania and encounter wild bears, then get denied at the Moldovan border…Head to\nhttps://drinkag1.com/karaandnate\nto save an extra 20% on your first AG1 subscription with code BACK2ROUTINE, for a limited time!!!\n\nEpisode 997 | Filmed July 2026 | Romania\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n0:00 What is the Mongol Rally?\n2:23 Day 4: Romania 🇷🇴\n6:18 Waterfall hike\n9:42 looking for wild bears\n12:41 hilariously bad bnb\n17:54 Day 5\n23:22 Moldova border crossing 🇲🇩\n33:54 2nd hilariously bad bnb\n38:31 Bloops :)",
       "myspace_topics": [
         "wanderlust"
       ]
@@ -3430,30 +3372,6 @@
       ]
     },
     {
-      "id": "stc_mAbYoZw",
-      "title": "This 3D Printer Has No Motors! The Engineering Behind the LightMake L4",
-      "channel": "Strange Parts",
-      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
-      "published_at": "2026-08-25T19:48:45+00:00",
-      "description": "Thank you to LightMake for sponsoring this video! To learn more about the LightMake L4 and reserve one of your own, go to https://tinyurl.com/iuwdgqiw\n\nThis LightMake L4 3D printer uses linear motors instead of stepper motors and belts, which allows it to run a lot longer without needing any maintenance.  But even cooler, it has 4 separate print heads that can print 4 objects at the same time!  I spent a couple days with Vic, the founder of LightMake, seeing how they've designed this printer, and how they're planning to manufacture it.\n\nWant more Chinese factory tours? Here's how the brushless motors in everything from robots to giant drones get made: https://youtu.be/TQ9eZPoWJkI\n\nJoin the LightMake community for demos, updates, and development news: https://www.facebook.com/groups/2060195214575839\n\nGet exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/strangeparts\n\nOther ways to connect with Strange Parts:\nhttp://discord.gg/strangeparts\nhttp://twitter.com/strangepartscom\nhttp://instagram.com/strangeparts_com\nhttp://facebook.com/strangepartscom\nhttp://twitch.tv/strangeparts\nhttp://tiktok.com/@strangeparts\nhttp://mastodon.strangeparts.com/@strangeparts\n\nCredits:\nScotty Allen - Host\nNoah Meisner - Producer\nEd Rhee - Director of Photography\nAlex Robinson - Editor\nAndrii Matirko - Assistant Editor\nBenjamí Grau - Thumbnail artist",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 770,
-      "view_count": 218757,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/stc_mAbYoZw/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l9pBsZErKn9ErMEoYE3J8h8C1uA0AzCLcb6Fl9O0ATZ9s=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "maker"
-      ]
-    },
-    {
       "id": "HpTq9XRGzh8",
       "title": "How Electric Cars are Made - Full Factory Tour - Part 1",
       "channel": "Strange Parts",
@@ -3469,6 +3387,30 @@
       "has_captions": null,
       "has_chapters": false,
       "thumb": "https://i.ytimg.com/vi/HpTq9XRGzh8/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l9pBsZErKn9ErMEoYE3J8h8C1uA0AzCLcb6Fl9O0ATZ9s=s160-c-k-c0x00ffffff-no-rj",
+      "_metadata_source": "watch_page",
+      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "maker"
+      ]
+    },
+    {
+      "id": "Y10q9EQp2NU",
+      "title": "How the Chevy Bolt is Made",
+      "channel": "Strange Parts",
+      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
+      "published_at": "2026-11-14T19:14:57+00:00",
+      "description": "Thank you to  @GeneralMotors  for sponsoring this video, and showing us all the things they do to innovate while keeping their workers safe.\nHow do you do go from a bare sheet metal car body to a finished electric vehicle you can drive off the line? General Motors let me into their Fairfax Assembly Plant in Kansas City, Kansas, where they build the Chevy Bolt. We got to see the entire process, starting from blank sheet metal to a finished car. In this second part, we'll take the finished body through paint and final assembly, before taking on a test drive!\n\nIf you missed part 1, you can watch it here: https://youtu.be/HpTq9XRGzh8\n\nIf your company builds something genuinely interesting - whether it's a factory, a lab, a workshop, or a manufacturing process you'd love to share with the world - we'd love to hear from you.  Go to http://strangeparts.com/story\n\nGet exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/strangeparts\n\nOther ways to connect with Strange Parts:\nhttp://discord.gg/strangeparts\nhttp://twitter.com/strangepartscom\nhttp://instagram.com/strangeparts_com\nhttp://facebook.com/strangepartscom\nhttp://twitch.tv/strangeparts\nhttp://tiktok.com/@strangeparts\nhttp://mastodon.strangeparts.com/@strangeparts\n\nCredits:\nScotty Allen - Producer/Host\nKatie Resendiz - Producer\nNoah Meisner - Producer\nEd Rhee - Director of Photography\nAlex Robinson - Editor/Thumbnails\nBenjami Grau - Thumbnails\nAndrii Matirko - Assistant Editor\nKevin Diaz - Assistant Editor\n\n#Sponsored #GeneralMotors",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2779,
+      "view_count": 76693,
+      "like_count": null,
+      "comment_count": null,
+      "has_captions": null,
+      "has_chapters": false,
+      "thumb": "https://i.ytimg.com/vi/Y10q9EQp2NU/hqdefault.jpg",
       "thumb_kind": "hqdefault",
       "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l9pBsZErKn9ErMEoYE3J8h8C1uA0AzCLcb6Fl9O0ATZ9s=s160-c-k-c0x00ffffff-no-rj",
       "_metadata_source": "watch_page",
