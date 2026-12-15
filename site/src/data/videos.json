@@ -1903,7 +1903,7 @@
         "lobsters"
       ],
       "community_source_count": 1,
-      "lobsters_score": 23,
+      "lobsters_score": 1,
       "lobsters_comments": 2,
       "lobsters_stories": 1,
       "lobsters_url": "https://lobste.rs/s/jp9nh6/building_home_wifi_router",
@@ -1923,6 +1923,52 @@
       ],
       "selected_at": 1797133971,
       "thumb": "https://i.ytimg.com/vi/XJ351LOvpf0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "1Lka-hNXP74",
+      "title": "We found something suspicious...",
+      "channel": "RTINGS R&D",
+      "channel_id": "UCYaQPouGkxHluo2frZOoPWg",
+      "published_at": "2026-12-14T21:18:35Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 696,
+      "view_count": 892224,
+      "like_count": 21086,
+      "comment_count": 2041,
+      "has_captions": false,
+      "has_chapters": true,
+      "description": "📺🔍 Become a RTINGS Member: https://bit.ly/3XKdnuO\n\nAre TV manufacturers gaming reviews? We found our name hidden in the firmware of TVs from most of the major brands. What’s up with that? We dug deeper, and even reached out to manufacturers, to find out.\n\nHow we test dozens of TVs each year: https://bit.ly/49WDfq4\nStutter vs Judder vs Micro-Judder: https://bit.ly/4ArRjmn\nCinematic Motion, Stuttery Motion, and the Soap Opera Effect: https://bit.ly/49ETA2N\n\nBuy RTINGS merch:\nhttps://shop.rtings.com/\n\nChapters:\n00:00 Something suspicious\n01:41 Cracking the code\n04:12 Et tu, LG?\n06:23 Upscaling\n08:10 Industry problems\n10:56 The solution\n\n--\n\nCareers: https://grnh.se/eb4de72f7us\nJoin our newsletters: https://www.rtings.com/newsletters\nJoin our Discord server: https://discord.com/invite/n6m2fXgqAF\n\nFollow Us:\nhttps://www.facebook.com/rtingsdotcom\nhttps://twitter.com/rtingsdotcom\nhttps://www.instagram.com/rtingsdotcom\nhttps://www.instagram.com/rtingshometheater",
+      "_metadata_fetched_at": "2026-12-15T23:36:56Z",
+      "source": "community",
+      "community_classic": true,
+      "recommenders": 0,
+      "community_sources": [
+        "lobsters"
+      ],
+      "community_source_count": 1,
+      "lobsters_score": 21,
+      "lobsters_comments": 6,
+      "lobsters_stories": 1,
+      "lobsters_url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised",
+      "lobsters_tags": [
+        "reversing",
+        "video"
+      ],
+      "source_badge": "Lobste.rs 推荐",
+      "why_good": "Lobste.rs 社区 21 赞推荐",
+      "quotes": [
+        {
+          "source": "lobsters",
+          "author": "juliethefoxcoon",
+          "text": "Has TV firmware been optimised to illegitimately pass reviewer tests?",
+          "url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised"
+        }
+      ],
+      "selected_at": 1797377817,
+      "thumb": "https://i.ytimg.com/vi/1Lka-hNXP74/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
@@ -2368,9 +2414,9 @@
         "deepseek_model": "deepseek-chat"
       }
     },
-    "lobsters_ingested_at": "2026-12-14T23:34:26Z",
+    "lobsters_ingested_at": "2026-12-15T23:36:57Z",
     "lobsters_cross_source_matches": 5,
-    "lobsters_standalone_added": 0
+    "lobsters_standalone_added": 1
   },
   "dropped_language": 0,
   "dropped_channel": 0,

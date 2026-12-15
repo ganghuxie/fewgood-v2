@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T23:34:24Z",
+  "generated_at": "2026-12-15T23:36:55Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
   "channels_ok": 30,
   "channels_failed": [],
-  "dropped_short": 19,
+  "dropped_short": 21,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 11,
+  "dropped_content_type": 9,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
   "final_count": 136,
@@ -17,92 +17,92 @@
       "Y75duRIVflM",
       "IFJK6zQ_ouc",
       "82bDdAJ_UnI",
-      "PptRrzYY61w",
+      "HogW-SBsYE4",
       "S9InNdQhFwc",
-      "6dOFQHTVzEg",
+      "7mD_ZMv9TZQ",
       "bR2sb-QinFg",
       "s74HmD5gonE",
-      "HogW-SBsYE4",
+      "UWvObtGg6Rk",
       "3u-mP3C26mg",
-      "7mD_ZMv9TZQ",
+      "7MYXy0ROFM8",
       "6ZrgRjdJs3o",
       "g6mOO3D9Mkc",
-      "UWvObtGg6Rk",
+      "qV-JDd4V41k",
       "h3ajVyC5vJc",
-      "7MYXy0ROFM8",
+      "bUG55deqDXE",
       "mzkdUnCThjc",
       "fqZ9olqIEwM",
-      "qV-JDd4V41k",
+      "PptRrzYY61w",
       "E7pl0tqzIUQ",
-      "bUG55deqDXE",
+      "T-oXyXwD6sE",
       "0ZCVKL_PDsg",
       "CIFWlxQrl88",
       "P8CVqDKeOKk",
       "TdKK1f21xvA",
-      "T-oXyXwD6sE",
+      "ajH6YVhdOZU",
       "CqApXh80HVo",
-      "ZQ_1cH6_2N4",
+      "6TW3BTOsS3U",
       "e2zjpCqTmyo",
       "iOyFja87uyw"
     ],
     "comedy-talk": [
       "5n_g6FCsNRI",
-      "jk8NVYjk7c4",
+      "xCRSZk58jZ0",
       "9Hl5PPdIfAo",
-      "hhjW4PhSxOk",
       "7RfUyaoSEks",
-      "_lwfeiTxKiM"
+      "_lwfeiTxKiM",
+      "hhjW4PhSxOk"
     ],
     "how-things-work": [
+      "WH4E2UaiTiQ",
       "KGX3NoVxPEM",
       "vDwLVl_A_Sk",
       "A2jVyZbmw7A",
-      "AbNJtcEoqL8",
       "FcbwVXk83U8",
+      "AbNJtcEoqL8",
       "smdGqiV2oyk",
       "aa6YISbAJEA",
       "_wpj-7r_Exs",
-      "rj-G_gmFWtE",
       "0r6DrlY6Yqw",
+      "rj-G_gmFWtE",
       "tE0sz0p2DiY",
       "N_6k_jd5pnA",
       "6B96xetwrqI",
-      "-17mPnFxi30",
       "KtQ9nt2ZeGM",
+      "-17mPnFxi30",
       "of60wacXiTQ",
       "TfhL5kBiQVI",
       "xod_mCN-K38",
-      "3YvwqMDDb3k",
       "I1rlK3BKmyA",
+      "3YvwqMDDb3k",
       "sdORrH7d2ug",
       "_qpdUNMt2yg",
-      "Ku_ockR2t44",
       "_KWdCqpXB7A",
+      "Ku_ockR2t44",
       "0V-4lQYNugA",
-      "rCM6dvK2Hjg",
-      "5_B1Mq02wcI",
+      "y1KipwEoRBA",
       "KnUFH5GX_fI"
     ],
     "maker": [
-      "Om5BiG1LgKI",
-      "W0xK2jxiIx4",
+      "abv1sWhdeZs",
       "gicEOsFtMxw",
+      "Om5BiG1LgKI",
       "W4PHhurAhwc",
       "99j2NpomwLk",
       "7V9vC91fzFk",
-      "wh8ij9NnLIQ",
-      "abv1sWhdeZs",
+      "W0xK2jxiIx4",
       "cmGMlzXlbUQ",
+      "wh8ij9NnLIQ",
       "yFswDJPvtPY",
       "XD4jvdjAMA8",
       "1MNtfa4Vz3A",
-      "cQO2XTP7QDw",
       "HpTq9XRGzh8",
       "26P1KyvrmjI",
+      "cQO2XTP7QDw",
       "XEspOD1NHr0",
       "UkQfhwrlfJ4",
-      "dXIkUkwzTQU",
       "Y10q9EQp2NU",
+      "dXIkUkwzTQU",
       "UQ6ueTe8KQM",
       "PXuV_YCt8g4",
       "WsPHBD5NsS0",
@@ -118,28 +118,28 @@
       "_X3i1bxm9yU",
       "a3HCRS1vsNU",
       "A1xI2dPoXTs",
-      "tRkuVSfhvGo",
+      "dEO8dJa5Nfo",
       "ro_9CKmnkM8",
       "lLTVjVoLnV4",
       "bVbdM9yjj2Q",
       "c9XpGXEA-bI",
       "47sPJSEgk8I",
       "Ug5j2HRdo90",
-      "d2gCv6PNffk",
+      "tRkuVSfhvGo",
       "MGWxPFAm8ig",
       "A4ucnFSjDrU",
-      "LiHI1h-FEU8",
+      "d2gCv6PNffk",
       "5xdZNHf5T2k",
       "aHuLeiTBR_U"
     ],
     "wanderlust": [
       "uR9z5Ph3LRc",
-      "fwCeap_T92Q",
+      "zI9VYkPvXQc",
       "i92uBelzEZc",
       "S7UTU-INa-U",
       "Gnym15ElJH0",
       "UQPVJVRFaqs",
-      "zI9VYkPvXQc",
+      "fwCeap_T92Q",
       "axRhjqd-rus",
       "1-lMqXJGbEs",
       "LR0vKhL29_Q",
@@ -163,48 +163,6 @@
     ]
   },
   "videos": [
-    {
-      "id": "Om5BiG1LgKI",
-      "title": "I went back to my old job to tear down their new 3D printer",
-      "channel": "Stuff Made Here",
-      "channel_id": "UCj1VqrHhDte54oLgPG4xpuQ",
-      "published_at": "2026-12-08T22:10:59Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 3223,
-      "view_count": 1613462,
-      "like_count": 35301,
-      "comment_count": 1412,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "I asked if I could visit and tear down the latest and greatest 3D printer made by my old team at Formlabs. I ended up spending several hours pulling the printer apart while having a lot of candid technical discussion with the tech lead (Alec Rudd). I've compressed the footage from that into about an hour of maximum technical density for your enjoyment. This is a rare peek behind the curtain which I hope you enjoy. Big thanks to Formlabs and Alec for sharing so much interesting information. \n\nAlso, this video is NOT sponsored and I'm intentionally not using affiliate links.\n\nThe printer we're tearing down is the Form Studio 1: https://formlabs.com/3d-printers/form-studio-1/\nTwo years ago I did a similar teardown of the Form 4: https://youtu.be/cbm03jtWWL0",
-      "myspace_topics": [
-        "maker"
-      ],
-      "local_thumb": "/media/thumbs/Om5BiG1LgKI.jpg"
-    },
-    {
-      "id": "W0xK2jxiIx4",
-      "title": "Metal 3D Printing Just Got 30x Cheaper",
-      "channel": "Strange Parts",
-      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
-      "published_at": "2026-12-08T17:01:23Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 2014,
-      "view_count": 641312,
-      "like_count": 7751,
-      "comment_count": 688,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Thanks to SnowX for sponsoring this video.  To learn more and get one of your own, go to: https://snowpod-real-metal-3d-printing-on-your.kckb.me/scotty60651\nDesktop metal 3d printing that's actually affordable is finally here! I've always been fascinated by metal 3d printing, but it's never felt like something I could do myself.  Printers were $200k, and needed a dedicated room with all sorts of specialized powder handling and post processing equipment.  That is, until now.  This SnowX SnowPod desktop metal 3d printer is nothing short of incredible, and actually gives BETTER results than the $200k printers I've seen.  I got a chance to visit the SnowX R&D lab, and see their machine in action, both inside and out, as well as meet a number of members of their team.\n\nThis video was shot at the end of September 2026, and SnowX wanted to make sure you know that they continue to make improvements, including based on feedback I gave during this video.\n\nIf your company builds something genuinely interesting - whether it's a factory, a lab, a workshop, or a manufacturing process you'd love to share with the world - we'd love to hear from you.  Go to http://strangeparts.com/story\n\nGet exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/strangeparts\n\nOther ways to connect with Strange Parts:\nhttp://discord.gg/strangeparts\nhttp://twitter.com/strangepartscom\nhttp://instagram.com/strangeparts_com\nhttp://facebook.com/strangepartscom\nhttp://twitch.tv/strangeparts\nhttp://tiktok.com/@strangeparts\nhttp://mastodon.strangeparts.com/@strangeparts\n\nCredits:\nScotty Allen - Producer/Host\nEd Rhee - Director of Photography\nAlex Robinson - Editor/Thumbnails",
-      "myspace_topics": [
-        "maker"
-      ],
-      "local_thumb": "/media/thumbs/W0xK2jxiIx4.jpg"
-    },
     {
       "id": "5n_g6FCsNRI",
       "title": "A Fan Thinks This \"Star Wars\" Character Sounds Like Conan | Conan O'Brien Needs A Friend",
@@ -246,6 +204,27 @@
         "business-investing"
       ],
       "local_thumb": "/media/thumbs/Y75duRIVflM.jpg"
+    },
+    {
+      "id": "WH4E2UaiTiQ",
+      "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
+      "channel": "Practical Engineering",
+      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
+      "published_at": "2026-12-15T14:00:01Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1305,
+      "view_count": 523706,
+      "like_count": 9999,
+      "comment_count": 527,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "The environmental engineering of Lake Bled, Slovenia\n🌌Get Nebula using my link for 50% off an annual subscription: https://go.nebula.tv/Practical-Engineering\n🚣Watch The Colorado Problem: https://nebula.tv/thecoloradoproblem?ref=practical-engineering\n\nThe Olszewski Tube at Lake Bled is an almost entirely unknown bit of infrastructure. I think hypolimnetic withdrawal will remain an important tool in the toolbox for limnologists in the future.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nSigned Copies (US): https://nowherebookshop.com/preorder-signed-copy-disasters-design\nMore About the Book: https://practical.engineering/books \nAlready Pre-Ordered? Get a free poster here: https://sites.prh.com/disasters-by-design-gift-with-purchase (US Residents, 18+. Ends March 2, 2027. See terms at link above.)\n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-the-secret-pipe-saving-europes-most-famous-lake\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by Nebula.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\nDrone Photography by Nina Lozej (sloveniaphotographytours.com)\n\nMUSIC CREDITS\n____________________________________\nRecycled Mood from Epidemic Sound\nWater and Light composed by Caleb Winters (https://beacons.ai/calebwinters)\nWoodland Expedition composed by Caleb Winters\nLike Clockwork composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "local_thumb": "/media/thumbs/WH4E2UaiTiQ.jpg"
     },
     {
       "id": "KGX3NoVxPEM",
@@ -458,27 +437,6 @@
       "local_thumb": "/media/thumbs/bObwpL68f-M.jpg"
     },
     {
-      "id": "tRkuVSfhvGo",
-      "title": "Extraordinary Winter Wildlife Moments | BBC Earth",
-      "channel": "BBC Earth",
-      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
-      "published_at": "2026-12-08T18:14:08Z",
-      "default_audio_language": "en-GB",
-      "default_language": "en-GB",
-      "duration_seconds": 4420,
-      "view_count": 128041,
-      "like_count": 921,
-      "comment_count": 56,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "As winter sets in, discover how some of the planet’s most remarkable animals adapt and thrive throughout the coldest season on Earth.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/tRkuVSfhvGo.jpg"
-    },
-    {
       "id": "A1xI2dPoXTs",
       "title": "Dismantling Drug Smuggling Networks | To Catch A Smuggler MEGA Episode",
       "channel": "National Geographic",
@@ -538,48 +496,6 @@
       "myspace_topics": [
         "nature-wild"
       ]
-    },
-    {
-      "id": "fwCeap_T92Q",
-      "title": "How Building Small Cost Me Big | My Japanese Hotel Build Part 4",
-      "channel": "Life Where I'm From",
-      "channel_id": "UCqwxJts-6yF33rupyF_DCsA",
-      "published_at": "2026-12-08T23:07:00Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1021,
-      "view_count": 60300,
-      "like_count": 1373,
-      "comment_count": 62,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Blueprints, a land survey and new water pipes: the bills started piling up before we'd even poured the foundation.\n\nWe'd love you to stay at Silver Daisy Stay Nikko or our renovated home The Whale House. Booking direct is always the best price https://www.silverdaisystay.com/\n\nWatch this video ad-free and sponsor-free on Nebula: https://nebula.tv/videos/lifewhereimfrom-how-building-small-cost-me-big-my-japanese-hotel-build-part-4\n\nConnect\n🗲Patreon: https://www.patreon.com/lifewhereimfrom \n🗲Website: http://www.lifewhereimfrom.com \n🗲Instagram: https://instagram.com/lifewhereimfrom\n\nMusic by Epidemic Sound https://www.epidemicsound.com/referral/bad4aw/",
-      "myspace_topics": [
-        "wanderlust"
-      ],
-      "local_thumb": "/media/thumbs/fwCeap_T92Q.jpg"
-    },
-    {
-      "id": "hhjW4PhSxOk",
-      "title": "Zooey Deschanel | The Three Questions with Andy Richter",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-08T15:00:39Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 3276,
-      "view_count": 49196,
-      "like_count": 523,
-      "comment_count": 47,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Actress and musician Zooey Deschanel joins her \"Elf\" co-star Andy Richter to discuss the modern holiday classic, their surprising first interactions, choosing between \"New Girl\" and \"The Office,\" and much more.\n\n\"Elf Unwrapped: Behind the Scenes of a Modern Christmas Classic\" is available now, wherever you get your books! Want a signed copy? Order now @ https://www.podswag.com/collections/holiday-2026/products/signed-elf-unwrapped-andy-richters-oral-history-of-the-making-of-elf \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast https://teamcoco.com/podcasts/the-three-questions-with-andy-richter \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT THE THREE QUESTIONS WITH ANDY RICHTER\nHost Andy Richter asks the same three questions to each guest: Where do you come from? Where are you going? What have you learned? These three simple questions, when answered honestly and thoughtfully, are enough to provide a pretty complete picture of who a person is. The answers are what Andy always wants to know about people. This will not be a one-sided process, as Andy won’t shy away from getting personal himself.\n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n \nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
-      "myspace_topics": [
-        "comedy-talk"
-      ],
-      "local_thumb": "/media/thumbs/hhjW4PhSxOk.jpg"
     },
     {
       "id": "7RfUyaoSEks",
@@ -645,6 +561,27 @@
       "local_thumb": "/media/thumbs/_X3i1bxm9yU.jpg"
     },
     {
+      "id": "dEO8dJa5Nfo",
+      "title": "The Wildest Underwater Encounters Caught on Camera | 4K UHD | BBC Earth",
+      "channel": "BBC Earth",
+      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
+      "published_at": "2026-12-15T17:51:02Z",
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "duration_seconds": 2764,
+      "view_count": 15725,
+      "like_count": 228,
+      "comment_count": 11,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "Discover the extraordinary beauty of our oceans, where remarkable marine creatures thrive beneath the waves.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/dEO8dJa5Nfo.jpg"
+    },
+    {
       "id": "zI9VYkPvXQc",
       "title": "The Foundation That Keeps Japanese Houses Standing | My Japanese Hotel Build Part 5",
       "channel": "Life Where I'm From",
@@ -685,6 +622,27 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/ro_9CKmnkM8.jpg"
+    },
+    {
+      "id": "xCRSZk58jZ0",
+      "title": "Comedy Central Stand-Up Selects: Katherine Blanford",
+      "channel": "Comedy Central Stand-Up",
+      "channel_id": "UCtw7q4SyOeoCwM1i_3x8lDg",
+      "published_at": "2026-12-15T17:34:15Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 529,
+      "view_count": 6751,
+      "like_count": 150,
+      "comment_count": 4,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "Watch Katherine Blanford’s set for season one of 'Comedy Central Stand-Up Selects.' \n\nKatherine explains why going into the wilderness is hard for Southern women, reveals the dependence on her phone, and reminisices on playing Solitaire.\n\n#CCStandUp #ComedyCentral",
+      "myspace_topics": [
+        "comedy-talk"
+      ],
+      "local_thumb": "/media/thumbs/xCRSZk58jZ0.jpg"
     },
     {
       "id": "s74HmD5gonE",
@@ -779,31 +737,6 @@
       "local_thumb": "/media/thumbs/UQPVJVRFaqs.jpg"
     },
     {
-      "id": "PptRrzYY61w",
-      "title": "The NVIDIA Scandal Goes Deeper than You Think",
-      "channel": "ColdFusion",
-      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "published_at": "2026-11-15T16:06:25+00:00",
-      "description": "Jensen Huang took Nvidia from a GPU company to one of the largest companies on the planet, only to have everything crash and burn overnight. What's been reported in the news may not be the full story. In this episode we explore the Nvidia saga from top to bottom.\n\nColdFusion Music: \n\nhttps://www.youtube.com/@ColdFusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1583,
-      "view_count": 2907532,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/PptRrzYY61w/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/PptRrzYY61w.jpg"
-    },
-    {
       "id": "3LEi3rvQ9Fk",
       "title": "Inside a Secret Nazi Town Erased from Maps",
       "channel": "Yes Theory",
@@ -875,31 +808,6 @@
       "local_thumb": "/media/thumbs/FcbwVXk83U8.jpg"
     },
     {
-      "id": "6dOFQHTVzEg",
-      "title": "Nvidia Had No Plan B",
-      "channel": "Patrick Boyle",
-      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
-      "published_at": "2026-11-15T11:23:26+00:00",
-      "description": "Note Pro：https://bit.ly/4c9s3bC\nNotePin S：https://bit.ly/46IANlt\n22% discount code: PBOYLE\n\nPlaud AMZ: https://amzn.to/4xFP79Q\n22% discount code: PBOYLE22\n\nJensen Huang, the only boss Nvidia has ever had, resigned last week after reports that US intelligence suspected Alice Huang, a Chinese businesswoman he had grown close to, of working for China’s main spy agency. In this video, Patrick Boyle looks at what the Nvidia scandal means for investors: the Megaspeed chip smuggling allegations and the 50,000 chips Nvidia’s own audit couldn’t find, a board that had 33 years to prepare a succession plan and didn’t, and why losing the man who acted as the central bank of the AI boom could matter far more to the stock market than one CEO’s private life. Along the way, I draft a few of the risk factors that Nvidia seems to have left out of its filings.\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2269,
-      "view_count": 2144593,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/6dOFQHTVzEg/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/cq4tU8wKdp_Y7yZIBxwAsSzecE-3VYDLkRXGo08-FuFwP_fwl7aMDTWY-_OEWGSw5iWDu-S29w=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/6dOFQHTVzEg.jpg"
-    },
-    {
       "id": "0r6DrlY6Yqw",
       "title": "Dot matrix printers could print in full color. Sort of.",
       "channel": "Technology Connections",
@@ -943,6 +851,27 @@
         "how-things-work"
       ],
       "local_thumb": "/media/thumbs/rj-G_gmFWtE.jpg"
+    },
+    {
+      "id": "Om5BiG1LgKI",
+      "title": "I went back to my old job to tear down their new 3D printer",
+      "channel": "Stuff Made Here",
+      "channel_id": "UCj1VqrHhDte54oLgPG4xpuQ",
+      "published_at": "2026-12-08T22:10:59Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 3223,
+      "view_count": 1613462,
+      "like_count": 35301,
+      "comment_count": 1412,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "I asked if I could visit and tear down the latest and greatest 3D printer made by my old team at Formlabs. I ended up spending several hours pulling the printer apart while having a lot of candid technical discussion with the tech lead (Alec Rudd). I've compressed the footage from that into about an hour of maximum technical density for your enjoyment. This is a rare peek behind the curtain which I hope you enjoy. Big thanks to Formlabs and Alec for sharing so much interesting information. \n\nAlso, this video is NOT sponsored and I'm intentionally not using affiliate links.\n\nThe printer we're tearing down is the Form Studio 1: https://formlabs.com/3d-printers/form-studio-1/\nTwo years ago I did a similar teardown of the Form 4: https://youtu.be/cbm03jtWWL0",
+      "myspace_topics": [
+        "maker"
+      ],
+      "local_thumb": "/media/thumbs/Om5BiG1LgKI.jpg"
     },
     {
       "id": "i92uBelzEZc",
@@ -1088,7 +1017,8 @@
       "description": "Go to http://ground.news/pb for a better way to stay informed. Subscribe for 40% off unlimited access to worldwide coverage through my link.\n\nWarren Buffett, who died this week at the age of 96, spent fifty years being told by economists and professors that his investment record shouldn't be possible. In this video, Patrick Boyle looks at how Buffett really beat the market, and at whether the economists who called his success luck were right. We cover his early days buying Ben Graham's \"cigar butt\" stocks, the Berkshire Hathaway textile mill he bought out of annoyance, and the famous 1984 Columbia debate with Michael Jensen on the efficient market hypothesis. We also look at the AQR \"Buffett's Alpha\" research, which explains much of his performance with low-beta and quality factors, leverage, cheap insurance float, and deferred taxes. Patrick Boyle also explains the role Charlie Munger played, why Berkshire nearly halved during the dot-com bubble, how Buffett profited from the 2008 financial crisis, and which parts of his value investing approach ordinary investors can still copy today.\n\nBooks Mentioned:  \nLowenstein - Buffett: https://link.amazon/B0dH3CSLk\nBuffett The Snowball:  https://link.amazon/B09zUzWul\nThe Essays of Warren Buffett: https://link.amazon/B02mCw0at\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
       "myspace_topics": [
         "business-investing"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/7mD_ZMv9TZQ.jpg"
     },
     {
       "id": "tE0sz0p2DiY",
@@ -1322,6 +1252,27 @@
       "local_thumb": "/media/thumbs/fqZ9olqIEwM.jpg"
     },
     {
+      "id": "W0xK2jxiIx4",
+      "title": "Metal 3D Printing Just Got 30x Cheaper",
+      "channel": "Strange Parts",
+      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
+      "published_at": "2026-12-08T17:01:23Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 2014,
+      "view_count": 641312,
+      "like_count": 7751,
+      "comment_count": 688,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "Thanks to SnowX for sponsoring this video.  To learn more and get one of your own, go to: https://snowpod-real-metal-3d-printing-on-your.kckb.me/scotty60651\nDesktop metal 3d printing that's actually affordable is finally here! I've always been fascinated by metal 3d printing, but it's never felt like something I could do myself.  Printers were $200k, and needed a dedicated room with all sorts of specialized powder handling and post processing equipment.  That is, until now.  This SnowX SnowPod desktop metal 3d printer is nothing short of incredible, and actually gives BETTER results than the $200k printers I've seen.  I got a chance to visit the SnowX R&D lab, and see their machine in action, both inside and out, as well as meet a number of members of their team.\n\nThis video was shot at the end of September 2026, and SnowX wanted to make sure you know that they continue to make improvements, including based on feedback I gave during this video.\n\nIf your company builds something genuinely interesting - whether it's a factory, a lab, a workshop, or a manufacturing process you'd love to share with the world - we'd love to hear from you.  Go to http://strangeparts.com/story\n\nGet exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/strangeparts\n\nOther ways to connect with Strange Parts:\nhttp://discord.gg/strangeparts\nhttp://twitter.com/strangepartscom\nhttp://instagram.com/strangeparts_com\nhttp://facebook.com/strangepartscom\nhttp://twitch.tv/strangeparts\nhttp://tiktok.com/@strangeparts\nhttp://mastodon.strangeparts.com/@strangeparts\n\nCredits:\nScotty Allen - Producer/Host\nEd Rhee - Director of Photography\nAlex Robinson - Editor/Thumbnails",
+      "myspace_topics": [
+        "maker"
+      ],
+      "local_thumb": "/media/thumbs/W0xK2jxiIx4.jpg"
+    },
+    {
       "id": "A4ucnFSjDrU",
       "title": "They Found A NEW Tomb From King Tut's Time In Egypt... What's Inside?",
       "channel": "National Geographic",
@@ -1439,29 +1390,46 @@
       "local_thumb": "/media/thumbs/CIFWlxQrl88.jpg"
     },
     {
-      "id": "ZQ_1cH6_2N4",
-      "title": "The Rise and Fall of the Soviet Union's Workhorse Computer",
+      "id": "6TW3BTOsS3U",
+      "title": "Austria Revolutionized Steelmaking with Pure Oxygen",
       "channel": "Asianometry",
       "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "published_at": "2026-11-15T23:00:35+00:00",
-      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
+      "published_at": "2026-12-03T23:00:31Z",
       "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1746,
-      "view_count": 279779,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
+      "default_language": "en-US",
+      "duration_seconds": 1271,
+      "view_count": 257612,
+      "like_count": 4406,
+      "comment_count": 303,
+      "has_captions": true,
       "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/ZQ_1cH6_2N4/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/t_WHWwjVFb-837gRQ-ExcsjK1q5Z4dZ-mb4I6ItI4aBo3woGH7MkO7RAKf5kiAZUa3148lgNWw=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
       "myspace_topics": [
         "business-investing"
       ],
-      "local_thumb": "/media/thumbs/ZQ_1cH6_2N4.jpg"
+      "local_thumb": "/media/thumbs/6TW3BTOsS3U.jpg"
+    },
+    {
+      "id": "tRkuVSfhvGo",
+      "title": "Extraordinary Winter Wildlife Moments | BBC Earth",
+      "channel": "BBC Earth",
+      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
+      "published_at": "2026-12-08T18:14:08Z",
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "duration_seconds": 4420,
+      "view_count": 128041,
+      "like_count": 921,
+      "comment_count": 56,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "As winter sets in, discover how some of the planet’s most remarkable animals adapt and thrive throughout the coldest season on Earth.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/tRkuVSfhvGo.jpg"
     },
     {
       "id": "d2gCv6PNffk",
@@ -1557,25 +1525,25 @@
       ]
     },
     {
-      "id": "jk8NVYjk7c4",
-      "title": "Comedy Central Stand-Up Selects: Skyler Higley",
-      "channel": "Comedy Central Stand-Up",
-      "channel_id": "UCtw7q4SyOeoCwM1i_3x8lDg",
-      "published_at": "2026-12-01T17:02:34Z",
-      "default_audio_language": "en-US",
+      "id": "fwCeap_T92Q",
+      "title": "How Building Small Cost Me Big | My Japanese Hotel Build Part 4",
+      "channel": "Life Where I'm From",
+      "channel_id": "UCqwxJts-6yF33rupyF_DCsA",
+      "published_at": "2026-12-08T23:07:00Z",
+      "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 551,
-      "view_count": 54665,
-      "like_count": 661,
-      "comment_count": 50,
-      "has_captions": false,
+      "duration_seconds": 1021,
+      "view_count": 60300,
+      "like_count": 1373,
+      "comment_count": 62,
+      "has_captions": true,
       "has_chapters": false,
       "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Skyler Higley wants to know if you're dad-positive. In his Comedy Central Stand-Up Selects set, he reflects on a drug experience gone wrong, explains why he doesn't donate to certain GoFundMe's, and breaks down his relationship with both of his parents. \n\n#CCStandUp #ComedyCentral",
+      "description": "Blueprints, a land survey and new water pipes: the bills started piling up before we'd even poured the foundation.\n\nWe'd love you to stay at Silver Daisy Stay Nikko or our renovated home The Whale House. Booking direct is always the best price https://www.silverdaisystay.com/\n\nWatch this video ad-free and sponsor-free on Nebula: https://nebula.tv/videos/lifewhereimfrom-how-building-small-cost-me-big-my-japanese-hotel-build-part-4\n\nConnect\n🗲Patreon: https://www.patreon.com/lifewhereimfrom \n🗲Website: http://www.lifewhereimfrom.com \n🗲Instagram: https://instagram.com/lifewhereimfrom\n\nMusic by Epidemic Sound https://www.epidemicsound.com/referral/bad4aw/",
       "myspace_topics": [
-        "comedy-talk"
+        "wanderlust"
       ],
-      "local_thumb": "/media/thumbs/jk8NVYjk7c4.jpg"
+      "local_thumb": "/media/thumbs/fwCeap_T92Q.jpg"
     },
     {
       "id": "5xdZNHf5T2k",
@@ -1597,6 +1565,27 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/5xdZNHf5T2k.jpg"
+    },
+    {
+      "id": "hhjW4PhSxOk",
+      "title": "Zooey Deschanel | The Three Questions with Andy Richter",
+      "channel": "Team Coco",
+      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
+      "published_at": "2026-12-08T15:00:39Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 3276,
+      "view_count": 49196,
+      "like_count": 523,
+      "comment_count": 47,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "Actress and musician Zooey Deschanel joins her \"Elf\" co-star Andy Richter to discuss the modern holiday classic, their surprising first interactions, choosing between \"New Girl\" and \"The Office,\" and much more.\n\n\"Elf Unwrapped: Behind the Scenes of a Modern Christmas Classic\" is available now, wherever you get your books! Want a signed copy? Order now @ https://www.podswag.com/collections/holiday-2026/products/signed-elf-unwrapped-andy-richters-oral-history-of-the-making-of-elf \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast https://teamcoco.com/podcasts/the-three-questions-with-andy-richter \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT THE THREE QUESTIONS WITH ANDY RICHTER\nHost Andy Richter asks the same three questions to each guest: Where do you come from? Where are you going? What have you learned? These three simple questions, when answered honestly and thoughtfully, are enough to provide a pretty complete picture of who a person is. The answers are what Andy always wants to know about people. This will not be a one-sided process, as Andy won’t shy away from getting personal himself.\n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n \nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
+      "myspace_topics": [
+        "comedy-talk"
+      ],
+      "local_thumb": "/media/thumbs/hhjW4PhSxOk.jpg"
     },
     {
       "id": "aHuLeiTBR_U",
@@ -1659,31 +1648,6 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/lLTVjVoLnV4.jpg"
-    },
-    {
-      "id": "LiHI1h-FEU8",
-      "title": "Nature’s Most Unbelievable Hunting Tricks Revealed in 4K | BBC Earth",
-      "channel": "BBC Earth",
-      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
-      "published_at": "2026-11-28T15:00:36+00:00",
-      "description": "How do animals hunt and what ingenious techniques do they use to capture their prey? Witness the extraordinary hunting strategies employed by animals in the wild.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2403,
-      "view_count": 697,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/LiHI1h-FEU8/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/4aOOdq9yagLxasYPhdG7qQEVP-nrcmqoFD74N-dxw9ctOxXZtuSTTZKGzNsx-Nn0OqzVGnPZUA=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/LiHI1h-FEU8.jpg"
     },
     {
       "id": "26P1KyvrmjI",
@@ -2521,6 +2485,31 @@
       "local_thumb": "/media/thumbs/20CgG5pUv9Q.jpg"
     },
     {
+      "id": "PptRrzYY61w",
+      "title": "The NVIDIA Scandal Goes Deeper than You Think",
+      "channel": "ColdFusion",
+      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "published_at": "2026-11-15T16:06:25+00:00",
+      "description": "Jensen Huang took Nvidia from a GPU company to one of the largest companies on the planet, only to have everything crash and burn overnight. What's been reported in the news may not be the full story. In this episode we explore the Nvidia saga from top to bottom.\n\nColdFusion Music: \n\nhttps://www.youtube.com/@ColdFusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1583,
+      "view_count": 2907532,
+      "like_count": null,
+      "comment_count": null,
+      "has_captions": null,
+      "has_chapters": false,
+      "thumb": "https://i.ytimg.com/vi/PptRrzYY61w/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kJwvwnCgY68LsHj4YSaut8tOgK_RzFsiwaOhN13FWrwb8=s160-c-k-c0x00ffffff-no-rj",
+      "_metadata_source": "watch_page",
+      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/PptRrzYY61w.jpg"
+    },
+    {
       "id": "eIBEK-_NMJc",
       "title": "Primitive Technology: Grate furnace, wood fired smelting experiment",
       "channel": "Primitive Technology",
@@ -2627,6 +2616,34 @@
       ]
     },
     {
+      "id": "ajH6YVhdOZU",
+      "title": "Why Germany Stopped Working",
+      "channel": "Patrick Boyle",
+      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
+      "published_at": "2026-09-12T11:45:06Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1961,
+      "view_count": 2488876,
+      "like_count": 36921,
+      "comment_count": 5297,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "If you’re looking to upgrade your business wardrobe, I can recommend giving Tailor Store a try. Their shirts are made to your measurements, so you can create something that fits both your body and your personal style. My viewers receive 25% off their first order through my link: https://www.tailorstore.com/patrickboyle\n\nGermany just freed up half a trillion euros to rebuild itself — and eighteen months later, the money has barely moved. So, what has gone wrong with the country that used to be Europe's economic engine?\n\nEveryone has a favourite villain: the end of cheap Russian gas, Chinese competition, Trump's tariffs. But none of them explains why a town outside Berlin can't spend two million euros to resurface a road, even after the cash has been handed over. In this video I look at the real problem underneath Germany's economic stall — a system so built around caution and consensus that it can't move, even when it desperately needs to.\n\nWe get into the suspended debt brake and the €500 billion that won't spend, the phantom construction sites, Germany's shift from mechanical engineering to a software-driven economy it wasn't built for, the \"Export World Champion\" trap, and why the American alternative — pouring billions into moonshots and space-based power grids — might be the opposite pathology rather than the answer. Featuring the work and ideas of Wolfgang Münchau (Kaput), Michael Pettis, Adam Tooze, and reporting from the Financial Times, the Wall Street Journal, and Bloomberg.\n\nIs Germany's decline permanent, or is the recovery already quietly underway? That's the open question — and it's not really a German question. It's just that Germany got there first.\n\nWolfgang Münchau Hidden Forces Interview Link: https://www.youtube.com/watch?v=Zka6xysCYZY\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "quotes": [
+        {
+          "author": "Synthetic7346",
+          "text": "Not working so well for Germany https://youtu.be/ajH6YVhdOZU?is=Xht8Qsd_eGqnS7wW",
+          "url": "https://news.ycombinator.com/item?id=49714550",
+          "source": "hn"
+        }
+      ]
+    },
+    {
       "id": "UqJHfTkvVY4",
       "title": "Primitive Technology: Wood ash & crushed terracotta mortar",
       "channel": "Primitive Technology",
@@ -2690,30 +2707,6 @@
       "has_captions": null,
       "has_chapters": false,
       "thumb": "https://i.ytimg.com/vi/Ku_ockR2t44/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m1Y4p9FzWjJBIhIwbVt6Z1qGKa8eWUTzE3kizORZMFKf4=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ]
-    },
-    {
-      "id": "5_B1Mq02wcI",
-      "title": "The Hidden Engineering of Pressure Regulators",
-      "channel": "Practical Engineering",
-      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "published_at": "2026-10-06T13:00:17+00:00",
-      "description": "Pressure regulators are Victorian-era mechanical computers, and I cut one in half so we can see how it works\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nI just love that there’s stuff like this out there, pretty much anywhere you’re willing to look, doing an essential job that few people even consider, and that their basic function really hasn’t changed in centuries.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nMore About the Book: https://practical.engineering/books \n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-the-hidden-engineering-of-pressure-regulators\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by SendCutSend.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\n\nMUSIC CREDITS\n____________________________________\nCactus Song from Epidemic Sound\nPractical Engineering Theme composed by Caleb Winters (https://beacons.ai/calebwinters)\nEdge of a Knife composed by Caleb Winters\nWater and Light composed by Caleb Winters\nWoodland Expedition composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 994,
-      "view_count": 2020647,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/5_B1Mq02wcI/hqdefault.jpg",
       "thumb_kind": "hqdefault",
       "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m1Y4p9FzWjJBIhIwbVt6Z1qGKa8eWUTzE3kizORZMFKf4=s160-c-k-c0x00ffffff-no-rj",
       "_metadata_source": "watch_page",
@@ -3114,24 +3107,21 @@
       ]
     },
     {
-      "id": "rCM6dvK2Hjg",
-      "title": "NASA’s Next Monster Telescope",
+      "id": "y1KipwEoRBA",
+      "title": "The Rise and Fall of the Concorde",
       "channel": "Real Engineering",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-08-29T14:30:26+00:00",
-      "description": "Click this link https://boot.dev/?promo=REALENGINEER and use my code REALENGINEER to get 25% off your first payment for boot.dev\n\n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-insane-engineering-of-the-nancy-grace-roman-telescope\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\n\nSelect imagery/video supplied by Getty Images\n\n\nThank you to my patreon supporters: \nOliver Olsen\nGerard Maggiolino\nHayley\nBen\nJay Maglione\nVern Knowles\nFergus Lynch\nEric Lyness\nClaire\nHan C. Tran\nCasper Kroon\nSasha Reid\nNathan Baum\nJavier Soto\nCiarán\nEric S.\nJohn Monsees\nJohn C Monsees\nJonathan Mayhew\nGrant Grossbier\nAlfred Holzheu",
+      "published_at": "2026-10-30T15:38:00Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 1310,
-      "view_count": 745669,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
+      "duration_seconds": 2409,
+      "view_count": 747029,
+      "like_count": 14354,
+      "comment_count": 863,
+      "has_captions": false,
       "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/rCM6dvK2Hjg/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "If you or someone you know experienced serious mental health struggles as a result of social media use, you may be entitled to a potential recovery of over $1,000. Visit https://morganmorganpa.sjv.io/c/7273707/4089046/23429?sharedid=real-engineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
       "myspace_topics": [
         "how-things-work"
       ]

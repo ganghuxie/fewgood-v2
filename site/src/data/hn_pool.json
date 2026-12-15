@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T23:34:56Z",
+  "generated_at": "2026-12-15T23:37:30Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 793,
+  "count": 812,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -28880,6 +28880,538 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/W2yDnrYrhR0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "HMhAu-_9I2s",
+      "title": "The Nazis Thought They Were the Good Guys",
+      "channel": "The Rest Is History",
+      "channel_id": "UCUYK0BJZF3yNb2fw1EdAXUQ",
+      "published_at": "2024-01-18T12:07:34Z",
+      "duration_seconds": 3221,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 1388975,
+      "like_count": 8416,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796802578,
+      "last": 1796802578,
+      "quotes": [
+        {
+          "author": "mjburgess",
+          "text": "see \"The Nazis Thought They Were the Good Guys\" -- The Rest Is History https://www.youtube.com/watch?v=HMhAu-_9I2s Its crazy people think that the nazi's weren't self-righteous.",
+          "url": "https://news.ycombinator.com/item?id=50819794"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/HMhAu-_9I2s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "W0xK2jxiIx4",
+      "title": "Metal 3D Printing Just Got 30x Cheaper",
+      "channel": "Strange Parts",
+      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
+      "published_at": "2026-12-08T17:01:23Z",
+      "duration_seconds": 2014,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 807747,
+      "like_count": 9316,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796878834,
+      "last": 1796878834,
+      "quotes": [
+        {
+          "author": "onemoresoop",
+          "text": "Metal 3D Printing Just Got 30x Cheaper [video]",
+          "url": "https://news.ycombinator.com/item?id=50833707"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/W0xK2jxiIx4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "JvZDJwE4a3k",
+      "title": "Introduction and State of CHERI - Jonathan Woodruff | CHERITech'26",
+      "channel": "CHERI Alliance",
+      "channel_id": "UCWWbqAq6fRJBOub6jAKl4Mg",
+      "published_at": "2026-12-09T10:57:47Z",
+      "duration_seconds": 1199,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 136,
+      "like_count": 8,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1796942580,
+      "last": 1796942580,
+      "quotes": [
+        {
+          "author": "leoc",
+          "text": "See also the CHERI Alliance still desperately trying to make top decision-makers care about memory-safe CPUs: https://www.youtube.com/watch?v=JvZDJwE4a3k . (I do wish they'd also put more emphasis on getting CHERI into the hands of developers who could generate a broad user community and a bit of buzz: that kind of grassroots strategy seems more likely to br",
+          "url": "https://news.ycombinator.com/item?id=50845783"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/JvZDJwE4a3k/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ltZ53sG6VDA",
+      "title": "10Gbps SFP+ Direct Attach Network Cable Teardown",
+      "channel": "NFM",
+      "channel_id": "UCWaPgIo3-uenNyd16TngbVw",
+      "published_at": "2016-09-05T15:11:54Z",
+      "duration_seconds": 551,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 46761,
+      "like_count": 444,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797101566,
+      "last": 1797101566,
+      "quotes": [
+        {
+          "author": "ssl-3",
+          "text": "Passive DACs also don't have active parts that interact with the network signals at all. Here's a teardown of one, timestamped to show the guts: https://youtu.be/ltZ53sG6VDA?t=316 It's a PCB with card-edge contacts. There are a couple of shielded twisted pairs soldered onto that board, and two tiny capacitors to block DC. That's the entirety of the circuit t",
+          "url": "https://news.ycombinator.com/item?id=50868306"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ltZ53sG6VDA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "HHveZKSfLp8",
+      "title": "Ben Smith - Raw Wasm: Hand-crafted WebAssembly Demos",
+      "channel": "Joy of Coding",
+      "channel_id": "UCqm3uEF_t76HqrTuTSKtxlA",
+      "published_at": "2023-09-01T13:19:32Z",
+      "duration_seconds": 1780,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 555,
+      "like_count": 10,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797178985,
+      "last": 1797178985,
+      "quotes": [
+        {
+          "author": "alex_hirner",
+          "text": "Hand-crafted WebAssembly Demos (2023) [video]",
+          "url": "https://news.ycombinator.com/item?id=50878199"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/HHveZKSfLp8/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "mHTakTjHzpk",
+      "title": "Don’t Coat Your RV Roof Until You See This Test. The Best RV Roof Coating",
+      "channel": "All About RV's",
+      "channel_id": "UCMO0GxiJsGHogCMoYunumtA",
+      "published_at": "2026-08-23T19:51:07Z",
+      "duration_seconds": 949,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 179525,
+      "like_count": 3203,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797204332,
+      "last": 1797204332,
+      "quotes": [
+        {
+          "author": "schiffern",
+          "text": "In his latest video NighthawkInLight painted his workshop with Henry's TropiCool, but in other testing[0] a product called 'Forever Roof Coat' performs significantly better. [0] https://www.youtube.com/watch?v=mHTakTjHzpk",
+          "url": "https://news.ycombinator.com/item?id=50882825"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/mHTakTjHzpk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "FqzSGTZ3TMU",
+      "title": "VCF SoCal 2024 - The Mysterious Cryotron!",
+      "channel": "Advent Of Computing",
+      "channel_id": "UChm-xJO0j1fl1uY_qJz5h4w",
+      "published_at": "2024-03-23T19:36:58Z",
+      "duration_seconds": 3160,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1720,
+      "like_count": 70,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797219479,
+      "last": 1797219479,
+      "quotes": [
+        {
+          "author": "archargelod",
+          "text": "Advent of Computing[1] - history of computing, software/hardware and programming culture It's not specific to 2026, I actually found it last year and have been slowly trying to catch up with all episodes released in the last 7! years. If you want a little sneak peek - one of my favorite episodes is \"The Mysterious Cryotron\"[2]. [1] - https://adventofcomputin",
+          "url": "https://news.ycombinator.com/item?id=50884816"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/FqzSGTZ3TMU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "a9qyUOPoot4",
+      "title": "Warcraft Cinematic | Hemet: The Thrill of the Hunt",
+      "channel": "Pop Lab AI",
+      "channel_id": "UCCV6OlhEb9sjxryQD_OxDyg",
+      "published_at": "2026-11-11T18:24:49Z",
+      "duration_seconds": 795,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1018172,
+      "like_count": 20094,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797223609,
+      "last": 1797223609,
+      "quotes": [
+        {
+          "author": "vbezhenar",
+          "text": "I'm Warcraft fan. Blizzard made so cool cinematics, but outside of mostly failed Warcraft movie, there was very little video content from this universe. In recent months there's an explosion of that content. And some clips are super good. I can say with confidence that I enjoy them. I love this universe and visualizing it with cinematographic quality is just",
+          "url": "https://news.ycombinator.com/item?id=50885354"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/a9qyUOPoot4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Rni7Fz7208c",
+      "title": "Elon Musk: A Different Conversation w/ Nikhil Kamath | Full Episode | People by WTF Ep. 16",
+      "channel": "Nikhil Kamath",
+      "channel_id": "UCnC8SAZzQiBGYVSKZ_S3y4Q",
+      "published_at": "2025-11-30T13:25:06Z",
+      "duration_seconds": 6854,
+      "default_audio_language": "en-IN",
+      "default_language": "en",
+      "view_count": 12241654,
+      "like_count": 302733,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797263967,
+      "last": 1797263967,
+      "quotes": [
+        {
+          "author": "Yogeshshirsath",
+          "text": "https://youtu.be/Rni7Fz7208c?si=YupqfQ-bFVr0gvdu",
+          "url": "https://news.ycombinator.com/item?id=50891873"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Rni7Fz7208c/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "_gBD_BUnbqY",
+      "title": "Why Are We Afraid of Automation? — Philip Jackson — Economics of UBI 2026",
+      "channel": "The Greshm Institute",
+      "channel_id": "UCzhkW0RjOwM-BTZh6QUL8xA",
+      "published_at": "2026-12-07T21:36:23Z",
+      "duration_seconds": 3351,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 153,
+      "like_count": 6,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797266940,
+      "last": 1797266940,
+      "quotes": [
+        {
+          "author": "Suncho",
+          "text": "Why Are We Afraid of Automation? – Philip Jackson – Economics of UBI 2026",
+          "url": "https://news.ycombinator.com/item?id=50892707"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/_gBD_BUnbqY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "2zsPXbWKMwE",
+      "title": "It Turns Out Layoffs Have Consequences",
+      "channel": "How Money Works",
+      "channel_id": "UCkCGANrihzExmu9QiqZpPlQ",
+      "published_at": "2026-12-11T14:23:42Z",
+      "duration_seconds": 1159,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2608447,
+      "like_count": 24455,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797267841,
+      "last": 1797267841,
+      "quotes": [
+        {
+          "author": "renegade-otter",
+          "text": "Oh, Mr. Funny Man - you think you are joking... https://www.youtube.com/watch?v=2zsPXbWKMwE",
+          "url": "https://news.ycombinator.com/item?id=50893016"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/2zsPXbWKMwE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9Ua34HrWjXc",
+      "title": "xQc Vibe Coded 9 GAMES in Unreal Engine 5... ft. Lauren Tan & Thariq",
+      "channel": "xQc Gaming ",
+      "channel_id": "UCFE9IFdVxGKF9Z9Q9kMNwWA",
+      "published_at": "2026-12-14T10:53:32Z",
+      "duration_seconds": 29918,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 206458,
+      "like_count": 1989,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797275258,
+      "last": 1797275258,
+      "quotes": [
+        {
+          "author": "QuantumNomad_",
+          "text": "Sure thing here you go: https://m.youtube.com/watch?v=Quhb0RMtfH4 Oops, wrong link sorry. Here you go https://m.youtube.com/watch?v=9Ua34HrWjXc And if 8 hours is a bit much someone summarized it https://cryptoslate.com/openais-codex-chief-shows-xqc-how-to... and made a video compilation https://x.com/alexmichael/status/2131886301737574643 https://xxcancel.co",
+          "url": "https://news.ycombinator.com/item?id=50895096"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9Ua34HrWjXc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "zTT-lun2VHo",
+      "title": "Apple's Future iPad Concept Video Made In 1997 - Based In 2000",
+      "channel": "Original YouTube Creator",
+      "channel_id": "UCM4byjF1FsxFPcx4Lwv5Pig",
+      "published_at": "2014-09-20T02:26:48Z",
+      "duration_seconds": 767,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 1814,
+      "like_count": 24,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797288712,
+      "last": 1797288712,
+      "quotes": [
+        {
+          "author": "interloxia",
+          "text": "There are at least a few more from this era. Apple concept Video - Project 2000 - 1988 Apple Computers 7:35. Engine design proposal. \"Link the noise regulations to the nozzle dimensions\" would be a neat demo of the modern tools. A bit more than change the colors and click send. https://www.youtube.com/watch?v=2EAzH34gC2w There are a few more in the playlist.",
+          "url": "https://news.ycombinator.com/item?id=50898414"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/zTT-lun2VHo/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ilZy9Ah7Jzg",
+      "title": "These Are The Volcanoes to Worry About",
+      "channel": "Critical Latitude",
+      "channel_id": "UC-B_N99g4MMJbv4xQ4sJYxg",
+      "published_at": "2026-12-14T17:30:24Z",
+      "duration_seconds": 1328,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 141733,
+      "like_count": 2129,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797294647,
+      "last": 1797294647,
+      "quotes": [
+        {
+          "author": "Bender",
+          "text": "These Are the Volcanoes to Worry About [video]",
+          "url": "https://news.ycombinator.com/item?id=50899301"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ilZy9Ah7Jzg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "WmonHLWnrt4",
+      "title": "Antarctica Still Triggers Flat Earthers",
+      "channel": "Dave McKeegan",
+      "channel_id": "UCjYxkqv3N2p1WwjKvbZykvg",
+      "published_at": "2026-12-09T15:00:04Z",
+      "duration_seconds": 1650,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 148851,
+      "like_count": 5133,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797320707,
+      "last": 1797320707,
+      "quotes": [
+        {
+          "author": "immibis2",
+          "text": "Context: you're mixing up two flat-earth experiments. The Antarctic one was \"The Final Experiment\". https://en.wikipedia.org/wiki/The_Final_Experiment_(expediti... Most consistent interpretations of flat earth predict that Antarctica is an ice wall around the outside of it, and it's dark most of the time, even in summer. In reality, the sun stays above the h",
+          "url": "https://news.ycombinator.com/item?id=50902071"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/WmonHLWnrt4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Jwv5ImyMZUQ",
+      "title": "Can Scientists Actually Stop Aging?",
+      "channel": "roov",
+      "channel_id": "UCQ5dPuAqTNvU1KJSBKklCpA",
+      "published_at": "2026-12-14T12:45:29Z",
+      "duration_seconds": 669,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 121,
+      "like_count": 1,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797330852,
+      "last": 1797330852,
+      "quotes": [
+        {
+          "author": "lroe",
+          "text": "Can Scientists Stop Aging? [video]",
+          "url": "https://news.ycombinator.com/item?id=50903202"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Jwv5ImyMZUQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "pNjC7cykORc",
+      "title": "GTA VI Is Unnecessarily Frustrating",
+      "channel": "Kaida",
+      "channel_id": "UCM072JxTHa_FHyBijnB9iSw",
+      "published_at": "2026-12-14T21:00:09Z",
+      "duration_seconds": 2609,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 14626,
+      "like_count": 576,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797336288,
+      "last": 1797336288,
+      "quotes": [
+        {
+          "author": "PorciiVorbesc",
+          "text": "GTA VI Is Unnecessarily Frustrating [video]",
+          "url": "https://news.ycombinator.com/item?id=50903770"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/pNjC7cykORc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "JmggWKuP3Gw",
+      "title": "Inside The smARTvalve: A Revolution in Organ Building",
+      "channel": "Decap Organs",
+      "channel_id": "UCYgmTjSRNLB0csKXXciz4xg",
+      "published_at": "2026-12-12T19:16:55Z",
+      "duration_seconds": 2005,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 30967,
+      "like_count": 796,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797349329,
+      "last": 1797349329,
+      "quotes": [
+        {
+          "author": "fanf2",
+          "text": "The smARTvalve: a revolution in pipe organ building",
+          "url": "https://news.ycombinator.com/item?id=50906295"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/JmggWKuP3Gw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "dlEeqQTp4wk",
+      "title": "9. Early days of debugging and testing",
+      "channel": "Tomas Petricek",
+      "channel_id": "UCz_Q417gUCG97pvaXp0H7gg",
+      "published_at": "2026-12-15T22:17:11Z",
+      "duration_seconds": 3074,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 8,
+      "like_count": 0,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797376278,
+      "last": 1797376278,
+      "quotes": [
+        {
+          "author": "matt_d",
+          "text": "Early days of debugging and testing: from the 1940s to the present [video]",
+          "url": "https://news.ycombinator.com/item?id=50912200"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/dlEeqQTp4wk/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
