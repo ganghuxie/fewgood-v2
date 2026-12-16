@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-15T23:36:55Z",
+  "generated_at": "2026-12-16T23:31:30Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
   "channels_ok": 30,
   "channels_failed": [],
-  "dropped_short": 21,
+  "dropped_short": 18,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 9,
+  "dropped_content_type": 8,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
   "final_count": 136,
   "topics": {
     "business-investing": [
       "Y75duRIVflM",
+      "x30_deipx-w",
       "IFJK6zQ_ouc",
       "82bDdAJ_UnI",
-      "HogW-SBsYE4",
       "S9InNdQhFwc",
       "7mD_ZMv9TZQ",
+      "HogW-SBsYE4",
       "bR2sb-QinFg",
       "s74HmD5gonE",
-      "UWvObtGg6Rk",
       "3u-mP3C26mg",
       "7MYXy0ROFM8",
+      "UWvObtGg6Rk",
       "6ZrgRjdJs3o",
       "g6mOO3D9Mkc",
-      "qV-JDd4V41k",
       "h3ajVyC5vJc",
       "bUG55deqDXE",
+      "qV-JDd4V41k",
       "mzkdUnCThjc",
       "fqZ9olqIEwM",
-      "PptRrzYY61w",
       "E7pl0tqzIUQ",
       "T-oXyXwD6sE",
+      "PptRrzYY61w",
       "0ZCVKL_PDsg",
       "CIFWlxQrl88",
-      "P8CVqDKeOKk",
       "TdKK1f21xvA",
       "ajH6YVhdOZU",
+      "P8CVqDKeOKk",
       "CqApXh80HVo",
       "6TW3BTOsS3U",
-      "e2zjpCqTmyo",
       "iOyFja87uyw"
     ],
     "comedy-talk": [
-      "5n_g6FCsNRI",
-      "xCRSZk58jZ0",
       "9Hl5PPdIfAo",
+      "xCRSZk58jZ0",
       "7RfUyaoSEks",
+      "BQrEQHKotQ4",
       "_lwfeiTxKiM",
-      "hhjW4PhSxOk"
+      "5n_g6FCsNRI"
     ],
     "how-things-work": [
       "WH4E2UaiTiQ",
@@ -75,12 +75,12 @@
       "xod_mCN-K38",
       "I1rlK3BKmyA",
       "3YvwqMDDb3k",
-      "sdORrH7d2ug",
-      "_qpdUNMt2yg",
+      "0V-4lQYNugA",
+      "rCM6dvK2Hjg",
       "_KWdCqpXB7A",
       "Ku_ockR2t44",
-      "0V-4lQYNugA",
-      "y1KipwEoRBA",
+      "NBXu6Z9Fw_M",
+      "_qpdUNMt2yg",
       "KnUFH5GX_fI"
     ],
     "maker": [
@@ -115,19 +115,19 @@
     "nature-wild": [
       "gPcONI3FNIU",
       "bObwpL68f-M",
-      "_X3i1bxm9yU",
+      "ro_9CKmnkM8",
       "a3HCRS1vsNU",
       "A1xI2dPoXTs",
       "dEO8dJa5Nfo",
-      "ro_9CKmnkM8",
+      "MPqcJIzLN9c",
       "lLTVjVoLnV4",
-      "bVbdM9yjj2Q",
+      "Ug5j2HRdo90",
       "c9XpGXEA-bI",
       "47sPJSEgk8I",
-      "Ug5j2HRdo90",
+      "nupRKzorHsI",
       "tRkuVSfhvGo",
       "MGWxPFAm8ig",
-      "A4ucnFSjDrU",
+      "bVbdM9yjj2Q",
       "d2gCv6PNffk",
       "5xdZNHf5T2k",
       "aHuLeiTBR_U"
@@ -163,27 +163,6 @@
     ]
   },
   "videos": [
-    {
-      "id": "5n_g6FCsNRI",
-      "title": "A Fan Thinks This \"Star Wars\" Character Sounds Like Conan | Conan O'Brien Needs A Friend",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-09T13:00:21Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 1042,
-      "view_count": 598624,
-      "like_count": 6321,
-      "comment_count": 516,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Conan reacts to a \"Star Wars\" character that sounds like his impression of a \"Star Wars\" character.\n\nWatch the full episode: https://youtu.be/m3ezi7ZnT_0\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on Twitter https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on Twitter https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
-      "myspace_topics": [
-        "comedy-talk"
-      ],
-      "local_thumb": "/media/thumbs/5n_g6FCsNRI.jpg"
-    },
     {
       "id": "Y75duRIVflM",
       "title": "What Happens If AI Breaks the Math Behind Bitcoin?",
@@ -353,6 +332,27 @@
       "local_thumb": "/media/thumbs/A2jVyZbmw7A.jpg"
     },
     {
+      "id": "x30_deipx-w",
+      "title": "The Wells Fargo Banking Scandal",
+      "channel": "ColdFusion",
+      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "published_at": "2026-12-16T16:16:22Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1166,
+      "view_count": 221365,
+      "like_count": 4175,
+      "comment_count": 360,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
+      "description": "Try Mammouth now at http://mammouth.ai \nThe Wells Fargo scandal is one of the biggest frauds in history. Creating millions of fake customer accounts to charge clients fictitious fees. This year, the Fed closed their case against the bank but did the punishment work? In this episode we find out. \n\n\nColdFusion Music: \n\nhttps://www.youtube.com/@coldfusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/x30_deipx-w.jpg"
+    },
+    {
       "id": "gPcONI3FNIU",
       "title": "We Filmed One Bee’s Entire Life From Start to Finish (Part 2)",
       "channel": "National Geographic",
@@ -458,26 +458,6 @@
       "local_thumb": "/media/thumbs/A1xI2dPoXTs.jpg"
     },
     {
-      "id": "bVbdM9yjj2Q",
-      "title": "What's Happening To Blue Whale Songs? | Ocean Unknown | National Geographic",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-09T14:00:37Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1572,
-      "view_count": 77513,
-      "like_count": 951,
-      "comment_count": 68,
-      "has_captions": false,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Presented by the @ROLEX and National Geographic Perpetual Planet Ocean Expeditions.\n\nDr. Shireen Rahimi joins whale and krill researchers Dr. Leigh Torres, Dr. Kim Bernard, and Dr. Dawn Barlow on their research vessel off the shores of New Zealand in search of an elusive resident blue whale pod. As they listen to whale songs, collect skin samples, and analyze krill, Shireen learns how the behavior of these unique cetaceans may be changing with warming waters—and she races against the clock for the extremely rare chance to swim with the largest animal on the planet.\n\nRolex and the National Geographic Society are partnering on select science-based expeditions to explore, study, and document change in the planet’s unique regions. #PerpetualPlanet.\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #whale #bluewhales #oceanography #science #wildlife #OceanUnknown\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nChapters\n00:00 - Prepping for New Zealand\n04:05 - Searching for Blue Whales\n06:13 - How do scientists study blue whales?\n07:36 - “Talking” to krill\n09:50 - Recording whale songs\n15:15 - Filming whales underwater\n23:44 - Are New Zealand whales going silent?\n\nWhat's Happening To Blue Whale Songs? | Ocean Unknown | National Geographic\nhttps://youtu.be/bVbdM9yjj2Q",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
       "id": "Ug5j2HRdo90",
       "title": "What Archaeology Revealed About King Herod, the Red Sea & Christ's Tomb | MEGA Episode | Nat Geo",
       "channel": "National Geographic",
@@ -519,6 +499,27 @@
       "local_thumb": "/media/thumbs/7RfUyaoSEks.jpg"
     },
     {
+      "id": "BQrEQHKotQ4",
+      "title": "Sona Shares Her Hair Care Routine | Conan O'Brien Needs A Friend",
+      "channel": "Team Coco",
+      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
+      "published_at": "2026-12-16T15:00:17Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 655,
+      "view_count": 36057,
+      "like_count": 556,
+      "comment_count": 59,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
+      "description": "Sona shouts out her favorite haircare products in hopes of getting some freebies and Conan explains why he may be having a growth spurt. \n\nWatch the full episode: https://youtu.be/lBDylYtg8ck\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, The Three Questions with Andy Richter, and Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes).  \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
+      "myspace_topics": [
+        "comedy-talk"
+      ],
+      "local_thumb": "/media/thumbs/BQrEQHKotQ4.jpg"
+    },
+    {
       "id": "_lwfeiTxKiM",
       "title": "Can Avengers: Doomsday Top Marvel's Best? | Bley's Arcade",
       "channel": "Team Coco",
@@ -540,25 +541,24 @@
       "local_thumb": "/media/thumbs/_lwfeiTxKiM.jpg"
     },
     {
-      "id": "_X3i1bxm9yU",
-      "title": "Indonesia’s Bali: Wild Blue Paradise | Free Documentary Nature",
-      "channel": "Free Documentary - Nature",
-      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
-      "published_at": "2026-12-09T12:59:52Z",
+      "id": "nupRKzorHsI",
+      "title": "Diving a Pristine Patagonia Kelp Forest Near Antarctica | Ocean Unknown | National Geographic",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-16T14:00:07Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 3041,
-      "view_count": 21103,
-      "like_count": 263,
-      "comment_count": 25,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Indonesia’s Bali: Wild Blue Paradise | Free Documentary Nature\nBali: Indonesia’s Untamed Blue | Free Documentary Nature\nBali: Indonesia’s Island Paradise | Free Documentary Nature\n\nSee a side of Bali that most visitors never experience. Swim alongside giant sunfish, manta rays and eagle rays, explore shipwrecks transformed into thriving reefs and meet tiny, brilliantly colored creatures hidden among the corals of this famous island paradise.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife #indonesia #bali \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
+      "duration_seconds": 1630,
+      "view_count": 33197,
+      "like_count": 395,
+      "comment_count": 15,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
+      "description": "Presented by the @ROLEX and National Geographic Perpetual Planet Ocean Expeditions.\n\nTo investigate rumors of fish getting high at the bottom of the ocean in Antarctica, Dr. Shireen Rahimi meets up with marine biologists Dr. Manuel Novillo and Dr. Cristian Lagger in Patagonia. She faces her fear of cold-water diving as they document and explore Argentina’s lush kelp forests—pristine protected areas that are bursting with marine life, but, at first glance, hardly any fish. Along the way, the team examines a trove of images captured by their ROV deep in the Antarctic ocean. Sin miedo al exito!\n\nRolex and the National Geographic Society are partnering on select science-based expeditions to explore, study, and document change in the planet’s unique regions. #PerpetualPlanet.\n\nWatch Episode 1 \"What's Happening To Blue Whale Songs?\": https://youtu.be/bVbdM9yjj2Q\n\nOcean Unknown | S1 E2 \n\nChapters:\n00:00 - Kelp forest at the end of the world\n01:02 - Testing the dry suit\n04:28 - Nat Geo crew in Patagonia\n07:30 - Sailing to the bottom of Earth\n10:23 - Mother Nature shows she’s in charge\n13:13 - Fish getting high in Antarctica?\n16:07 - Filming the kelp forest\n20:30 - Dangers of exploring\n22:13 - Incredible kelp forest footage\n23:30 - Where are all the fish?\n25:55 - Up next!\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #OceanUnknown #patagonia #argentina #marinescience #marinelife #kelpforest \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nWhy Are Fish Getting High at the Bottom of the Ocean? | Ocean Unknown\nhttps://youtu.be/nupRKzorHsI",
       "myspace_topics": [
         "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/_X3i1bxm9yU.jpg"
+      ]
     },
     {
       "id": "dEO8dJa5Nfo",
@@ -643,6 +643,27 @@
         "comedy-talk"
       ],
       "local_thumb": "/media/thumbs/xCRSZk58jZ0.jpg"
+    },
+    {
+      "id": "MPqcJIzLN9c",
+      "title": "Triton Bay: The Last Wild Paradise | Free Documentary Nature",
+      "channel": "Free Documentary - Nature",
+      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
+      "published_at": "2026-12-16T12:59:56Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 3070,
+      "view_count": 5788,
+      "like_count": 89,
+      "comment_count": 4,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
+      "description": "Triton Bay: Home of the Whale Sharks | Free Documentary Nature\nTriton Bay: The Last Wild Paradise | Free Documentary Nature\nWest Papua’s Triton Bay: Giants of the Reef | Free Documentary Nature\n\nDive into the remote waters of Triton Bay, West Papua, where enormous whale sharks gather above some of the richest soft coral reefs in the Coral Triangle. Meet dolphins, bamboo sharks, zebra sharks and bizarre frogfish while exploring a place so wild and untouched that divers call it one of the last best places on Earth.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife #westpapua \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/MPqcJIzLN9c.jpg"
     },
     {
       "id": "s74HmD5gonE",
@@ -1181,31 +1202,6 @@
       ]
     },
     {
-      "id": "sdORrH7d2ug",
-      "title": "The chances of being surprised by a giant are low, but not zero.",
-      "channel": "Tom Scott",
-      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
-      "published_at": "2026-11-16T16:00:24+00:00",
-      "description": "Carrying English processional giants is more difficult (and more painful) than I thought. | 🔐 AD: Keep your personal data safe with Incogni: https://incogni.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler\n\nOnline Editor\nJamie MacLeod\n\nAssistant Editor\nAlex “J’Rassic” Bate\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1329,
-      "view_count": 854478,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/sdORrH7d2ug/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/WxHs0Jf1Jp_4ZU84wxnRL0owNHkzaLUEiD-GIfgCrVjZ0JhgriPTdPfGrkf-U7zwIs5zQl9ccg=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "local_thumb": "/media/thumbs/sdORrH7d2ug.jpg"
-    },
-    {
       "id": "LR0vKhL29_Q",
       "title": "The Awful Truth about AI",
       "channel": "Abroad in Japan",
@@ -1273,25 +1269,25 @@
       "local_thumb": "/media/thumbs/W0xK2jxiIx4.jpg"
     },
     {
-      "id": "A4ucnFSjDrU",
-      "title": "They Found A NEW Tomb From King Tut's Time In Egypt... What's Inside?",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-06T14:00:18Z",
-      "default_audio_language": "en",
+      "id": "5n_g6FCsNRI",
+      "title": "A Fan Thinks This \"Star Wars\" Character Sounds Like Conan | Conan O'Brien Needs A Friend",
+      "channel": "Team Coco",
+      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
+      "published_at": "2026-12-09T13:00:21Z",
+      "default_audio_language": "en-US",
       "default_language": "en",
-      "duration_seconds": 2658,
-      "view_count": 620881,
-      "like_count": 3717,
-      "comment_count": 152,
-      "has_captions": true,
-      "has_chapters": true,
+      "duration_seconds": 1042,
+      "view_count": 598624,
+      "like_count": 6321,
+      "comment_count": 516,
+      "has_captions": false,
+      "has_chapters": false,
       "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "What was King Tut's reign like? In this episode of Lost Treasures of Egypt, archaeologists in Egypt explore hidden tombs to investigate Tutankhamun’s dramatic religious reforms during his reign as pharoah. Buried coffins and a huge tomb give up their secrets as the team learns more about the boy king. \n\nLost Treasures of Egypt | S5 E10 \"Tutankhamun’s Secret Revolution\"\n\nChapters:\n00:00 Introduction: Tutankhamun’s Religious Revolution\n02:02 Searching for Tombs at Dra' Abu el-Naga\n04:05 Inside Tutankhamun’s Burial Chamber & The Golden Throne\n08:01 Akhenaten’s Rise & The Monotheistic Capital of Amarna\n15:50 Discovering Children’s Coffins & Rare Talatat Blocks\n23:16 Akhenaten’s Tomb & Tutankhamun’s Restoration Stela\n29:45 Karnak Temple: Restoring Amun & The Avenue of Sphinxes\n34:05 Inside the Dra' Abu el-Naga Tomb & The Festival of the Valley\n39:09 Reconstructing Amarna’s Lost Wall Reliefs\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #LostTreasuresOfEgypt #Tutankhamun #FullEpisode\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nTutankhamun’s Secret Revolution (Full Episode) | Lost Treasures of Egypt | National Geographic\nhttps://youtu.be/A4ucnFSjDrU",
+      "description": "Conan reacts to a \"Star Wars\" character that sounds like his impression of a \"Star Wars\" character.\n\nWatch the full episode: https://youtu.be/m3ezi7ZnT_0\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on Twitter https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on Twitter https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
       "myspace_topics": [
-        "nature-wild"
+        "comedy-talk"
       ],
-      "local_thumb": "/media/thumbs/A4ucnFSjDrU.jpg"
+      "local_thumb": "/media/thumbs/5n_g6FCsNRI.jpg"
     },
     {
       "id": "g-gIX8qD8Xc",
@@ -1452,6 +1448,26 @@
       ]
     },
     {
+      "id": "bVbdM9yjj2Q",
+      "title": "What's Happening To Blue Whale Songs? | Ocean Unknown | National Geographic",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-09T14:00:37Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1572,
+      "view_count": 77513,
+      "like_count": 951,
+      "comment_count": 68,
+      "has_captions": false,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "Presented by the @ROLEX and National Geographic Perpetual Planet Ocean Expeditions.\n\nDr. Shireen Rahimi joins whale and krill researchers Dr. Leigh Torres, Dr. Kim Bernard, and Dr. Dawn Barlow on their research vessel off the shores of New Zealand in search of an elusive resident blue whale pod. As they listen to whale songs, collect skin samples, and analyze krill, Shireen learns how the behavior of these unique cetaceans may be changing with warming waters—and she races against the clock for the extremely rare chance to swim with the largest animal on the planet.\n\nRolex and the National Geographic Society are partnering on select science-based expeditions to explore, study, and document change in the planet’s unique regions. #PerpetualPlanet.\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #whale #bluewhales #oceanography #science #wildlife #OceanUnknown\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nChapters\n00:00 - Prepping for New Zealand\n04:05 - Searching for Blue Whales\n06:13 - How do scientists study blue whales?\n07:36 - “Talking” to krill\n09:50 - Recording whale songs\n15:15 - Filming whales underwater\n23:44 - Are New Zealand whales going silent?\n\nWhat's Happening To Blue Whale Songs? | Ocean Unknown | National Geographic\nhttps://youtu.be/bVbdM9yjj2Q",
+      "myspace_topics": [
+        "nature-wild"
+      ]
+    },
+    {
       "id": "47sPJSEgk8I",
       "title": "Mexico Untamed: Life in Wilderness of Mexico | Free Documentary Nature",
       "channel": "Free Documentary - Nature",
@@ -1565,27 +1581,6 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/5xdZNHf5T2k.jpg"
-    },
-    {
-      "id": "hhjW4PhSxOk",
-      "title": "Zooey Deschanel | The Three Questions with Andy Richter",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-08T15:00:39Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 3276,
-      "view_count": 49196,
-      "like_count": 523,
-      "comment_count": 47,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Actress and musician Zooey Deschanel joins her \"Elf\" co-star Andy Richter to discuss the modern holiday classic, their surprising first interactions, choosing between \"New Girl\" and \"The Office,\" and much more.\n\n\"Elf Unwrapped: Behind the Scenes of a Modern Christmas Classic\" is available now, wherever you get your books! Want a signed copy? Order now @ https://www.podswag.com/collections/holiday-2026/products/signed-elf-unwrapped-andy-richters-oral-history-of-the-making-of-elf \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast https://teamcoco.com/podcasts/the-three-questions-with-andy-richter \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT THE THREE QUESTIONS WITH ANDY RICHTER\nHost Andy Richter asks the same three questions to each guest: Where do you come from? Where are you going? What have you learned? These three simple questions, when answered honestly and thoughtfully, are enough to provide a pretty complete picture of who a person is. The answers are what Andy always wants to know about people. This will not be a one-sided process, as Andy won’t shy away from getting personal himself.\n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n \nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
-      "myspace_topics": [
-        "comedy-talk"
-      ],
-      "local_thumb": "/media/thumbs/hhjW4PhSxOk.jpg"
     },
     {
       "id": "aHuLeiTBR_U",
@@ -2372,6 +2367,26 @@
       "local_thumb": "/media/thumbs/0V-4lQYNugA.jpg"
     },
     {
+      "id": "NBXu6Z9Fw_M",
+      "title": "It's getting harder to balance the power grid. Here's why.",
+      "channel": "Tom Scott",
+      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
+      "published_at": "2026-11-02T16:05:24Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 981,
+      "view_count": 3690434,
+      "like_count": 45042,
+      "comment_count": 1884,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
+      "description": "The team at Britain's National Energy System Operator have a job that's quite different to just a few years ago. | ▶️ Watch the next episode right now on Nebula: https://nebula.tv/videos/tomscott-why-you-cant-touch-stonehenge  | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nBethan Leadley\n\nOnline Editor\nJamie MacLeod\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "3YvwqMDDb3k",
       "title": "Why Roads Get Washboards",
       "channel": "Practical Engineering",
@@ -2848,26 +2863,6 @@
       ]
     },
     {
-      "id": "e2zjpCqTmyo",
-      "title": "The AI Industry is a Complete Mess",
-      "channel": "ColdFusion",
-      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "published_at": "2026-10-01T18:23:02Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1284,
-      "view_count": 1597637,
-      "like_count": 30373,
-      "comment_count": 3171,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T23:28:55Z",
-      "description": "Get 22% off on PLAUD products by using code: COLDFUSION22.  \nWebsite: https://bit.ly/4yTHCg0\nAmazon: https://amzn.to/4h9qpcy\n\nThe capabilities of AI may be improving, but the AI industry is getting messier by the day. Anthropic and especially OpenAI find themselves in a unenviable position as they're agents are out hacking everything and everyone. In this episode we explore what happened, why and how to fix it.\n\nColdFusion Music: \n\nhttps://www.youtube.com/@ColdFusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
-      "myspace_topics": [
-        "business-investing"
-      ]
-    },
-    {
       "id": "6ZrgRjdJs3o",
       "title": "The Numbers Behind Anthropic",
       "channel": "The Plain Bagel",
@@ -3040,6 +3035,26 @@
       ]
     },
     {
+      "id": "rCM6dvK2Hjg",
+      "title": "NASA’s Next Monster Telescope",
+      "channel": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "published_at": "2026-08-29T14:30:26Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1311,
+      "view_count": 757773,
+      "like_count": 15392,
+      "comment_count": 692,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
+      "description": "Click this link https://boot.dev/?promo=REALENGINEER and use my code REALENGINEER to get 25% off your first payment for boot.dev\n\n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-insane-engineering-of-the-nancy-grace-roman-telescope\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\n\nSelect imagery/video supplied by Getty Images\n\n\nThank you to my patreon supporters: \nOliver Olsen\nGerard Maggiolino\nHayley\nBen\nJay Maglione\nVern Knowles\nFergus Lynch\nEric Lyness\nClaire\nHan C. Tran\nCasper Kroon\nSasha Reid\nNathan Baum\nJavier Soto\nCiarán\nEric S.\nJohn Monsees\nJohn C Monsees\nJonathan Mayhew\nGrant Grossbier\nAlfred Holzheu",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "_qpdUNMt2yg",
       "title": "Reading StarCloud’s Whitepaper So You Don’t Have To",
       "channel": "Real Engineering",
@@ -3104,26 +3119,6 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "business-investing"
-      ]
-    },
-    {
-      "id": "y1KipwEoRBA",
-      "title": "The Rise and Fall of the Concorde",
-      "channel": "Real Engineering",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-10-30T15:38:00Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2409,
-      "view_count": 747029,
-      "like_count": 14354,
-      "comment_count": 863,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
-      "description": "If you or someone you know experienced serious mental health struggles as a result of social media use, you may be entitled to a potential recovery of over $1,000. Visit https://morganmorganpa.sjv.io/c/7273707/4089046/23429?sharedid=real-engineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
-      "myspace_topics": [
-        "how-things-work"
       ]
     },
     {
@@ -3484,5 +3479,5 @@
   ],
   "dropped_missing": 0,
   "dropped_not_processed": 1,
-  "dropped_region_restricted": 4
+  "dropped_region_restricted": 3
 }

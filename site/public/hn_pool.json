@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T23:37:30Z",
+  "generated_at": "2026-12-16T23:32:03Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 812,
+  "count": 828,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -29626,6 +29626,454 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/dlEeqQTp4wk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "XWlz2zfBL7E",
+      "title": "I Built a Homemade Fighter Jet Engine From Scratch (IT ACTUALLY WORKS)",
+      "channel": "Skill Make",
+      "channel_id": "UCM3zPfLOhjljJrWre_TuPcg",
+      "published_at": "2026-08-13T10:52:21Z",
+      "duration_seconds": 953,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2931312,
+      "like_count": 41059,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1796935895,
+      "last": 1796935895,
+      "quotes": [
+        {
+          "author": "jasobake",
+          "text": "Ehh, was expecting it to be this video where a guy actually builds a jet engine from scratch https://www.youtube.com/watch?v=XWlz2zfBL7E",
+          "url": "https://news.ycombinator.com/item?id=50844242"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/XWlz2zfBL7E/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Ivj2eJeC2wM",
+      "title": "Loading World Games from cassette and playing it on my C64",
+      "channel": "Micke Kring",
+      "channel_id": "UCCyjVSEo3xnkgVXhwrvpoaQ",
+      "published_at": "2019-05-21T14:22:59Z",
+      "duration_seconds": 563,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 430630,
+      "like_count": 3564,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797066910,
+      "last": 1797066910,
+      "quotes": [
+        {
+          "author": "tezza",
+          "text": "Real games should take 4m:43s to load the intro screen and over 8 minutes elapsed to commence the game. https://www.youtube.com/watch?v=Ivj2eJeC2wM (C64 Tape loading timer)",
+          "url": "https://news.ycombinator.com/item?id=50863982"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Ivj2eJeC2wM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "2EAzH34gC2w",
+      "title": "Apple concept Video - Project 2000 - 1988 Apple Computers",
+      "channel": "Original YouTube Creator",
+      "channel_id": "UCM4byjF1FsxFPcx4Lwv5Pig",
+      "published_at": "2014-09-20T02:33:35Z",
+      "duration_seconds": 586,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 532,
+      "like_count": 4,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797288712,
+      "last": 1797288712,
+      "quotes": [
+        {
+          "author": "interloxia",
+          "text": "There are at least a few more from this era. Apple concept Video - Project 2000 - 1988 Apple Computers 7:35. Engine design proposal. \"Link the noise regulations to the nozzle dimensions\" would be a neat demo of the modern tools. A bit more than change the colors and click send. https://www.youtube.com/watch?v=2EAzH34gC2w There are a few more in the playlist.",
+          "url": "https://news.ycombinator.com/item?id=50898414"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/2EAzH34gC2w/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "_qD_Hz17pf0",
+      "title": "1.2 Billion Young People, 400 Million Jobs | World Bank Chief Warns Of A Global Jobs Crisis",
+      "channel": "The Financial Express",
+      "channel_id": "UCmk6ZFMy1CT80orXca4tKew",
+      "published_at": "2026-12-06T02:00:02Z",
+      "duration_seconds": 585,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1087582,
+      "like_count": 4170,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797307634,
+      "last": 1797307634,
+      "quotes": [
+        {
+          "author": "thelastgallon",
+          "text": "Related, 1.2 Billion Young People, 400 Million Jobs | World Bank Chief Warns Of A Global Jobs Crisis: https://www.youtube.com/watch?v=_qD_Hz17pf0",
+          "url": "https://news.ycombinator.com/item?id=50900819"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/_qD_Hz17pf0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "5F-2Y1LPRek",
+      "title": "Fil-C: Garbage In, Memory Safety Out! - Filip Pizlo | SSW 2026",
+      "channel": "Software Should Work",
+      "channel_id": "UCMEeDOfBauUM6-gDQn4b4Ig",
+      "published_at": "2026-07-23T18:55:20Z",
+      "duration_seconds": 3109,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 40453,
+      "like_count": 1644,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797380627,
+      "last": 1797380627,
+      "quotes": [
+        {
+          "author": "kreelman",
+          "text": "I'd also note that it's possible to do APE/Cosmo with fil-c now. https://fil-c.org/peregrine fil-c is a variant of the C/C++ compiler that does much better with memory management. There is a very small time cost for this, but it removes a bunch of security issues that come with plain C. A very good \"Develoer Voices\" interview with the author of fil-c (Filip ",
+          "url": "https://news.ycombinator.com/item?id=50912926"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/5F-2Y1LPRek/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "gsA82bN92-U",
+      "title": "DConf '25 |  All in on DLang | Mike Shah",
+      "channel": "The D Language Foundation",
+      "channel_id": "UC5DNdmeE-_lS6VhCVydkVvQ",
+      "published_at": "2026-06-09T10:10:06Z",
+      "duration_seconds": 2462,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 995,
+      "like_count": 52,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797386566,
+      "last": 1797386566,
+      "quotes": [
+        {
+          "author": "teleforce",
+          "text": "All in on DLang [video]",
+          "url": "https://news.ycombinator.com/item?id=50913816"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/gsA82bN92-U/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "uwA-2XdKukk",
+      "title": "MoonWood: World's Healthiest, Safest, and most Sustainable Solid wood building system,Thoma Holz100.",
+      "channel": "Holz100 Canada",
+      "channel_id": "UCbzD8uAiAsyX0jGzhUNSRXg",
+      "published_at": "2018-11-22T17:31:28Z",
+      "duration_seconds": 3001,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 9522,
+      "like_count": 161,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797389483,
+      "last": 1797389483,
+      "quotes": [
+        {
+          "author": "ben-greenspring",
+          "text": "They talk about “Moonwood” harvested at a certain lunar cycle in winter. Used for the world’s best violins, Caesar’s ships, and other neat uses in history. Very interesting documentary shared in the building biology community. Hard to believe the claims, but seems well tested from what I can dig up. Maybe the wood is different? I’m looking forward to running",
+          "url": "https://news.ycombinator.com/item?id=50914190"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/uwA-2XdKukk/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Yo1Pk2iLG78",
+      "title": "I built a laser that finds incoming asteroids",
+      "channel": "Rootkid",
+      "channel_id": "UCcEJ4pFtySbU-vJeOWNs7tA",
+      "published_at": "2026-12-10T23:05:58Z",
+      "duration_seconds": 766,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 107466,
+      "like_count": 3510,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797396045,
+      "last": 1797396045,
+      "quotes": [
+        {
+          "author": "guiambros",
+          "text": "I built a laser that finds incoming asteroids [video]",
+          "url": "https://news.ycombinator.com/item?id=50914954"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Yo1Pk2iLG78/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "LWJzirlCv8I",
+      "title": "Fibonacci slop is out of control",
+      "channel": "Tibees",
+      "channel_id": "UC52kszkc08-acFOuogFl5jw",
+      "published_at": "2026-03-18T09:35:38Z",
+      "duration_seconds": 1998,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 349549,
+      "like_count": 17677,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797420125,
+      "last": 1797420125,
+      "quotes": [
+        {
+          "author": "raphlinus",
+          "text": "Tibees had a great video[1] a few months ago that covers quite similar ground. It's more focused on the Fibonacci numbers than the golden ratio itself, but of course the two are quite closely related. From the title (and the fact it's YouTube) I thought it was going to be more of a rant, but it actually goes into considerable depth on Fibonacci and how the s",
+          "url": "https://news.ycombinator.com/item?id=50917951"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/LWJzirlCv8I/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "4r9zmSYNKXo",
+      "title": "No, Animals Do Not “Keep Evolving Into Crabs”",
+      "channel": "Biblaridion",
+      "channel_id": "UCMjTcpv56G_W0FRIdPHBn4A",
+      "published_at": "2026-09-19T16:00:23Z",
+      "duration_seconds": 933,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 547176,
+      "like_count": 11245,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797433816,
+      "last": 1797433816,
+      "quotes": [
+        {
+          "author": "Yizahi",
+          "text": "No, animals do not “Keep Evolving Into Crabs” https://www.youtube.com/watch?v=4r9zmSYNKXo",
+          "url": "https://news.ycombinator.com/item?id=50920797"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/4r9zmSYNKXo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "q6ytRHaTEXI",
+      "title": "Designing Silicon From Scratch",
+      "channel": "Breaking Taps",
+      "channel_id": "UC06HVrkOL33D5lLnCPjr6NQ",
+      "published_at": "2026-09-20T13:00:05Z",
+      "duration_seconds": 1989,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 554537,
+      "like_count": 12528,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797434995,
+      "last": 1797434995,
+      "quotes": [
+        {
+          "author": "zyxzevn",
+          "text": "With TTA you can move between specialized registers. So you get just the MOV instruction. The most simple instruction. To perform all kinds of operations the registers work as ports, which start the systems behind the ports. Move R1, ProgramCounter performs a jump. And Move [programCounter], R1 moves a constant (=next instruction) to R1. For performance, the",
+          "url": "https://news.ycombinator.com/item?id=50921070"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/q6ytRHaTEXI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "AXcKTIbpf48",
+      "title": "Studying an Ancient Language with an Ancient Text Editor",
+      "channel": "spudlyo",
+      "channel_id": "UCcCeYbIBGQPB1G12psAPMKw",
+      "published_at": "2026-12-12T21:52:23Z",
+      "duration_seconds": 1257,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 2805,
+      "like_count": 51,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797443745,
+      "last": 1797443745,
+      "quotes": [
+        {
+          "author": "spudlyo",
+          "text": "Yup, my project makes extensive use of UD. I use UD for my linguistic taxonomy, like what to label the parts of speech, how to format morphological features, and also how to model syntatic relations. I pull all the English descriptions for these things from the official UD documentation. Another thing my system tries to do is to figure out the relevant valen",
+          "url": "https://news.ycombinator.com/item?id=50923191"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/AXcKTIbpf48/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "-GCkYYJ2isA",
+      "title": "Kenshi REMASTERED is here and it's AMAZING!",
+      "channel": "Hero In His Head",
+      "channel_id": "UCYe3MZDpmwcd5EO8A_qbJYQ",
+      "published_at": "2026-12-15T13:59:26Z",
+      "duration_seconds": 1083,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 102226,
+      "like_count": 3188,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797444335,
+      "last": 1797444335,
+      "quotes": [
+        {
+          "author": "mosiuerbarso",
+          "text": "More details and footage: https://www.youtube.com/watch?v=-GCkYYJ2isA The above video was in my Youtube feed this morning and it was how i found out about this project. I've recently picked up this game again and have been watching tutorials etc hence the appearance of the above vid in my feed. Anyway this new engine looks astounding for any fans of this cra",
+          "url": "https://news.ycombinator.com/item?id=50923351"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/-GCkYYJ2isA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "q-7bNLHl3Ok",
+      "title": "Why Toronto stopped building condos | About That",
+      "channel": "CBC News",
+      "channel_id": "UCuFFtHWoLl5fauMMD5Ww2jA",
+      "published_at": "2026-12-12T00:27:17Z",
+      "duration_seconds": 704,
+      "default_audio_language": "en-CA",
+      "default_language": "en",
+      "view_count": 1300042,
+      "like_count": 5631,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797445320,
+      "last": 1797445320,
+      "quotes": [
+        {
+          "author": "neom",
+          "text": "Unrelated to the topic at hand here, so please forgive me. Andrew Chang did a very interesting \"About That\" on the Toronto condo market recent, I learned a lot: https://www.youtube.com/watch?v=q-7bNLHl3Ok",
+          "url": "https://news.ycombinator.com/item?id=50923602"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/q-7bNLHl3Ok/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "d8DsDKyLv1Y",
+      "title": "If Light Has No Mass, Why Does Gravity Bend It | Quantum Explanation",
+      "channel": "Ben Ward Explains",
+      "channel_id": "UC_tpr3LZtot8GTjAC1DybNQ",
+      "published_at": "2026-12-16T17:02:12Z",
+      "duration_seconds": 2791,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 132,
+      "like_count": 1,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797447695,
+      "last": 1797447695,
+      "quotes": [
+        {
+          "author": "bongofizzbuzz",
+          "text": "If Light Has No Mass, Why Does Gravity Bend It | Quantum Explanation https://youtu.be/d8DsDKyLv1Y This guy is churning out video after video using AI. But nowhere near quality of 3blue1brown.",
+          "url": "https://news.ycombinator.com/item?id=50924264"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/d8DsDKyLv1Y/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "LIFDTUnAqcY",
+      "title": "Dune II Decades Later - An LGR Retrospective",
+      "channel": "LGR",
+      "channel_id": "UCLx053rWZxCiYWsBETgdKrQ",
+      "published_at": "2026-12-14T16:01:12Z",
+      "duration_seconds": 1135,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 583677,
+      "like_count": 10693,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797451272,
+      "last": 1797451272,
+      "quotes": [
+        {
+          "author": "Synaesthesia",
+          "text": "Dune II 34 Years Later the Foundation of RTS (LGR) [video]",
+          "url": "https://news.ycombinator.com/item?id=50925200"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/LIFDTUnAqcY/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
