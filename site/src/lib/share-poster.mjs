@@ -11,7 +11,7 @@ const charUnits = ch => {
 };
 
 export function sanitizePosterFilename(id) {
-  const clean = String(id || '').trim().replace(/[^a-zA-Z0-9_-]/g, '');
+  const clean = String(id || '').trim().replace(/[^a-zA-Z0-9_-]/g, '').slice(0, 48);
   return `fewgood-${clean || 'share'}.png`;
 }
 
@@ -23,6 +23,9 @@ export function buildPosterModel({
   durationLabel = '',
   recommenders = 0,
   thumb = '',
+  thumbFallback = '',
+  coverMode = 'wide',
+  mastheadLabel = '深度长视频策展',
   url = '',
 } = {}) {
   const cleanTitle = String(title || '').trim() || 'fewgood. 精选长视频';
@@ -39,6 +42,9 @@ export function buildPosterModel({
     metaLine: [cleanChannel, cleanDuration].filter(Boolean).join(' · '),
     hnBadge: recCount > 0 ? `HN ${recCount} 人推荐` : '',
     thumb: String(thumb || '').trim(),
+    thumbFallback: String(thumbFallback || '').trim(),
+    coverMode: coverMode === 'square' ? 'square' : 'wide',
+    mastheadLabel: String(mastheadLabel || '深度长视频策展').trim(),
     url: String(url || '').trim(),
     brand: 'fewgood.',
     tagline: '只看值得花时间的好内容',

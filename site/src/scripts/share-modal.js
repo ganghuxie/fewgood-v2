@@ -1,5 +1,5 @@
 import { renderSVG } from 'uqr';
-import { shareIntents, shareUrlFor } from '../lib/share.mjs';
+import { shareIntents, shareUrlFor, shareUrlForPath } from '../lib/share.mjs';
 import { buildPosterModel, wrapPosterLines } from '../lib/share-poster.mjs';
 import { showPrompt } from './prompts.js';
 import { track } from './analytics.js';
@@ -26,8 +26,10 @@ let copyButton = null;
 let downloadButton = null;
 let scrollButton = null;
 let posterCoverBox = null;
+let posterCoverBg = null;
 let posterCoverImg = null;
 let posterMasthead = null;
+let posterMastheadLabel = null;
 let posterHn = null;
 let posterTitle = null;
 let posterBlurb = null;
@@ -237,9 +239,43 @@ function renderPosterCanvas(model, qrImg, coverImg) {
   ctx.clip();
 
   if (hasCover) {
-    ctx.fillStyle = '#e9e4d8';
-    ctx.fillRect(0, 0, width, topHeight);
-    drawCoverFitted(ctx, coverImg, 0, 0, width, topHeight);
+    if (model.coverMode === 'square') {
+      ctx.fillStyle = '#25231e';
+      ctx.fillRect(0, 0, width, topHeight);
+      ctx.save();
+      if ('filter' in ctx) ctx.filter = 'blur(18px) brightness(0.72)';
+      drawCoverFitted(ctx, coverImg, -18, -18, width + 36, topHeight + 36);
+      ctx.restore();
+      ctx.fillStyle = 'rgba(20, 19, 15, 0.22)';
+      ctx.fillRect(0, 0, width, topHeight);
+
+      const sqSize = Math.round(topHeight * 0.8);
+      const sqX = Math.round((width - sqSize) / 2);
+      const sqY = Math.round((topHeight - sqSize) / 2);
+      ctx.save();
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.32)';
+      ctx.shadowBlur = 18;
+      ctx.shadowOffsetY = 6;
+      roundRectPath(ctx, sqX, sqY, sqSize, sqSize, 12);
+      ctx.fillStyle = '#e9e4d8';
+      ctx.fill();
+      ctx.restore();
+
+      ctx.save();
+      roundRectPath(ctx, sqX, sqY, sqSize, sqSize, 12);
+      ctx.clip();
+      drawCoverFitted(ctx, coverImg, sqX, sqY, sqSize, sqSize);
+      ctx.restore();
+
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.22)';
+      ctx.lineWidth = 1;
+      roundRectPath(ctx, sqX + 0.5, sqY + 0.5, sqSize - 1, sqSize - 1, 12);
+      ctx.stroke();
+    } else {
+      ctx.fillStyle = '#e9e4d8';
+      ctx.fillRect(0, 0, width, topHeight);
+      drawCoverFitted(ctx, coverImg, 0, 0, width, topHeight);
+    }
   } else {
     ctx.fillStyle = '#f0ece2';
     ctx.fillRect(0, 0, width, topHeight);
@@ -252,7 +288,7 @@ function renderPosterCanvas(model, qrImg, coverImg) {
     ctx.fillStyle = '#6b665c';
     ctx.font = `500 12px ${POSTER_SANS}`;
     ctx.textAlign = 'right';
-    ctx.fillText('深度长视频策展', width - padX, topHeight / 2 + 1);
+    ctx.fillText(model.mastheadLabel || '深度长视频策展', width - padX, topHeight / 2 + 1);
     ctx.textAlign = 'left';
   }
 
@@ -376,6 +412,9 @@ async function exportPosterPng() {
     if (currentModel.thumb) {
       coverImg = await loadImage(currentModel.thumb, { crossOrigin: 'anonymous', timeoutMs: 2500 }).catch(() => null);
     }
+    if (!coverImg && currentModel.thumbFallback && currentModel.thumbFallback !== currentModel.thumb) {
+      coverImg = await loadImage(currentModel.thumbFallback, { crossOrigin: 'anonymous', timeoutMs: 2500 }).catch(() => null);
+    }
 
     let blob = null;
     if (coverImg) {
@@ -413,7 +452,7 @@ async function exportPosterPng() {
 
 function renderIcons() {
   icons.innerHTML = '';
-  shareIntents({ id: currentId, title: currentTitle }).forEach(intent => {
+  shareIntents({ id: currentId, title: currentTitle, url: currentUrl }).forEach(intent => {
     icons.append(iconLink(intent.key, intent.label, intent.href));
   });
 
@@ -458,18 +497,43 @@ function renderPosterPreview(model) {
     posterMeta.hidden = true;
   }
 
+  if (posterMastheadLabel) {
+    posterMastheadLabel.textContent = model.mastheadLabel || '深度长视频策展';
+  }
+
   const showMastheadFallback = () => {
+    posterCoverBox.classList.remove('is-square-cover');
     posterCoverBox.classList.add('is-fallback');
+    posterCoverBg.hidden = true;
+    posterCoverBg.removeAttribute('src');
     posterCoverImg.hidden = true;
     posterCoverImg.removeAttribute('src');
     posterMasthead.hidden = false;
   };
 
   if (model.thumb) {
+    const isSquare = model.coverMode === 'square';
+    let fallbackTried = false;
     posterCoverBox.classList.remove('is-fallback');
+    posterCoverBox.classList.toggle('is-square-cover', isSquare);
     posterMasthead.hidden = true;
     posterCoverImg.hidden = false;
-    posterCoverImg.onerror = showMastheadFallback;
+    if (isSquare) {
+      posterCoverBg.hidden = false;
+      posterCoverBg.src = model.thumb;
+    } else {
+      posterCoverBg.hidden = true;
+      posterCoverBg.removeAttribute('src');
+    }
+    posterCoverImg.onerror = () => {
+      if (!fallbackTried && model.thumbFallback && model.thumbFallback !== model.thumb) {
+        fallbackTried = true;
+        posterCoverImg.src = model.thumbFallback;
+        if (isSquare) posterCoverBg.src = model.thumbFallback;
+        return;
+      }
+      showMastheadFallback();
+    };
     posterCoverImg.src = model.thumb;
   } else {
     showMastheadFallback();
@@ -492,7 +556,10 @@ function trapFocus(event) {
 }
 
 function ensureModal() {
-  if (root) return root;
+  if (root) {
+    if (!root.isConnected) document.body.append(root);
+    return root;
+  }
   root = document.createElement('div');
   root.className = 'share-modal-root';
   root.setAttribute('data-share-modal-root', '');
@@ -508,6 +575,7 @@ function ensureModal() {
         <div class="share-poster-stage">
           <article class="share-poster-card" data-share-poster>
             <div class="share-poster-cover" data-poster-cover-box>
+              <img class="share-poster-cover-bg" data-poster-cover-bg referrerpolicy="no-referrer" alt="" aria-hidden="true" hidden>
               <img data-poster-cover-img referrerpolicy="no-referrer" alt="">
               <div class="share-poster-masthead" data-poster-masthead hidden>
                 <strong>fewgood.</strong>
@@ -552,8 +620,10 @@ function ensureModal() {
   downloadButton = root.querySelector('[data-share-download]');
   scrollButton = root.querySelector('[data-share-scroll]');
   posterCoverBox = root.querySelector('[data-poster-cover-box]');
+  posterCoverBg = root.querySelector('[data-poster-cover-bg]');
   posterCoverImg = root.querySelector('[data-poster-cover-img]');
   posterMasthead = root.querySelector('[data-poster-masthead]');
+  posterMastheadLabel = root.querySelector('[data-poster-masthead] span');
   posterHn = root.querySelector('[data-poster-hn]');
   posterTitle = root.querySelector('[data-poster-title]');
   posterBlurb = root.querySelector('[data-poster-blurb]');
@@ -588,7 +658,8 @@ function openModal(trigger) {
   ensureModal();
   lastFocus = trigger || document.activeElement;
   currentId = trigger?.dataset?.shareId || canonicalIdFromLocation();
-  currentUrl = shareUrlFor(currentId);
+  const explicitShareUrl = trigger?.dataset?.shareUrl || '';
+  currentUrl = explicitShareUrl ? shareUrlForPath(explicitShareUrl) : shareUrlFor(currentId);
   currentTitle = trigger?.dataset?.shareTitle || document.title.replace(/\s*·\s*fewgood\.?\s*$/i, '') || document.title;
 
   currentModel = buildPosterModel({
@@ -599,6 +670,9 @@ function openModal(trigger) {
     durationLabel: trigger?.dataset?.shareDuration || '',
     recommenders: Number(trigger?.dataset?.shareHn) || 0,
     thumb: trigger?.dataset?.shareThumb || '',
+    thumbFallback: trigger?.dataset?.shareThumbFallback || '',
+    coverMode: trigger?.dataset?.shareCoverMode || 'wide',
+    mastheadLabel: trigger?.dataset?.shareMasthead || '深度长视频策展',
     url: currentUrl,
   });
 

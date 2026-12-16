@@ -979,6 +979,34 @@
     object-fit: cover;
   }
   .share-poster-cover img[hidden] { display: none; }
+  .share-poster-cover.is-square-cover {
+    background: #25231e;
+  }
+  .share-poster-cover img.share-poster-cover-bg {
+    position: absolute;
+    inset: -18px;
+    width: calc(100% + 36px);
+    height: calc(100% + 36px);
+    object-fit: cover;
+    filter: blur(18px) brightness(0.72);
+    transform: scale(1.06);
+    pointer-events: none;
+  }
+  .share-poster-cover img.share-poster-cover-bg[hidden] { display: none; }
+  .share-poster-cover.is-square-cover img[data-poster-cover-img] {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    width: 45%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .32);
+    border: 1px solid rgba(255, 255, 255, .22);
+  }
   .share-poster-masthead {
     display: flex;
     align-items: center;

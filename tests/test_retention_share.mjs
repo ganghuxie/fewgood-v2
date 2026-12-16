@@ -11,6 +11,10 @@ import {
   sanitizePosterFilename,
   wrapPosterLines,
 } from '../site/src/lib/share-poster.mjs';
+import {
+  shareIntents,
+  shareUrlForPath,
+} from '../site/src/lib/share.mjs';
 
 const readText = rel => fs.readFileSync(new URL(rel, import.meta.url), 'utf8');
 
@@ -94,6 +98,46 @@ const wrapped = wrapPosterLines(
 );
 assert.equal(wrapped.length, 3);
 assert.ok(wrapped[2].endsWith('…'));
+
+const audioUrl = shareUrlForPath('/audio-podcast/zhang-xiao-jun/ep1/');
+assert.equal(audioUrl, 'https://fewgood.io/audio-podcast/zhang-xiao-jun/ep1/');
+const audioIntents = shareIntents({
+  id: 'audio-zhang-xiao-jun-ep1',
+  title: '测试单集',
+  url: audioUrl,
+});
+assert.ok(audioIntents.length >= 5);
+for (const intent of audioIntents) {
+  assert.ok(intent.href.includes(encodeURIComponent(audioUrl)), `${intent.key} missing encoded audio url`);
+}
+
+const longHashedId = `audio-zhang-xiao-jun-ep-${'a'.repeat(64)}`;
+const audioPoster = buildPosterModel({
+  id: longHashedId,
+  title: '160. 齐俊元第二次创业的 4 小时访谈',
+  blurb: '今天的嘉宾是连续创业者齐俊元。',
+  channel: '张小珺Jùn｜商业访谈录',
+  durationLabel: '4:31:47 · 长谈',
+  thumb: 'https://image.xyzcdn.net/FsvaQLquC8NJA0UzMuFAYKFUXfPe.png?imageView2/2/w/640',
+  thumbFallback: 'https://image.xyzcdn.net/FsvaQLquC8NJA0UzMuFAYKFUXfPe.png',
+  coverMode: 'square',
+  mastheadLabel: '精选音频播客',
+  url: audioUrl,
+});
+assert.equal(audioPoster.coverMode, 'square');
+assert.equal(audioPoster.mastheadLabel, '精选音频播客');
+assert.ok(audioPoster.filename.length <= 60, `filename too long: ${audioPoster.filename}`);
+assert.ok(audioPoster.filename.endsWith('.png'));
+
+const audioEpisodePage = readText('../site/src/components/AudioPodcastEpisodePage.astro');
+assert.ok(audioEpisodePage.includes('data-share'));
+assert.ok(audioEpisodePage.includes('data-share-url'));
+assert.ok(audioEpisodePage.includes("'data-share-cover-mode': 'square'"));
+assert.ok(audioEpisodePage.includes('initShareModal'));
+
+const audioLayout = readText('../site/src/components/AudioPodcastLayout.astro');
+assert.ok(audioLayout.includes('-webkit-line-clamp:3'));
+assert.ok(audioLayout.includes('.audio-share-button'));
 
 // 3. Source contracts across Layout, About, Detail, Share Modal, AuthMenu
 const layout = readText('../site/src/components/Layout.astro');
