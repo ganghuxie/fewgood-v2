@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T23:31:30Z",
+  "generated_at": "2026-12-17T23:34:00Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
   "channels_ok": 30,
   "channels_failed": [],
-  "dropped_short": 18,
+  "dropped_short": 19,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 8,
+  "dropped_content_type": 7,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
   "final_count": 136,
@@ -17,7 +17,7 @@
       "Y75duRIVflM",
       "x30_deipx-w",
       "IFJK6zQ_ouc",
-      "82bDdAJ_UnI",
+      "pxkCeRGgvqM",
       "S9InNdQhFwc",
       "7mD_ZMv9TZQ",
       "HogW-SBsYE4",
@@ -46,12 +46,11 @@
       "iOyFja87uyw"
     ],
     "comedy-talk": [
-      "9Hl5PPdIfAo",
-      "xCRSZk58jZ0",
       "7RfUyaoSEks",
+      "xCRSZk58jZ0",
+      "njeB4G4bi84",
       "BQrEQHKotQ4",
-      "_lwfeiTxKiM",
-      "5n_g6FCsNRI"
+      "_lwfeiTxKiM"
     ],
     "how-things-work": [
       "WH4E2UaiTiQ",
@@ -64,23 +63,23 @@
       "aa6YISbAJEA",
       "_wpj-7r_Exs",
       "0r6DrlY6Yqw",
-      "rj-G_gmFWtE",
+      "-17mPnFxi30",
       "tE0sz0p2DiY",
       "N_6k_jd5pnA",
       "6B96xetwrqI",
       "KtQ9nt2ZeGM",
-      "-17mPnFxi30",
+      "3YvwqMDDb3k",
       "of60wacXiTQ",
       "TfhL5kBiQVI",
       "xod_mCN-K38",
       "I1rlK3BKmyA",
-      "3YvwqMDDb3k",
+      "Ku_ockR2t44",
       "0V-4lQYNugA",
       "rCM6dvK2Hjg",
       "_KWdCqpXB7A",
-      "Ku_ockR2t44",
+      "5_B1Mq02wcI",
       "NBXu6Z9Fw_M",
-      "_qpdUNMt2yg",
+      "y1KipwEoRBA",
       "KnUFH5GX_fI"
     ],
     "maker": [
@@ -114,22 +113,23 @@
     ],
     "nature-wild": [
       "gPcONI3FNIU",
-      "bObwpL68f-M",
+      "dEO8dJa5Nfo",
       "ro_9CKmnkM8",
       "a3HCRS1vsNU",
       "A1xI2dPoXTs",
-      "dEO8dJa5Nfo",
+      "c9XpGXEA-bI",
       "MPqcJIzLN9c",
       "lLTVjVoLnV4",
       "Ug5j2HRdo90",
-      "c9XpGXEA-bI",
+      "bObwpL68f-M",
       "47sPJSEgk8I",
-      "nupRKzorHsI",
+      "4pHL1gKEbjU",
       "tRkuVSfhvGo",
       "MGWxPFAm8ig",
-      "bVbdM9yjj2Q",
+      "nupRKzorHsI",
       "d2gCv6PNffk",
       "5xdZNHf5T2k",
+      "lG5kQlk9AuI",
       "aHuLeiTBR_U"
     ],
     "wanderlust": [
@@ -246,27 +246,6 @@
         "wanderlust"
       ],
       "local_thumb": "/media/thumbs/uR9z5Ph3LRc.jpg"
-    },
-    {
-      "id": "9Hl5PPdIfAo",
-      "title": "A Very Merry White Elephant With Conan & The Chill Chums | Conan O'Brien Needs A Friend",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-10T16:00:24Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 2147,
-      "view_count": 363028,
-      "like_count": 7288,
-      "comment_count": 808,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Conan and the Chums enjoy festive holiday cocktails paired with a heated white elephant gift exchange.\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on Twitter https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on Twitter https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
-      "myspace_topics": [
-        "comedy-talk"
-      ],
-      "local_thumb": "/media/thumbs/9Hl5PPdIfAo.jpg"
     },
     {
       "id": "vDwLVl_A_Sk",
@@ -395,48 +374,6 @@
       "local_thumb": "/media/thumbs/IFJK6zQ_ouc.jpg"
     },
     {
-      "id": "82bDdAJ_UnI",
-      "title": "The Soviet UNIX Connected a Dying Country",
-      "channel": "Asianometry",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "published_at": "2026-12-10T23:00:06Z",
-      "default_audio_language": "en",
-      "default_language": "en-US",
-      "duration_seconds": 1342,
-      "view_count": 149249,
-      "like_count": 2681,
-      "comment_count": 204,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/82bDdAJ_UnI.jpg"
-    },
-    {
-      "id": "bObwpL68f-M",
-      "title": "Nature's Most Spectacular Moments in 4K | BBC Earth",
-      "channel": "BBC Earth",
-      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
-      "published_at": "2026-12-10T17:53:05Z",
-      "default_audio_language": "en-GB",
-      "default_language": "en-GB",
-      "duration_seconds": 7231,
-      "view_count": 133848,
-      "like_count": 800,
-      "comment_count": 76,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "When a meerkat sentry spots a ‘fake’ intruder, the mob must unite to ward off the threat. Meanwhile, a cuttlefish uses a clever trick to hypnotise crabs by changing their skin colour.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/bObwpL68f-M.jpg"
-    },
-    {
       "id": "A1xI2dPoXTs",
       "title": "Dismantling Drug Smuggling Networks | To Catch A Smuggler MEGA Episode",
       "channel": "National Geographic",
@@ -497,6 +434,47 @@
         "comedy-talk"
       ],
       "local_thumb": "/media/thumbs/7RfUyaoSEks.jpg"
+    },
+    {
+      "id": "4pHL1gKEbjU",
+      "title": "Can Will Smith Survive 24 Hours In The Desert? | National Geographic",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-17T14:00:30Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2122,
+      "view_count": 42422,
+      "like_count": 502,
+      "comment_count": 118,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-17T23:33:49Z",
+      "description": "In the Kalahari Desert, Will meets the San people and joins a hunt to learn their survival secrets — only to realize he’s unsuited for the adventure.\n\nPole to Pole with Will Smith | S1 E6\n\nWatch all our \"Pole to Pole with Will Smith\" episodes here: https://www.youtube.com/show/VLPLLNmQbZgv1lA?sbp=QAE%3D\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #PoletoPole #WillSmith #survival #desert #desertlife \n\nAbout National Geographic:\nNational Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nWill Smith Explores the Kalahari Desert (Full Episode) | Pole to Pole | National Geographic\nhttps://youtu.be/4pHL1gKEbjU",
+      "myspace_topics": [
+        "nature-wild"
+      ]
+    },
+    {
+      "id": "njeB4G4bi84",
+      "title": "A Fan Wants To Give Conan A Drag Makeover | Conan O'Brien Needs A Fan",
+      "channel": "Team Coco",
+      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
+      "published_at": "2026-12-17T15:00:21Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 1121,
+      "view_count": 39918,
+      "like_count": 819,
+      "comment_count": 126,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-17T23:33:49Z",
+      "description": "Conan chats with Chochi from Costa Rica about ballroom culture and resolving drama between houses.\n\nWanna get a chance to talk to Conan? Submit here: teamcoco.com/apply\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast  https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FAN\nConan O’Brien has searched for friends far and wide across the star studded world of celebrities - and now, Conan is taking that same search to the people he loves most: His fans! Conan O’Brien Needs A Fan features Conan, Sona Movsesian, and Matt Gourley taking questions directly from fans each week. No topic is off limits, as Conan dives deep with different listeners from across the country and the world. Plus, catch Conan surprising some of his most memorable fans on his Max show, Conan O'Brien Must Go.\n\nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, The Three Questions with Andy Richter, and Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes).  \n \nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
+      "myspace_topics": [
+        "comedy-talk"
+      ],
+      "local_thumb": "/media/thumbs/njeB4G4bi84.jpg"
     },
     {
       "id": "BQrEQHKotQ4",
@@ -664,6 +642,27 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/MPqcJIzLN9c.jpg"
+    },
+    {
+      "id": "pxkCeRGgvqM",
+      "title": "The Missing Piece Between SRAM and HBM",
+      "channel": "Asianometry",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "published_at": "2026-12-17T23:00:21Z",
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "duration_seconds": 1124,
+      "view_count": 1705,
+      "like_count": 159,
+      "comment_count": 29,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-17T23:33:49Z",
+      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/pxkCeRGgvqM.jpg"
     },
     {
       "id": "s74HmD5gonE",
@@ -847,31 +846,6 @@
       "myspace_topics": [
         "how-things-work"
       ]
-    },
-    {
-      "id": "rj-G_gmFWtE",
-      "title": "Why Are There So Many Different Transmission Towers?",
-      "channel": "Practical Engineering",
-      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "published_at": "2026-11-17T14:00:10+00:00",
-      "description": "I love transmission towers!\nWant to restore the planet’s ecosystems and see your impact in monthly videos? The first 100 people to join Planet Wild with my code PRACTICAL11 will get the first month paid for by me: https://planetwild.com/r/practicalengineering/join/11\nIf you want to get to know them better first, check out their mission rewilding power lines: https://planetwild.com/r/practicalengineering/m15/11\n\nSo much of our modern life is hidden behind shiny enclosures or abstracted away from us without a single hint on the outside about what’s happening on the inside. Electrical transmission lines are the opposite.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nMore About the Book: https://practical.engineering/books \n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-why-are-there-so-many-different-transmission-towers\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by Planet Wild.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\n\nMUSIC CREDITS\n____________________________________\nTapped Out from Epidemic Sound\nWater and Light composed by Caleb Winters (https://beacons.ai/calebwinters)\nMidnight in Paris composed by Caleb Winters\nLike Clockwork composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1357,
-      "view_count": 1641540,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/rj-G_gmFWtE/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m1Y4p9FzWjJBIhIwbVt6Z1qGKa8eWUTzE3kizORZMFKf4=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "local_thumb": "/media/thumbs/rj-G_gmFWtE.jpg"
     },
     {
       "id": "Om5BiG1LgKI",
@@ -1108,7 +1082,8 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "business-investing"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/7MYXy0ROFM8.jpg"
     },
     {
       "id": "UWvObtGg6Rk",
@@ -1199,7 +1174,8 @@
       "description": "Some of the wildest fights in the Animal Kingdom in stunning 4K.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
       "myspace_topics": [
         "nature-wild"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/c9XpGXEA-bI.jpg"
     },
     {
       "id": "LR0vKhL29_Q",
@@ -1269,25 +1245,24 @@
       "local_thumb": "/media/thumbs/W0xK2jxiIx4.jpg"
     },
     {
-      "id": "5n_g6FCsNRI",
-      "title": "A Fan Thinks This \"Star Wars\" Character Sounds Like Conan | Conan O'Brien Needs A Friend",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-09T13:00:21Z",
-      "default_audio_language": "en-US",
+      "id": "lG5kQlk9AuI",
+      "title": "Inside The Everest Avalanche That Killed 1000's | Documentary",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-10T14:00:17Z",
+      "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 1042,
-      "view_count": 598624,
-      "like_count": 6321,
-      "comment_count": 516,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Conan reacts to a \"Star Wars\" character that sounds like his impression of a \"Star Wars\" character.\n\nWatch the full episode: https://youtu.be/m3ezi7ZnT_0\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on Twitter https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on Twitter https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
+      "duration_seconds": 2665,
+      "view_count": 610110,
+      "like_count": 3227,
+      "comment_count": 121,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-17T23:33:49Z",
+      "description": "In 2015, a catastrophic mega earthquake struck Nepal, claiming the lives of thousands, and triggering deadly avalanches across the Himalayas. In this episode of Witness to Disaster, real-time footage and firsthand testimonies from survivors depict the disastrous effects on climbers and medical personnel caught in Everest Base Camp and Camp 1. \n\nWitness to Disaster | S1, E5\n\nChapters:\n00:00 - Introduction\n02:31 - Before the Disaster: Everest & Langtang\n09:24 - The Earthquake Strikes\n12:34 - The Avalanches Hit Base Camp & Langtang\n18:09 - The Immediate Aftermath\n22:44 - The Science of the Avalanches\n30:59 - Rescue & Evacuation\n38:21 - Nationwide Toll & Rebuilding\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #WitnessToDisaster #FullEpisode #Avalanche\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nFirsthand Footage of Deadly Everest Avalanche (Full Episode) | Witness to Disaster | Nat Geo\nhttps://youtu.be/lG5kQlk9AuI",
       "myspace_topics": [
-        "comedy-talk"
-      ],
-      "local_thumb": "/media/thumbs/5n_g6FCsNRI.jpg"
+        "nature-wild"
+      ]
     },
     {
       "id": "g-gIX8qD8Xc",
@@ -1407,6 +1382,27 @@
       "local_thumb": "/media/thumbs/6TW3BTOsS3U.jpg"
     },
     {
+      "id": "bObwpL68f-M",
+      "title": "Nature's Most Spectacular Moments in 4K | BBC Earth",
+      "channel": "BBC Earth",
+      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
+      "published_at": "2026-12-10T17:53:05Z",
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "duration_seconds": 7231,
+      "view_count": 133848,
+      "like_count": 800,
+      "comment_count": 76,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "When a meerkat sentry spots a ‘fake’ intruder, the mob must unite to ward off the threat. Meanwhile, a cuttlefish uses a clever trick to hypnotise crabs by changing their skin colour.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/bObwpL68f-M.jpg"
+    },
+    {
       "id": "tRkuVSfhvGo",
       "title": "Extraordinary Winter Wildlife Moments | BBC Earth",
       "channel": "BBC Earth",
@@ -1443,26 +1439,6 @@
       "has_chapters": false,
       "_metadata_fetched_at": "2026-12-13T03:52:43Z",
       "description": "Explore the mysterious depths of our oceans and discover the fascinating creatures that live beneath the surface...\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
-      "id": "bVbdM9yjj2Q",
-      "title": "What's Happening To Blue Whale Songs? | Ocean Unknown | National Geographic",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-09T14:00:37Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1572,
-      "view_count": 77513,
-      "like_count": 951,
-      "comment_count": 68,
-      "has_captions": false,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Presented by the @ROLEX and National Geographic Perpetual Planet Ocean Expeditions.\n\nDr. Shireen Rahimi joins whale and krill researchers Dr. Leigh Torres, Dr. Kim Bernard, and Dr. Dawn Barlow on their research vessel off the shores of New Zealand in search of an elusive resident blue whale pod. As they listen to whale songs, collect skin samples, and analyze krill, Shireen learns how the behavior of these unique cetaceans may be changing with warming waters—and she races against the clock for the extremely rare chance to swim with the largest animal on the planet.\n\nRolex and the National Geographic Society are partnering on select science-based expeditions to explore, study, and document change in the planet’s unique regions. #PerpetualPlanet.\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #whale #bluewhales #oceanography #science #wildlife #OceanUnknown\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nChapters\n00:00 - Prepping for New Zealand\n04:05 - Searching for Blue Whales\n06:13 - How do scientists study blue whales?\n07:36 - “Talking” to krill\n09:50 - Recording whale songs\n15:15 - Filming whales underwater\n23:44 - Are New Zealand whales going silent?\n\nWhat's Happening To Blue Whale Songs? | Ocean Unknown | National Geographic\nhttps://youtu.be/bVbdM9yjj2Q",
       "myspace_topics": [
         "nature-wild"
       ]
@@ -2731,6 +2707,26 @@
       ]
     },
     {
+      "id": "5_B1Mq02wcI",
+      "title": "The Hidden Engineering of Pressure Regulators",
+      "channel": "Practical Engineering",
+      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
+      "published_at": "2026-10-06T13:00:17Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 994,
+      "view_count": 2048440,
+      "like_count": 30585,
+      "comment_count": 884,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-17T23:33:49Z",
+      "description": "Pressure regulators are Victorian-era mechanical computers, and I cut one in half so we can see how it works\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nI just love that there’s stuff like this out there, pretty much anywhere you’re willing to look, doing an essential job that few people even consider, and that their basic function really hasn’t changed in centuries.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nMore About the Book: https://practical.engineering/books \n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-the-hidden-engineering-of-pressure-regulators\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by SendCutSend.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\n\nMUSIC CREDITS\n____________________________________\nCactus Song from Epidemic Sound\nPractical Engineering Theme composed by Caleb Winters (https://beacons.ai/calebwinters)\nEdge of a Knife composed by Caleb Winters\nWater and Light composed by Caleb Winters\nWoodland Expedition composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "dKS-CESxL5A",
       "title": "First 72 Hours of the Mongol Rally! (Ep. 1)",
       "channel": "Kara and Nate",
@@ -3055,46 +3051,23 @@
       ]
     },
     {
-      "id": "_qpdUNMt2yg",
-      "title": "Reading StarCloud’s Whitepaper So You Don’t Have To",
+      "id": "y1KipwEoRBA",
+      "title": "The Rise and Fall of the Concorde",
       "channel": "Real Engineering",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-06-27T16:00:16+00:00",
-      "description": "Subscribe to IEEE Spectrum Magazine and get 20% off: https://spectrum.ieee.org/realengineeringsummer\n\nRead IEEE Spectrum's article on orbital data centers by Andrew Cavalier: https://spectrum.ieee.org/orbital-data-centers-heat \n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-truth-about-space-data-centers/\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nWriters: Malik Klalib\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Ratimir Rakuljic \nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\nModel Credits:\n\"Starlink Spacex Satellite\" (https://sketchfab.com/3d-models/starlink-spacex-satellite-0a60f6720c5141c9a1c6d71aac108b31) by Malacodart (https://sketchfab.com/malacodart) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)\n\nSelect imagery/video supplied by Getty Images\nThank you to AP Archive for access to their archival footage.\n\nMusic by Epidemic Sound: http://epidemicsound.com/creator\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
+      "published_at": "2026-10-30T15:38:00Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 1261,
-      "view_count": 747646,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
+      "duration_seconds": 2409,
+      "view_count": 750726,
+      "like_count": 14381,
+      "comment_count": 863,
+      "has_captions": false,
       "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/_qpdUNMt2yg/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "_metadata_fetched_at": "2026-12-17T23:33:49Z",
+      "description": "If you or someone you know experienced serious mental health struggles as a result of social media use, you may be entitled to a potential recovery of over $1,000. Visit https://morganmorganpa.sjv.io/c/7273707/4089046/23429?sharedid=real-engineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
       "myspace_topics": [
         "how-things-work"
-      ],
-      "quotes": [
-        {
-          "author": "devindotcom",
-          "text": "you're correct. this video was a pretty good visual exploration of some of it: https://www.youtube.com/watch?v=_qpdUNMt2yg my personal understanding is that in-orbit compute is perfectly practical up to some obvious limits like the ones you describe. a few reasonably sized clusters up there (tens of kilowatts) doing high priority processing jobs paid by the flop is a great idea. localized compute on existing satellites already does some of this but some earth observation company being able to rapidly scale up image processing for an hour is a great option to have. the really big stuff is just ",
-          "url": "https://news.ycombinator.com/item?id=49940354",
-          "source": "hn"
-        },
-        {
-          "author": "bahmboo",
-          "text": "Starcloud seems like a whole lot of hand waving and BS. This is a good video that goes over their problems: https://www.youtube.com/watch?v=_qpdUNMt2yg",
-          "url": "https://news.ycombinator.com/item?id=49838835",
-          "source": "hn"
-        },
-        {
-          "author": "toomuchtodo",
-          "text": "\"You can play around with the cost sliders to estimate the economics, but even being quite optimistic, space data centers cost ~2-3x of their terrestrial counterparts.\" https://news.ycombinator.com/item?id=48491425 The idea is marketing for the stock price and enterprise value. If SpaceX does do it, it'll be analogous to Tesla's \"Supervised Full Self Driving.\" \"We run a Kubernetes cluster with some models on the satellites.\" https://andrewmccalip.com/space-datacenters If you see a datacenter in orbit, it means something went wrong on Earth - https://news.ycombinator.com/item?id=48935384 - July",
-          "url": "https://news.ycombinator.com/item?id=49174340",
-          "source": "hn"
-        }
       ]
     },
     {

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T23:32:03Z",
+  "generated_at": "2026-12-17T23:34:32Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 828,
+  "count": 839,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -29860,6 +29860,314 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/LIFDTUnAqcY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "eIdHBDSQHyw",
+      "title": "How far can I broadcast LoRa packets WITHOUT a radio? - LoLRa",
+      "channel": "CNLohr",
+      "channel_id": "UCG7yIWtVwcENg_ZS-nahg5g",
+      "published_at": "2024-03-25T22:30:06Z",
+      "duration_seconds": 2278,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 225992,
+      "like_count": 11048,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0024421296296296296,
+      "first": 1797510396,
+      "last": 1797510607,
+      "quotes": [
+        {
+          "author": "andai",
+          "text": "> When a chip has no wifi, it’s not connecting to the internet. LoLRa: How far can I broadcast LoRa packets without a radio? https://youtube.com/watch?v=eIdHBDSQHyw",
+          "url": "https://news.ycombinator.com/item?id=50934747"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/eIdHBDSQHyw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "K-Xv8D8NjTk",
+      "title": "TypeScript, C# and Turbo Pascal with Anders Hejlsberg",
+      "channel": "The Pragmatic Engineer",
+      "channel_id": "UCPbwhExawYrn9xxI21TFfyw",
+      "published_at": "2026-05-13T16:49:20Z",
+      "duration_seconds": 4562,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 262621,
+      "like_count": 1155,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797422418,
+      "last": 1797422418,
+      "quotes": [
+        {
+          "author": "pjmlp",
+          "text": "TypeScript, C# and Turbo Pascal with Anders Hejlsberg [video]",
+          "url": "https://news.ycombinator.com/item?id=50918338"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/K-Xv8D8NjTk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "R8VM2NlWVZQ",
+      "title": "Seeing Through Walls Using Nothing but Wi-Fi",
+      "channel": "The Action Lab",
+      "channel_id": "UC1VLQPn9cYSqx8plbk9RxxQ",
+      "published_at": "2026-12-12T16:02:38Z",
+      "duration_seconds": 785,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 632941,
+      "like_count": 10848,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797435582,
+      "last": 1797435582,
+      "quotes": [
+        {
+          "author": "GlumWoodpecker",
+          "text": "The Action Lab just made a great video about CSI specifically: https://youtu.be/R8VM2NlWVZQ",
+          "url": "https://news.ycombinator.com/item?id=50921231"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/R8VM2NlWVZQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "xAFb4Mo5ElQ",
+      "title": "The Maths Behind Face Morphing in 1991",
+      "channel": "Matige KunstIntelligentie",
+      "channel_id": "UCnOa5axfe1GClPUqqcUtMSw",
+      "published_at": "2026-12-02T13:32:29Z",
+      "duration_seconds": 1369,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 267568,
+      "like_count": 3445,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797451128,
+      "last": 1797451128,
+      "quotes": [
+        {
+          "author": "todsacerdoti",
+          "text": "The Maths Behind Face Morphing in 1991",
+          "url": "https://news.ycombinator.com/item?id=50925160"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/xAFb4Mo5ElQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Rdb7P5MJZLw",
+      "title": "[HATRA] Holbert: Reading, Writing, Proving and Learning in the Browser",
+      "channel": "ACM SIGPLAN",
+      "channel_id": "UCwG9512Wm7jSS6Iqshz4Dpg",
+      "published_at": "2023-02-02T06:28:48Z",
+      "duration_seconds": 1993,
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "view_count": 278,
+      "like_count": 10,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797468110,
+      "last": 1797468110,
+      "quotes": [
+        {
+          "author": "sxzygz",
+          "text": "Holbert: Reading, Writing, Learning and Proving in the Browser (2023) [video]",
+          "url": "https://news.ycombinator.com/item?id=50928634"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Rdb7P5MJZLw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9gMZ-DJFMBU",
+      "title": "Mapping DIY Tunnel System With LIDAR Scanner",
+      "channel": "saveitforparts",
+      "channel_id": "UCNLRcEn78Vc62C3GkMvBgtA",
+      "published_at": "2026-12-16T23:00:29Z",
+      "duration_seconds": 905,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 62504,
+      "like_count": 1490,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797475594,
+      "last": 1797475594,
+      "quotes": [
+        {
+          "author": "paulkrush",
+          "text": "Mapping DIY Tunnel System with Lidar Scanner [video]",
+          "url": "https://news.ycombinator.com/item?id=50929870"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9gMZ-DJFMBU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "KFp_FSTD2bs",
+      "title": "How to make Chrono Trigger sprites | Pixel Art Tutorial",
+      "channel": "Brandon James Greer",
+      "channel_id": "UCC26K7LTSrJK0BPAUyyvtQg",
+      "published_at": "2025-02-23T14:00:29Z",
+      "duration_seconds": 845,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 185815,
+      "like_count": 11952,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797488905,
+      "last": 1797488905,
+      "quotes": [
+        {
+          "author": "mrob",
+          "text": "This isn't pixel art, it's just low resolution art. The defining feature of pixel art is that it actually does treat pixels as the mathematically incorrect \"little squares\" that the traditional image processing people complain about. But in this case, the critically important \"identify pixels\" step seems to assume mathematically correct single-point pixels. ",
+          "url": "https://news.ycombinator.com/item?id=50931657"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/KFp_FSTD2bs/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "NmJsCaQTXiE",
+      "title": "Why Do People Keep Falling For Things That Don't Work? The Mechanistic Bias",
+      "channel": "Medlife Crisis",
+      "channel_id": "UCgRBRE1DUP2w7HTH9j_L4OQ",
+      "published_at": "2022-12-20T18:25:59Z",
+      "duration_seconds": 3354,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 415298,
+      "like_count": 19751,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797490657,
+      "last": 1797490657,
+      "quotes": [
+        {
+          "author": "bionhoward",
+          "text": "There’s also a mechanistic fallacy, though, where having a theory about how a drug works, increases our belief it does work, and that isn’t necessarily accurate [1] https://youtu.be/NmJsCaQTXiE",
+          "url": "https://news.ycombinator.com/item?id=50931936"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/NmJsCaQTXiE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "LctBimd4ewk",
+      "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+      "channel": "Øredev Conference",
+      "channel_id": "UC0XtR2kcXnqtfrGSsxM8oAg",
+      "published_at": "2026-12-16T23:00:26Z",
+      "duration_seconds": 2429,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 705,
+      "like_count": 32,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797526709,
+      "last": 1797526709,
+      "quotes": [
+        {
+          "author": "todsacerdoti",
+          "text": "Devine Lu Linvega – Computers in Amber – Øredev 2026 [video]",
+          "url": "https://news.ycombinator.com/item?id=50938766"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/LctBimd4ewk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hY279-A2fC4",
+      "title": "Effect at OpenCode | Dax Raad | Effect Miami 2026 🇺🇸",
+      "channel": "Effect | TypeScript for the AI Era",
+      "channel_id": "UC8wNHsXmEuoikbwRdLeoJQg",
+      "published_at": "2026-05-30T12:02:01Z",
+      "duration_seconds": 1531,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 13201,
+      "like_count": 311,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797535908,
+      "last": 1797535908,
+      "quotes": [
+        {
+          "author": "udbhavs",
+          "text": "Have they moved from TypeScript to Rust, or is Rune some sort of alternative runtime ala Bun? One of the notable things I remember about OpenCode was them using Effect.ts and talking about the architecture benefits of doing so pretty extensively ( https://youtu.be/hY279-A2fC4?is=CXDjKOIv5_yCJ7W3 ). I wonder if that was replaced with something similar in Rust",
+          "url": "https://news.ycombinator.com/item?id=50941235"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hY279-A2fC4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "xcEw9otFUVY",
+      "title": "Merkle Tree Certificates: Solving the PQ Certificate Problem in TLS by Benjamin Rothenberger (2026)",
+      "channel": "Swiss Cyber Storm",
+      "channel_id": "UCY-Wb3JuBv_xpa8s6ZrpUxg",
+      "published_at": "2026-11-16T22:11:51Z",
+      "duration_seconds": 1891,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 270,
+      "like_count": 7,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797545794,
+      "last": 1797545794,
+      "quotes": [
+        {
+          "author": "dbrgn",
+          "text": "For those not yet familiar with Merkle Tree Certificates (MTCs): Here's an excellent intro https://youtube.com/watch?v=xcEw9otFUVY",
+          "url": "https://news.ycombinator.com/item?id=50943695"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/xcEw9otFUVY/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

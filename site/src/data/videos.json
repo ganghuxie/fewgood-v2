@@ -1903,7 +1903,7 @@
         "lobsters"
       ],
       "community_source_count": 1,
-      "lobsters_score": 1,
+      "lobsters_score": 24,
       "lobsters_comments": 2,
       "lobsters_stories": 1,
       "lobsters_url": "https://lobste.rs/s/jp9nh6/building_home_wifi_router",
@@ -1950,7 +1950,7 @@
       ],
       "community_source_count": 1,
       "lobsters_score": 36,
-      "lobsters_comments": 12,
+      "lobsters_comments": 16,
       "lobsters_stories": 1,
       "lobsters_url": "https://lobste.rs/s/wagqkp/has_tv_firmware_been_optimised",
       "lobsters_tags": [
@@ -1969,6 +1969,53 @@
       ],
       "selected_at": 1797377817,
       "thumb": "https://i.ytimg.com/vi/1Lka-hNXP74/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "LctBimd4ewk",
+      "title": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+      "channel": "Øredev Conference",
+      "channel_id": "UC0XtR2kcXnqtfrGSsxM8oAg",
+      "published_at": "2026-12-16T23:00:26Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2429,
+      "view_count": 705,
+      "like_count": 32,
+      "comment_count": 2,
+      "has_captions": false,
+      "has_chapters": false,
+      "description": "A decade of living and working aboard a 10 meter sailboat with limited power, intermittent connectivity, scarce materials has advised the design of an archival virtual machine that casts software in amber.\n \nI'd love to share with you some of the challenges that I faced and all the fascinating things I've come across in the process. If you're interested in longevity of digital artifacts, systems that can be rebuilt from first principles, preserved without dependencies, and shared without friction, come aboard!\n___\n\nDevine Lu Linvega is a designer and musician living aboard a sailboat somewhere on the foggy shores of the Pacific ocean. Devine is part of Hundred Rabbits, a collective that explores the planned obsolescence of modern technology at the bounds of the hyper-connected world with the hope of building a more resilient future.\n___\n\nConnect with us!\nWebsite: https://oredev.org\nLinkedIn: https://www.linkedin.com/company/oredev\nBluesky: https://bsky.app/profile/oredev.org\nFacebook: https://facebook.com/oredev\nInstagram: https://www.instagram.com/oredev/",
+      "_metadata_fetched_at": "2026-12-17T23:34:02Z",
+      "source": "community",
+      "community_classic": true,
+      "recommenders": 0,
+      "community_sources": [
+        "lobsters"
+      ],
+      "community_source_count": 1,
+      "lobsters_score": 23,
+      "lobsters_comments": 0,
+      "lobsters_stories": 1,
+      "lobsters_url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev",
+      "lobsters_tags": [
+        "games",
+        "retrocomputing",
+        "video"
+      ],
+      "source_badge": "Lobste.rs 推荐",
+      "why_good": "Lobste.rs 社区 23 赞推荐",
+      "quotes": [
+        {
+          "source": "lobsters",
+          "author": "tumdum",
+          "text": "Devine Lu Linvega - Computers in Amber | Øredev 2026",
+          "url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev"
+        }
+      ],
+      "selected_at": 1797550443,
+      "thumb": "https://i.ytimg.com/vi/LctBimd4ewk/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
@@ -2414,9 +2461,9 @@
         "deepseek_model": "deepseek-chat"
       }
     },
-    "lobsters_ingested_at": "2026-12-16T23:31:32Z",
+    "lobsters_ingested_at": "2026-12-17T23:34:03Z",
     "lobsters_cross_source_matches": 5,
-    "lobsters_standalone_added": 0
+    "lobsters_standalone_added": 1
   },
   "dropped_language": 0,
   "dropped_channel": 0,
