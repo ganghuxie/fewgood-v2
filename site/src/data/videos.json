@@ -1995,8 +1995,8 @@
         "lobsters"
       ],
       "community_source_count": 1,
-      "lobsters_score": 23,
-      "lobsters_comments": 0,
+      "lobsters_score": 51,
+      "lobsters_comments": 1,
       "lobsters_stories": 1,
       "lobsters_url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev",
       "lobsters_tags": [
@@ -2461,9 +2461,9 @@
         "deepseek_model": "deepseek-chat"
       }
     },
-    "lobsters_ingested_at": "2026-12-17T23:34:03Z",
-    "lobsters_cross_source_matches": 5,
-    "lobsters_standalone_added": 1
+    "lobsters_ingested_at": "2026-12-18T23:27:36Z",
+    "lobsters_cross_source_matches": 6,
+    "lobsters_standalone_added": 0
   },
   "dropped_language": 0,
   "dropped_channel": 0,

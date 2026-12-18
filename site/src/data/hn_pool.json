@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T23:34:32Z",
+  "generated_at": "2026-12-18T23:28:00Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 839,
+  "count": 851,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -30168,6 +30168,342 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/xcEw9otFUVY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Q7V2KZ-FWOo",
+      "title": "Why Have We Only Found 52 Perfect Numbers?",
+      "channel": "Physics Explained",
+      "channel_id": "UCIZ5ZOeiXYbmKTl_85ghNPw",
+      "published_at": "2026-12-05T20:00:37Z",
+      "duration_seconds": 3790,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 577085,
+      "like_count": 4589,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797367050,
+      "last": 1797367050,
+      "quotes": [
+        {
+          "author": "ck2",
+          "text": "vaguely related one of my favorite youtube channels is \"Physics Explained\" and this week he covered \"perfect numbers\" which was the very first episode in years that I could actually keep up with it is very educational (usually my brain is screaming from the dense high-level math a few minutes in) https://www.youtube.com/watch?v=Q7V2KZ-FWOo whole channel is a",
+          "url": "https://news.ycombinator.com/item?id=50910386"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Q7V2KZ-FWOo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "fREwyj53FPg",
+      "title": "Why Some People Are Mosquito Magnets (It’s Not Your Blood)",
+      "channel": "Anton Petrov",
+      "channel_id": "UCciQ8wFcVoIIMi-lfu8-cjQ",
+      "published_at": "2026-09-11T22:00:11Z",
+      "duration_seconds": 833,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 3058303,
+      "like_count": 30682,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797424303,
+      "last": 1797424303,
+      "quotes": [
+        {
+          "author": "rubyn00bie",
+          "text": "Here’s a good video on this same thing from Anton Petrov a few months ago: https://youtu.be/fREwyj53FPg There are also links in the video’s description to the source material. Essentially, it really depends on the type of mosquito as they tend to have different preferences. One novel thing in the video, I’m not sure is in the article to be honest, is the ide",
+          "url": "https://news.ycombinator.com/item?id=50918664"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/fREwyj53FPg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "i9Yx14oUslw",
+      "title": "Raising ISA Back From the Dead on Modern PCs (With REAL DMA!)",
+      "channel": "DartFrogTek",
+      "channel_id": "UCMC0ydPEM1kOGcEwzLtfJ4w",
+      "published_at": "2026-12-16T15:31:47Z",
+      "duration_seconds": 916,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 6446,
+      "like_count": 253,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797526001,
+      "last": 1797526001,
+      "quotes": [
+        {
+          "author": "indrora",
+          "text": "Raising ISA Back from the Dead on Modern PCs [video]",
+          "url": "https://news.ycombinator.com/item?id=50938550"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/i9Yx14oUslw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "owfR2IAV-dk",
+      "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+      "channel": "TIME",
+      "channel_id": "UC8Su5vZCXWRag13H53zWVwA",
+      "published_at": "2026-12-10T13:00:08Z",
+      "duration_seconds": 3382,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 689490,
+      "like_count": 9317,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797548928,
+      "last": 1797548928,
+      "quotes": [
+        {
+          "author": "alurm",
+          "text": "Anthropic’s CEO told TIME that merging all major AI companies into a single entity (and by definition creating a monopoly) is one of 20 ideas “worth considering.” You don’t float merging every competitor into one company when you’re confident you’re winning. This is twisted. First, in the original interview, the interviewer asks if Amodei agrees with Sam's p",
+          "url": "https://news.ycombinator.com/item?id=50944358"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/owfR2IAV-dk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "j2bn43eTgi4",
+      "title": "C64 Games memories - Rescue on Fractalus! - Technical",
+      "channel": "Martin Piper's mostly Commodore related memories",
+      "channel_id": "UChH8yUKRIeekkJFufk9QuMA",
+      "published_at": "2023-09-22T11:29:51Z",
+      "duration_seconds": 4448,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 764,
+      "like_count": 51,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797552638,
+      "last": 1797552638,
+      "quotes": [
+        {
+          "author": "egypturnash",
+          "text": "https://www.youtube.com/watch?v=j2bn43eTgi4 - a deep vivisection of Rescue on Fractalus for the c64; I recall articles about Lucasfilms' games saying Fractalus and Eidolon used pretty much the same 3d methods. Though the c64 and Atari versions certainly could have used wildly different ways to optimize drawing on their very different bitmap displays.",
+          "url": "https://news.ycombinator.com/item?id=50945078"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/j2bn43eTgi4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "VhWnZdECR_s",
+      "title": "This Particle Solves the Grandfather Paradox",
+      "channel": "PacoVideoLectures",
+      "channel_id": "UCmQVuFb0GU6nSbahy9wm3ig",
+      "published_at": "2026-12-18T01:03:32Z",
+      "duration_seconds": 1917,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 29970,
+      "like_count": 941,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797576849,
+      "last": 1797576849,
+      "quotes": [
+        {
+          "author": "chii",
+          "text": "Particle Solves the Grandfather Paradox [video]",
+          "url": "https://news.ycombinator.com/item?id=50947850"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/VhWnZdECR_s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "MYUE0M1qDHA",
+      "title": "Someone Cloned My Product And Did A Terrible Job Of It",
+      "channel": "Clough42",
+      "channel_id": "UCeKpbMimEGgLM_0tnghfoVw",
+      "published_at": "2026-11-22T00:57:12Z",
+      "duration_seconds": 1959,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 525750,
+      "like_count": 6252,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797599326,
+      "last": 1797599326,
+      "quotes": [
+        {
+          "author": "Joel_Mckay",
+          "text": "Depends what they wanted out of the project, and I hope they pick up something like a LiteVNA64 to sanity check for SDR RF harmonics/overtones. In general, it is good they feel more comfortable engaging in hobby Electronics with \"AI\", but folks should at least try to understand why things are built a certain way. It is an unsettling student trend, as even th",
+          "url": "https://news.ycombinator.com/item?id=50950948"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/MYUE0M1qDHA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "rZwuDOaWbCc",
+      "title": "I made a chip. I also made mistakes.",
+      "channel": "Breaking Taps",
+      "channel_id": "UC06HVrkOL33D5lLnCPjr6NQ",
+      "published_at": "2026-12-17T22:37:19Z",
+      "duration_seconds": 1332,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 103200,
+      "like_count": 1959,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797607796,
+      "last": 1797607796,
+      "quotes": [
+        {
+          "author": "skibz",
+          "text": "I made a chip. I also made mistakes. [video]",
+          "url": "https://news.ycombinator.com/item?id=50952765"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/rZwuDOaWbCc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "HGN8bFcHR8Q",
+      "title": "Precision Clock XL",
+      "channel": "mitxela",
+      "channel_id": "UCeEf90AEmmxaQs5BUkHqR3Q",
+      "published_at": "2026-12-18T15:53:25Z",
+      "duration_seconds": 1023,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 19758,
+      "like_count": 987,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797612809,
+      "last": 1797612809,
+      "quotes": [
+        {
+          "author": "thes1lv3r",
+          "text": "See also the related video: https://www.youtube.com/watch?v=HGN8bFcHR8Q",
+          "url": "https://news.ycombinator.com/item?id=50953930"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/HGN8bFcHR8Q/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6coKh7vtpsY",
+      "title": "IBM Films RAMAC",
+      "channel": "Andrew Harker",
+      "channel_id": "UCyRJtxQ-UEDNaaitH3cEj5A",
+      "published_at": "2015-07-28T00:01:21Z",
+      "duration_seconds": 967,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 16744,
+      "like_count": 262,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797621454,
+      "last": 1797621454,
+      "quotes": [
+        {
+          "author": "amiga386",
+          "text": "You'll love this 1950s IBM advertfilm about them creating RAMAC, the first hard disk. If you wanted 5 megabytes, that'd cost you a few million dollars. https://www.youtube.com/watch?v=6coKh7vtpsY The part where they pour the magnetic paint onto the disk to get a smooth coating is especially retrofuturistic.",
+          "url": "https://news.ycombinator.com/item?id=50956066"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6coKh7vtpsY/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "K3at7uMetOY",
+      "title": "Trump Vetoes Bill to Release Epstein Files, Congress Votes to Override & MAGA Fever Has Broken",
+      "channel": "Jimmy Kimmel Live",
+      "channel_id": "UCa6vGFO9ty8v5KZJXQxdhaw",
+      "published_at": "2026-12-18T04:35:08Z",
+      "duration_seconds": 911,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 4301180,
+      "like_count": 97390,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797624312,
+      "last": 1797624312,
+      "quotes": [
+        {
+          "author": "Betelbuddy",
+          "text": "Veto Corleone",
+          "url": "https://news.ycombinator.com/item?id=50956630"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/K3at7uMetOY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3xXlGYwuqpo",
+      "title": "Once You Understand Economics, You Can't Be Fooled Again",
+      "channel": "Billion Anatomy",
+      "channel_id": "UCfo7_TgkvC8ike40oJEfKEQ",
+      "published_at": "2026-12-11T16:00:30Z",
+      "duration_seconds": 1614,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 483890,
+      "like_count": 5827,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797629821,
+      "last": 1797629821,
+      "quotes": [
+        {
+          "author": "peter_d_sherman",
+          "text": "Once You Understand Economics, You Can't Be Fooled Again [video]",
+          "url": "https://news.ycombinator.com/item?id=50957671"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3xXlGYwuqpo/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
