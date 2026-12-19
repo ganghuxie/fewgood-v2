@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T23:28:00Z",
+  "generated_at": "2026-12-19T23:33:13Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 851,
+  "count": 863,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -30719,6 +30719,347 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/3xXlGYwuqpo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "drOg1MMECHI",
+      "title": "Extended Interview: Anthropic CEO Dario Amodei",
+      "channel": "60 Minutes",
+      "channel_id": "UCsN32BtMd0IoByjJRNF12cw",
+      "published_at": "2026-12-14T00:35:49Z",
+      "duration_seconds": 4861,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2257872,
+      "like_count": 21944,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.37876157407407407,
+      "first": 1797223128,
+      "last": 1797255853,
+      "quotes": [
+        {
+          "author": "higginsniggins",
+          "text": "Extended Interview: Anthropic CEO Dario Amodei [video]",
+          "url": "https://news.ycombinator.com/item?id=50885293"
+        },
+        {
+          "author": "doppp",
+          "text": "Minutes Extended Interview: Anthropic CEO Dario Amodei [video]",
+          "url": "https://news.ycombinator.com/item?id=50889835"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/drOg1MMECHI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "1bp12w_olDQ",
+      "title": "Why Anthropic’s IPO Is So Dangerous",
+      "channel": "More Perfect Union",
+      "channel_id": "UCehBVAPy-bxmnbNARF-_tvA",
+      "published_at": "2026-10-14T19:16:36Z",
+      "duration_seconds": 852,
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "view_count": 1062999,
+      "like_count": 15231,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797658158,
+      "last": 1797658158,
+      "quotes": [
+        {
+          "author": "mgh2",
+          "text": "Why Anthropic's IPO Is So Dangerous [video]",
+          "url": "https://news.ycombinator.com/item?id=50961830"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/1bp12w_olDQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "tzsPuc3UiTY",
+      "title": "Chris Rock – \"O.J., I Understand\" O.J. Simpson & Abusive Relationships | Bring the Pain 1996 #comedy",
+      "channel": "Culture Clip",
+      "channel_id": "UCcmhxWqt_6iI5qeMP7FoFog",
+      "published_at": "2025-05-10T17:01:07Z",
+      "duration_seconds": 632,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 20882,
+      "like_count": 281,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797661835,
+      "last": 1797661835,
+      "quotes": [
+        {
+          "author": "Fezzik",
+          "text": "Here’s the bit: https://m.youtube.com/watch?v=tzsPuc3UiTY&pp=ygUbY2hyaXMgcm9... Updated with a better link.",
+          "url": "https://news.ycombinator.com/item?id=50962206"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/tzsPuc3UiTY/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "tzD4IrScQWU",
+      "title": "The Race to Port GTA 6 on PC",
+      "channel": "Techquickie",
+      "channel_id": "UC0vBXGSyV14uvJ4hECDOl0Q",
+      "published_at": "2026-12-11T19:40:16Z",
+      "duration_seconds": 608,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 541143,
+      "like_count": 8548,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797671030,
+      "last": 1797671030,
+      "quotes": [
+        {
+          "author": "thenthenthen",
+          "text": "I hope someone makes a Hollywood movie about it, it was/is pretty wild. LTT has a short thing about it but doesnt cover the most interesting aspects ofc: https://youtu.be/tzD4IrScQWU",
+          "url": "https://news.ycombinator.com/item?id=50963182"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/tzD4IrScQWU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "bD26LL465SA",
+      "title": "Grand Theft Auto 6 IS A PERFECTLY BALANCED GAME WITH NO EXPLOITS",
+      "channel": "The Spiffing Brit",
+      "channel_id": "UCRHXUZ0BxbkU2MYZgsuFgkQ",
+      "published_at": "2026-12-11T17:15:28Z",
+      "duration_seconds": 1638,
+      "default_audio_language": "en",
+      "default_language": "en-GB",
+      "view_count": 3578908,
+      "like_count": 63366,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797677681,
+      "last": 1797677681,
+      "quotes": [
+        {
+          "author": "za_creature",
+          "text": "Just proving a point. https://www.youtube.com/watch?v=bD26LL465SA&t=800s",
+          "url": "https://news.ycombinator.com/item?id=50963824"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/bD26LL465SA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "wZNyaowITxc",
+      "title": "The controversial designer waging war on ‘boring’ modern cities",
+      "channel": "CNN",
+      "channel_id": "UCupvZG-5ko_eiXAupbDfxWw",
+      "published_at": "2026-12-17T22:00:05Z",
+      "duration_seconds": 1136,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 335315,
+      "like_count": 2580,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797690210,
+      "last": 1797690210,
+      "quotes": [
+        {
+          "author": "go_elmo",
+          "text": "Answering the Architecture Plain-Demic – CNN with Thomas Heatherwick [video]",
+          "url": "https://news.ycombinator.com/item?id=50965253"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/wZNyaowITxc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hASIpCYVd70",
+      "title": "GPU WAR: Most Used Graphics Cards (1996–2026)",
+      "channel": "Global Stats",
+      "channel_id": "UCLKI0chw5s8edFWlWA2D-qw",
+      "published_at": "2026-04-09T16:09:57Z",
+      "duration_seconds": 1171,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 155951,
+      "like_count": 2322,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797695073,
+      "last": 1797695073,
+      "quotes": [
+        {
+          "author": "laserDinosaur",
+          "text": "In the 90s their cards were pretty good. The word \"won\" made me think that was referring more mid-2000's. since even though they were pulling ahead, it wasn't by much [1] in the 90s. It's not until 2000's you start seeing them surge ahead, using things like their exclusive driver signing deals with studios, dodgy Quake benchmarks etc. starting to really kick",
+          "url": "https://news.ycombinator.com/item?id=50966145"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hASIpCYVd70/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6_gevWXgASo",
+      "title": "We found a new way to recycle. The results are insane",
+      "channel": "Precious Plastic",
+      "channel_id": "UCAK4C6aa-BXlqD2KsTx54xw",
+      "published_at": "2026-12-17T14:44:04Z",
+      "duration_seconds": 1242,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 315358,
+      "like_count": 11214,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797695863,
+      "last": 1797695863,
+      "quotes": [
+        {
+          "author": "embedding-shape",
+          "text": "A starter kit for a dedicated plastic recycling center/business [video]",
+          "url": "https://news.ycombinator.com/item?id=50966314"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6_gevWXgASo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "rFk6PLBmc_I",
+      "title": "\"Just Prompt Faster?\" How My C64 Game Is Really Made",
+      "channel": "Nordischsound",
+      "channel_id": "UCAFAO9HGeskwQu26l3vWLaw",
+      "published_at": "2026-12-19T09:06:51Z",
+      "duration_seconds": 527,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 5439,
+      "like_count": 359,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797704795,
+      "last": 1797704795,
+      "quotes": [
+        {
+          "author": "wvenable",
+          "text": "> I frankly do not understand people who think \"doing something at a small scale, manually\" and \"doing something en masse, in an automated fashion\" is not categorically different. Computers have been doing things at massive scale for decades. We're literally talking about copyright again with many of the same arguments as 2 decades ago. Even the idea of slur",
+          "url": "https://news.ycombinator.com/item?id=50968314"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/rFk6PLBmc_I/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "WBFmvjLVSio",
+      "title": "Everyone Is Leaving Anthropic! Claude cannot be trusted!",
+      "channel": "STARTUP HAKK",
+      "channel_id": "UCx6DHDTNNfbrsQbtXK03sXg",
+      "published_at": "2026-12-18T11:45:29Z",
+      "duration_seconds": 784,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2795,
+      "like_count": 48,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797706356,
+      "last": 1797706356,
+      "quotes": [
+        {
+          "author": "Bender",
+          "text": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "url": "https://news.ycombinator.com/item?id=50968618"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/WBFmvjLVSio/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "i47tSCI0L2w",
+      "title": "What does the Diamond Monster 3Dfx card ACTUALLY do at the Hardware Level?",
+      "channel": "PCRetroTech",
+      "channel_id": "UCWYne_mhlRE1AiN2ApjmZDA",
+      "published_at": "2022-06-26T17:30:41Z",
+      "duration_seconds": 949,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 14889,
+      "like_count": 954,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797717276,
+      "last": 1797717276,
+      "quotes": [
+        {
+          "author": "Fr0styMatt88",
+          "text": "Interesting video if you wanna see Glide coding in action (fantastic channel too!): https://youtu.be/i47tSCI0L2w?is=TyaYXyMx5Xgv8RNI",
+          "url": "https://news.ycombinator.com/item?id=50970590"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/i47tSCI0L2w/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "LaBg1WP0kcY",
+      "title": "THE A1200 Amiga Unboxing & Review | Firmware Update, Workbench Issue & Adding Games",
+      "channel": "PixelFix",
+      "channel_id": "UCu7ZAv5fxyv1L2qFmvDxZcg",
+      "published_at": "2026-12-19T10:30:56Z",
+      "duration_seconds": 1709,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2100,
+      "like_count": 39,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797720561,
+      "last": 1797720561,
+      "quotes": [
+        {
+          "author": "doener",
+          "text": "The A1200 Amiga Unboxing and Review [video]",
+          "url": "https://news.ycombinator.com/item?id=50971131"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/LaBg1WP0kcY/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

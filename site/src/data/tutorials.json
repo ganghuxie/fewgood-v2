@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:25:58Z",
+  "generated_at": "2026-12-19T23:29:27Z",
   "channel": "tutorials",
   "label": "工具教程",
   "window_days": 365,
@@ -29,11 +29,11 @@
     "kZ-zzHVUrO4"
   ],
   "dropped": {
-    "display_cap": 2
+    "display_cap": 1
   },
   "pending": [],
   "pre_cap_count": 24,
-  "final_count": 22,
+  "final_count": 23,
   "videos": [
     {
       "id": "aEK0bvZDNFg",
@@ -297,6 +297,35 @@
       "region_note": "Meta Muse 可能有地区限制，部分步骤无法在所有地区复现。",
       "seed": true,
       "_metadata_fetched_at": "2026-12-05T09:42:26Z",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "rULRmRt6UT0",
+      "title": "GPT-6.3 Astra for Developers",
+      "channel": "OpenAI",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "published_at": "2026-12-19T17:04:35Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 496,
+      "view_count": 135119,
+      "like_count": 3471,
+      "comment_count": 565,
+      "has_captions": true,
+      "has_chapters": true,
+      "description": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API.\n\nSee Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s native audio and video understanding to the test!\n\nChapters\n\n0:00 Introduction\n1:09 Coding with GPT-6.3 Astra\n2:52 Persistent mode in Codex & 3D modeling\n5:01 Frontend design\n6:09 Native audio and video understanding",
+      "_metadata_fetched_at": "2026-12-19T23:29:29Z",
+      "thumb": "https://i.ytimg.com/vi/rULRmRt6UT0/maxresdefault.jpg",
+      "tool": "codex",
+      "tool_label": "Codex",
+      "source_type": "官方",
+      "source_weight": 100,
+      "freshness": "current",
+      "x_source": "",
+      "x_author": "",
+      "region_note": "",
+      "seed": false,
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     },

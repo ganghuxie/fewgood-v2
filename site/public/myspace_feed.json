@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:27:34Z",
+  "generated_at": "2026-12-19T23:32:31Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
@@ -11,37 +11,37 @@
   "dropped_content_type": 7,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
-  "final_count": 136,
+  "final_count": 137,
   "topics": {
     "business-investing": [
-      "Y75duRIVflM",
       "x30_deipx-w",
       "pxkCeRGgvqM",
+      "7mD_ZMv9TZQ",
       "bR2sb-QinFg",
       "S9InNdQhFwc",
-      "7mD_ZMv9TZQ",
       "HogW-SBsYE4",
       "s74HmD5gonE",
+      "7MYXy0ROFM8",
       "IFJK6zQ_ouc",
       "3u-mP3C26mg",
-      "7MYXy0ROFM8",
       "UWvObtGg6Rk",
       "g6mOO3D9Mkc",
+      "Y75duRIVflM",
       "6ZrgRjdJs3o",
       "h3ajVyC5vJc",
-      "bUG55deqDXE",
       "qV-JDd4V41k",
       "fqZ9olqIEwM",
+      "bUG55deqDXE",
       "mzkdUnCThjc",
       "E7pl0tqzIUQ",
-      "T-oXyXwD6sE",
       "PptRrzYY61w",
       "CIFWlxQrl88",
+      "T-oXyXwD6sE",
       "0ZCVKL_PDsg",
       "TdKK1f21xvA",
-      "ajH6YVhdOZU",
       "P8CVqDKeOKk",
       "6TW3BTOsS3U",
+      "ajH6YVhdOZU",
       "CqApXh80HVo",
       "iOyFja87uyw"
     ],
@@ -55,53 +55,53 @@
     "how-things-work": [
       "WH4E2UaiTiQ",
       "KGX3NoVxPEM",
-      "A2jVyZbmw7A",
-      "FcbwVXk83U8",
+      "3edb4xqo-k4",
+      "0r6DrlY6Yqw",
       "vDwLVl_A_Sk",
       "AbNJtcEoqL8",
       "smdGqiV2oyk",
       "_wpj-7r_Exs",
-      "0r6DrlY6Yqw",
+      "KtQ9nt2ZeGM",
       "aa6YISbAJEA",
       "-17mPnFxi30",
       "tE0sz0p2DiY",
-      "6B96xetwrqI",
-      "KtQ9nt2ZeGM",
+      "A2jVyZbmw7A",
+      "I1rlK3BKmyA",
       "N_6k_jd5pnA",
       "3YvwqMDDb3k",
       "of60wacXiTQ",
-      "xod_mCN-K38",
-      "I1rlK3BKmyA",
+      "6B96xetwrqI",
+      "_KWdCqpXB7A",
       "TfhL5kBiQVI",
       "rj-G_gmFWtE",
       "0V-4lQYNugA",
-      "_qpdUNMt2yg",
-      "_KWdCqpXB7A",
+      "xod_mCN-K38",
+      "KnUFH5GX_fI",
       "Ku_ockR2t44",
       "NBXu6Z9Fw_M",
-      "rCM6dvK2Hjg",
-      "KnUFH5GX_fI"
+      "_qpdUNMt2yg",
+      "0KoeY54M5VA"
     ],
     "maker": [
-      "abv1sWhdeZs",
       "gicEOsFtMxw",
       "Om5BiG1LgKI",
+      "W0xK2jxiIx4",
       "W4PHhurAhwc",
       "99j2NpomwLk",
       "7V9vC91fzFk",
-      "W0xK2jxiIx4",
       "cmGMlzXlbUQ",
       "wh8ij9NnLIQ",
+      "abv1sWhdeZs",
       "yFswDJPvtPY",
       "XD4jvdjAMA8",
       "1MNtfa4Vz3A",
-      "HpTq9XRGzh8",
       "26P1KyvrmjI",
       "cQO2XTP7QDw",
+      "HpTq9XRGzh8",
       "XEspOD1NHr0",
       "UkQfhwrlfJ4",
-      "Y10q9EQp2NU",
       "dXIkUkwzTQU",
+      "Y10q9EQp2NU",
       "UQ6ueTe8KQM",
       "PXuV_YCt8g4",
       "WsPHBD5NsS0",
@@ -112,78 +112,58 @@
       "UqJHfTkvVY4"
     ],
     "nature-wild": [
-      "A1xI2dPoXTs",
-      "dEO8dJa5Nfo",
-      "ro_9CKmnkM8",
-      "a3HCRS1vsNU",
       "Ug5j2HRdo90",
-      "c9XpGXEA-bI",
+      "dEO8dJa5Nfo",
       "MPqcJIzLN9c",
+      "a3HCRS1vsNU",
+      "89VT2fQhVIw",
+      "c9XpGXEA-bI",
+      "47sPJSEgk8I",
       "lLTVjVoLnV4",
       "4pHL1gKEbjU",
       "bObwpL68f-M",
-      "47sPJSEgk8I",
+      "5xdZNHf5T2k",
       "9786pKu8nh8",
       "tRkuVSfhvGo",
-      "5xdZNHf5T2k",
+      "aHuLeiTBR_U",
       "nupRKzorHsI",
       "d2gCv6PNffk",
-      "aHuLeiTBR_U",
+      "_X3i1bxm9yU",
       "lG5kQlk9AuI",
-      "_X3i1bxm9yU"
+      "S0Y2NCKGnpQ"
     ],
     "wanderlust": [
       "uR9z5Ph3LRc",
-      "zI9VYkPvXQc",
+      "TH9gLyvOmlA",
+      "oe4ndCUJtr4",
+      "Gnym15ElJH0",
+      "fwCeap_T92Q",
+      "UQPVJVRFaqs",
       "i92uBelzEZc",
       "S7UTU-INa-U",
-      "Gnym15ElJH0",
-      "UQPVJVRFaqs",
-      "fwCeap_T92Q",
+      "LR0vKhL29_Q",
+      "zI9VYkPvXQc",
+      "3LEi3rvQ9Fk",
       "axRhjqd-rus",
       "1-lMqXJGbEs",
-      "LR0vKhL29_Q",
-      "3LEi3rvQ9Fk",
+      "g-gIX8qD8Xc",
       "8B9M6Bzc4Us",
+      "TMQ31DQjjWg",
       "20CgG5pUv9Q",
       "86dSixZOtFo",
-      "g-gIX8qD8Xc",
-      "TMQ31DQjjWg",
-      "YPRpDVqMgio",
-      "dKS-CESxL5A",
       "UO4X2oKmi68",
+      "YPRpDVqMgio",
       "dpHpKeXm-B0",
-      "3xkbMQC3DAU",
-      "il2-GI1w7I0",
+      "dKS-CESxL5A",
       "2d3NsFfWVGo",
+      "3xkbMQC3DAU",
       "66BDqIsByUE",
-      "KayeBeE6hrs",
-      "bf8WxJw1uWk",
-      "eo0N-G-yEtM"
+      "il2-GI1w7I0",
+      "eo0N-G-yEtM",
+      "KayeBeE6hrs"
     ]
   },
   "videos": [
-    {
-      "id": "Y75duRIVflM",
-      "title": "What Happens If AI Breaks the Math Behind Bitcoin?",
-      "channel": "Patrick Boyle",
-      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
-      "published_at": "2026-12-12T12:33:08Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2236,
-      "view_count": 570345,
-      "like_count": 11356,
-      "comment_count": 1622,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark!\n\nBitcoin fell about 30% in three days after the NSA warned that AI labs had found weaknesses in \"some cryptography currently in use.\" Patrick Boyle looks at what actually happened, how the math that protects Bitcoin, online banking and the internet really works, and what happens when a lock everyone assumed was unpickable starts to look less secure.\n\nThe story starts in 1851, when an American locksmith named Alfred Hobbs picked a London padlock that had sat unbeaten in a Piccadilly shop window for sixty years. From there, Patrick explains public-key cryptography, elliptic curves, P versus NP, and why almost everything we trust online rests on math problems that have never been proven hard. He covers the Bangladesh Bank heist, the private key that turned out to be the number 4, the Venona codebreakers, and the original \"harvest now, decrypt later.\"\n\nHe also looks at who can change the locks: why banks can upgrade their encryption quietly while Bitcoin needs millions of holders to agree, what to do about Satoshi Nakamoto's 1.1 million coins, and how Michael Saylor's Strategy, Bitcoin ETF investors and Trump Media were hit when the scare met leverage.\n\n#Bitcoin #Cryptography #Encryption #AI #PatrickBoyle\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/Y75duRIVflM.jpg"
-    },
     {
       "id": "WH4E2UaiTiQ",
       "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
@@ -248,46 +228,25 @@
       "local_thumb": "/media/thumbs/uR9z5Ph3LRc.jpg"
     },
     {
-      "id": "abv1sWhdeZs",
-      "title": "You've never seen a 3d printer like this one",
-      "channel": "Strange Parts",
-      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
-      "published_at": "2026-12-12T18:15:21Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 2383,
-      "view_count": 316737,
-      "like_count": 4674,
-      "comment_count": 481,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Thanks to Onshape for sponsoring this video. If you're part of an engineering team evaluating CAD tools or looking to modernize your product development process, apply to the Onshape Discovery Program. Qualified companies can get access to Onshape Professional free for up to six months and experience the cloud-native CAD and PDM platform built for the future of engineering. Apply here: https://onshape.pro/strangeparts\nThanks to Impossible Objects for sponsoring this video.  To learn more, go to https://impossible-objects.com\n\nIs this the world's fastest 3D printer? Impossible Objects says it can crank out carbon fiber parts in batches averaging about one part every 10 seconds, using a process that works nothing like any 3D printer you've probably ever seen - inkjet heads printing with water, powdered PEEK, an oven, a press, and a sandblaster. I went to Northbrook, IL and Rochester, NY to see how it works, from their open R&D machine to the high-speed CBAM 25, and then we pulled some parts apart to see just how strong they really are. (They're really strong!)\n\nIf your company builds something genuinely interesting - whether it's a factory, a lab, a workshop, or a manufacturing process you'd love to share with the world - we'd love to hear from you.  Go to http://strangeparts.com/story\n\nGet exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/strangeparts\n\nOther ways to connect with Strange Parts:\nhttp://discord.gg/strangeparts\nhttp://twitter.com/strangepartscom\nhttp://instagram.com/strangeparts_com\nhttp://facebook.com/strangepartscom\nhttp://twitch.tv/strangeparts\nhttp://tiktok.com/@strangeparts\nhttp://mastodon.strangeparts.com/@strangeparts\n\nCredits:\nScotty Allen - Host\nEd Rhee - Director of Photography\nNoah Meisner - Producer\nAlex Robinson - Editor/Thumbnails\nBenjami Grau - Thumbnails",
-      "myspace_topics": [
-        "maker"
-      ],
-      "local_thumb": "/media/thumbs/abv1sWhdeZs.jpg"
-    },
-    {
-      "id": "A2jVyZbmw7A",
-      "title": "The Insane Engineering of Nokia 3310",
-      "channel": "Real Engineering",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-12-12T16:04:26Z",
+      "id": "TH9gLyvOmlA",
+      "title": "This Town is Being Buried Alive",
+      "channel": "Johnny Harris",
+      "channel_id": "UCmGSJVG3mCRXVOP4yZrU1Dw",
+      "published_at": "2026-12-19T13:01:55Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 807,
-      "view_count": 256439,
-      "like_count": 5572,
-      "comment_count": 373,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Get 6 months of Onshape Professional for free with this link: https://Onshape.pro/RealEngineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
+      "duration_seconds": 2706,
+      "view_count": 267874,
+      "like_count": 5601,
+      "comment_count": 541,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
+      "description": "A visit to Chinguetti, an ancient city in Mauritania slowly being swallowed by the desert, to explore its centuries-old libraries and meet the people staying behind to protect its books, its history, and a way of life that’s disappearing into the sand.\n\nThe Human Element is Johnny Harris’ new show. It examines the biggest forces shaping our lives through the lens of the people most affected.\n\nWatch behind-the-scenes extras to learn how this doc came together. Head to: https://newpress.com/humanelement\n\nCheck out all my sources for this video here: https://docs.google.com/document/d/1Ds-vwKqJJ7ZgKglcwfzpqVF0jdGrL6K_zM_O8GrqPrI/edit?usp=sharing\n\nSpecial thanks to:\n- Robert Krulwich\n- Mark Rober\n- Drew Binsky\n- Bill Owens\n- Hademin and Choum Guesthouse\n- Christopher Lee\n- Jena Doyle\n- Esther Morales\n- Taylor Gordon\n- Shannon Warner\n- Claire Wong\n\nMusic by:\nEpidemic\nMusicBed\nSoundstripe\nTom Fox\n\nMORE CHANNELS:\nCheck out my new channel with Max Fisher - The Bigger Picture: https://www.youtube.com/@maxfisher \nCheck out my channel with Christophe Haubursin - Tunnel Vision  https://www.youtube.com/@christophe  \nCheck out my channel with Sam Ellis - Search Party http://www.youtube.com/@samellis  \n\nDo you have an insider tip or unique information on a story? Do you have a suggestion for a story you want us to cover? Submit to the Tip Line: https://docs.google.com/forms/d/e/1FAIpQLSdpNs1ykIwd7KNkwntN897X_SX9hJ8WiTH_erlLU_bQp2GGLg/viewform?usp=sharing\n\n-- VIDEO CHAPTERS --\n00:00 - Chinguetti\n05:50 - The Sand\n09:22 - The Libraries\n13:33 - The Oases\n22:37 - The Ones Who Stay\n26:05 - The History & the Books\n30:30 - A Culture vs the Desert\n39:13 - The Next Generation\n42:28 - Hamdi’s Dun\n\nAbout: \nJohnny Harris is an Emmy-winning independent journalist and contributor to the New York Times. Based in Washington, DC, Harris reports on interesting trends and stories domestically and around the globe, publishing to his audience of over 5 million on Youtube.  Harris produced and hosted the twice Emmy-nominated series Borders for Vox Media. His visual style blends motion graphics with cinematic videography to create content that explains complex issues in relatable ways.\n\n-- press --\nNYTimes: https://www.nytimes.com/2021/11/09/opinion/democrats-blue-states-legislation.html\nNYTimes: https://www.nytimes.com/video/opinion/100000007358968/covid-pandemic-us-response.html\nVox Borders: https://www.youtube.com/watch?v=hLrFyjGZ9NU\nNPR Planet Money: https://www.npr.org/transcripts/1072164745\n\n-- where to find me --\nInstagram: https://www.instagram.com/johnny.harris/\nTiktok: https://www.tiktok.com/@johnny.harris\nFacebook: https://www.facebook.com/JohnnyHarrisVox",
       "myspace_topics": [
-        "how-things-work"
+        "wanderlust"
       ],
-      "local_thumb": "/media/thumbs/A2jVyZbmw7A.jpg"
+      "local_thumb": "/media/thumbs/TH9gLyvOmlA.jpg"
     },
     {
       "id": "x30_deipx-w",
@@ -311,25 +270,46 @@
       "local_thumb": "/media/thumbs/x30_deipx-w.jpg"
     },
     {
-      "id": "A1xI2dPoXTs",
-      "title": "Dismantling Drug Smuggling Networks | To Catch A Smuggler MEGA Episode",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-12T14:00:13Z",
+      "id": "oe4ndCUJtr4",
+      "title": "We Paid $0 for a $10,000 Private Island (Seychelles Babymoon)",
+      "channel": "Kara and Nate",
+      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
+      "published_at": "2026-12-19T16:00:04Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 7934,
-      "view_count": 80769,
-      "like_count": 369,
-      "comment_count": 17,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "In this 2+ Hour compilation of To Catch a Smuggler, go inside the frontlines with Homeland Security Investigations (HSI) and U.S. Customs and Border Protection (CBP) as federal agents execute high-stakes tactical operations across the United States to dismantle transnational methamphetamine smuggling networks. From busy international airports and commercial ports of entry to cross-country highway interdictions and clandestine stash house, watch how specialized united intercept multi-million-dollar shipments of crystal meth before they reach American streets. \n\nFeaturing three, full episodes: \n\nGas Tank Meth - 00:00 \nHSI San Diego catches a truckload of meth. CBP’s Beagle Brigade sniffs out bioterrorism, and wrong turns at the northern border lead to drug arrests.\n\nMeth in the City - 44:03\nHSI executes a controlled delivery of meth in Brooklyn, while CBP finds 2C on partiers in Florida and a vehicle bursting with meth in San Diego.\n\nFreeway Meth - 1:28:07\nHSI in San Diego tracks a vehicle stuffed with meth all the way to Long Beach. CBP & HSI in Philly test a new drug detection device.\n\nTo Catch a Smuggler | S4 & S5\n\n#ToCatchASmuggler #MegaEpisode #DrugSmuggling\n\n2+ Hours of High Stakes Smuggling Busts | To Catch A Smuggler MEGA Episode\nhttps://youtu.be/A1xI2dPoXTs",
+      "duration_seconds": 2768,
+      "view_count": 169558,
+      "like_count": 11044,
+      "comment_count": 720,
+      "has_captions": false,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
+      "description": "Join us for our baby moon to our 118th country!! Take your personal data back with Incogni! Use code KARAANDNATE at the link below and get 60% off an annual plan: https://incogni.com/karaandnate \n\nEpisode 1,009 | Filmed November 2026 | Platte Island, Seychelles\n\n0:00 why we came :)\n1:29 how we got here\n3:04 Villa Tour\n9:59 Island Life\n25:05 scaring nate lolll\n28:53 Turtle laying eggs!\n30:56 How to book with points!! \n33:05 snorkel trip\n34:34 Baby Q&A :)\n45:12 bloops\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!",
       "myspace_topics": [
-        "nature-wild"
+        "wanderlust"
       ],
-      "local_thumb": "/media/thumbs/A1xI2dPoXTs.jpg"
+      "local_thumb": "/media/thumbs/oe4ndCUJtr4.jpg"
+    },
+    {
+      "id": "3edb4xqo-k4",
+      "title": "Why Solar Won't Work on the Moon",
+      "channel": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "published_at": "2026-12-19T15:00:10Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1896,
+      "view_count": 144306,
+      "like_count": 5055,
+      "comment_count": 526,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
+      "description": "Get a free watch roll worth $59 with: https://vaerwatches.com/realengineering\n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-nuclear-power-for-the-moon\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "local_thumb": "/media/thumbs/3edb4xqo-k4.jpg"
     },
     {
       "id": "Ug5j2HRdo90",
@@ -351,6 +331,27 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/Ug5j2HRdo90.jpg"
+    },
+    {
+      "id": "89VT2fQhVIw",
+      "title": "How a Texas Football Player Became A Cartel Boss in Mexico",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-19T14:00:02Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2643,
+      "view_count": 52491,
+      "like_count": 766,
+      "comment_count": 77,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
+      "description": "Brought up in Laredo on the Texas-Mexican border, American-born Edgar Valdez-Villareal, aka La Barbie, shows early promise as a high school football player. But the lure of easy money leads him south across the border – deep into the violence of the cocaine trade.  The murderous La Barbie eventually becomes the only American ever to rise to the top of his own Mexican drug cartel.\n\nDrug Lords: The Takedown- \"Made in America\"\n\nMade in America (Full Episode) | Drug Lords: The Takedown | National Geographic\nhttps://youtu.be/89VT2fQhVIw",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/89VT2fQhVIw.jpg"
     },
     {
       "id": "4pHL1gKEbjU",
@@ -495,48 +496,6 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/dEO8dJa5Nfo.jpg"
-    },
-    {
-      "id": "zI9VYkPvXQc",
-      "title": "The Foundation That Keeps Japanese Houses Standing | My Japanese Hotel Build Part 5",
-      "channel": "Life Where I'm From",
-      "channel_id": "UCqwxJts-6yF33rupyF_DCsA",
-      "published_at": "2026-12-12T22:37:46Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 817,
-      "view_count": 12763,
-      "like_count": 499,
-      "comment_count": 29,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "From termite-eaten floors to earthquake-ready rebar, here's how a modern Japanese house foundation gets built.\n\nWe'd love you to stay at Silver Daisy Stay Nikko or our renovated home The Whale House. Booking direct is always the best price https://www.silverdaisystay.com/\n\nWatch this video ad-free and sponsor-free on Nebula: https://nebula.tv/videos/lifewhereimfrom-the-foundation-that-keeps-japanese-houses-standing-my-japanese-hotel-build-part-5\n\nConnect\n🗲Patreon: https://www.patreon.com/lifewhereimfrom \n🗲Website: http://www.lifewhereimfrom.com \n🗲Instagram: https://instagram.com/lifewhereimfrom\n\nMusic by Epidemic Sound https://www.epidemicsound.com/referral/bad4aw/\nAdditional images from Getty Images\nMap imagery © Microsoft, © Maxar",
-      "myspace_topics": [
-        "wanderlust"
-      ],
-      "local_thumb": "/media/thumbs/zI9VYkPvXQc.jpg"
-    },
-    {
-      "id": "ro_9CKmnkM8",
-      "title": "Dr. Woodpecker: The Forest’s Feathered Doctor | Free Documentary Nature",
-      "channel": "Free Documentary - Nature",
-      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
-      "published_at": "2026-12-12T12:59:49Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 3094,
-      "view_count": 12471,
-      "like_count": 162,
-      "comment_count": 13,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Dr Woodpecker: The Forest’s Feathered Doctor | Free Documentary Nature\nDr Woodpecker: Doctor of the Forest | Free Documentary Nature\nThe Forest’s Feathered Doctor | Free Documentary Nature\n\nA forest may look perfectly healthy, even as its trees are slowly dying. Venture beneath the canopy and discover nature’s unlikely rescue team: a black woodpecker with the skills of a tree surgeon, earthworms that restore life to the soil, and squirrels that plant the forests of tomorrow without even knowing it.\n\nBut as bark beetles multiply and rising temperatures threaten the woodland, can these extraordinary creatures save their forest before it's too late?\n\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #wildlife \r\n▬▬▬▬▬▬▬▬▬\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/ro_9CKmnkM8.jpg"
     },
     {
       "id": "xCRSZk58jZ0",
@@ -740,31 +699,6 @@
       "local_thumb": "/media/thumbs/AbNJtcEoqL8.jpg"
     },
     {
-      "id": "FcbwVXk83U8",
-      "title": "It's a Fiber Optic Christmas (or... was)",
-      "channel": "Technology Connections",
-      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "published_at": "2026-11-19T14:59:21+00:00",
-      "description": "Electric lights *on* strings? No, Jack, these are electric lights *of* string!\nhttps://tru-tone.com/\nhttps://merryco.com/collections/vintaglo-mini-lights\n\nlinks 'n stuff:\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2254,
-      "view_count": 2285137,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/FcbwVXk83U8/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lG8iUz4mpHBrzJSDYEKT0qe2XmhZUUUzhzcJbz9cE3rQ=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "local_thumb": "/media/thumbs/FcbwVXk83U8.jpg"
-    },
-    {
       "id": "0r6DrlY6Yqw",
       "title": "Dot matrix printers could print in full color. Sort of.",
       "channel": "Technology Connections",
@@ -782,7 +716,8 @@
       "description": "Seurat, eat your heart out.\nlinks 'n stuff:\n\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
       "myspace_topics": [
         "how-things-work"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/0r6DrlY6Yqw.jpg"
     },
     {
       "id": "Om5BiG1LgKI",
@@ -1202,6 +1137,27 @@
       ]
     },
     {
+      "id": "Y75duRIVflM",
+      "title": "What Happens If AI Breaks the Math Behind Bitcoin?",
+      "channel": "Patrick Boyle",
+      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
+      "published_at": "2026-12-12T12:33:08Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2236,
+      "view_count": 570345,
+      "like_count": 11356,
+      "comment_count": 1622,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark!\n\nBitcoin fell about 30% in three days after the NSA warned that AI labs had found weaknesses in \"some cryptography currently in use.\" Patrick Boyle looks at what actually happened, how the math that protects Bitcoin, online banking and the internet really works, and what happens when a lock everyone assumed was unpickable starts to look less secure.\n\nThe story starts in 1851, when an American locksmith named Alfred Hobbs picked a London padlock that had sat unbeaten in a Piccadilly shop window for sixty years. From there, Patrick explains public-key cryptography, elliptic curves, P versus NP, and why almost everything we trust online rests on math problems that have never been proven hard. He covers the Bangladesh Bank heist, the private key that turned out to be the number 4, the Venona codebreakers, and the original \"harvest now, decrypt later.\"\n\nHe also looks at who can change the locks: why banks can upgrade their encryption quietly while Bitcoin needs millions of holders to agree, what to do about Satoshi Nakamoto's 1.1 million coins, and how Michael Saylor's Strategy, Bitcoin ETF investors and Trump Media were hit when the scare met leverage.\n\n#Bitcoin #Cryptography #Encryption #AI #PatrickBoyle\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/Y75duRIVflM.jpg"
+    },
+    {
       "id": "g-gIX8qD8Xc",
       "title": "I Woke Up at 5am for Japan's Biggest Morning Market",
       "channel": "Abroad in Japan",
@@ -1294,6 +1250,27 @@
       "local_thumb": "/media/thumbs/vDwLVl_A_Sk.jpg"
     },
     {
+      "id": "abv1sWhdeZs",
+      "title": "You've never seen a 3d printer like this one",
+      "channel": "Strange Parts",
+      "channel_id": "UCO8DQrSp5yEP937qNqTooOw",
+      "published_at": "2026-12-12T18:15:21Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 2383,
+      "view_count": 316737,
+      "like_count": 4674,
+      "comment_count": 481,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "Thanks to Onshape for sponsoring this video. If you're part of an engineering team evaluating CAD tools or looking to modernize your product development process, apply to the Onshape Discovery Program. Qualified companies can get access to Onshape Professional free for up to six months and experience the cloud-native CAD and PDM platform built for the future of engineering. Apply here: https://onshape.pro/strangeparts\nThanks to Impossible Objects for sponsoring this video.  To learn more, go to https://impossible-objects.com\n\nIs this the world's fastest 3D printer? Impossible Objects says it can crank out carbon fiber parts in batches averaging about one part every 10 seconds, using a process that works nothing like any 3D printer you've probably ever seen - inkjet heads printing with water, powdered PEEK, an oven, a press, and a sandblaster. I went to Northbrook, IL and Rochester, NY to see how it works, from their open R&D machine to the high-speed CBAM 25, and then we pulled some parts apart to see just how strong they really are. (They're really strong!)\n\nIf your company builds something genuinely interesting - whether it's a factory, a lab, a workshop, or a manufacturing process you'd love to share with the world - we'd love to hear from you.  Go to http://strangeparts.com/story\n\nGet exclusive behind the scenes access to Strange Parts on Patreon and help support more videos like this one: http://patreon.com/strangeparts\n\nOther ways to connect with Strange Parts:\nhttp://discord.gg/strangeparts\nhttp://twitter.com/strangepartscom\nhttp://instagram.com/strangeparts_com\nhttp://facebook.com/strangepartscom\nhttp://twitch.tv/strangeparts\nhttp://tiktok.com/@strangeparts\nhttp://mastodon.strangeparts.com/@strangeparts\n\nCredits:\nScotty Allen - Host\nEd Rhee - Director of Photography\nNoah Meisner - Producer\nAlex Robinson - Editor/Thumbnails\nBenjami Grau - Thumbnails",
+      "myspace_topics": [
+        "maker"
+      ],
+      "local_thumb": "/media/thumbs/abv1sWhdeZs.jpg"
+    },
+    {
       "id": "CIFWlxQrl88",
       "title": "Why the Soviet GitHub Failed",
       "channel": "Asianometry",
@@ -1338,6 +1315,27 @@
         "business-investing"
       ],
       "local_thumb": "/media/thumbs/6TW3BTOsS3U.jpg"
+    },
+    {
+      "id": "A2jVyZbmw7A",
+      "title": "The Insane Engineering of Nokia 3310",
+      "channel": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "published_at": "2026-12-12T16:04:26Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 807,
+      "view_count": 256439,
+      "like_count": 5572,
+      "comment_count": 373,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "Get 6 months of Onshape Professional for free with this link: https://Onshape.pro/RealEngineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "local_thumb": "/media/thumbs/A2jVyZbmw7A.jpg"
     },
     {
       "id": "IFJK6zQ_ouc",
@@ -1444,7 +1442,8 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "nature-wild"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/47sPJSEgk8I.jpg"
     },
     {
       "id": "qV-JDd4V41k",
@@ -1616,6 +1615,47 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/lLTVjVoLnV4.jpg"
+    },
+    {
+      "id": "S0Y2NCKGnpQ",
+      "title": "Moody Beasts | Free Documentary Nature",
+      "channel": "Free Documentary - Nature",
+      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
+      "published_at": "2026-12-05T12:59:56Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 3000,
+      "view_count": 16751,
+      "like_count": 187,
+      "comment_count": 13,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
+      "description": "Moody Beasts | Free Documentary Nature\nMoody Beasts: The Power of Instinct | Free Documentary Nature\n\nLove, rivalry, and the ultimate fight for survival - what happens when hormones take control of the animal kingdom? From fierce elephant battles and extraordinary mating rituals to fish that can change their sex, you're about to discover nature's wildest secrets. Witness incredible creatures pushed to their limits by the powerful forces of attraction, instinct, and reproduction. Enter a world where love can be dangerous, competition is ruthless, and survival comes at an extraordinary price. \n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #wildlife \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
+      "myspace_topics": [
+        "nature-wild"
+      ]
+    },
+    {
+      "id": "zI9VYkPvXQc",
+      "title": "The Foundation That Keeps Japanese Houses Standing | My Japanese Hotel Build Part 5",
+      "channel": "Life Where I'm From",
+      "channel_id": "UCqwxJts-6yF33rupyF_DCsA",
+      "published_at": "2026-12-12T22:37:46Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 817,
+      "view_count": 12763,
+      "like_count": 499,
+      "comment_count": 29,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
+      "description": "From termite-eaten floors to earthquake-ready rebar, here's how a modern Japanese house foundation gets built.\n\nWe'd love you to stay at Silver Daisy Stay Nikko or our renovated home The Whale House. Booking direct is always the best price https://www.silverdaisystay.com/\n\nWatch this video ad-free and sponsor-free on Nebula: https://nebula.tv/videos/lifewhereimfrom-the-foundation-that-keeps-japanese-houses-standing-my-japanese-hotel-build-part-5\n\nConnect\n🗲Patreon: https://www.patreon.com/lifewhereimfrom \n🗲Website: http://www.lifewhereimfrom.com \n🗲Instagram: https://instagram.com/lifewhereimfrom\n\nMusic by Epidemic Sound https://www.epidemicsound.com/referral/bad4aw/\nAdditional images from Getty Images\nMap imagery © Microsoft, © Maxar",
+      "myspace_topics": [
+        "wanderlust"
+      ],
+      "local_thumb": "/media/thumbs/zI9VYkPvXQc.jpg"
     },
     {
       "id": "26P1KyvrmjI",
@@ -2546,6 +2586,46 @@
       ]
     },
     {
+      "id": "0KoeY54M5VA",
+      "title": "Engines haven't been fully mechanical in decades - and that's good!",
+      "channel": "Technology Connections",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "published_at": "2026-09-24T16:57:27Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 3037,
+      "view_count": 2624286,
+      "like_count": 49992,
+      "comment_count": 6145,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
+      "description": "Beep boop. Engine better now.\nThere's now a playlist of all the engine management videos! So you can find all the earlier ones right here: https://www.youtube.com/playlist?list=PLQp5_w6Rc6sk\n\nOther stuff:\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "quotes": [
+        {
+          "author": "fhdkweig",
+          "text": "> If I were to guess, how we let cars turn into computers probably started with fuel injection. I don't recall the exact answer, but Technology Connections did a video on this very question 2 months ago. Engines haven't been fully mechanical in decades - and that's good! 2.4M 1mo ago 58:45 https://www.youtube.com/watch?v=0KoeY54M5VA",
+          "url": "https://news.ycombinator.com/item?id=50346655",
+          "source": "hn"
+        },
+        {
+          "author": "e_l",
+          "text": "This is a great video, thank you. As an aside, because of this Technology Connections video, particularly from: https://youtu.be/0KoeY54M5VA?t=746 I now better understand the voir dire scene from My Cousin Vinny: https://youtu.be/1QrTzTe90QA?t=200 I had always loved that scene (as well as https://youtu.be/CFdJza0AbeA ), but I now love it a little bit more. :-)",
+          "url": "https://news.ycombinator.com/item?id=49920816",
+          "source": "hn"
+        },
+        {
+          "author": "throw0101c",
+          "text": "> Yeah as long as you ignore the engine (ECU/PCM/TCUs) in cars in the 80s, they're quite simple. Alec of Technology Connections just posted a video on this: * https://www.youtube.com/watch?v=0KoeY54M5VA",
+          "url": "https://news.ycombinator.com/item?id=49915547",
+          "source": "hn"
+        }
+      ]
+    },
+    {
       "id": "86dSixZOtFo",
       "title": "we are pregnant",
       "channel": "Kara and Nate",
@@ -2817,26 +2897,6 @@
       ]
     },
     {
-      "id": "bf8WxJw1uWk",
-      "title": "Denied Entry at The Moldova Border (Mongol Rally Ep. 2)",
-      "channel": "Kara and Nate",
-      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
-      "published_at": "2026-09-05T15:00:09Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2375,
-      "view_count": 1657962,
-      "like_count": 35771,
-      "comment_count": 1221,
-      "has_captions": true,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-14T23:34:19Z",
-      "description": "Join us for ep. 2 of the Mongol Rally - our biggest adventure EVER! We drive through Romania and encounter wild bears, then get denied at the Moldovan border…Head to\nhttps://drinkag1.com/karaandnate\nto save an extra 20% on your first AG1 subscription with code BACK2ROUTINE, for a limited time!!!\n\nEpisode 997 | Filmed July 2026 | Romania\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n0:00 What is the Mongol Rally?\n2:23 Day 4: Romania 🇷🇴\n6:18 Waterfall hike\n9:42 looking for wild bears\n12:41 hilariously bad bnb\n17:54 Day 5\n23:22 Moldova border crossing 🇲🇩\n33:54 2nd hilariously bad bnb\n38:31 Bloops :)",
-      "myspace_topics": [
-        "wanderlust"
-      ]
-    },
-    {
       "id": "P8CVqDKeOKk",
       "title": "Bill Gates’ Daughter is in Trouble",
       "channel": "ColdFusion",
@@ -3066,26 +3126,6 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "business-investing"
-      ]
-    },
-    {
-      "id": "rCM6dvK2Hjg",
-      "title": "NASA’s Next Monster Telescope",
-      "channel": "Real Engineering",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-08-29T14:30:26Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1311,
-      "view_count": 757773,
-      "like_count": 15392,
-      "comment_count": 692,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
-      "description": "Click this link https://boot.dev/?promo=REALENGINEER and use my code REALENGINEER to get 25% off your first payment for boot.dev\n\n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-insane-engineering-of-the-nancy-grace-roman-telescope\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\n\nSelect imagery/video supplied by Getty Images\n\n\nThank you to my patreon supporters: \nOliver Olsen\nGerard Maggiolino\nHayley\nBen\nJay Maglione\nVern Knowles\nFergus Lynch\nEric Lyness\nClaire\nHan C. Tran\nCasper Kroon\nSasha Reid\nNathan Baum\nJavier Soto\nCiarán\nEric S.\nJohn Monsees\nJohn C Monsees\nJonathan Mayhew\nGrant Grossbier\nAlfred Holzheu",
-      "myspace_topics": [
-        "how-things-work"
       ]
     },
     {
@@ -3470,5 +3510,5 @@
   ],
   "dropped_missing": 0,
   "dropped_not_processed": 1,
-  "dropped_region_restricted": 3
+  "dropped_region_restricted": 4
 }
