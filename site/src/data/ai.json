@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:29:19Z",
+  "generated_at": "2026-12-20T23:33:58Z",
   "window_days": 30,
   "exclude_shorts_under_seconds": 60,
   "quota_units_approx": 23,
@@ -103,6 +103,27 @@
       "thumb_verified": true
     },
     {
+      "id": "Ghu6Od2nCuA",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "channel": "Lex Fridman",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "published_at": "2026-12-20T21:24:17Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 9229,
+      "view_count": 48340,
+      "like_count": 1808,
+      "comment_count": 154,
+      "has_captions": true,
+      "has_chapters": true,
+      "description": "Boris Cherny is the creator & lead of Claude Code at Anthropic. Katelyn Lesse leads Claude platform engineering at Anthropic.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep507-sb\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\n\n*Transcript:*\nhttps://lexfridman.com/boris-cherny-katelyn-lesse-transcript\n\n*CONTACT LEX:*\n*Feedback* - give feedback to Lex: https://lexfridman.com/survey\n*AMA* - submit questions, videos or call-in: https://lexfridman.com/ama\n*Hiring* - join our team: https://lexfridman.com/hiring\n*Other* - other ways to get in touch: https://lexfridman.com/contact\n\n*EPISODE LINKS:*\nBoris's X: https://x.com/bcherny\nKatelyn's X: https://x.com/katelyn_lesse\nBoris's Website: https://borischerny.com/\nKatelyn's Website: https://katelynlesse.com\nClaude: https://claude.ai\nClaude Code: https://claude.com/product/claude-code\nAnthropic: https://anthropic.com\n\n*SPONSORS:*\nTo support this podcast, check out our sponsors & get discounts:\n*Crosby:* AI law firm for commercial contracts.\nGo to https://lexfridman.com/s/crosby-ep507-sb\n*Shop:* Turns any AI agent into your personal shopper.\nGo to https://lexfridman.com/s/shop-ep507-sb\n*LMNT:* Zero-sugar electrolyte drink mix.\nGo to https://lexfridman.com/s/lmnt-ep507-sb\n*NetSuite:* Business management software.\nGo to https://lexfridman.com/s/netsuite-ep507-sb\n*Plaud:* AI-powered note-taking devices and software.\nGo to https://lexfridman.com/s/plaud-ep507-sb\n*Higgsfield AI:* AI-based video generation, filmmaking, and creative studio.\nGo to https://lexfridman.com/s/higgsfield-ep507-sb\n*Perplexity:* AI-powered answer engine.\nGo to https://lexfridman.com/s/perplexity-ep507-sb\n\n*OUTLINE:*\n0:00 - Introduction\n3:18 - Engineering behind Claude & Claude Code\n4:47 - Claude writes 100% of Claude Code\n18:28 - Strategies of working with Claude\n29:15 - 10x to 100x programming productivity gains\n54:52 - Multi-agent AI systems\n1:07:31 - The Bitter Lesson\n1:19:28 - Hiring engineers and advice for young people\n1:25:26 - Claude vs competition\n1:43:13 - AI swarms\n1:52:51 - AI effect on jobs and meaning\n2:03:08 - Harness engineering\n2:23:07 - Nature of intelligence\n\n*PODCAST LINKS:*\n- Podcast Website: https://lexfridman.com/podcast\n- Apple Podcasts: https://apple.co/2lwqZIr\n- Spotify: https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL\n- RSS: https://lexfridman.com/feed/podcast/\n- Podcast Playlist: https://youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\n- Clips Channel: https://youtube.com/lexclips\n\n*SOCIAL LINKS:*\n- X: https://x.com/lexfridman\n- Instagram: https://instagram.com/lexfridman\n- TikTok: https://tiktok.com/@lexfridman\n- LinkedIn: https://linkedin.com/in/lexfridman\n- Facebook: https://facebook.com/lexfridman\n- Patreon: https://patreon.com/lexfridman\n- Telegram: https://t.me/lexfridman\n- Reddit: https://reddit.com/r/lexfridman",
+      "_metadata_fetched_at": "2026-12-20T23:33:58Z",
+      "why_good": "来自 AI 策展频道「Lex Fridman」",
+      "thumb": "https://i.ytimg.com/vi/Ghu6Od2nCuA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
       "id": "jff02Et8VvA",
       "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
       "channel": "AI Engineer",
@@ -141,27 +162,6 @@
       "_metadata_fetched_at": "2026-12-17T23:32:10Z",
       "why_good": "来自 AI 策展频道「Google DeepMind」",
       "thumb": "https://i.ytimg.com/vi/l3FJZzTTXl0/maxresdefault.jpg",
-      "thumb_kind": "maxresdefault",
-      "thumb_verified": true
-    },
-    {
-      "id": "P-boUImLOAk",
-      "title": "Grok Build 101",
-      "channel": "Grok Build",
-      "channel_id": "UC6YYHJzM6PhZ2Yey9BQiUaw",
-      "published_at": "2026-12-14T21:21:48Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 3394,
-      "view_count": 14800,
-      "like_count": 207,
-      "comment_count": null,
-      "has_captions": false,
-      "has_chapters": false,
-      "description": "In this workshop, Hallie Ricci, Field Engineer II, and Noopur Inani, AI Deployment Manager II, at SpaceXSI, show how Grok Build takes a new feature from a first question about the code to a built and tested change, and how rules and skills teach the agent the way your team works.\n\nKey topics covered:\n• The agent loop and Grok Build modes: Hallie explains how an agent understands, plans, acts, and verifies its work, and how Grok Build's Ask, Plan, Agent, and Debug modes map to each step of that loop.\n• A feature from first prompt to passing tests: In a sample banking app, Hallie gets the code running locally, summarizes the repo in Ask mode, plans an editable customer email field in Plan mode, and fixes a failing test in Debug mode, with the auto-router picking a model for each step.\n• Staying in control as the agent works: Hallie reviews changes as diffs, steers the agent midway to mask the email for her security team, moves side questions into a side chat, and shows how checkpoints let you roll back.\n• Rules, skills, and plugins: Hallie creates a rule scoped to the invoice files, walks through the skill that starts the dev server, and uses the Atlassian plugin to file Jira tickets for next steps, while Noopur explains how a rule can apply to one person, a project, or a whole team.\n\nTimestamps:\n• 0:00 Welcome and introductions\n• 1:38 How AI is changing software development\n• 7:09 Building blocks of an agent\n• 10:42 The agent loop and Grok Build modes\n• 17:15 Model selection and the auto-router\n• 19:14 Demo: running and exploring a new codebase in Ask mode\n• 23:35 Planning and building a feature in Plan mode\n• 32:33 Fixing a failing test in Debug mode\n• 36:55 Diffs, checkpoints, steering, and side chats\n• 43:32 Rules, skills, canvas, and MCP tools\n• 51:24 Canvases, plugins, and Jira tickets through MCP\n• 54:42 Wrap-up and how to get started\n\nHelpful resources:\n• Plan mode in Grok Build: https://docs.grok.com/build/agents-window/agent/plan-mode\n• Rules in Grok Build: https://docs.grok.com/build/agents-window/rules\n• Agent skills in Grok Build: https://docs.grok.com/build/agents-window/skills\n\nFor more events like this, check out upcoming workshops at https://grok.com/resources/workshops",
-      "_metadata_fetched_at": "2026-12-19T23:29:19Z",
-      "why_good": "来自 AI 策展频道「Grok Build」",
-      "thumb": "https://i.ytimg.com/vi/P-boUImLOAk/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     },
@@ -225,27 +225,6 @@
       "_metadata_fetched_at": "2026-12-18T23:25:50Z",
       "why_good": "来自 AI 策展频道「AI Engineer」",
       "thumb": "https://i.ytimg.com/vi/ENfIOhcxbWg/maxresdefault.jpg",
-      "thumb_kind": "maxresdefault",
-      "thumb_verified": true
-    },
-    {
-      "id": "DNqY1KlOz_A",
-      "title": "Grok Build 201",
-      "channel": "Grok Build",
-      "channel_id": "UC6YYHJzM6PhZ2Yey9BQiUaw",
-      "published_at": "2026-12-18T14:49:40Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 3485,
-      "view_count": 7771,
-      "like_count": 113,
-      "comment_count": null,
-      "has_captions": false,
-      "has_chapters": false,
-      "description": "In this workshop, Jordan Stein, Senior Field Engineer, and Jon Grigull, Account Executive, at SpaceXSI, show how to scale Grok Build from a single agent to a software factory of parallel agents with Projects, specialized agents, and the Agent SDK.\n\nKey topics covered:\n• From one agent to a software factory: See the maturity curve from directing a single agent to managing fleets of parallel agents, and how Projects, Bugbot, the security reviewer, and the rollouts agent clear bottlenecks from triage to release.\n• Parallel work in Projects: Follow a live Grafana demo that starts from a new Linear issue, traces the root cause with a Project coordinator, and runs agents across several GitHub issues at once while keeping teammates and agents on the same shared context.\n• Trusting what agents ship: Watch agents record verification videos and fix failing CI on their own, and see how code quality, linters, rules, and verification skills build the trust needed to merge with less manual review.\n• Specialized agents and the Agent SDK: See how Bugbot and the security reviewer are configured in Automations, alongside a custom agent defined as code with the Agent SDK using its own instructions, skills, MCP connectors, and run logs.\n\nTimestamps:\n• 0:00 Welcome and introductions\n• 2:10 The maturity curve from one agent to a software factory\n• 4:06 Five bottlenecks and how Grok Build clears them\n• 13:14 Projects as a coordinator for fleets of agents\n• 15:30 Specialized agents and the Agent SDK\n• 21:28 Demo: from a Linear issue to a Project\n• 27:20 Demo: parallel agents across GitHub issues\n• 30:27 Verification videos and CI remediation\n• 35:31 Reviewing a PR with Bugbot\n• 38:05 Demo: a custom agent built with the Agent SDK\n• 46:26 Audience questions on verification and software factories\n• 50:13 Audience questions on Grok Bot versus Grok Build\n\nHelpful resources:\n• Projects: https://docs.grok.com/build/agents-window/agent/projects\n• Cloud Agents: https://docs.grok.com/build/agents-window/cloud-agent\n• Agent SDK: https://docs.grok.com/build/agents-window/agent-sdk\n\nFor more events like this, check out upcoming workshops at https://grok.com/resources/workshops",
-      "_metadata_fetched_at": "2026-12-19T23:29:19Z",
-      "why_good": "来自 AI 策展频道「Grok Build」",
-      "thumb": "https://i.ytimg.com/vi/DNqY1KlOz_A/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     },
@@ -548,6 +527,27 @@
       "thumb_verified": true
     },
     {
+      "id": "UkbI8NI83zg",
+      "title": "Meet Grok Build",
+      "channel": "Grok Build",
+      "channel_id": "UC6YYHJzM6PhZ2Yey9BQiUaw",
+      "published_at": "2026-12-06T21:26:56Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 3212,
+      "view_count": 32542,
+      "like_count": 454,
+      "comment_count": null,
+      "has_captions": false,
+      "has_chapters": true,
+      "description": "In this workshop, hear the team behind Grok Build walk through its rewritten Agents Window, unified terminal UI, and multiplayer Projects.\n\nKey topics covered:\n• The new Agents Window: Matthew shows how the team rewrote the Agents Window from scratch, moving heavy work off the main UI thread so it uses less memory and switching between long agent chats feels instant.\n• One Grok Build TUI: Asim walks through the unified terminal UI, which brings the Cursor CLI and the Grok Build CLI onto one shared harness, with Pager Mode for following parallel subagents and full compatibility with your existing sessions.\n• Memory, workflows, and /learn: Asim explains how Grok Build learns from your usage over time, runs repeatable multi-step workflows through code mode, and tunes your skills, plugins, and MCPs with the new /learn skill.\n• Multiplayer Projects: Fredrika shows how team Projects give people and agents one shared space with shared memory, shared tasks, and a coordinator every member can message, the same setup the team used to build the rewrite.\n\nTimestamps:\n0:00 Welcome and introductions\n1:08 James Wang on why Cursor is now Grok Build\n3:13 Matthew Shwery: rewriting the Agents Window from scratch\n7:33 Building the rewrite in one team Project\n12:06 Features built on the new agent runtime\n13:06 Q&A: turning agent corrections into enforceable rules\n14:43 Asim Shrestha: the unified Grok Build TUI\n17:23 Memory, dynamic workflows, and code mode\n21:11 /learn, Remote Control, and drop-in CLI interop\n25:34 Fredrika Lindh: Projects and multiplayer projects\n30:53 Q&A: orchestrators, team projects, and the Agent SDK\n52:12 Grok Build mobile beta and closing\n\nHelpful resources:\n• Cursor is now Grok Build: https://grok.com/news/cursor-is-now-grok-build\n• Projects in Grok Build: https://docs.grok.com/build/agents-window/agent/projects\n• Grok Build Terminal UI overview: https://docs.grok.com/build/overview\n\nFor more events like this, check out upcoming workshops at https://cursor.com/workshops",
+      "_metadata_fetched_at": "2026-12-20T23:33:58Z",
+      "why_good": "来自 AI 策展频道「Grok Build」",
+      "thumb": "https://i.ytimg.com/vi/UkbI8NI83zg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
       "id": "cS8JowFCGBk",
       "title": "Against the Cold",
       "channel": "Ethan Mollick",
@@ -591,5 +591,5 @@
     }
   ],
   "dropped_missing": 0,
-  "dropped_not_embeddable": 13
+  "dropped_not_embeddable": 14
 }

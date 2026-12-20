@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T23:33:13Z",
+  "generated_at": "2026-12-20T23:36:18Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 863,
+  "count": 871,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -30845,6 +30845,230 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/LaBg1WP0kcY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ykamGE8Eghg",
+      "title": "Anthropic Is WAY Further Ahead Than We Thought",
+      "channel": "Matthew Berman",
+      "channel_id": "UCawZsQWqfGSbCI5yjkdVkTA",
+      "published_at": "2026-12-13T20:26:40Z",
+      "duration_seconds": 1125,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 520158,
+      "like_count": 8202,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797577699,
+      "last": 1797577699,
+      "quotes": [
+        {
+          "author": "mgh2",
+          "text": "Anthropic Is Way Further Ahead Than We Thought [video]",
+          "url": "https://news.ycombinator.com/item?id=50947940"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ykamGE8Eghg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9uD5PfvDGVg",
+      "title": "you deserve a break... (relaxing omori music w/ gentle rain)",
+      "channel": "Sleepy Frisk",
+      "channel_id": "UCNBZ-slU1NllH3aQtmPAoIA",
+      "published_at": "2026-04-04T20:24:01Z",
+      "duration_seconds": 29186,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 301130,
+      "like_count": 6269,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797609265,
+      "last": 1797609265,
+      "quotes": [
+        {
+          "author": "_345",
+          "text": "Highly recommend playing this while you read this xkcd: https://www.youtube.com/watch?v=9uD5PfvDGVg&list=RD9uD5PfvDG...",
+          "url": "https://news.ycombinator.com/item?id=50953060"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9uD5PfvDGVg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "er80UwHRaPQ",
+      "title": "PC Archeology: The Vendex HeadStart III from 1989",
+      "channel": "Adrian's Digital Basement",
+      "channel_id": "UCE5dIscvDxrb7CD5uiJJOiw",
+      "published_at": "2026-12-19T17:27:33Z",
+      "duration_seconds": 3535,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 57254,
+      "like_count": 2397,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797723729,
+      "last": 1797723729,
+      "quotes": [
+        {
+          "author": "GavinAnderegg",
+          "text": "I learned about this site while watching \"PC Archeology: The Vendex HeadStart III from 1989\" from Adrian's Digital Basement on YouTube. He found an uncommon Cirrus Logic card while digging into that computer and it had a very pleasant DOS font. Episode here: https://www.youtube.com/watch?v=er80UwHRaPQ Here's the link to the specific font he found: https://in",
+          "url": "https://news.ycombinator.com/item?id=50971598"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/er80UwHRaPQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "PRwg2ZJK9So",
+      "title": "Building a DVD Player for the Sega Genesis",
+      "channel": "Throaty Mumbo",
+      "channel_id": "UC9pBvKPnBPcjS48_XaWwtFA",
+      "published_at": "2026-12-19T20:21:45Z",
+      "duration_seconds": 3340,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 43743,
+      "like_count": 1347,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797761191,
+      "last": 1797761191,
+      "quotes": [
+        {
+          "author": "ljf",
+          "text": "Building a DVD Player for the Sega Genesis [video]",
+          "url": "https://news.ycombinator.com/item?id=50975210"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/PRwg2ZJK9So/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "VWZ2a3SzV3A",
+      "title": "Why Developers Stopped Using SOAP",
+      "channel": "RefCountZero",
+      "channel_id": "UC_NsByh7n5mzftUhNoMGGEA",
+      "published_at": "2026-12-16T21:40:17Z",
+      "duration_seconds": 550,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 93499,
+      "like_count": 1539,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797763381,
+      "last": 1797763381,
+      "quotes": [
+        {
+          "author": "qtqtqt",
+          "text": "Why Developers Stopped Using Soap [video]",
+          "url": "https://news.ycombinator.com/item?id=50975447"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/VWZ2a3SzV3A/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "_-feKGb6-gc",
+      "title": "Manjul Bhargava: What is the Birch-Swinnerton-Dyer Conjecture, and what is known about it?",
+      "channel": "The Abel Prize",
+      "channel_id": "UCIJF5m5y70ZQoDCXVq0k50A",
+      "published_at": "2020-02-04T09:03:44Z",
+      "duration_seconds": 3743,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 52917,
+      "like_count": 1072,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797763504,
+      "last": 1797763504,
+      "quotes": [
+        {
+          "author": "vismit2000",
+          "text": "Manjul Bhargava: What Is the Birch and Swinnerton-Dyer Conjecture? [video]",
+          "url": "https://news.ycombinator.com/item?id=50975461"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/_-feKGb6-gc/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "BoW_3545O0c",
+      "title": "Atari XE Mechanical Replacement Keyboard",
+      "channel": "Jan Beta",
+      "channel_id": "UCftUpOO4h9EgH0eDOZtjzcA",
+      "published_at": "2024-01-12T18:49:17Z",
+      "duration_seconds": 1985,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 9990,
+      "like_count": 1046,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797767866,
+      "last": 1797767866,
+      "quotes": [
+        {
+          "author": "rbanffy",
+          "text": "Atari XE Mechanical Replacement Keyboard [video]",
+          "url": "https://news.ycombinator.com/item?id=50975924"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/BoW_3545O0c/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ThyXVb3n8uo",
+      "title": "Claude designed a circuit board for my 1964 Pontiac. It worked.",
+      "channel": "CarbScope",
+      "channel_id": "UCbNcOFEiz87RUqAvh7kZj3w",
+      "published_at": "2026-12-18T21:47:42Z",
+      "duration_seconds": 882,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 3630,
+      "like_count": 99,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797794800,
+      "last": 1797794800,
+      "quotes": [
+        {
+          "author": "janesvilleseo",
+          "text": "Claude designed a circuit board for my 1964 Pontiac. It worked. [video]",
+          "url": "https://news.ycombinator.com/item?id=50980598"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ThyXVb3n8uo/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

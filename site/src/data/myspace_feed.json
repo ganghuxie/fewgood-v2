@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-19T23:32:31Z",
+  "generated_at": "2026-12-20T23:35:49Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
   "channels_ok": 30,
   "channels_failed": [],
-  "dropped_short": 19,
+  "dropped_short": 18,
   "dropped_language": 0,
   "dropped_visible_language": 0,
   "dropped_content_type": 7,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
-  "final_count": 137,
+  "final_count": 136,
   "topics": {
     "business-investing": [
+      "jwArGSpUHZk",
       "x30_deipx-w",
       "pxkCeRGgvqM",
-      "7mD_ZMv9TZQ",
       "bR2sb-QinFg",
       "S9InNdQhFwc",
+      "7mD_ZMv9TZQ",
       "HogW-SBsYE4",
-      "s74HmD5gonE",
-      "7MYXy0ROFM8",
+      "DOG2lmRNMdA",
       "IFJK6zQ_ouc",
       "3u-mP3C26mg",
+      "7MYXy0ROFM8",
       "UWvObtGg6Rk",
       "g6mOO3D9Mkc",
-      "Y75duRIVflM",
       "6ZrgRjdJs3o",
       "h3ajVyC5vJc",
+      "Y75duRIVflM",
       "qV-JDd4V41k",
       "fqZ9olqIEwM",
-      "bUG55deqDXE",
       "mzkdUnCThjc",
       "E7pl0tqzIUQ",
+      "bUG55deqDXE",
       "PptRrzYY61w",
       "CIFWlxQrl88",
-      "T-oXyXwD6sE",
       "0ZCVKL_PDsg",
       "TdKK1f21xvA",
+      "T-oXyXwD6sE",
       "P8CVqDKeOKk",
       "6TW3BTOsS3U",
-      "ajH6YVhdOZU",
       "CqApXh80HVo",
       "iOyFja87uyw"
     ],
@@ -49,8 +49,7 @@
       "njeB4G4bi84",
       "xCRSZk58jZ0",
       "BQrEQHKotQ4",
-      "Ut0JKTJF3mk",
-      "7RfUyaoSEks"
+      "Ut0JKTJF3mk"
     ],
     "how-things-work": [
       "WH4E2UaiTiQ",
@@ -79,8 +78,8 @@
       "KnUFH5GX_fI",
       "Ku_ockR2t44",
       "NBXu6Z9Fw_M",
-      "_qpdUNMt2yg",
-      "0KoeY54M5VA"
+      "rCM6dvK2Hjg",
+      "FcbwVXk83U8"
     ],
     "maker": [
       "gicEOsFtMxw",
@@ -112,53 +111,53 @@
       "UqJHfTkvVY4"
     ],
     "nature-wild": [
-      "Ug5j2HRdo90",
-      "dEO8dJa5Nfo",
+      "m3l3JoTJdik",
+      "NBOJt72M-Gg",
       "MPqcJIzLN9c",
       "a3HCRS1vsNU",
       "89VT2fQhVIw",
-      "c9XpGXEA-bI",
+      "dEO8dJa5Nfo",
       "47sPJSEgk8I",
-      "lLTVjVoLnV4",
       "4pHL1gKEbjU",
-      "bObwpL68f-M",
+      "c9XpGXEA-bI",
       "5xdZNHf5T2k",
       "9786pKu8nh8",
-      "tRkuVSfhvGo",
+      "bObwpL68f-M",
       "aHuLeiTBR_U",
       "nupRKzorHsI",
+      "tRkuVSfhvGo",
+      "ro_9CKmnkM8",
+      "gPcONI3FNIU",
       "d2gCv6PNffk",
-      "_X3i1bxm9yU",
-      "lG5kQlk9AuI",
-      "S0Y2NCKGnpQ"
+      "_X3i1bxm9yU"
     ],
     "wanderlust": [
-      "uR9z5Ph3LRc",
       "TH9gLyvOmlA",
       "oe4ndCUJtr4",
+      "UQPVJVRFaqs",
       "Gnym15ElJH0",
       "fwCeap_T92Q",
-      "UQPVJVRFaqs",
       "i92uBelzEZc",
       "S7UTU-INa-U",
+      "3LEi3rvQ9Fk",
       "LR0vKhL29_Q",
       "zI9VYkPvXQc",
-      "3LEi3rvQ9Fk",
       "axRhjqd-rus",
       "1-lMqXJGbEs",
+      "uR9z5Ph3LRc",
       "g-gIX8qD8Xc",
       "8B9M6Bzc4Us",
-      "TMQ31DQjjWg",
       "20CgG5pUv9Q",
-      "86dSixZOtFo",
+      "dKS-CESxL5A",
+      "TMQ31DQjjWg",
       "UO4X2oKmi68",
       "YPRpDVqMgio",
+      "il2-GI1w7I0",
       "dpHpKeXm-B0",
-      "dKS-CESxL5A",
       "2d3NsFfWVGo",
       "3xkbMQC3DAU",
+      "bf8WxJw1uWk",
       "66BDqIsByUE",
-      "il2-GI1w7I0",
       "eo0N-G-yEtM",
       "KayeBeE6hrs"
     ]
@@ -205,23 +204,23 @@
       ]
     },
     {
-      "id": "uR9z5Ph3LRc",
-      "title": "Inside \"Africa's North Korea\" (no wifi, no phone data)",
-      "channel": "Yes Theory",
-      "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
-      "published_at": "2026-12-13T17:00:22Z",
+      "id": "jwArGSpUHZk",
+      "title": "China Makes Everything and Buys Nothing",
+      "channel": "Patrick Boyle",
+      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
+      "published_at": "2026-12-20T14:24:28Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 2616,
-      "view_count": 386748,
-      "like_count": 7844,
-      "comment_count": 606,
-      "has_captions": true,
+      "duration_seconds": 2880,
+      "view_count": 406126,
+      "like_count": 8697,
+      "comment_count": 2189,
+      "has_captions": false,
       "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T23:28:55Z",
-      "description": "Download Airalo today and get 20% off your first eSIM with code YESTHEORY20 for a limited time: https://try.airalo.com/YT20\n\nOur Yes Theory Atlas is SOLD OUT! Pre-order for the final batch we have ordered available here:\nhttp://seek-discomfort.com/yes-theory\n\nThank you to @QuentinBuggia for having helped us capture this experience!\n\nWho are we? \nWe believe life’s greatest moments and deepest connections exist outside your comfort zone.\n\nLISTEN TO OUR PODCAST!  @yestheorypodcast \nhttps://www.youtube.com/@yestheorypodcast\n\nJOIN OUR COMMUNITY\n⁺ Seek Discomfort: https://www.youtube.com/seekdiscomfort\n📸 Instagram -  https://www.instagram.com/yestheory/\n🐦 Twitter - https://twitter.com/yestheory\n🎬  Facebook- https://www.facebook.com/yestheory/\n📱TikTok - https://www.tiktok.com/@yestheory/\n\n☮️ If you want to join the Yes Fam Facebook group which is 100,000+ of our most engaged and badass community members, you can apply here: \nhttps://www.facebook.com/groups/yesfam/\n\nGET IN TOUCH\n🌍 Our website -  http://www.yestheory.com \n🌍 Advertise With Us - partnerships@yestheory.com\n🌍 Production - production@yestheory.com \n\nHosts: Thomas Brag, Ammar Kandil, Staffan Taylor, Thomas Dajer\nEditors: Thomas Dajer, Cam Peddle, Driaan Louw, Alan Haljeta\nProduction Coordinator: Beatrice Longo\nExecutive Assistant: Kai Otomo",
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "They can't harm you, if they can't find you! Use code boyle at the link below and get 60% off an annual plan: https://incogni.com/boyle\n\nChina's trade surplus is heading for another record, after 1.16 trillion dollars in the first 11 months of 2026, while its domestic economy stalls. In this video, Patrick Boyle asks what China still wants to buy from the rest of the world, and how a surplus this big ends.\n\nExports jumped 30 percent in November, even as car sales inside China fell 23 percent, household borrowing shrank, and bond yields hit record lows. History offers four ways out of a trade surplus like this: rebalancing toward domestic consumption, letting the currency rise (and why Beijing still fears another Plaza Accord), the rest of the world putting up trade barriers, or hoarding foreign assets and lending customers the money to keep buying, as France and the United States did before the Great Depression.\n\nDrawing on work by Michael Pettis, Brad Setser, Robin Harding, and the IMF, we look at Japan's lost decades, the EU's new \"kill switch,\" the yuan's undervaluation, China's shadow reserves and gold buying, and why managed trade is likely to arrive first.\n\n#PatrickBoyle #Patrick #Boyle #China #Economics\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
       "myspace_topics": [
-        "wanderlust"
+        "business-investing"
       ]
     },
     {
@@ -305,21 +304,21 @@
       ]
     },
     {
-      "id": "Ug5j2HRdo90",
-      "title": "What Archaeology Revealed About King Herod, the Red Sea & Christ's Tomb | MEGA Episode | Nat Geo",
+      "id": "m3l3JoTJdik",
+      "title": "The Forgotten WWII Wreck That May Hold the Amber Room | Full Documentary",
       "channel": "National Geographic",
       "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-13T14:00:15Z",
+      "published_at": "2026-12-20T14:00:33Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 8123,
-      "view_count": 61864,
-      "like_count": 463,
-      "comment_count": 31,
+      "duration_seconds": 2658,
+      "view_count": 79667,
+      "like_count": 570,
+      "comment_count": 36,
       "has_captions": true,
       "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T23:28:55Z",
-      "description": "Celebrate the Christmas season with this MEGA episode from National Geographic. Explorer Albert Lin dives into the Lost Treasures of the Bible to reveal the truth of the Bible's villain, King Herod, as well as whether or not Moses' parting of the Red Sea really took place. Then, in an explorer special, archaeologists race to uncover the secrets of Christ's tomb. \n\nFeaturing three, full episodes: \n\nLost Treasures of the Bible- The Real King Herod - 00:00 \nKing Herod is reviled as one of the most evil characters in the Bible, responsible for the horrific “massacre of the innocents” in his efforts to kill the infant Jesus Christ. But later historians coin him “Herod the Great.” Now, immersive CGI and new archaeological discoveries—on land and deep underwater—reveal the truth about this Biblical villain.\n\nBuried Secrets of the Bible with Albert Lin - Parting the Red Sea - 44:03\nThe story of Moses and the parting of the Red Sea is one of the best-known moments in the Bible, but did it really take place? Albert Lin goes on an incredible adventure, hunting for clues throughout ancient Egypt. He uses the latest satellite technology to find the truth about what might have happened. Along the way he meets some of the world’s leading archaeologists and biblical scholars.\n\nSecrets of Christ's Tomb: Explorer Special- Secrets of Christ's Tomb - 1:28:05\nNational Geographic tracks a team of experts as they race to repair the structure housing Christ’s tomb. Evidence of the tomb’s origins are revealed. \n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #AlbertLin #MegaEpisode #Bible\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nWhat Archaeology Revealed About King Herod, the Red Sea & Christ's Tomb | MEGA Episode | Nat Geo\nhttps://youtu.be/Ug5j2HRdo90",
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "In this episode of Drain the Oceans from National Geographic, the team travels to the Baltic Sea to investigate a 2020 shipwreck discovery by Polish divers that has clues to the missing 18th-century Amber Room, stolen by Nazi forces during World War II. The discovery uncovers secret cargo and highlights the 1945 tragedy, Germany's 'Dunkirk,' which claimed the lives of over 1,000 women and children. \n\nDrain The Oceans | S5, E3 | \"The Amber Room:\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #wwii #sunkenships #shipwreck #amberroom #treasure #losttreasure \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nThe Secret Cargo Hidden Inside a Sunken WWII Ship (Full Episode) | Drain the Oceans | Nat Geo\nhttps://youtu.be/m3l3JoTJdik",
       "myspace_topics": [
         "nature-wild"
       ]
@@ -445,6 +444,26 @@
       ]
     },
     {
+      "id": "NBOJt72M-Gg",
+      "title": "Breathtaking 4K Nature Scenes | BBC Earth",
+      "channel": "BBC Earth",
+      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
+      "published_at": "2026-12-20T15:00:01Z",
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "duration_seconds": 7228,
+      "view_count": 18483,
+      "like_count": 248,
+      "comment_count": 18,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "From family bonds to cooperation and survival, explore how animals interact, communicate and thrive in the natural world.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
+      "myspace_topics": [
+        "nature-wild"
+      ]
+    },
+    {
       "id": "Ut0JKTJF3mk",
       "title": "Into the Duneiverse! | Bley's Arcade",
       "channel": "Team Coco",
@@ -545,20 +564,20 @@
       ]
     },
     {
-      "id": "s74HmD5gonE",
-      "title": "The Rise and Fall of the United Air Monopoly",
+      "id": "DOG2lmRNMdA",
+      "title": "Onsens versus Geothermal Energy in Japan",
       "channel": "Asianometry",
       "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "published_at": "2026-12-13T23:00:10Z",
+      "published_at": "2026-12-20T23:00:39Z",
       "default_audio_language": "en",
       "default_language": "en-US",
-      "duration_seconds": 2181,
-      "view_count": 906,
-      "like_count": 74,
-      "comment_count": 7,
-      "has_captions": true,
+      "duration_seconds": 1160,
+      "view_count": 1384,
+      "like_count": 146,
+      "comment_count": 41,
+      "has_captions": false,
       "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T23:28:55Z",
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
       "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
       "myspace_topics": [
         "business-investing"
@@ -1077,26 +1096,6 @@
       ]
     },
     {
-      "id": "lG5kQlk9AuI",
-      "title": "Inside The Everest Avalanche That Killed 1000's | Documentary",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-10T14:00:17Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2665,
-      "view_count": 610110,
-      "like_count": 3227,
-      "comment_count": 121,
-      "has_captions": true,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-17T23:33:49Z",
-      "description": "In 2015, a catastrophic mega earthquake struck Nepal, claiming the lives of thousands, and triggering deadly avalanches across the Himalayas. In this episode of Witness to Disaster, real-time footage and firsthand testimonies from survivors depict the disastrous effects on climbers and medical personnel caught in Everest Base Camp and Camp 1. \n\nWitness to Disaster | S1, E5\n\nChapters:\n00:00 - Introduction\n02:31 - Before the Disaster: Everest & Langtang\n09:24 - The Earthquake Strikes\n12:34 - The Avalanches Hit Base Camp & Langtang\n18:09 - The Immediate Aftermath\n22:44 - The Science of the Avalanches\n30:59 - Rescue & Evacuation\n38:21 - Nationwide Toll & Rebuilding\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #WitnessToDisaster #FullEpisode #Avalanche\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nFirsthand Footage of Deadly Everest Avalanche (Full Episode) | Witness to Disaster | Nat Geo\nhttps://youtu.be/lG5kQlk9AuI",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
       "id": "Y75duRIVflM",
       "title": "What Happens If AI Breaks the Math Behind Bitcoin?",
       "channel": "Patrick Boyle",
@@ -1114,6 +1113,26 @@
       "description": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark!\n\nBitcoin fell about 30% in three days after the NSA warned that AI labs had found weaknesses in \"some cryptography currently in use.\" Patrick Boyle looks at what actually happened, how the math that protects Bitcoin, online banking and the internet really works, and what happens when a lock everyone assumed was unpickable starts to look less secure.\n\nThe story starts in 1851, when an American locksmith named Alfred Hobbs picked a London padlock that had sat unbeaten in a Piccadilly shop window for sixty years. From there, Patrick explains public-key cryptography, elliptic curves, P versus NP, and why almost everything we trust online rests on math problems that have never been proven hard. He covers the Bangladesh Bank heist, the private key that turned out to be the number 4, the Venona codebreakers, and the original \"harvest now, decrypt later.\"\n\nHe also looks at who can change the locks: why banks can upgrade their encryption quietly while Bitcoin needs millions of holders to agree, what to do about Satoshi Nakamoto's 1.1 million coins, and how Michael Saylor's Strategy, Bitcoin ETF investors and Trump Media were hit when the scare met leverage.\n\n#Bitcoin #Cryptography #Encryption #AI #PatrickBoyle\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
       "myspace_topics": [
         "business-investing"
+      ]
+    },
+    {
+      "id": "gPcONI3FNIU",
+      "title": "We Filmed 30,000 Bees Find a New Home | Documentary (Part 2) | National Geographic",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-11T14:00:02Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2747,
+      "view_count": 508683,
+      "like_count": 5412,
+      "comment_count": 281,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "National Geographic Explorer Bertie Gregory returns to the honeybee sisterhood as they race to rebuild before winter. Across the planet, other bees face challenges of their own, from Dawson’s bees battling for mates to honeybees facing the global spread of varroa mites. With Explorer Dr. Sammy Ramsey, Bertie explores the mounting pressures on bees and the bold solutions to secure their future.\n\nSecrets of the Bees | S1, E2\n\nEpisode 1 here: https://youtu.be/UpqRWlL5Hfc\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #bees #secretsofthebees #wildlife #nature\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nSecrets of the Bees\nhttps://youtu.be/gPcONI3FNIU\n\nChapters:\n00:00 - Finding a new home\n06:00 - Moving 30 BILLION bees\n11:28 - Birth of a new queen\n16:40 - Mating bees\n24:25 - The parasites that threaten bees\n29:16 - Wool carder bee vs. honebees\n33:41 - A stingless bee?\n39:00 - Creating a giant pollinator habitat\n42:56 - Is the hive ready for winter?",
+      "myspace_topics": [
+        "nature-wild"
       ]
     },
     {
@@ -1136,6 +1155,26 @@
       "channel_thumbnail": "https://yt3.ggpht.com/I9vESrXdD_HEmY6MUs8Twi9WVYuGF2vovbKxr7mnO9bz_-FnulWR-yuByMS7KYlzlU8GEaJknDQ=s160-c-k-c0x00ffffff-no-rj",
       "_metadata_source": "watch_page",
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "wanderlust"
+      ]
+    },
+    {
+      "id": "uR9z5Ph3LRc",
+      "title": "Inside \"Africa's North Korea\" (no wifi, no phone data)",
+      "channel": "Yes Theory",
+      "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
+      "published_at": "2026-12-13T17:00:22Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2616,
+      "view_count": 386748,
+      "like_count": 7844,
+      "comment_count": 606,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-13T23:28:55Z",
+      "description": "Download Airalo today and get 20% off your first eSIM with code YESTHEORY20 for a limited time: https://try.airalo.com/YT20\n\nOur Yes Theory Atlas is SOLD OUT! Pre-order for the final batch we have ordered available here:\nhttp://seek-discomfort.com/yes-theory\n\nThank you to @QuentinBuggia for having helped us capture this experience!\n\nWho are we? \nWe believe life’s greatest moments and deepest connections exist outside your comfort zone.\n\nLISTEN TO OUR PODCAST!  @yestheorypodcast \nhttps://www.youtube.com/@yestheorypodcast\n\nJOIN OUR COMMUNITY\n⁺ Seek Discomfort: https://www.youtube.com/seekdiscomfort\n📸 Instagram -  https://www.instagram.com/yestheory/\n🐦 Twitter - https://twitter.com/yestheory\n🎬  Facebook- https://www.facebook.com/yestheory/\n📱TikTok - https://www.tiktok.com/@yestheory/\n\n☮️ If you want to join the Yes Fam Facebook group which is 100,000+ of our most engaged and badass community members, you can apply here: \nhttps://www.facebook.com/groups/yesfam/\n\nGET IN TOUCH\n🌍 Our website -  http://www.yestheory.com \n🌍 Advertise With Us - partnerships@yestheory.com\n🌍 Production - production@yestheory.com \n\nHosts: Thomas Brag, Ammar Kandil, Staffan Taylor, Thomas Dajer\nEditors: Thomas Dajer, Cam Peddle, Driaan Louw, Alan Haljeta\nProduction Coordinator: Beatrice Longo\nExecutive Assistant: Kai Otomo",
       "myspace_topics": [
         "wanderlust"
       ]
@@ -1477,23 +1516,23 @@
       ]
     },
     {
-      "id": "7RfUyaoSEks",
-      "title": "Timothy Olyphant's New Podcast Idea: \"What Happened There?\" | Conan O'Brien Needs A Friend",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-11T16:00:34Z",
-      "default_audio_language": "en-US",
+      "id": "ro_9CKmnkM8",
+      "title": "Dr. Woodpecker: The Forest’s Feathered Doctor | Free Documentary Nature",
+      "channel": "Free Documentary - Nature",
+      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
+      "published_at": "2026-12-12T12:59:49Z",
+      "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 544,
-      "view_count": 43419,
-      "like_count": 324,
-      "comment_count": 21,
+      "duration_seconds": 3094,
+      "view_count": 44504,
+      "like_count": 394,
+      "comment_count": 30,
       "has_captions": false,
       "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Timothy Olyphant explains his penchant for stealing his on-set wardrobe and the pitch for his new podcast. \n\nSPONSOR\nT-Mobile\n250 reasons to join T-Mobile this summer. Find yours on America’s Best Network according to Ookla® Speedtest®\n\nWatch the full episode: https://youtu.be/h3amNfnSC-I\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on Twitter https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on Twitter https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley. \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "Dr Woodpecker: The Forest’s Feathered Doctor | Free Documentary Nature\nDr Woodpecker: Doctor of the Forest | Free Documentary Nature\nThe Forest’s Feathered Doctor | Free Documentary Nature\n\nA forest may look perfectly healthy, even as its trees are slowly dying. Venture beneath the canopy and discover nature’s unlikely rescue team: a black woodpecker with the skills of a tree surgeon, earthworms that restore life to the soil, and squirrels that plant the forests of tomorrow without even knowing it.\n\nBut as bark beetles multiply and rising temperatures threaten the woodland, can these extraordinary creatures save their forest before it's too late?\n\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #wildlife \r\n▬▬▬▬▬▬▬▬▬\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
       "myspace_topics": [
-        "comedy-talk"
+        "nature-wild"
       ]
     },
     {
@@ -1532,46 +1571,6 @@
       "has_chapters": false,
       "_metadata_fetched_at": "2026-12-18T23:27:28Z",
       "description": "Indonesia’s Bali: Wild Blue Paradise | Free Documentary Nature\nBali: Indonesia’s Untamed Blue | Free Documentary Nature\nBali: Indonesia’s Island Paradise | Free Documentary Nature\n\nSee a side of Bali that most visitors never experience. Swim alongside giant sunfish, manta rays and eagle rays, explore shipwrecks transformed into thriving reefs and meet tiny, brilliantly colored creatures hidden among the corals of this famous island paradise.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife #indonesia #bali \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
-      "id": "lLTVjVoLnV4",
-      "title": "Hiking 85 Miles Alone in Arctic Norway",
-      "channel": "Kraig Adams",
-      "channel_id": "UCpnuadQ_w3r6f4Q_NRlqd-w",
-      "published_at": "2026-11-29T15:00:00Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1523,
-      "view_count": 22904,
-      "like_count": 454,
-      "comment_count": 49,
-      "has_captions": true,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-11-30T04:17:39Z",
-      "description": "Hike Lofoten my way, free guide: https://followthehiker.com/hikes/lofoten/kraig-adams?ref=yt-desc-lLTVjVoLnV4\nInteractive GPS route, free GPX download, ferry & bus stops, no-tent zones, and what I actually spent.\n\nIn July 2026 I flew above the Arctic Circle to hike 85 miles alone across the Lofoten Islands in Norway under the midnight sun. I took the overnight ferry from Bodø to Moskenes, climbed Andstabben above Å, crossed the mountains past Munkebu to Vindstad, took the Reinefjord boat to Horseid Valley, and pieced together the rest through Nusfjord, Gravdal, Kartstaven, and Lauvdalen to the E10 near Borg. A collapsed tent, a snapped tripod, two storm zero days, and some of the best views I've ever seen — the full story of the trip, the good and the bad.\n\nHow I made this film (the full behind the scenes, AI included): https://kraigadams.com/projects/how-i-made-my-norway-film-with-ai/?ref=yt-desc-lLTVjVoLnV4\n\n0:00 Opening\n1:11 Getting to Bodø\n2:29 Midnight Sun Ferry to Moskenes\n3:38 Day 1: Moskenes to Å & Andstabben\n7:45 Day 2: Munkebu, Vindstad & Horseid Beach\n11:34 Day 3: Collapsed Tent, Mud & Bailing to Leknes\n14:29 Day 4: Sunshine, Broken Tripod, Nusfjord & 21 Miles to Napp\n17:28 Two Storm Zero Days\n18:30 Day 5: Gravdal Over the Highlands to Lauvdalen\n20:41 Day 6: Ending on a Whimper, Borg & Svolvær\n23:38 Real Costs, What I Missed & Follow the Hiker\n\nThe long version (all 6 days, 1 hour 19 minutes): https://www.youtube.com/watch?v=4hqnuXqLGuk\n\nWhat I used on this trip (paid links — I earn a commission if you buy):\niPhone 16 Pro (all ground footage)\nDJI Air 3 drone: https://geni.us/LoMnlE\nSmallRig carbon fiber tripod (the one that broke): https://geni.us/LoPvthg\nArc'teryx Beta AR rain jacket: https://geni.us/Z8bam6k\nNitecore NB20000 power bank: https://geni.us/2SJmAO\nEverything I carry now: https://kraigadams.com/gear?ref=yt-desc-lLTVjVoLnV4\nAs an Amazon Associate I earn from qualifying purchases.\n\nMusic (paid links — I earn a commission if you sign up):\nMusicbed (free trial): https://fm.pxf.io/kraigadamsfreetrial\nArtlist (2 extra months free): https://geni.us/qlA7fpW\n\nMusic (licensed via Musicbed & Artlist):\n- RORE — Lofoten (Aurora Mix) (Musicbed)\n- Alaskan Tapes — Blank Slate (Musicbed)\n- Elad Perez — Feast of Starlight (Artlist)\n- RORE — Lofoten (Musicbed)\n- Dear Gravity — If I Wait (Artlist)\n- Voyageur feat. RORE — Coriander (Cinematic Instrumental) (Musicbed)\n- inola — Shoreline (Musicbed)\n- Beneath The Mountain — As the Sky Turns Grey (Artlist)\n- Yehezkel Raz — After You Came (Artlist)\n- Okaya — Clear View (Artlist)\n- Simon Wester — Monochrome (feat. Dear Gravity) (Musicbed)\n- Jacob David — Sway (Musicbed)\n- Longlake — Alpenglow (Musicbed)\n- Miles Kredich — The Leaves Are Changing (Artlist)\n- Jacob David — Undervejs (Musicbed)\n- Simon Wester — Unison (feat. Christopher Galovan) (Musicbed)\n\nMissed-highlight reference photos (Wikimedia Commons):\n- Reinebringen: Siegfried Rabanser (CC BY-SA 2.0, cropped) — https://commons.wikimedia.org/wiki/File:Blick_vom_Reinebringen.jpg · https://creativecommons.org/licenses/by-sa/2.0/\n- Kvalvika Beach: Svein-Magne Tunli / tunliweb.no (CC BY-SA 4.0, cropped) — https://commons.wikimedia.org/wiki/File:Ryten_Kvalvika_Lofoten_tunliweb.jpg · https://creativecommons.org/licenses/by-sa/4.0/\n- Henningsvær Stadium: Paul W (CC0) — https://commons.wikimedia.org/wiki/File:Henningsvar_Stadion,_looking_from_southwest.jpg\n- Svolvær Peaks (Fløya trail): Patrice78500 (CC BY-SA 4.0, cropped) — https://commons.wikimedia.org/wiki/File:Vue_de_Svolv%C3%A6r_(Gardsosen)_depuis_Fl%C3%B8ya_trail.jpg · https://creativecommons.org/licenses/by-sa/4.0/\n\n#Lofoten #Norway #Hiking",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
-      "id": "S0Y2NCKGnpQ",
-      "title": "Moody Beasts | Free Documentary Nature",
-      "channel": "Free Documentary - Nature",
-      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
-      "published_at": "2026-12-05T12:59:56Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 3000,
-      "view_count": 16751,
-      "like_count": 187,
-      "comment_count": 13,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
-      "description": "Moody Beasts | Free Documentary Nature\nMoody Beasts: The Power of Instinct | Free Documentary Nature\n\nLove, rivalry, and the ultimate fight for survival - what happens when hormones take control of the animal kingdom? From fierce elephant battles and extraordinary mating rituals to fish that can change their sex, you're about to discover nature's wildest secrets. Witness incredible creatures pushed to their limits by the powerful forces of attraction, instinct, and reproduction. Enter a world where love can be dangerous, competition is ruthless, and survival comes at an extraordinary price. \n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #wildlife \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
       "myspace_topics": [
         "nature-wild"
       ]
@@ -2468,6 +2467,26 @@
       ]
     },
     {
+      "id": "FcbwVXk83U8",
+      "title": "It's a Fiber Optic Christmas (or... was)",
+      "channel": "Technology Connections",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "published_at": "2026-11-19T14:59:21Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2254,
+      "view_count": 2842617,
+      "like_count": 54623,
+      "comment_count": 5578,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "Electric lights *on* strings? No, Jack, these are electric lights *of* string!\nhttps://tru-tone.com/\nhttps://merryco.com/collections/vintaglo-mini-lights\n\nlinks 'n stuff:\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "eIBEK-_NMJc",
       "title": "Primitive Technology: Grate furnace, wood fired smelting experiment",
       "channel": "Primitive Technology",
@@ -2516,70 +2535,6 @@
       ]
     },
     {
-      "id": "0KoeY54M5VA",
-      "title": "Engines haven't been fully mechanical in decades - and that's good!",
-      "channel": "Technology Connections",
-      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "published_at": "2026-09-24T16:57:27Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 3037,
-      "view_count": 2624286,
-      "like_count": 49992,
-      "comment_count": 6145,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-19T23:30:54Z",
-      "description": "Beep boop. Engine better now.\nThere's now a playlist of all the engine management videos! So you can find all the earlier ones right here: https://www.youtube.com/playlist?list=PLQp5_w6Rc6sk\n\nOther stuff:\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "quotes": [
-        {
-          "author": "fhdkweig",
-          "text": "> If I were to guess, how we let cars turn into computers probably started with fuel injection. I don't recall the exact answer, but Technology Connections did a video on this very question 2 months ago. Engines haven't been fully mechanical in decades - and that's good! 2.4M 1mo ago 58:45 https://www.youtube.com/watch?v=0KoeY54M5VA",
-          "url": "https://news.ycombinator.com/item?id=50346655",
-          "source": "hn"
-        },
-        {
-          "author": "e_l",
-          "text": "This is a great video, thank you. As an aside, because of this Technology Connections video, particularly from: https://youtu.be/0KoeY54M5VA?t=746 I now better understand the voir dire scene from My Cousin Vinny: https://youtu.be/1QrTzTe90QA?t=200 I had always loved that scene (as well as https://youtu.be/CFdJza0AbeA ), but I now love it a little bit more. :-)",
-          "url": "https://news.ycombinator.com/item?id=49920816",
-          "source": "hn"
-        },
-        {
-          "author": "throw0101c",
-          "text": "> Yeah as long as you ignore the engine (ECU/PCM/TCUs) in cars in the 80s, they're quite simple. Alec of Technology Connections just posted a video on this: * https://www.youtube.com/watch?v=0KoeY54M5VA",
-          "url": "https://news.ycombinator.com/item?id=49915547",
-          "source": "hn"
-        }
-      ]
-    },
-    {
-      "id": "86dSixZOtFo",
-      "title": "we are pregnant",
-      "channel": "Kara and Nate",
-      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
-      "published_at": "2026-08-23T15:00:36+00:00",
-      "description": "Surprise! :) Head to https://drinkag1.com/karaandnate\nto get an AG1 Pro x YETI Shaker in your AG1 Pro Welcome Kit!\n\nEpisode 995 | Filmed July, 2026 | Hamburg, Germany\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n0:00 taking pregnancy test\n2:38 our reaction\n6:58 telling friends and family\n16:21 8 week ultrasound",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1272,
-      "view_count": 2514644,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": true,
-      "thumb": "https://i.ytimg.com/vi/86dSixZOtFo/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mpCv-nGurUMcHMNljVnKPO6g7bF79U6Bn1N9klH5Uq6ZY=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "wanderlust"
-      ]
-    },
-    {
       "id": "T-oXyXwD6sE",
       "title": "Is the AI Bubble About to Be Tested?",
       "channel": "Patrick Boyle",
@@ -2609,34 +2564,6 @@
           "author": "Joel_Mckay",
           "text": "What is unfolding has nothing to do with rational markets. =3 https://www.youtube.com/watch?v=T-oXyXwD6sE",
           "url": "https://news.ycombinator.com/item?id=49863664",
-          "source": "hn"
-        }
-      ]
-    },
-    {
-      "id": "ajH6YVhdOZU",
-      "title": "Why Germany Stopped Working",
-      "channel": "Patrick Boyle",
-      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
-      "published_at": "2026-09-12T11:45:06Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1961,
-      "view_count": 2488876,
-      "like_count": 36921,
-      "comment_count": 5297,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
-      "description": "If you’re looking to upgrade your business wardrobe, I can recommend giving Tailor Store a try. Their shirts are made to your measurements, so you can create something that fits both your body and your personal style. My viewers receive 25% off their first order through my link: https://www.tailorstore.com/patrickboyle\n\nGermany just freed up half a trillion euros to rebuild itself — and eighteen months later, the money has barely moved. So, what has gone wrong with the country that used to be Europe's economic engine?\n\nEveryone has a favourite villain: the end of cheap Russian gas, Chinese competition, Trump's tariffs. But none of them explains why a town outside Berlin can't spend two million euros to resurface a road, even after the cash has been handed over. In this video I look at the real problem underneath Germany's economic stall — a system so built around caution and consensus that it can't move, even when it desperately needs to.\n\nWe get into the suspended debt brake and the €500 billion that won't spend, the phantom construction sites, Germany's shift from mechanical engineering to a software-driven economy it wasn't built for, the \"Export World Champion\" trap, and why the American alternative — pouring billions into moonshots and space-based power grids — might be the opposite pathology rather than the answer. Featuring the work and ideas of Wolfgang Münchau (Kaput), Michael Pettis, Adam Tooze, and reporting from the Financial Times, the Wall Street Journal, and Bloomberg.\n\nIs Germany's decline permanent, or is the recovery already quietly underway? That's the open question — and it's not really a German question. It's just that Germany got there first.\n\nWolfgang Münchau Hidden Forces Interview Link: https://www.youtube.com/watch?v=Zka6xysCYZY\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "quotes": [
-        {
-          "author": "Synthetic7346",
-          "text": "Not working so well for Germany https://youtu.be/ajH6YVhdOZU?is=Xht8Qsd_eGqnS7wW",
-          "url": "https://news.ycombinator.com/item?id=49714550",
           "source": "hn"
         }
       ]
@@ -2826,6 +2753,26 @@
       ]
     },
     {
+      "id": "bf8WxJw1uWk",
+      "title": "Denied Entry at The Moldova Border (Mongol Rally Ep. 2)",
+      "channel": "Kara and Nate",
+      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
+      "published_at": "2026-09-05T15:00:09Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2375,
+      "view_count": 1662072,
+      "like_count": 35801,
+      "comment_count": 1221,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "Join us for ep. 2 of the Mongol Rally - our biggest adventure EVER! We drive through Romania and encounter wild bears, then get denied at the Moldovan border…Head to\nhttps://drinkag1.com/karaandnate\nto save an extra 20% on your first AG1 subscription with code BACK2ROUTINE, for a limited time!!!\n\nEpisode 997 | Filmed July 2026 | Romania\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n0:00 What is the Mongol Rally?\n2:23 Day 4: Romania 🇷🇴\n6:18 Waterfall hike\n9:42 looking for wild bears\n12:41 hilariously bad bnb\n17:54 Day 5\n23:22 Moldova border crossing 🇲🇩\n33:54 2nd hilariously bad bnb\n38:31 Bloops :)",
+      "myspace_topics": [
+        "wanderlust"
+      ]
+    },
+    {
       "id": "P8CVqDKeOKk",
       "title": "Bill Gates’ Daughter is in Trouble",
       "channel": "ColdFusion",
@@ -2966,46 +2913,6 @@
       ]
     },
     {
-      "id": "_qpdUNMt2yg",
-      "title": "Reading StarCloud’s Whitepaper So You Don’t Have To",
-      "channel": "Real Engineering",
-      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-06-27T16:00:16Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1261,
-      "view_count": 788505,
-      "like_count": 33158,
-      "comment_count": 3877,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-18T23:27:28Z",
-      "description": "Subscribe to IEEE Spectrum Magazine and get 20% off: https://spectrum.ieee.org/realengineeringsummer\n\nRead IEEE Spectrum's article on orbital data centers by Andrew Cavalier: https://spectrum.ieee.org/orbital-data-centers-heat \n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-truth-about-space-data-centers/\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nWriters: Malik Klalib\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Ratimir Rakuljic \nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\nModel Credits:\n\"Starlink Spacex Satellite\" (https://sketchfab.com/3d-models/starlink-spacex-satellite-0a60f6720c5141c9a1c6d71aac108b31) by Malacodart (https://sketchfab.com/malacodart) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)\n\nSelect imagery/video supplied by Getty Images\nThank you to AP Archive for access to their archival footage.\n\nMusic by Epidemic Sound: http://epidemicsound.com/creator\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "quotes": [
-        {
-          "author": "Balgair",
-          "text": "https://www.youtube.com/watch?v=_qpdUNMt2yg RealEngineering on YT has a very good breakdown of the Starcloud whitepaper from March. Good numbers on a very silly idea. The gist: The numbers are just wild. Compute and power: Nvidia GB200 NVL72 rack: 72 GPUs, 36 CPU cores, 17 TB RAM, up to 720,000 TFlops FP8 = 720 PFlops. Power draw: ~120 kW / rack ( ~60 houses). A 5 GW data center would need ~42,000 of these. Starcloud's proposal of 40 MW space containers requires ~333 NVL72 racks at 120 kW/rack. At their stated 1,400 kg per rack, that's ~500 tons of server racks per 40 MW container. All before ",
-          "url": "https://news.ycombinator.com/item?id=50749977",
-          "source": "hn"
-        },
-        {
-          "author": "timmytokyo",
-          "text": "It's possible, but wildly impractical. https://www.youtube.com/watch?v=_qpdUNMt2yg https://spectrum.ieee.org/orbital-data-centers-heat",
-          "url": "https://news.ycombinator.com/item?id=50740613",
-          "source": "hn"
-        },
-        {
-          "author": "everyone",
-          "text": "There is almost no cooling in space. Any cooling you get is from radiators, which would be many square kilometres in size for even a tiny data centre. When you factor in the power required to pump the coolant and the vulnerability and maintenance requirements of the coolant pipes, you realize the idea is dumb as shit. https://youtu.be/_qpdUNMt2yg?si=r0dJ-QEVRwemO5Q8",
-          "url": "https://news.ycombinator.com/item?id=50733699",
-          "source": "hn"
-        }
-      ]
-    },
-    {
       "id": "N_6k_jd5pnA",
       "title": "How does Tap to Pay Work?",
       "channel": "Branch Education",
@@ -3051,6 +2958,26 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "business-investing"
+      ]
+    },
+    {
+      "id": "rCM6dvK2Hjg",
+      "title": "NASA’s Next Monster Telescope",
+      "channel": "Real Engineering",
+      "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
+      "published_at": "2026-08-29T14:30:26Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1311,
+      "view_count": 759176,
+      "like_count": 15408,
+      "comment_count": 692,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
+      "description": "Click this link https://boot.dev/?promo=REALENGINEER and use my code REALENGINEER to get 25% off your first payment for boot.dev\n\n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-insane-engineering-of-the-nancy-grace-roman-telescope\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\n\nSelect imagery/video supplied by Getty Images\n\n\nThank you to my patreon supporters: \nOliver Olsen\nGerard Maggiolino\nHayley\nBen\nJay Maglione\nVern Knowles\nFergus Lynch\nEric Lyness\nClaire\nHan C. Tran\nCasper Kroon\nSasha Reid\nNathan Baum\nJavier Soto\nCiarán\nEric S.\nJohn Monsees\nJohn C Monsees\nJonathan Mayhew\nGrant Grossbier\nAlfred Holzheu",
+      "myspace_topics": [
+        "how-things-work"
       ]
     },
     {
