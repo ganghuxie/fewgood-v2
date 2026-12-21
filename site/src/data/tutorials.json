@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:34:06Z",
+  "generated_at": "2026-12-21T23:26:13Z",
   "channel": "tutorials",
   "label": "工具教程",
   "window_days": 365,
@@ -29,10 +29,10 @@
     "kZ-zzHVUrO4"
   ],
   "dropped": {
-    "display_cap": 1
+    "display_cap": 2
   },
   "pending": [],
-  "pre_cap_count": 24,
+  "pre_cap_count": 25,
   "final_count": 23,
   "videos": [
     {
@@ -330,26 +330,26 @@
       "thumb_verified": true
     },
     {
-      "id": "tSnTC_gdaw0",
-      "title": "How to Make a Roblox Game with AI (No Coding)",
-      "channel": "Kevin Stratvert",
-      "channel_id": "UCfJT_eYDTmDE-ovKaxVE1ig",
-      "published_at": "2026-11-23T08:00:06Z",
+      "id": "2Lx_Bgd7ILo",
+      "title": "GPT-6.3 Astra explained for beginners",
+      "channel": "OpenAI",
+      "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+      "published_at": "2026-12-18T23:37:19Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 664,
-      "view_count": 115944,
-      "like_count": 1033,
-      "comment_count": 70,
-      "has_captions": true,
-      "has_chapters": true,
-      "description": "Learn how to make a Roblox game with ChatGPT Codex, from a blank Roblox Studio project to a playable obstacle course. Build three themed worlds, add an animated blimp, and use computer use to test the game and fix issues. No coding experience needed to follow along.\n\nHost: Kevin Stratvert\nSponsored by: @OpenAI \n\n📚 RESOURCES\n- Download ChatGPT: https://chatgpt.com/download\n- Roblox Studio: https://create.roblox.com/\n\nPROMPT 1: BUILD THE GAME\nCreate a Roblox obstacle course game with 3 stages, jumping platforms, lava hazards, checkpoints, collectible coins, and a finish line. Make it colorful and beginner friendly. Build it directly in my open Roblox Studio project and test the basic gameplay.\n\nPROMPT 2: REDESIGN THE WORLDS\nRedesign my existing Roblox obstacle course to make it look and feel like a polished Roblox game.\n\nKeep the existing gameplay mechanics, including checkpoints, coins, hazards, and the finish line.\n\nCreate three distinct themed stages:\n\n1. Tropical Island: Floating islands above the clouds with palm trees, green grass, and waterfalls.\n\n2. Candy World: Colorful platforms, giant candy decorations, moving platforms, and playful obstacles. The platforms break and fall away after standing on them for a few seconds.\n\n3. Lava Volcano: A dramatic volcanic environment with glowing lava, rotating obstacles, and a finish area with a trophy.\n\nMake the course wind through the environment with turns, elevation changes, and varied jumps instead of one straight path.\n\nImprove the lighting, scenery, materials, and overall visual presentation. Keep the game beginner-friendly and make sure the obstacles are achievable.\n\nMake it so when I collect the coins, the coins disappear.\n\nPreserve the existing functionality, make the changes directly in Roblox Studio, and test the game when finished.\n\nPROMPT 3: CREATE AND ANIMATE A BLIMP\nCreate a colorful, cartoon-style blimp in my existing Roblox Studio game using Roblox parts and meshes.\n\nGive it a large rounded balloon, a gondola underneath, tail fins, and spinning propellers.\n\nAnimate the blimp so it slowly flies in a smooth loop around our three themed islands, with gentle up-and-down movement and natural turns.\n\nKeep it high enough that it doesn't interfere with players or obstacles.\n\nPreserve the existing game mechanics and test the animation to make sure it works during gameplay.\n\n⌚ TIMESTAMPS\n00:00 - Introduction\n00:35 - Set up ChatGPT Codex\n01:04 - Set up Roblox Studio\n01:31 - Connect Codex to Roblox Studio\n02:05 - Check Codex usage\n02:24 - Build your first Roblox obby\n03:41 - Playtest the obstacle course\n04:41 - Create three themed worlds\n06:40 - Add an animated blimp\n07:11 - Test the game with computer use\n08:46 - Fix issues and retest\n09:04 - Save your game to Roblox\n09:40 - Review Codex usage\n10:11 - Wrap-up\n\n📺 RELATED VIDEOS\n- How to Use OpenAI Codex (Step-by-Step Tutorial): https://www.youtube.com/watch?v=7XzjQa8z0uc\n\n📩 NEWSLETTER\n- Get the latest high-quality tutorial and tips and tricks videos emailed to your inbox each week: https://newsletter.kevinstratvert.com\n\n🔽 CONNECT WITH ME\n- Official website: http://www.kevinstratvert.com\n- LinkedIn: https://www.linkedin.com/in/kevinstratvert/\n- Discord: https://bit.ly/KevinStratvertDiscord\n- Twitter: https://twitter.com/kevstrat\n- Facebook: https://www.facebook.com/Kevin-Stratvert-101912218227818\n- TikTok: https://www.tiktok.com/@kevinstratvert\n- Instagram: https://www.instagram.com/kevinstratvert/\n\n🎁 PARTNERS & DISCOUNTED OFFERS\n💻 Hostinger | https://hostinger.kevinstratvert.com\n📋 Notion | https://notion.kevinstratvert.com\n💵 Quickbooks Online | https://qbo.kevinstratvert.com\n🎙️ Voicemod AI Voice Changer | https://voicemod.kevinstratvert.com\n🕵️ VidIQ | http://vidiq.kevinstratvert.com \n\n🎒 MY COURSES\n- Go from Excel novice to data analysis ninja in just 2 hours: https://kevinstratvert.thinkific.com/\n\n🎓 TRAINING\nTake your skills, or your team’s, to the next level by partnering with us for expert training: https://kevinstratvert.com/training\n\n🙏 REQUEST VIDEOS\nhttps://forms.gle/BDrTNUoxheEoMLGt5\n\n🔔 SUBSCRIBE ON YOUTUBE\nhttps://www.youtube.com/user/kevlers?sub_confirmation=1\n\n🙌 SUPPORT THE CHANNEL\n- Hit the THANKS button in any video!\n- Amazon affiliate link: https://amzn.to/3kCP2yz\n\n⚖ DISCLOSURE\nSome links are affiliate links. Purchasing through these links gives me a small commission to support videos on this channel. The price to you is the same.\n\n#stratvert #chatgpt #chatgpt_partner",
-      "_metadata_fetched_at": "2026-12-13T03:51:15Z",
-      "thumb": "https://i.ytimg.com/vi/tSnTC_gdaw0/maxresdefault.jpg",
+      "duration_seconds": 246,
+      "view_count": 267859,
+      "like_count": 3670,
+      "comment_count": 510,
+      "has_captions": false,
+      "has_chapters": false,
+      "description": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video.\n\nGPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to create the visuals and animations throughout this video.\n\nOn Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan.\n\nLearn more about GPT‑6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
+      "_metadata_fetched_at": "2026-12-21T23:26:15Z",
+      "thumb": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/maxresdefault.jpg",
       "tool": "codex",
       "tool_label": "Codex",
-      "source_type": "大神",
-      "source_weight": 80,
+      "source_type": "官方",
+      "source_weight": 100,
       "freshness": "current",
       "x_source": "",
       "x_author": "",

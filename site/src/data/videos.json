@@ -2065,6 +2065,54 @@
       "thumb": "https://i.ytimg.com/vi/5Xhs11FMI0w/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
+    },
+    {
+      "id": "vgLJN18-FWI",
+      "title": "How I made a custom game engine and released my first indie game",
+      "channel": "Spectral Orbit",
+      "channel_id": "UC69STjt-3XcwlmMt6l-rS3g",
+      "published_at": "2026-12-20T23:30:17Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 943,
+      "view_count": 4874,
+      "like_count": 262,
+      "comment_count": 26,
+      "has_captions": false,
+      "has_chapters": false,
+      "description": "Steam: https://store.steampowered.com/app/3256790/Satelital/\n\nOne of the goals I had while making a Satelital was to learn as much as possible about game development. That's one of the reasons why I decided to make mostly everything from scratch. Now that the game is released I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload content about my process.\n\nIf there is any topic you want me talk about please let me know. My next video is going to be about sound design.",
+      "_metadata_fetched_at": "2026-12-21T23:27:51Z",
+      "source": "community",
+      "community_classic": true,
+      "recommenders": 0,
+      "community_sources": [
+        "lobsters"
+      ],
+      "community_source_count": 1,
+      "lobsters_score": 19,
+      "lobsters_comments": 5,
+      "lobsters_stories": 1,
+      "lobsters_url": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
+      "lobsters_tags": [
+        "c++",
+        "games",
+        "graphics",
+        "video"
+      ],
+      "source_badge": "Lobste.rs 推荐",
+      "why_good": "Lobste.rs 社区 19 赞推荐",
+      "quotes": [
+        {
+          "source": "lobsters",
+          "author": "migue",
+          "text": "I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload conte",
+          "url": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my"
+        }
+      ],
+      "selected_at": 1797895671,
+      "thumb": "https://i.ytimg.com/vi/vgLJN18-FWI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
     }
   ],
   "summary": {
@@ -2508,7 +2556,7 @@
         "deepseek_model": "deepseek-chat"
       }
     },
-    "lobsters_ingested_at": "2026-12-20T23:35:51Z",
+    "lobsters_ingested_at": "2026-12-21T23:27:51Z",
     "lobsters_cross_source_matches": 6,
     "lobsters_standalone_added": 1
   },

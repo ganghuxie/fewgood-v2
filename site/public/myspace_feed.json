@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:35:49Z",
+  "generated_at": "2026-12-21T23:27:49Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
@@ -8,7 +8,7 @@
   "dropped_short": 18,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 7,
+  "dropped_content_type": 8,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
   "final_count": 136,
@@ -16,33 +16,33 @@
     "business-investing": [
       "jwArGSpUHZk",
       "x30_deipx-w",
+      "3m4YYczUUQ0",
       "pxkCeRGgvqM",
-      "bR2sb-QinFg",
       "S9InNdQhFwc",
       "7mD_ZMv9TZQ",
       "HogW-SBsYE4",
+      "bR2sb-QinFg",
       "DOG2lmRNMdA",
-      "IFJK6zQ_ouc",
       "3u-mP3C26mg",
-      "7MYXy0ROFM8",
-      "UWvObtGg6Rk",
-      "g6mOO3D9Mkc",
-      "6ZrgRjdJs3o",
-      "h3ajVyC5vJc",
       "Y75duRIVflM",
-      "qV-JDd4V41k",
-      "fqZ9olqIEwM",
-      "mzkdUnCThjc",
-      "E7pl0tqzIUQ",
+      "UWvObtGg6Rk",
+      "IFJK6zQ_ouc",
+      "g6mOO3D9Mkc",
+      "h3ajVyC5vJc",
       "bUG55deqDXE",
-      "PptRrzYY61w",
-      "CIFWlxQrl88",
-      "0ZCVKL_PDsg",
-      "TdKK1f21xvA",
+      "qV-JDd4V41k",
+      "6ZrgRjdJs3o",
+      "fqZ9olqIEwM",
+      "E7pl0tqzIUQ",
       "T-oXyXwD6sE",
+      "PptRrzYY61w",
+      "mzkdUnCThjc",
+      "CIFWlxQrl88",
+      "TdKK1f21xvA",
+      "ajH6YVhdOZU",
       "P8CVqDKeOKk",
+      "0ZCVKL_PDsg",
       "6TW3BTOsS3U",
-      "CqApXh80HVo",
       "iOyFja87uyw"
     ],
     "comedy-talk": [
@@ -53,7 +53,7 @@
     ],
     "how-things-work": [
       "WH4E2UaiTiQ",
-      "KGX3NoVxPEM",
+      "QdPBNbWylK8",
       "3edb4xqo-k4",
       "0r6DrlY6Yqw",
       "vDwLVl_A_Sk",
@@ -73,22 +73,22 @@
       "_KWdCqpXB7A",
       "TfhL5kBiQVI",
       "rj-G_gmFWtE",
-      "0V-4lQYNugA",
+      "KGX3NoVxPEM",
       "xod_mCN-K38",
       "KnUFH5GX_fI",
       "Ku_ockR2t44",
-      "NBXu6Z9Fw_M",
+      "0V-4lQYNugA",
       "rCM6dvK2Hjg",
       "FcbwVXk83U8"
     ],
     "maker": [
-      "gicEOsFtMxw",
+      "cmGMlzXlbUQ",
       "Om5BiG1LgKI",
       "W0xK2jxiIx4",
       "W4PHhurAhwc",
       "99j2NpomwLk",
       "7V9vC91fzFk",
-      "cmGMlzXlbUQ",
+      "gicEOsFtMxw",
       "wh8ij9NnLIQ",
       "abv1sWhdeZs",
       "yFswDJPvtPY",
@@ -117,19 +117,19 @@
       "a3HCRS1vsNU",
       "89VT2fQhVIw",
       "dEO8dJa5Nfo",
-      "47sPJSEgk8I",
+      "5xdZNHf5T2k",
       "4pHL1gKEbjU",
       "c9XpGXEA-bI",
-      "5xdZNHf5T2k",
+      "aHuLeiTBR_U",
       "9786pKu8nh8",
       "bObwpL68f-M",
-      "aHuLeiTBR_U",
+      "ro_9CKmnkM8",
       "nupRKzorHsI",
       "tRkuVSfhvGo",
-      "ro_9CKmnkM8",
+      "_X3i1bxm9yU",
       "gPcONI3FNIU",
       "d2gCv6PNffk",
-      "_X3i1bxm9yU"
+      "S0Y2NCKGnpQ"
     ],
     "wanderlust": [
       "TH9gLyvOmlA",
@@ -143,20 +143,20 @@
       "LR0vKhL29_Q",
       "zI9VYkPvXQc",
       "axRhjqd-rus",
-      "1-lMqXJGbEs",
+      "dKS-CESxL5A",
       "uR9z5Ph3LRc",
       "g-gIX8qD8Xc",
       "8B9M6Bzc4Us",
       "20CgG5pUv9Q",
-      "dKS-CESxL5A",
+      "il2-GI1w7I0",
       "TMQ31DQjjWg",
       "UO4X2oKmi68",
       "YPRpDVqMgio",
-      "il2-GI1w7I0",
+      "bf8WxJw1uWk",
       "dpHpKeXm-B0",
       "2d3NsFfWVGo",
       "3xkbMQC3DAU",
-      "bf8WxJw1uWk",
+      "5dsRGAJQGU8",
       "66BDqIsByUE",
       "eo0N-G-yEtM",
       "KayeBeE6hrs"
@@ -185,27 +185,6 @@
       "local_thumb": "/media/thumbs/WH4E2UaiTiQ.jpg"
     },
     {
-      "id": "KGX3NoVxPEM",
-      "title": "45 tonnes, 2000rpm, no brakes.",
-      "channel": "Tom Scott",
-      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
-      "published_at": "2026-12-14T16:00:21Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1415,
-      "view_count": 441770,
-      "like_count": 12098,
-      "comment_count": 609,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-14T23:34:19Z",
-      "description": "With a storm approaching, a take the jump seat on board the Isle of Wight's hovercraft. | 🔐 AD: Keep your personal data safe with Incogni: https://incogni.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler \n\nOnline Editor \nJamie MacLeod\n\nAssistant Editor\nBethan Leadley\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "local_thumb": "/media/thumbs/KGX3NoVxPEM.jpg"
-    },
-    {
       "id": "jwArGSpUHZk",
       "title": "China Makes Everything and Buys Nothing",
       "channel": "Patrick Boyle",
@@ -225,6 +204,35 @@
         "business-investing"
       ],
       "local_thumb": "/media/thumbs/jwArGSpUHZk.jpg"
+    },
+    {
+      "id": "QdPBNbWylK8",
+      "title": "The most complicated machine ever sold",
+      "channel": "Tom Scott",
+      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
+      "published_at": "2026-12-21T16:00:12Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1204,
+      "view_count": 404161,
+      "like_count": 12874,
+      "comment_count": 856,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-21T23:27:44Z",
+      "description": "At the Amberley Museum in Sussex, I discover the Linotype (and its pot of molten lead). | AD: 🛡️ Get NordVPN's best deal with their next-gen antivirus: https://nordvpn.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nBethan Leadley \n\nOnline Editor \nJamie MacLeod\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nSelect imagery/video supplied by Getty Images\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "quotes": [
+        {
+          "author": "Waterluvian",
+          "text": "It's insane that I thought and commented on this, and then later today Tom Scott comes out with a video about typesetting: https://www.youtube.com/watch?v=QdPBNbWylK8",
+          "url": "https://news.ycombinator.com/item?id=50993541",
+          "source": "hn"
+        }
+      ],
+      "local_thumb": "/media/thumbs/QdPBNbWylK8.jpg"
     },
     {
       "id": "TH9gLyvOmlA",
@@ -309,6 +317,27 @@
         "how-things-work"
       ],
       "local_thumb": "/media/thumbs/3edb4xqo-k4.jpg"
+    },
+    {
+      "id": "3m4YYczUUQ0",
+      "title": "2026 Finance Year in Review",
+      "channel": "The Plain Bagel",
+      "channel_id": "UCFCEuCsyWP0YkP3CZ3Mr01Q",
+      "published_at": "2026-12-21T17:07:13Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1092,
+      "view_count": 93685,
+      "like_count": 2351,
+      "comment_count": 104,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-21T23:27:44Z",
+      "description": "2026 was quite the year - let's go over the headlines that dominated markets. DISCLAIMER: This channel is for education purposes only and does not constitute financial advice - Richard is not responsible for investment actions taken by viewers. Please seek out a registered advisor if you require assistance (while Richard is a registered portfolio manager at WDS Investment Management, he does not provide advice through The Plain Bagel, which is not affiliated with his employer). Richard makes no warranties regarding the accuracy of data included in this video.\n\nDISCLAIMER:\nThis channel is for education purposes only and does not constitute financial advice - Richard is not responsible for investment actions taken by viewers. Please seek out a registered advisor if you require assistance (while Richard is a registered portfolio manager at WDS Investment Management, he does not provide advice through The Plain Bagel, which is not affiliated with his employer). Richard makes no warranties regarding the accuracy of data included in this video.",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/3m4YYczUUQ0.jpg"
     },
     {
       "id": "m3l3JoTJdik",
@@ -601,31 +630,6 @@
         "business-investing"
       ],
       "local_thumb": "/media/thumbs/DOG2lmRNMdA.jpg"
-    },
-    {
-      "id": "gicEOsFtMxw",
-      "title": "I Tested The World's Most Dangerous Animals",
-      "channel": "Mark Rober",
-      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "published_at": "2026-11-21T14:00:14+00:00",
-      "description": "Cast iron skillets have no natural predators. Congrats for all the different ways your brain’s about to grow, now get something extra under the tree when you get an annual plan: https://crunchlabs.com/GIFTME \n\n*Gift applies to annual plans only, for orders shipped within the US. While supplies last.\n\nHuge thanks to the incredible people and organizations who helped make this video possible!\n\nFootage Provided By: Adobe Stock, Alamy, BBC via Getty Images, Getty Images, iStock, Launch Pad Entertainment, NASA, Pond5, Satori Factory, Shutterstock, Storyful, Whale Watch Western Australia, and The WNET Group and Captain Danny Frank, and Natalie Wanna Maker\n\nPhotos Provided By: Alison Towner, Daniel Bianchetta\n\nThanks to these folks for providing some of the music in the video: \nPonder - ‪@Pondermusic",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2048,
-      "view_count": 28499044,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/gicEOsFtMxw/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "maker"
-      ],
-      "local_thumb": "/media/thumbs/gicEOsFtMxw.jpg"
     },
     {
       "id": "cmGMlzXlbUQ",
@@ -930,55 +934,6 @@
       "local_thumb": "/media/thumbs/tE0sz0p2DiY.jpg"
     },
     {
-      "id": "1-lMqXJGbEs",
-      "title": "THIS IS HOW IT ENDED (Mongol Rally Finale)",
-      "channel": "Kara and Nate",
-      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
-      "published_at": "2026-11-21T16:30:33+00:00",
-      "description": "Join us for the LAST episode of our 42 day Mongol Rally series! We hope you've enjoyed our biggest adventure ever :) For Black Friday, head to https://drinkag1.com/karaandnate\n& save 25% when you first subscribe to AG1Next Gen, AG1 Pro, AG1 Energy+, or AG1 Essentials. \n\nEpisode 1,007 | Filmed August 2026 | Ep. 13: Kyrgyzstan & Kazakhstan\n\nWatch the entire Mongol Rally series here!: https://www.youtube.com/playlist?list=PLBhDyZyjEDEQ\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n00:00 The Mongol Rally\n03:12 Day 39 Kyrgyzstan mountains\n09:21 Day 40 Bishkek\n12:43 precious kids helping us!\n14:15 Kazakhstan border\n22:16 getting stuck\n25:06 Day 41 engine troubles…\n29:12 cutest kids EVERR\n33:47 limp mode…\n39:18 THE LAST DAY\n43:55 the end…\n47:06 Final Thoughts",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2961,
-      "view_count": 1176304,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": true,
-      "thumb": "https://i.ytimg.com/vi/1-lMqXJGbEs/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mpCv-nGurUMcHMNljVnKPO6g7bF79U6Bn1N9klH5Uq6ZY=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "wanderlust"
-      ]
-    },
-    {
-      "id": "7MYXy0ROFM8",
-      "title": "Why Would Anyone Spend $1 Billion on GTA 6?",
-      "channel": "Patrick Boyle",
-      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
-      "published_at": "2026-11-21T13:56:15+00:00",
-      "description": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark!\n\nGrand Theft Auto 6 is finally here, and with a budget estimated at one to one and a half billion dollars, it’s the most expensive video game ever made. In this video, Patrick Boyle looks at the economics behind the GTA 6 launch:\n\nWhy Rockstar Games and Take-Two Interactive could rationally bet so much on one game\nHow GTA 6 compares with megaprojects like the Burj Khalifa\nWhether launch-day “lost productivity” forecasts hold up\nHow GTA Online and Shark Cards turned Rockstar into what is effectively a central bank, with inflation, capital controls, and a ban on rival currencies\n\nWe also look at who else is paying the bill, from UK video games tax relief to Miami’s GTA 6 marketing deal, and at what this blockbuster means for the future of the video game industry in the age of AI.\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2232,
-      "view_count": 1104480,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/7MYXy0ROFM8/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/cq4tU8wKdp_Y7yZIBxwAsSzecE-3VYDLkRXGo08-FuFwP_fwl7aMDTWY-_OEWGSw5iWDu-S29w=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/7MYXy0ROFM8.jpg"
-    },
-    {
       "id": "UWvObtGg6Rk",
       "title": "The Real Reason NVIDIA’s Board Folded",
       "channel": "ColdFusion",
@@ -1178,6 +1133,27 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/gPcONI3FNIU.jpg"
+    },
+    {
+      "id": "KGX3NoVxPEM",
+      "title": "45 tonnes, 2000rpm, no brakes.",
+      "channel": "Tom Scott",
+      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
+      "published_at": "2026-12-14T16:00:21Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1415,
+      "view_count": 441770,
+      "like_count": 12098,
+      "comment_count": 609,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-14T23:34:19Z",
+      "description": "With a storm approaching, a take the jump seat on board the Isle of Wight's hovercraft. | 🔐 AD: Keep your personal data safe with Incogni: https://incogni.com/tomscott | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler \n\nOnline Editor \nJamie MacLeod\n\nAssistant Editor\nBethan Leadley\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "local_thumb": "/media/thumbs/KGX3NoVxPEM.jpg"
     },
     {
       "id": "g-gIX8qD8Xc",
@@ -1464,31 +1440,6 @@
       ]
     },
     {
-      "id": "47sPJSEgk8I",
-      "title": "Mexico Untamed: Life in Wilderness of Mexico | Free Documentary Nature",
-      "channel": "Free Documentary - Nature",
-      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
-      "published_at": "2026-11-21T12:59:50+00:00",
-      "description": "Mexico Untamed: Life in Wilderness of Mexico | Free Documentary Nature\nMexico Untamed: Life in Mexico's Wildest Landscapes | Free Documentary Nature\n\nExperience the extraordinary circle of life in Mexico's wildest landscapes. Watch thousands of rays leap from the ocean, discover the hidden secrets of ancient rainforests, and witness remarkable animals fighting to secure the next generation. From tiny rainforest creatures to mighty bison and playful dolphins, explore a fascinating world of birth, survival, and renewal.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #wildlife dlife\r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary is dedicated to bring high-class documentaries to you on youtube for free. With the latest camera equipment used by well-known filmmakers working for famous production studios. You will see fascinating shots from the deep seas and up in the air, capturing great stories and pictures from everything our beautiful and interesting planet has to offer. \r\n\r\nEnjoy stories about nature, wildlife, culture, people, history and more to come.",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2885,
-      "view_count": 76793,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/47sPJSEgk8I/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/6kgN5uo3fzAOOQFJHpbKOI8n2-6rAOwsTHlG0guKXK7G8X8NsY6LuL3nu_aBjgiM8ly-k--L=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/47sPJSEgk8I.jpg"
-    },
-    {
       "id": "qV-JDd4V41k",
       "title": "Why Xbox is Dying",
       "channel": "ColdFusion",
@@ -1639,6 +1590,26 @@
       "local_thumb": "/media/thumbs/_X3i1bxm9yU.jpg"
     },
     {
+      "id": "S0Y2NCKGnpQ",
+      "title": "Moody Beasts | Free Documentary Nature",
+      "channel": "Free Documentary - Nature",
+      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
+      "published_at": "2026-12-05T12:59:56Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 3000,
+      "view_count": 17071,
+      "like_count": 190,
+      "comment_count": 12,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-21T23:27:44Z",
+      "description": "Moody Beasts | Free Documentary Nature\nMoody Beasts: The Power of Instinct | Free Documentary Nature\n\nLove, rivalry, and the ultimate fight for survival - what happens when hormones take control of the animal kingdom? From fierce elephant battles and extraordinary mating rituals to fish that can change their sex, you're about to discover nature's wildest secrets. Witness incredible creatures pushed to their limits by the powerful forces of attraction, instinct, and reproduction. Enter a world where love can be dangerous, competition is ruthless, and survival comes at an extraordinary price. \n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #wildlife \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
+      "myspace_topics": [
+        "nature-wild"
+      ]
+    },
+    {
       "id": "zI9VYkPvXQc",
       "title": "The Foundation That Keeps Japanese Houses Standing | My Japanese Hotel Build Part 5",
       "channel": "Life Where I'm From",
@@ -1658,6 +1629,31 @@
         "wanderlust"
       ],
       "local_thumb": "/media/thumbs/zI9VYkPvXQc.jpg"
+    },
+    {
+      "id": "gicEOsFtMxw",
+      "title": "I Tested The World's Most Dangerous Animals",
+      "channel": "Mark Rober",
+      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
+      "published_at": "2026-11-21T14:00:14+00:00",
+      "description": "Cast iron skillets have no natural predators. Congrats for all the different ways your brain’s about to grow, now get something extra under the tree when you get an annual plan: https://crunchlabs.com/GIFTME \n\n*Gift applies to annual plans only, for orders shipped within the US. While supplies last.\n\nHuge thanks to the incredible people and organizations who helped make this video possible!\n\nFootage Provided By: Adobe Stock, Alamy, BBC via Getty Images, Getty Images, iStock, Launch Pad Entertainment, NASA, Pond5, Satori Factory, Shutterstock, Storyful, Whale Watch Western Australia, and The WNET Group and Captain Danny Frank, and Natalie Wanna Maker\n\nPhotos Provided By: Alison Towner, Daniel Bianchetta\n\nThanks to these folks for providing some of the music in the video: \nPonder - ‪@Pondermusic",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2048,
+      "view_count": 28499044,
+      "like_count": null,
+      "comment_count": null,
+      "has_captions": null,
+      "has_chapters": false,
+      "thumb": "https://i.ytimg.com/vi/gicEOsFtMxw/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s160-c-k-c0x00ffffff-no-rj",
+      "_metadata_source": "watch_page",
+      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "myspace_topics": [
+        "maker"
+      ],
+      "local_thumb": "/media/thumbs/gicEOsFtMxw.jpg"
     },
     {
       "id": "26P1KyvrmjI",
@@ -2382,26 +2378,6 @@
       "local_thumb": "/media/thumbs/0V-4lQYNugA.jpg"
     },
     {
-      "id": "NBXu6Z9Fw_M",
-      "title": "It's getting harder to balance the power grid. Here's why.",
-      "channel": "Tom Scott",
-      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
-      "published_at": "2026-11-02T16:05:24Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 981,
-      "view_count": 3690434,
-      "like_count": 45042,
-      "comment_count": 1884,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
-      "description": "The team at Britain's National Energy System Operator have a job that's quite different to just a few years ago. | ▶️ Watch the next episode right now on Nebula: https://nebula.tv/videos/tomscott-why-you-cant-touch-stonehenge  | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nBethan Leadley\n\nOnline Editor\nJamie MacLeod\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
-      "myspace_topics": [
-        "how-things-work"
-      ]
-    },
-    {
       "id": "3YvwqMDDb3k",
       "title": "Why Roads Get Washboards",
       "channel": "Practical Engineering",
@@ -2643,6 +2619,34 @@
       ]
     },
     {
+      "id": "ajH6YVhdOZU",
+      "title": "Why Germany Stopped Working",
+      "channel": "Patrick Boyle",
+      "channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
+      "published_at": "2026-09-12T11:45:06Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1961,
+      "view_count": 2496518,
+      "like_count": 37062,
+      "comment_count": 5293,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-21T23:27:44Z",
+      "description": "If you’re looking to upgrade your business wardrobe, I can recommend giving Tailor Store a try. Their shirts are made to your measurements, so you can create something that fits both your body and your personal style. My viewers receive 25% off their first order through my link: https://www.tailorstore.com/patrickboyle\n\nGermany just freed up half a trillion euros to rebuild itself — and eighteen months later, the money has barely moved. So, what has gone wrong with the country that used to be Europe's economic engine?\n\nEveryone has a favourite villain: the end of cheap Russian gas, Chinese competition, Trump's tariffs. But none of them explains why a town outside Berlin can't spend two million euros to resurface a road, even after the cash has been handed over. In this video I look at the real problem underneath Germany's economic stall — a system so built around caution and consensus that it can't move, even when it desperately needs to.\n\nWe get into the suspended debt brake and the €500 billion that won't spend, the phantom construction sites, Germany's shift from mechanical engineering to a software-driven economy it wasn't built for, the \"Export World Champion\" trap, and why the American alternative — pouring billions into moonshots and space-based power grids — might be the opposite pathology rather than the answer. Featuring the work and ideas of Wolfgang Münchau (Kaput), Michael Pettis, Adam Tooze, and reporting from the Financial Times, the Wall Street Journal, and Bloomberg.\n\nIs Germany's decline permanent, or is the recovery already quietly underway? That's the open question — and it's not really a German question. It's just that Germany got there first.\n\nWolfgang Münchau Hidden Forces Interview Link: https://www.youtube.com/watch?v=Zka6xysCYZY\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "quotes": [
+        {
+          "author": "Synthetic7346",
+          "text": "Not working so well for Germany https://youtu.be/ajH6YVhdOZU?is=Xht8Qsd_eGqnS7wW",
+          "url": "https://news.ycombinator.com/item?id=49714550",
+          "source": "hn"
+        }
+      ]
+    },
+    {
       "id": "UqJHfTkvVY4",
       "title": "Primitive Technology: Wood ash & crushed terracotta mortar",
       "channel": "Primitive Technology",
@@ -2865,6 +2869,26 @@
       "description": "Go to https://buyraycon.com/coldfusionCLIP to get 25% off! Thanks to Raycon for sponsoring!\n\nColdFusion Podcast: \n\nhttps://www.youtube.com/@ThroughTheWeb \n\nWatch or listen to ColdFusion on Spotify: https://open.spotify.com/show/1YEwCKoRz8fEDqheXB6UJ1\n\n\nColdFusion Music: \n\nhttps://www.youtube.com/@ColdFusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
       "myspace_topics": [
         "business-investing"
+      ]
+    },
+    {
+      "id": "5dsRGAJQGU8",
+      "title": "48 Hours in Europe's Least Visited Country (Ep. 3)",
+      "channel": "Kara and Nate",
+      "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
+      "published_at": "2026-09-12T15:00:09Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1648,
+      "view_count": 1419623,
+      "like_count": 31392,
+      "comment_count": 1022,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-21T23:27:44Z",
+      "description": "Join us for ep. 3 of the Mongol Rally as we attempt to cross the Moldovan border again…Head to https://betterhelp.com/kandn\nto get 10% off your first month with our sponsor, BetterHelp. Better is personal. Therapy should be too.\n\nEpisode 998 | Filmed July 2026 | Moldova\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!",
+      "myspace_topics": [
+        "wanderlust"
       ]
     },
     {
@@ -3154,26 +3178,6 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "maker"
-      ]
-    },
-    {
-      "id": "CqApXh80HVo",
-      "title": "Canada's Condo Conundrum",
-      "channel": "The Plain Bagel",
-      "channel_id": "UCFCEuCsyWP0YkP3CZ3Mr01Q",
-      "published_at": "2026-08-08T18:04:47Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1455,
-      "view_count": 661225,
-      "like_count": 14324,
-      "comment_count": 1602,
-      "has_captions": false,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-13T23:28:55Z",
-      "description": "00:00 - Introduction\n02:57 - Context\n04:12 - Regional Issues\n05:54 - Factor: Population Decline\n08:25 - Factor: Interest Rates\n10:19 - Factor: Economic Slowdown\n11:00 - The Condo Factor\n13:06 - Condo Investors\n15:16 - The Condo Fallout\n17:43 - Government Intervention\n18:42 - The Supply Problem\n22:13 - Conclusion\n\nCanada's condo market has experienced a record-breaking downturn. Today, we dive into what's driving the sell off, and what it means for the market.\n\nDISCLAIMER:\nThis channel is for education purposes only and does not constitute financial advice - Richard is not responsible for investment actions taken by viewers. Please seek out a registered advisor if you require assistance (while Richard is a registered portfolio manager at WDS Investment Management, he does not provide advice through The Plain Bagel, which is not affiliated with his employer). Richard makes no warranties regarding the accuracy of data included in this video.",
-      "myspace_topics": [
-        "business-investing"
       ]
     },
     {

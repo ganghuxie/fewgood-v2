@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T23:36:18Z",
+  "generated_at": "2026-12-21T23:28:13Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 871,
+  "count": 878,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -31069,6 +31069,212 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/ThyXVb3n8uo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3an4-lO_de4",
+      "title": "The Ratchet Strap Trick You've Probably Never Seen",
+      "channel": "Essential Craftsman",
+      "channel_id": "UCzr30osBdTmuFUS8IfXtXmg",
+      "published_at": "2026-11-18T13:00:03Z",
+      "duration_seconds": 757,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 3742062,
+      "like_count": 36793,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.4300462962962963,
+      "first": 1797800535,
+      "last": 1797837691,
+      "quotes": [
+        {
+          "author": "jagged-chisel",
+          "text": "Same thing can be done with ratchet straps: https://youtu.be/3an4-lO_de4?is=CFggPUop0tFwV5qg",
+          "url": "https://news.ycombinator.com/item?id=50981661"
+        },
+        {
+          "author": "ThePowerOfFuet",
+          "text": "Tracking-free link: https://youtu.be/3an4-lO_de4",
+          "url": "https://news.ycombinator.com/item?id=50987059"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3an4-lO_de4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "00WUkXaDm-s",
+      "title": "Manjul Bhargava, What is the Birch and Swinnerton-Dyer conjecture and what is known about it?",
+      "channel": "Clay Mathematics Institute",
+      "channel_id": "UC59BbQ3n3wnDLqRcEZcGatg",
+      "published_at": "2020-10-25T17:18:28Z",
+      "duration_seconds": 4065,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 9918,
+      "like_count": 144,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.20122685185185185,
+      "first": 1797728355,
+      "last": 1797745741,
+      "quotes": [
+        {
+          "author": "aghuang",
+          "text": "https://github.com/openai/math/tree/82134501e62799757b9ca899... https://www.youtube.com/watch?v=00WUkXaDm-s",
+          "url": "https://news.ycombinator.com/item?id=50972208"
+        },
+        {
+          "author": "philipfweiss",
+          "text": "Manjul Bhargava: What Is the Birch and Swinnerton-Dyer Conjecture? (2020)",
+          "url": "https://news.ycombinator.com/item?id=50973557"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/00WUkXaDm-s/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "aZzOWnEWgww",
+      "title": "Fluid Simulation on Flipdots",
+      "channel": "mitxela",
+      "channel_id": "UCeEf90AEmmxaQs5BUkHqR3Q",
+      "published_at": "2026-09-24T15:39:00Z",
+      "duration_seconds": 1192,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 2287028,
+      "like_count": 22550,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797780232,
+      "last": 1797780232,
+      "quotes": [
+        {
+          "author": "bitdivision",
+          "text": "In the spirit of odd mechanical displays, mitxela did a great video on getting a big flipdot display going: https://www.youtube.com/watch?v=aZzOWnEWgww",
+          "url": "https://news.ycombinator.com/item?id=50977834"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/aZzOWnEWgww/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "vgLJN18-FWI",
+      "title": "How I made a custom game engine and released my first indie game",
+      "channel": "Spectral Orbit",
+      "channel_id": "UC69STjt-3XcwlmMt6l-rS3g",
+      "published_at": "2026-12-20T23:30:17Z",
+      "duration_seconds": 943,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 4874,
+      "like_count": 262,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797811423,
+      "last": 1797811423,
+      "quotes": [
+        {
+          "author": "todsacerdoti",
+          "text": "How I made a custom game engine and released my first indie game [video]",
+          "url": "https://news.ycombinator.com/item?id=50983295"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/vgLJN18-FWI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "E1BLGpE5zH0",
+      "title": "Air Powered Segment Display: 3D Printed Microfluidic RAM?",
+      "channel": "soiboi soft",
+      "channel_id": "UCRsSVa7zu3l5e0CI3j14NrA",
+      "published_at": "2026-04-10T18:29:58Z",
+      "duration_seconds": 976,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2364496,
+      "like_count": 79792,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797819339,
+      "last": 1797819339,
+      "quotes": [
+        {
+          "author": "OisinMoran",
+          "text": "Mitxela is the man! Continuing the weird and wonderful displays: https://youtu.be/E1BLGpE5zH0",
+          "url": "https://news.ycombinator.com/item?id=50984374"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/E1BLGpE5zH0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "I9vfT7CEJZc",
+      "title": "Master System Longplay [114] Assault City",
+      "channel": "World-of-Longplays",
+      "channel_id": "UCVi6ofFy7QyJJrZ9l0-fwbQ",
+      "published_at": "2014-03-12T23:00:01Z",
+      "duration_seconds": 1817,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 22321,
+      "like_count": 233,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797848569,
+      "last": 1797848569,
+      "quotes": [
+        {
+          "author": "nomilk",
+          "text": "How did you come across the answer out of interest? I've noticed LLMs are incredible at tracking down things from long ago (even childhood) that you have some vague memories of. Example: I tracked down one of the first video games I ever played based on a very scrappy description of a boss fight. (the game was Assault City on Sega Master System https://www.y",
+          "url": "https://news.ycombinator.com/item?id=50988499"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/I9vfT7CEJZc/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "2BsZfResnbk",
+      "title": "6 Arms, 3 Thumbs: I Tested The Future of Robotic Limbs | Superhuman | WIRED",
+      "channel": "WIRED",
+      "channel_id": "UCftwRNsjfRo08xYE31tkiyw",
+      "published_at": "2025-05-09T16:00:06Z",
+      "duration_seconds": 872,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 112618,
+      "like_count": 1505,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797860550,
+      "last": 1797860550,
+      "quotes": [
+        {
+          "author": "JoachimS",
+          "text": "This was mentioned here several times about three years ago: https://news.ycombinator.com/item?id=42154869 From the same team https://news.ycombinator.com/item?id=40551070 YT movie https://news.ycombinator.com/item?id=40618179 And here is Wired YT that shows the third thumb, but also som other cool extra limbs. https://www.youtube.com/watch?v=2BsZfResnbk",
+          "url": "https://news.ycombinator.com/item?id=50990475"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/2BsZfResnbk/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
