@@ -2089,8 +2089,8 @@
         "lobsters"
       ],
       "community_source_count": 1,
-      "lobsters_score": 19,
-      "lobsters_comments": 5,
+      "lobsters_score": 20,
+      "lobsters_comments": 6,
       "lobsters_stories": 1,
       "lobsters_url": "https://lobste.rs/s/jwv7eq/how_i_made_custom_game_engine_released_my",
       "lobsters_tags": [
@@ -2556,9 +2556,9 @@
         "deepseek_model": "deepseek-chat"
       }
     },
-    "lobsters_ingested_at": "2026-12-21T23:27:51Z",
-    "lobsters_cross_source_matches": 6,
-    "lobsters_standalone_added": 1
+    "lobsters_ingested_at": "2026-12-22T23:34:24Z",
+    "lobsters_cross_source_matches": 7,
+    "lobsters_standalone_added": 0
   },
   "dropped_language": 0,
   "dropped_channel": 0,

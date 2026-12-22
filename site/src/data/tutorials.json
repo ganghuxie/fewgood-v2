@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:26:13Z",
+  "generated_at": "2026-12-22T23:32:55Z",
   "channel": "tutorials",
   "label": "工具教程",
   "window_days": 365,
@@ -29,10 +29,10 @@
     "kZ-zzHVUrO4"
   ],
   "dropped": {
-    "display_cap": 2
+    "display_cap": 1
   },
   "pending": [],
-  "pre_cap_count": 25,
+  "pre_cap_count": 24,
   "final_count": 23,
   "videos": [
     {

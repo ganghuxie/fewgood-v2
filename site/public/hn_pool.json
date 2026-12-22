@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T23:28:13Z",
+  "generated_at": "2026-12-22T23:34:47Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 878,
+  "count": 890,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -31491,6 +31491,343 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/2BsZfResnbk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "jk7IAAssQ4U",
+      "title": "New York City Cycling Tour 🇺🇸",
+      "channel": "Terry B",
+      "channel_id": "UCHRUAMAzVUS_Szvxn55GXaQ",
+      "published_at": "2018-11-06T04:02:03Z",
+      "duration_seconds": 1462,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 150040,
+      "like_count": 4680,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797908773,
+      "last": 1797908773,
+      "quotes": [
+        {
+          "author": "ShinyCyril",
+          "text": "Reminds me a lot of Terry Barentsen's Hotline series where he'd follow various bike messengers around NYC. I particularly enjoyed this tour: https://m.youtube.com/watch?v=jk7IAAssQ4U",
+          "url": "https://news.ycombinator.com/item?id=51001222"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/jk7IAAssQ4U/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "aYn8VKW6vXA",
+      "title": "Sam Altman | This Past Weekend w/ Theo Von #599",
+      "channel": "Theo Von",
+      "channel_id": "UC5AQEUAwCh1sGDvkQtkDWUQ",
+      "published_at": "2025-07-23T17:19:20Z",
+      "duration_seconds": 5602,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 1216733,
+      "like_count": 22332,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797909126,
+      "last": 1797909126,
+      "quotes": [
+        {
+          "author": "geraneum",
+          "text": "Assuming you don’t watch or read any news (since it’s all over it and pretty hard to miss), here’s one in particular, on token allotment from sama: - https://www.youtube.com/watch?v=aYn8VKW6vXA -",
+          "url": "https://news.ycombinator.com/item?id=51001266"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/aYn8VKW6vXA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Qxn7p2Hdqy0",
+      "title": "ExileCon2026: The Engine of Path of Exile",
+      "channel": "Path of Exile",
+      "channel_id": "UCA7X5unt1JrIiVReQDUbl_A",
+      "published_at": "2026-11-19T00:21:20Z",
+      "duration_seconds": 3017,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 87535,
+      "like_count": 1541,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797940109,
+      "last": 1797940109,
+      "quotes": [
+        {
+          "author": "tuzemec",
+          "text": "Relevant: https://radiance-cascades.com/ I learned about this the other day by watching a video about the Path of Exile 2 engine ( https://www.youtube.com/watch?v=Qxn7p2Hdqy0 ) Seems that the lead engine programmer is behind this research.",
+          "url": "https://news.ycombinator.com/item?id=51005273"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Qxn7p2Hdqy0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "qr0f6t2UbOo",
+      "title": "Bach - 'Brandenburg' Concerto no. 3 in G major BWV 1048 - Sato | Netherlands Bach Society",
+      "channel": "Netherlands Bach Society",
+      "channel_id": "UC2kF6qdHRTM_hDYfEmzkS9w",
+      "published_at": "2020-09-24T10:59:53Z",
+      "duration_seconds": 661,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1028171,
+      "like_count": 12442,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797943486,
+      "last": 1797943486,
+      "quotes": [
+        {
+          "author": "tgv",
+          "text": "And a much better sound, IMO. E.g. https://www.youtube.com/watch?v=slxuznM4bZc . The rendering of the first movement of Brandenburg Concert no. 3 did the maker no favor. Because this is what it's up against: https://www.youtube.com/watch?v=qr0f6t2UbOo",
+          "url": "https://news.ycombinator.com/item?id=51005840"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/qr0f6t2UbOo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Lzytexbrdlg",
+      "title": "Building a lathe from industrial scrap",
+      "channel": "Rolandvanroy",
+      "channel_id": "UCPXwxOwrFnl4iRuGYPnDRUQ",
+      "published_at": "2019-05-26T14:35:23Z",
+      "duration_seconds": 1314,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 3143217,
+      "like_count": 37232,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797953295,
+      "last": 1797953295,
+      "quotes": [
+        {
+          "author": "pillars",
+          "text": "Building a lathe from industrial scrap(2019) [video]",
+          "url": "https://news.ycombinator.com/item?id=51008095"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Lzytexbrdlg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "jJp5Kb74T2c",
+      "title": "How pensions ate everything | FT",
+      "channel": "Financial Times",
+      "channel_id": "UCoUxsWakJucWg46KW5RsvPw",
+      "published_at": "2026-12-17T12:45:27Z",
+      "duration_seconds": 784,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 367570,
+      "like_count": 3409,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797955521,
+      "last": 1797955521,
+      "quotes": [
+        {
+          "author": "mooreds",
+          "text": "Pensions Ate Everything [video]",
+          "url": "https://news.ycombinator.com/item?id=51008681"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/jJp5Kb74T2c/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "RW2ExRs1U3o",
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "channel": "No Priors: AI, Machine Learning, Tech, & Startups",
+      "channel_id": "UCSI7h9hydQ40K5MJHnCrQvw",
+      "published_at": "2026-12-22T11:00:21Z",
+      "duration_seconds": 2357,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 109886,
+      "like_count": 1933,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797957761,
+      "last": 1797957761,
+      "quotes": [
+        {
+          "author": "hasheddan",
+          "text": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "url": "https://news.ycombinator.com/item?id=51009321"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/RW2ExRs1U3o/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/RW2ExRs1U3o.jpg"
+    },
+    {
+      "id": "FlQYU3m1e80",
+      "title": "Is It Really Impossible To Cool A Datacenter In Space?",
+      "channel": "Scott Manley",
+      "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
+      "published_at": "2026-03-18T18:04:25Z",
+      "duration_seconds": 1470,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1364329,
+      "like_count": 27337,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797975272,
+      "last": 1797975272,
+      "quotes": [
+        {
+          "author": "sfblah",
+          "text": "Well that picture is pretty misleading then because, according to my research, the radiators would have to be at least as large as the solar panels. Likely larger. Edit: https://www.youtube.com/watch?v=FlQYU3m1e80 He knows way more about this than I do, so I'll defer to him. I'm confident this idea is, to use the technical term, retarded.",
+          "url": "https://news.ycombinator.com/item?id=51014013"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/FlQYU3m1e80/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "XeaqXzUWTdQ",
+      "title": "Brilliant Pebbles: Shooting a Ballistic Missile with a Hypervelocity Bullet",
+      "channel": "Alexander the ok",
+      "channel_id": "UC9XjwCMWhes6R3jtOzZx50A",
+      "published_at": "2026-11-27T20:16:22Z",
+      "duration_seconds": 4016,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 306375,
+      "like_count": 6769,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797976938,
+      "last": 1797976938,
+      "quotes": [
+        {
+          "author": "eecc",
+          "text": "Exactly, and somewhere down the end of this very interesting video, the author does wonder if Spaceship’s deployment door can’t be used for other than Starlinks. https://youtu.be/XeaqXzUWTdQ",
+          "url": "https://news.ycombinator.com/item?id=51014473"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/XeaqXzUWTdQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "zJhxwS2OgvA",
+      "title": "We Built Something Drones Should Be Afraid Of...",
+      "channel": "Tech Ingredients",
+      "channel_id": "UCVSHXNNBitaPd5lYz48--yg",
+      "published_at": "2026-12-22T17:00:10Z",
+      "duration_seconds": 5560,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 117434,
+      "like_count": 7189,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797979810,
+      "last": 1797979810,
+      "quotes": [
+        {
+          "author": "BobMcBob",
+          "text": "Building a Microwave Anti-Drone Dish with Plans [video]",
+          "url": "https://news.ycombinator.com/item?id=51015222"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/zJhxwS2OgvA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "AIaGzigoxgw",
+      "title": "My Air Hockey Robot Beats Pros!",
+      "channel": "Xander Naumenko",
+      "channel_id": "UCniqJdv-ZQHj1w1Xg6eLWYA",
+      "published_at": "2026-12-22T22:54:21Z",
+      "duration_seconds": 1025,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 698,
+      "like_count": 127,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797981236,
+      "last": 1797981236,
+      "quotes": [
+        {
+          "author": "misprit7",
+          "text": "Over the last 8 months I've been working on an air hockey robot, and it's gotten really good! I made a video explaining how I built it and showing how unbeatable it's gotten even against pros",
+          "url": "https://news.ycombinator.com/item?id=51015503"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/AIaGzigoxgw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "WyNwOSzWPzM",
+      "title": "Commodore Christmas Demo 2026",
+      "channel": "Censor Design",
+      "channel_id": "UCgsgdxJLSmW9fcKVPVyFGmg",
+      "published_at": "2026-12-21T15:19:20Z",
+      "duration_seconds": 543,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 56805,
+      "like_count": 1688,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1797981689,
+      "last": 1797981689,
+      "quotes": [
+        {
+          "author": "CharlesW",
+          "text": "Commodore Christmas Demo 2026",
+          "url": "https://news.ycombinator.com/item?id=51015606"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/WyNwOSzWPzM/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

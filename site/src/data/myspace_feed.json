@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:27:49Z",
+  "generated_at": "2026-12-22T23:34:22Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
@@ -8,10 +8,10 @@
   "dropped_short": 18,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 8,
+  "dropped_content_type": 6,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
-  "final_count": 136,
+  "final_count": 138,
   "topics": {
     "business-investing": [
       "jwArGSpUHZk",
@@ -37,51 +37,54 @@
       "T-oXyXwD6sE",
       "PptRrzYY61w",
       "mzkdUnCThjc",
-      "CIFWlxQrl88",
+      "6TW3BTOsS3U",
       "TdKK1f21xvA",
       "ajH6YVhdOZU",
       "P8CVqDKeOKk",
       "0ZCVKL_PDsg",
-      "6TW3BTOsS3U",
+      "82bDdAJ_UnI",
       "iOyFja87uyw"
     ],
     "comedy-talk": [
-      "njeB4G4bi84",
+      "Bdei40uSO7o",
       "xCRSZk58jZ0",
+      "njeB4G4bi84",
       "BQrEQHKotQ4",
       "Ut0JKTJF3mk"
     ],
     "how-things-work": [
-      "WH4E2UaiTiQ",
       "QdPBNbWylK8",
       "3edb4xqo-k4",
-      "0r6DrlY6Yqw",
-      "vDwLVl_A_Sk",
+      "4l7gFlo_YNw",
       "AbNJtcEoqL8",
+      "0r6DrlY6Yqw",
       "smdGqiV2oyk",
       "_wpj-7r_Exs",
+      "vDwLVl_A_Sk",
+      "WH4E2UaiTiQ",
       "KtQ9nt2ZeGM",
-      "aa6YISbAJEA",
-      "-17mPnFxi30",
       "tE0sz0p2DiY",
       "A2jVyZbmw7A",
+      "aa6YISbAJEA",
+      "-17mPnFxi30",
       "I1rlK3BKmyA",
-      "N_6k_jd5pnA",
-      "3YvwqMDDb3k",
       "of60wacXiTQ",
       "6B96xetwrqI",
+      "N_6k_jd5pnA",
+      "3YvwqMDDb3k",
       "_KWdCqpXB7A",
-      "TfhL5kBiQVI",
-      "rj-G_gmFWtE",
       "KGX3NoVxPEM",
       "xod_mCN-K38",
+      "TfhL5kBiQVI",
+      "rj-G_gmFWtE",
       "KnUFH5GX_fI",
-      "Ku_ockR2t44",
-      "0V-4lQYNugA",
-      "rCM6dvK2Hjg",
+      "NBXu6Z9Fw_M",
+      "y1KipwEoRBA",
+      "5_B1Mq02wcI",
       "FcbwVXk83U8"
     ],
     "maker": [
+      "8xNNxHpP9Hw",
       "cmGMlzXlbUQ",
       "Om5BiG1LgKI",
       "W0xK2jxiIx4",
@@ -93,7 +96,6 @@
       "abv1sWhdeZs",
       "yFswDJPvtPY",
       "XD4jvdjAMA8",
-      "1MNtfa4Vz3A",
       "26P1KyvrmjI",
       "cQO2XTP7QDw",
       "HpTq9XRGzh8",
@@ -116,19 +118,19 @@
       "MPqcJIzLN9c",
       "a3HCRS1vsNU",
       "89VT2fQhVIw",
-      "dEO8dJa5Nfo",
+      "c9XpGXEA-bI",
       "5xdZNHf5T2k",
       "4pHL1gKEbjU",
-      "c9XpGXEA-bI",
+      "bObwpL68f-M",
       "aHuLeiTBR_U",
       "9786pKu8nh8",
-      "bObwpL68f-M",
+      "tRkuVSfhvGo",
       "ro_9CKmnkM8",
       "nupRKzorHsI",
-      "tRkuVSfhvGo",
+      "d2gCv6PNffk",
       "_X3i1bxm9yU",
       "gPcONI3FNIU",
-      "d2gCv6PNffk",
+      "dEO8dJa5Nfo",
       "S0Y2NCKGnpQ"
     ],
     "wanderlust": [
@@ -139,50 +141,30 @@
       "fwCeap_T92Q",
       "i92uBelzEZc",
       "S7UTU-INa-U",
-      "3LEi3rvQ9Fk",
+      "uR9z5Ph3LRc",
       "LR0vKhL29_Q",
       "zI9VYkPvXQc",
       "axRhjqd-rus",
       "dKS-CESxL5A",
-      "uR9z5Ph3LRc",
+      "TMQ31DQjjWg",
       "g-gIX8qD8Xc",
       "8B9M6Bzc4Us",
       "20CgG5pUv9Q",
       "il2-GI1w7I0",
-      "TMQ31DQjjWg",
+      "dpHpKeXm-B0",
       "UO4X2oKmi68",
       "YPRpDVqMgio",
       "bf8WxJw1uWk",
-      "dpHpKeXm-B0",
+      "66BDqIsByUE",
       "2d3NsFfWVGo",
       "3xkbMQC3DAU",
-      "5dsRGAJQGU8",
-      "66BDqIsByUE",
+      "1-lMqXJGbEs",
+      "spzy1WWhN-w",
       "eo0N-G-yEtM",
       "KayeBeE6hrs"
     ]
   },
   "videos": [
-    {
-      "id": "WH4E2UaiTiQ",
-      "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
-      "channel": "Practical Engineering",
-      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "published_at": "2026-12-15T14:00:01Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1305,
-      "view_count": 523706,
-      "like_count": 9999,
-      "comment_count": 527,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
-      "description": "The environmental engineering of Lake Bled, Slovenia\n🌌Get Nebula using my link for 50% off an annual subscription: https://go.nebula.tv/Practical-Engineering\n🚣Watch The Colorado Problem: https://nebula.tv/thecoloradoproblem?ref=practical-engineering\n\nThe Olszewski Tube at Lake Bled is an almost entirely unknown bit of infrastructure. I think hypolimnetic withdrawal will remain an important tool in the toolbox for limnologists in the future.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nSigned Copies (US): https://nowherebookshop.com/preorder-signed-copy-disasters-design\nMore About the Book: https://practical.engineering/books \nAlready Pre-Ordered? Get a free poster here: https://sites.prh.com/disasters-by-design-gift-with-purchase (US Residents, 18+. Ends March 2, 2027. See terms at link above.)\n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-the-secret-pipe-saving-europes-most-famous-lake\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by Nebula.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\nDrone Photography by Nina Lozej (sloveniaphotographytours.com)\n\nMUSIC CREDITS\n____________________________________\nRecycled Mood from Epidemic Sound\nWater and Light composed by Caleb Winters (https://beacons.ai/calebwinters)\nWoodland Expedition composed by Caleb Winters\nLike Clockwork composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
-      "myspace_topics": [
-        "how-things-work"
-      ]
-    },
     {
       "id": "jwArGSpUHZk",
       "title": "China Makes Everything and Buys Nothing",
@@ -201,6 +183,14 @@
       "description": "They can't harm you, if they can't find you! Use code boyle at the link below and get 60% off an annual plan: https://incogni.com/boyle\n\nChina's trade surplus is heading for another record, after 1.16 trillion dollars in the first 11 months of 2026, while its domestic economy stalls. In this video, Patrick Boyle asks what China still wants to buy from the rest of the world, and how a surplus this big ends.\n\nExports jumped 30 percent in November, even as car sales inside China fell 23 percent, household borrowing shrank, and bond yields hit record lows. History offers four ways out of a trade surplus like this: rebalancing toward domestic consumption, letting the currency rise (and why Beijing still fears another Plaza Accord), the rest of the world putting up trade barriers, or hoarding foreign assets and lending customers the money to keep buying, as France and the United States did before the Great Depression.\n\nDrawing on work by Michael Pettis, Brad Setser, Robin Harding, and the IMF, we look at Japan's lost decades, the EU's new \"kill switch,\" the yuan's undervaluation, China's shadow reserves and gold buying, and why managed trade is likely to arrive first.\n\n#PatrickBoyle #Patrick #Boyle #China #Economics\n\nPatrick's Books:\nStatistics For The Trading Floor:  https://amzn.to/3eerLA0\nDerivatives For The Trading Floor:  https://amzn.to/3cjsyPF\nCorporate Finance:  https://amzn.to/3fn3rvC \n\nWays To Support The Channel\nPatreon: https://www.patreon.com/PatrickBoyleOnFinance\nBuy Me a Coffee: https://www.buymeacoffee.com/patrickboyle\n\nVisit our website: https://www.onfinance.org\nFollow Patrick on Twitter Here: https://bsky.app/profile/pboyle.bsky.social\n\nBusiness Inquiries ➡️ sponsors@onfinance.org\n\nPatrick Boyle On Finance Podcast:\nSpotify: https://open.spotify.com/show/7uhrWlDvxzy9hLoW0EYf0b\nApple: https://podcasts.apple.com/us/podcast/patrick-boyle-on-finance/id1547740313\nGoogle Podcasts: https://tinyurl.com/62862nve\n\nJoin this channel to support making this content:\nhttps://www.youtube.com/channel/UCASM0cgfkJxQ1ICmRilfHLw/join",
       "myspace_topics": [
         "business-investing"
+      ],
+      "quotes": [
+        {
+          "author": "stevefan1999",
+          "text": "It is worse than a Huawei ban, rather, it is a blanket ban on the sources of all chips, the only thing China is craving for. See https://youtu.be/jwArGSpUHZk for that. Right now, it can be considered as a secondary sanction without saying it is a secondary sanction, just like Russia didn't say it waged war with Ukraine, it is \"special military operations\", despite the intensity is no other than a war.",
+          "url": "https://news.ycombinator.com/item?id=51003770",
+          "source": "hn"
+        }
       ]
     },
     {
@@ -312,6 +302,26 @@
       ]
     },
     {
+      "id": "8xNNxHpP9Hw",
+      "title": "Why do toilet paper dispensers have to be so boring",
+      "channel": "Simone Giertz",
+      "channel_id": "UC3KEoMzNz8eYnwBC34RaKCQ",
+      "published_at": "2026-12-22T18:03:10Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 874,
+      "view_count": 125950,
+      "like_count": 5272,
+      "comment_count": 370,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "They can't harm you, if they can't find you! Use code simone at the link below and get 60% off an annual plan: https://incogni.com/simone\n\n🧩 Get the Puzzle Pass here: https://yetch.studio/products/puzzle-pass?utm_source=youtube&utm_medium=video&utm_campaign=puzzle-pass&utm_content=description\n\n⚙️ If you want one of the prototypes from this video, you can buy one here: https://yetch.studio/collections/factory-seconds-and-prototypes\n\n🐾 Fiddle is about to be adopted, but lots of dogs from that same hoarding situations are still looking for their forever homes! Find them here: https://www.californiadoodlerescue.org/adoptable\n\n📱 Follow me:\nInstagram: https://www.instagram.com/simonegiertz\nTikTok: https://www.tiktok.com/@simonegiertz",
+      "myspace_topics": [
+        "maker"
+      ]
+    },
+    {
       "id": "3m4YYczUUQ0",
       "title": "2026 Finance Year in Review",
       "channel": "The Plain Bagel",
@@ -349,6 +359,26 @@
       "description": "In this episode of Drain the Oceans from National Geographic, the team travels to the Baltic Sea to investigate a 2020 shipwreck discovery by Polish divers that has clues to the missing 18th-century Amber Room, stolen by Nazi forces during World War II. The discovery uncovers secret cargo and highlights the 1945 tragedy, Germany's 'Dunkirk,' which claimed the lives of over 1,000 women and children. \n\nDrain The Oceans | S5, E3 | \"The Amber Room:\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #wwii #sunkenships #shipwreck #amberroom #treasure #losttreasure \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nThe Secret Cargo Hidden Inside a Sunken WWII Ship (Full Episode) | Drain the Oceans | Nat Geo\nhttps://youtu.be/m3l3JoTJdik",
       "myspace_topics": [
         "nature-wild"
+      ]
+    },
+    {
+      "id": "Bdei40uSO7o",
+      "title": "Conan, Sona & Gourley Celebrate The Podcast's 8th Anniversary | Conan O'Brien Needs A Friend",
+      "channel": "Team Coco",
+      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
+      "published_at": "2026-12-22T15:00:07Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 581,
+      "view_count": 55082,
+      "like_count": 1080,
+      "comment_count": 88,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "On the 8 year anniversary of \"Conan O'Brien Needs A Friend,\" Conan remembers the first time Matt Gourley spoke up on the podcast. \n\nWatch the full episode: https://youtu.be/jMGCmVnl5pE\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, The Three Questions with Andy Richter, and Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes).  \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
+      "myspace_topics": [
+        "comedy-talk"
       ]
     },
     {
@@ -472,6 +502,26 @@
       ]
     },
     {
+      "id": "4l7gFlo_YNw",
+      "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
+      "channel": "Branch Education",
+      "channel_id": "UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "published_at": "2026-12-22T20:23:41Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 570,
+      "view_count": 19078,
+      "like_count": 1135,
+      "comment_count": 94,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "To learn more about how Micron memory and storage help enable AI at every level, visit: https://tinyurl.com/Micron-AI-data-center\n\nInterested in working with Micron to make cutting-edge memory and storage solutions? Work at Micron: https://tinyurl.com/Micron-Careers\n\nHigh Bandwidth Memory (HBM) and the DRAM sticks in your computer may seem similar, since they're both built from the same type of memory cell, but HBM is in a class of its own: the HBM feeding an AI processor has around 230 TIMES the bandwidth of two sticks of DDR5. However, it's also a LOT harder to manufacture. In this video, we explore just how HIGH bandwidth HBM really is, how it's made, and why it's so difficult and expensive to build.\n\nEach HBM4 stack has 12 DRAM dies, each only 40 micrometers thick.  They’re connected by more than 20,000 microscopic copper wires called Through-Silicon Vias, or TSVs, with solder bumps between each layer.   We'll see how this architecture can transfer so much data and run through the manufacturing processes step by step.  \n\nTable of Contents:\n00:00 – What is HBM?  Aligning microscopic holes.\n01:07 – 288 Gigabytes of High Bandwidth Memory\n01:26 – DDR5 vs GDDR6x vs HBM\n02:07 – What are Memory Channels?\n03:24 – 12 DRAM Dies connected by TSVs Through Silicon Vias\n05:06 – How is HBM Made?\n06:43 – HBM Stacking\n07:41 – Why is HBM So Difficult to Make? Yield\n08:31 – Micron Manufacturing\n \nWe’re planning a series of videos on How AI Works. \nAny contribution would greatly help make this series and keep it free. https://www.patreon.com/brancheducation \nBranch Education Website: https://www.branch.education \nBranch Education Facebook: https://www.facebook.com/BranchEducation/\n \nKey Branches from this video are: \nHow does DRAM Work? https://youtu.be/7J7X7aZvMXQ\nHow do GPUs Work? https://youtu.be/h9Z4oGN89MU\nHow do CPUs Work? https://youtu.be/16zrEPOsIcI\n\nAnimation: Javohir Parpiyev, Shohruz Asrorov, Sherdil Davronov, Mike Radjabov\nResearch, Script and Editing: Teddy Tablante\nTwitter: @teddytablante\nModeling: Prakash Kakadiya\nVoice Over: Phil Lee\nSound Design by Drilu: www.drilu.studio\nSound Design and Mix: Luis Huesca\n \nErratum:  \n\nReferences:\nJun, H., et al. (2017). HBM (High Bandwidth Memory) DRAM Technology and Architecture. IEEE International Memory Workshop (IMW), 1–4.\n\nLau, J. H. (2021). Semiconductor Advanced Packaging. Springer.\n\nJEDEC Solid State Technology Association. (2025). High Bandwidth Memory (HBM4) DRAM (Standard JESD270-4). JEDEC.\n\nNVIDIA Corporation. (2020). NVIDIA Ampere GA102 GPU Architecture [Whitepaper]. NVIDIA.\n\nWikipedia contributors. \"High Bandwidth Memory\". \"Through-silicon via\". \"Dynamic random-access memory\". \"Interposer\". Wikipedia, The Free Encyclopedia, Visited December 21st 2026\n \n#HBM #AIMemory #MemoryPrices",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "NBOJt72M-Gg",
       "title": "Breathtaking 4K Nature Scenes | BBC Earth",
       "channel": "BBC Earth",
@@ -507,46 +557,6 @@
       "has_chapters": true,
       "_metadata_fetched_at": "2026-12-18T23:27:28Z",
       "description": "Muadib! Aaron Bleyaert, Andrew Gruss and Eduardo Perez dive into the Duneiverse to tackle which movies that star the Dune cast are worth your time! Also: Bley reveals a haunting story about the time he mistakenly snubbed Oscar Isaac, and Eduardo and Bley discover that Gruss is the chosen one who shall fulfill the Bley's Arcade prophecy! Leave your favorite \"extended Duneiverse\" movie in the comments below. All hail the Gruss-adib! \n\nListen to Bley's Arcade LIVE every Thursday at 10am PT / 1pm ET on Sirius XM Channel 104 \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast  https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT BLEY'S ARCADE\n\"Bley's Arcade\" is the live call-in show where Aaron Bleyaert from Conan O’Brien's \"Clueless Gamer\" series leads deep dives into the TV and movie moments we obsess over, argue about, and endlessly rewatch.  \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley.\n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco\n\n0:00 - Intro: We've made a terrible mistake\n12:22 - Arcade Rules: Draft rules & what counts as \"Starring\"\n25:01 - Bley's Oscar Isaac story\n26:45 - #3: Ex Machina, The Odyssey, No Country for Old Men\n32:44 - #2: Good Will Hunting, Once Upon a Time in Hollywood, Mission Impossible: Fallout\n38:49 - #1: Sicario, Avengers: Endgame, Masters of the Air\n45:10 - [Easter Egg]",
-      "myspace_topics": [
-        "comedy-talk"
-      ]
-    },
-    {
-      "id": "dEO8dJa5Nfo",
-      "title": "The Wildest Underwater Encounters Caught on Camera | 4K UHD | BBC Earth",
-      "channel": "BBC Earth",
-      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
-      "published_at": "2026-12-15T17:51:02Z",
-      "default_audio_language": "en-GB",
-      "default_language": "en-GB",
-      "duration_seconds": 2764,
-      "view_count": 15725,
-      "like_count": 228,
-      "comment_count": 11,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
-      "description": "Discover the extraordinary beauty of our oceans, where remarkable marine creatures thrive beneath the waves.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
-      "id": "xCRSZk58jZ0",
-      "title": "Comedy Central Stand-Up Selects: Katherine Blanford",
-      "channel": "Comedy Central Stand-Up",
-      "channel_id": "UCtw7q4SyOeoCwM1i_3x8lDg",
-      "published_at": "2026-12-15T17:34:15Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 529,
-      "view_count": 6751,
-      "like_count": 150,
-      "comment_count": 4,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
-      "description": "Watch Katherine Blanford’s set for season one of 'Comedy Central Stand-Up Selects.' \n\nKatherine explains why going into the wilderness is hard for Southern women, reveals the dependence on her phone, and reminisices on playing Solitaire.\n\n#CCStandUp #ComedyCentral",
       "myspace_topics": [
         "comedy-talk"
       ]
@@ -651,30 +661,6 @@
       "has_chapters": false,
       "_metadata_fetched_at": "2026-12-13T03:52:43Z",
       "description": "Some of the best travel moments come from saying yes to something you never would’ve found on your own — and this one started with @Tripadvisor #ad #TripadvisorPartner\nhttps://bit.ly/YesTheory_Dubai_HotAirBallon\n\nThank you to our amazing videographer @CorySMartin follow his work!\n\nNot many copies of the Yes Theory Atlas left, only available here:\nhttp://seek-discomfort.com/yes-theory\n\nReach our guide directly:\nhttps://www.instagram.com/zzeeyaad\nOr reach our to Young Pioneer Tours \n\nLISTEN TO OUR PODCAST!  @yestheorypodcast \nhttps://www.youtube.com/@yestheorypodcast\n\nJOIN OUR COMMUNITY\n⁺ Seek Discomfort: https://www.youtube.com/seekdiscomfort\n📸 Instagram -  https://www.instagram.com/yestheory/\n🐦 Twitter - https://twitter.com/yestheory\n🎬  Facebook- https://www.facebook.com/yestheory/\n📱TikTok - https://www.tiktok.com/@yestheory/\n\n☮️ If you want to join the Yes Fam Facebook group which is 100,000+ of our most engaged and badass community members, you can apply here: \nhttps://www.facebook.com/groups/yesfam/\n\n🎥 HOW WE MAKE OUR VIDEOS\n\n🎵 Where we find our music:\n1- Epidemic Sound. Amazing royalty free music for YouTube. Free 30 day trial here: http://share.epidemicsound.com/wFFbr  \n\n2- Musicbed. Amazing label-quality cinematic music. 30-day free trial here:\nhttp://share.mscbd.fm/YesTheory​\n\n3- Artlist. 2 Months Free High Quality Music: https://artlist.io/artlist-70446/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\n\n4- Soundstripe: Get 15% off by using the code YESTHEORY at the link https://soundstripe.com?fpr=yestheory\n\n🎞 Our b-roll and stock footage:\n2 Months Free Stock Footage Videos: https://artgrid.io/artgrid-114820/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\nFor an amazing b-roll and footage library, checkout:  http://www.storyblocks.com/YesTheory\n\nGET IN TOUCH\n🌍 Our website -  http://www.yestheory.com \n🌍 Advertise With Us - partnerships@yestheory.com\n🌍 Production - production@yestheory.com \n\nAsk us a Question:\nTweet us @yestheory\n\nHosts: Thomas Brag, Ammar Kandil, Staffan Taylor, Thomas Dajer\nEditors: Thomas Dajer, Cam Peddle, Driaan Louw, Alan Haljeta\nProduction Coordinator: Beatrice Longo\nExecutive Assistant: Kai Otomo\n\nMB01JQQAPNOURTI\nMB01UKZGAI9JO49",
-      "myspace_topics": [
-        "wanderlust"
-      ]
-    },
-    {
-      "id": "3LEi3rvQ9Fk",
-      "title": "Inside a Secret Nazi Town Erased from Maps",
-      "channel": "Yes Theory",
-      "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
-      "published_at": "2026-11-22T17:00:25+00:00",
-      "description": "Hi friends, our Yes Theory Atlas is almost sold out! We only have a few thousand copies left, and we don't know if we'll ever print it again. If you've been thinking about getting one, now's the time. Thank you for helping us bring this dream to life. 🌍 👉 Get your copy here: http://seek-discomfort.com/yes-theory\n\nThank you to the amazing Joanna Lamparska for joining us on this fascinating adventure. Check out her website and her work here:\nhttps://joannalamparska.pl/index.php/about-me/\nGet one of her books!\n\nThank you to @CorySMartin for capturing this story with us once again!\n\nWho are we? \nWe believe life’s greatest moments and deepest connections exist outside your comfort zone.\n\n🙏🏼 Thank you for making these videos possible through your support of Seek Discomfort \n⚡️ SEEK DISCOMFORT: http://seek-discomfort.com/yes-theory\n\nLISTEN TO OUR PODCAST!  @yestheorypodcast \nhttps://www.youtube.com/@yestheorypodcast\n\nJOIN OUR COMMUNITY\n⁺ Seek Discomfort: https://www.youtube.com/seekdiscomfort\n📸 Instagram -  https://www.instagram.com/yestheory/\n🐦 Twitter - https://twitter.com/yestheory\n🎬  Facebook- https://www.facebook.com/yestheory/\n📱TikTok - https://www.tiktok.com/@yestheory/\n\n☮️ If you want to join the Yes Fam Facebook group which is 100,000+ of our most engaged and badass community members, you can apply here: \nhttps://www.facebook.com/groups/yesfam/\n\n🎥 HOW WE MAKE OUR VIDEOS\n\n🎵 Where we find our music:\n1- Epidemic Sound. Amazing royalty free music for YouTube. Free 30 day trial here: http://share.epidemicsound.com/wFFbr  \n\n2- Musicbed. Amazing label-quality cinematic music. 30-day free trial here:\nhttp://share.mscbd.fm/YesTheory​\n\n3- Artlist. 2 Months Free High Quality Music: https://artlist.io/artlist-70446/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\n\n4- Soundstripe: Get 15% off by using the code YESTHEORY at the link https://soundstripe.com?fpr=yestheory\n\n🎞 Our b-roll and stock footage:\n2 Months Free Stock Footage Videos: https://artgrid.io/artgrid-114820/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\nFor an amazing b-roll and footage library, checkout:  http://www.storyblocks.com/YesTheory\n\nGET IN TOUCH\n🌍 Our website -  http://www.yestheory.com \n🌍 Advertise With Us - partnerships@yestheory.com\n🌍 Production - production@yestheory.com \n\nAsk us a Question:\nTweet us @yestheory\n\nHosts: Thomas Brag, Ammar Kandil, Staffan Taylor, Thomas Dajer\nEditors: Thomas Dajer, Cam Peddle, Driaan Louw, Alan Haljeta\nProducer: Micaela Goldstein\nProduction Coordinator: Beatrice Longo\nExecutive Assistant: Kai Otomo",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1876,
-      "view_count": 2887484,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/3LEi3rvQ9Fk/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/bdI_oMvgn9Ib9rwv89h89Xd5TcOh2K2DEgzsJdi1dfzXPXLXj2ARFTGzs9oOu_xQLHsCjj2E=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "wanderlust"
       ]
@@ -1072,6 +1058,26 @@
       ]
     },
     {
+      "id": "WH4E2UaiTiQ",
+      "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
+      "channel": "Practical Engineering",
+      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
+      "published_at": "2026-12-15T14:00:01Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1305,
+      "view_count": 523706,
+      "like_count": 9999,
+      "comment_count": 527,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "The environmental engineering of Lake Bled, Slovenia\n🌌Get Nebula using my link for 50% off an annual subscription: https://go.nebula.tv/Practical-Engineering\n🚣Watch The Colorado Problem: https://nebula.tv/thecoloradoproblem?ref=practical-engineering\n\nThe Olszewski Tube at Lake Bled is an almost entirely unknown bit of infrastructure. I think hypolimnetic withdrawal will remain an important tool in the toolbox for limnologists in the future.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nSigned Copies (US): https://nowherebookshop.com/preorder-signed-copy-disasters-design\nMore About the Book: https://practical.engineering/books \nAlready Pre-Ordered? Get a free poster here: https://sites.prh.com/disasters-by-design-gift-with-purchase (US Residents, 18+. Ends March 2, 2027. See terms at link above.)\n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-the-secret-pipe-saving-europes-most-famous-lake\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by Nebula.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\nDrone Photography by Nina Lozej (sloveniaphotographytours.com)\n\nMUSIC CREDITS\n____________________________________\nRecycled Mood from Epidemic Sound\nWater and Light composed by Caleb Winters (https://beacons.ai/calebwinters)\nWoodland Expedition composed by Caleb Winters\nLike Clockwork composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "gPcONI3FNIU",
       "title": "We Filmed 30,000 Bees Find a New Home | Documentary (Part 2) | National Geographic",
       "channel": "National Geographic",
@@ -1240,30 +1246,6 @@
       ]
     },
     {
-      "id": "CIFWlxQrl88",
-      "title": "Why the Soviet GitHub Failed",
-      "channel": "Asianometry",
-      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
-      "published_at": "2026-11-22T23:00:22+00:00",
-      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1432,
-      "view_count": 307321,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/CIFWlxQrl88/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/t_WHWwjVFb-837gRQ-ExcsjK1q5Z4dZ-mb4I6ItI4aBo3woGH7MkO7RAKf5kiAZUa3148lgNWw=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "business-investing"
-      ]
-    },
-    {
       "id": "6TW3BTOsS3U",
       "title": "Austria Revolutionized Steelmaking with Pure Oxygen",
       "channel": "Asianometry",
@@ -1319,6 +1301,26 @@
       "has_chapters": false,
       "_metadata_fetched_at": "2026-12-13T03:52:43Z",
       "description": "Richard does not own bitcoin or shares of NVDA, although he has exposure to NVDA via index ETFs.\n\nSanta has risen from his 11 month slumber to once again watch some questionable finance TikToks - let's Kris these Kringles.\n\nMy name is Richard Coffin, I'm an investment analyst with my Chartered Financial Analyst and Certified Financial Planner designations, registered with the Ontario Securities Commission as a portfolio manager. \n\nDISCLAIMER:\nThis channel is for education purposes only and is not affiliated with any financial institution, although Richard does work as an employee for an investment manager. Richard Coffin does not provide recommendations on The Plain Bagel - those looking for investment advice should seek out a registered professional. Richard is not responsible for investment actions taken by viewers",
+      "myspace_topics": [
+        "business-investing"
+      ]
+    },
+    {
+      "id": "82bDdAJ_UnI",
+      "title": "The Soviet UNIX Connected a Dying Country",
+      "channel": "Asianometry",
+      "channel_id": "UC1LpsuAUaKoMzzJSEt5WImw",
+      "published_at": "2026-12-10T23:00:06Z",
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "duration_seconds": 1342,
+      "view_count": 203172,
+      "like_count": 3291,
+      "comment_count": 218,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "Links:\n- Patreon (Support the channel directly!): https://www.patreon.com/Asianometry\n- X: https://twitter.com/asianometry\n- Newsletter & Podcast (available through Stratechery Plus): https://asianometry.passport.online/\n- LinkedIn (feel free to connect): www.linkedin.com/in/jon-y-asianometry\n\n- Supply-Chained: A pod with Tim Culpan of Culpium: https://podcasts.apple.com/tw/podcast/supply-chained/id1894962569",
       "myspace_topics": [
         "business-investing"
       ]
@@ -1548,6 +1550,26 @@
       ]
     },
     {
+      "id": "dEO8dJa5Nfo",
+      "title": "The Wildest Underwater Encounters Caught on Camera | 4K UHD | BBC Earth",
+      "channel": "BBC Earth",
+      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
+      "published_at": "2026-12-15T17:51:02Z",
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "duration_seconds": 2764,
+      "view_count": 15725,
+      "like_count": 228,
+      "comment_count": 11,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "Discover the extraordinary beauty of our oceans, where remarkable marine creatures thrive beneath the waves.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
+      "myspace_topics": [
+        "nature-wild"
+      ]
+    },
+    {
       "id": "zI9VYkPvXQc",
       "title": "The Foundation That Keeps Japanese Houses Standing | My Japanese Hotel Build Part 5",
       "channel": "Life Where I'm From",
@@ -1565,6 +1587,26 @@
       "description": "From termite-eaten floors to earthquake-ready rebar, here's how a modern Japanese house foundation gets built.\n\nWe'd love you to stay at Silver Daisy Stay Nikko or our renovated home The Whale House. Booking direct is always the best price https://www.silverdaisystay.com/\n\nWatch this video ad-free and sponsor-free on Nebula: https://nebula.tv/videos/lifewhereimfrom-the-foundation-that-keeps-japanese-houses-standing-my-japanese-hotel-build-part-5\n\nConnect\n🗲Patreon: https://www.patreon.com/lifewhereimfrom \n🗲Website: http://www.lifewhereimfrom.com \n🗲Instagram: https://instagram.com/lifewhereimfrom\n\nMusic by Epidemic Sound https://www.epidemicsound.com/referral/bad4aw/\nAdditional images from Getty Images\nMap imagery © Microsoft, © Maxar",
       "myspace_topics": [
         "wanderlust"
+      ]
+    },
+    {
+      "id": "xCRSZk58jZ0",
+      "title": "Comedy Central Stand-Up Selects: Katherine Blanford",
+      "channel": "Comedy Central Stand-Up",
+      "channel_id": "UCtw7q4SyOeoCwM1i_3x8lDg",
+      "published_at": "2026-12-15T17:34:15Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 529,
+      "view_count": 6751,
+      "like_count": 150,
+      "comment_count": 4,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-15T23:36:49Z",
+      "description": "Watch Katherine Blanford’s set for season one of 'Comedy Central Stand-Up Selects.' \n\nKatherine explains why going into the wilderness is hard for Southern women, reveals the dependence on her phone, and reminisices on playing Solitaire.\n\n#CCStandUp #ComedyCentral",
+      "myspace_topics": [
+        "comedy-talk"
       ]
     },
     {
@@ -2119,6 +2161,26 @@
       ]
     },
     {
+      "id": "spzy1WWhN-w",
+      "title": "\"FBI got involved\" - Inside the US town where people disappear",
+      "channel": "Yes Theory",
+      "channel_id": "UCvK4bOhULCpmLabd2pDMtnA",
+      "published_at": "2026-11-08T17:00:04Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1777,
+      "view_count": 4753284,
+      "like_count": 48923,
+      "comment_count": 2587,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "Don't let data brokers do whatever they want with your personal information: Use code YESTHEORY at the link below and get 60% off an annual plan: https://incogni.com/yestheory\n\nThank you to our friend @DanielTremsky for capturing this whole Alaska series with us!\n\nIf anyone has any information about Florence Okpealuk's disappearance or any of the other missing people please contact the Nome Police department as soon as you can. We feel for her family and loved ones still aching to this day.\n\nWho are we? \nWe believe life’s greatest moments and deepest connections exist outside your comfort zone.\n\n🙏🏼 Thank you for making these videos possible through your support of Seek Discomfort \n⚡️ SEEK DISCOMFORT: http://seek-discomfort.com/yes-theory\n\nLISTEN TO OUR PODCAST!  @yestheorypodcast \nhttps://www.youtube.com/@yestheorypodcast\n\nJOIN OUR COMMUNITY\n⁺ Seek Discomfort: https://www.youtube.com/seekdiscomfort\n📸 Instagram -  https://www.instagram.com/yestheory/\n🐦 Twitter - https://twitter.com/yestheory\n🎬  Facebook- https://www.facebook.com/yestheory/\n📱TikTok - https://www.tiktok.com/@yestheory/\n\n☮️ If you want to join the Yes Fam Facebook group which is 100,000+ of our most engaged and badass community members, you can apply here: \nhttps://www.facebook.com/groups/yesfam/\n\n🎥 HOW WE MAKE OUR VIDEOS\n\n🎵 Where we find our music:\n1- Epidemic Sound. Amazing royalty free music for YouTube. Free 30 day trial here: http://share.epidemicsound.com/wFFbr  \n\n2- Musicbed. Amazing label-quality cinematic music. 30-day free trial here:\nhttp://share.mscbd.fm/YesTheory​\n\n3- Artlist. 2 Months Free High Quality Music: https://artlist.io/artlist-70446/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\n\n4- Soundstripe: Get 15% off by using the code YESTHEORY at the link https://soundstripe.com?fpr=yestheory\n\n🎞 Our b-roll and stock footage:\n2 Months Free Stock Footage Videos: https://artgrid.io/artgrid-114820/?artlist_aid=YesTheory_593&utm_source=affiliate_p&utm_medium=YesTheory_593&utm_campaign=YesTheory_593\nFor an amazing b-roll and footage library, checkout:  http://www.storyblocks.com/YesTheory\n\nGET IN TOUCH\n🌍 Our website -  http://www.yestheory.com \n🌍 Advertise With Us - partnerships@yestheory.com\n🌍 Production - production@yestheory.com \n\nAsk us a Question:\nTweet us @yestheory\n\nHosts: Thomas Brag, Ammar Kandil, Staffan Taylor, Thomas Dajer\nEditors: Thomas Dajer, Cam Peddle, Driaan Louw, Alan Haljeta\nProducer: Micaela Goldstein\nProduction Coordinator: Beatrice Longo\nExecutive Assistant: Kai Otomo",
+      "myspace_topics": [
+        "wanderlust"
+      ]
+    },
+    {
       "id": "XD4jvdjAMA8",
       "title": "Primitive Technology: 2.5 m Natural draft furnace experiment",
       "channel": "Primitive Technology",
@@ -2215,6 +2277,26 @@
       ]
     },
     {
+      "id": "NBXu6Z9Fw_M",
+      "title": "It's getting harder to balance the power grid. Here's why.",
+      "channel": "Tom Scott",
+      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
+      "published_at": "2026-11-02T16:05:24Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 981,
+      "view_count": 3951746,
+      "like_count": 46251,
+      "comment_count": 1915,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "The team at Britain's National Energy System Operator have a job that's quite different to just a few years ago. | ▶️ Watch the next episode right now on Nebula: https://nebula.tv/videos/tomscott-why-you-cant-touch-stonehenge  | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nBethan Leadley\n\nOnline Editor\nJamie MacLeod\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "qXrn4MqY1Wo",
       "title": "DIY \"infinity contrast\" TV -  with 100% recycled parts",
       "channel": "DIY Perks",
@@ -2280,30 +2362,6 @@
           "url": "https://news.ycombinator.com/item?id=49945274",
           "source": "hn"
         }
-      ]
-    },
-    {
-      "id": "0V-4lQYNugA",
-      "title": "Why you can't touch Stonehenge any more",
-      "channel": "Tom Scott",
-      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
-      "published_at": "2026-11-09T16:00:27+00:00",
-      "description": "1.4 million visitors a year is the short answer: but the long answer is fascinating. | AD: 🌎 Get an exclusive discount on Saily data plans! Use code TOMSCOTT at checkout. Download Saily app or go to https://saily.com/tomscott ⛵ | 🗺️ England series map: https://tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler\n\nOnline Editor\nJamie MacLeod\n\nAssistant Editor\nAlex “J’Rassic” Bate\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nSelect imagery/video supplied by Getty Images\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1585,
-      "view_count": 3792125,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/0V-4lQYNugA/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/WxHs0Jf1Jp_4ZU84wxnRL0owNHkzaLUEiD-GIfgCrVjZ0JhgriPTdPfGrkf-U7zwIs5zQl9ccg=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
       ]
     },
     {
@@ -2641,25 +2699,21 @@
       ]
     },
     {
-      "id": "Ku_ockR2t44",
-      "title": "The Mind-Blowing Flaw That Flooded New Orleans",
+      "id": "5_B1Mq02wcI",
+      "title": "The Hidden Engineering of Pressure Regulators",
       "channel": "Practical Engineering",
       "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "published_at": "2026-07-07T13:00:05+00:00",
-      "description": "Based on a chapter from Disasters By Design: How Engineering Failures Shaped the Modern World by Grady Hillhouse, coming March 2, 2027, and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nMore About the Book: https://practical.engineering/books\n\nWhat happened in New Orleans in August 2005 wasn’t a natural disaster. A number of engineering errors made the hurricane far more deadly than it would have been otherwise. And I built a model to show you why.\n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-why-the-levees-failed-in-new-orleans\n\nSigned copies of my first book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\n\nMUSIC CREDITS\n____________________________________\nAural Imprints from Epidemic Sound\nRhubarb from Epidemic Sound\nWoodland Expedition composed by Caleb Winters (https://beacons.ai/calebwinters)\nMagnified XY from Epidemic Sound\nAll Parts Equal from Epidemic Sound\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
+      "published_at": "2026-10-06T13:00:17Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 1474,
-      "view_count": 2053374,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
+      "duration_seconds": 994,
+      "view_count": 2053874,
+      "like_count": 30631,
+      "comment_count": 885,
+      "has_captions": true,
       "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/Ku_ockR2t44/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m1Y4p9FzWjJBIhIwbVt6Z1qGKa8eWUTzE3kizORZMFKf4=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "Pressure regulators are Victorian-era mechanical computers, and I cut one in half so we can see how it works\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nI just love that there’s stuff like this out there, pretty much anywhere you’re willing to look, doing an essential job that few people even consider, and that their basic function really hasn’t changed in centuries.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nMore About the Book: https://practical.engineering/books \n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-the-hidden-engineering-of-pressure-regulators\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by SendCutSend.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\n\nMUSIC CREDITS\n____________________________________\nCactus Song from Epidemic Sound\nPractical Engineering Theme composed by Caleb Winters (https://beacons.ai/calebwinters)\nEdge of a Knife composed by Caleb Winters\nWater and Light composed by Caleb Winters\nWoodland Expedition composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
       "myspace_topics": [
         "how-things-work"
       ]
@@ -2797,21 +2851,21 @@
       ]
     },
     {
-      "id": "5dsRGAJQGU8",
-      "title": "48 Hours in Europe's Least Visited Country (Ep. 3)",
+      "id": "1-lMqXJGbEs",
+      "title": "THIS IS HOW IT ENDED (Mongol Rally Finale)",
       "channel": "Kara and Nate",
       "channel_id": "UC4ijq8Cg-8zQKx8OH12dUSw",
-      "published_at": "2026-09-12T15:00:09Z",
+      "published_at": "2026-11-21T16:30:33Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 1648,
-      "view_count": 1419623,
-      "like_count": 31392,
-      "comment_count": 1022,
+      "duration_seconds": 2962,
+      "view_count": 1468263,
+      "like_count": 39381,
+      "comment_count": 2894,
       "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-21T23:27:44Z",
-      "description": "Join us for ep. 3 of the Mongol Rally as we attempt to cross the Moldovan border again…Head to https://betterhelp.com/kandn\nto get 10% off your first month with our sponsor, BetterHelp. Better is personal. Therapy should be too.\n\nEpisode 998 | Filmed July 2026 | Moldova\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!",
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "Join us for the LAST episode of our 42 day Mongol Rally series! We hope you've enjoyed our biggest adventure ever :) For Black Friday, head to https://drinkag1.com/karaandnate\n& save 25% when you first subscribe to AG1Next Gen, AG1 Pro, AG1 Energy+, or AG1 Essentials. \n\nEpisode 1,007 | Filmed August 2026 | Ep. 13: Kyrgyzstan & Kazakhstan\n\nWatch the entire Mongol Rally series here!: https://www.youtube.com/playlist?list=PLBhDyZyjEDEQ\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n00:00 The Mongol Rally\n03:12 Day 39 Kyrgyzstan mountains\n09:21 Day 40 Bishkek\n12:43 precious kids helping us!\n14:15 Kazakhstan border\n22:16 getting stuck\n25:06 Day 41 engine troubles…\n29:12 cutest kids EVERR\n33:47 limp mode…\n39:18 THE LAST DAY\n43:55 the end…\n47:06 Final Thoughts",
       "myspace_topics": [
         "wanderlust"
       ]
@@ -2985,21 +3039,21 @@
       ]
     },
     {
-      "id": "rCM6dvK2Hjg",
-      "title": "NASA’s Next Monster Telescope",
+      "id": "y1KipwEoRBA",
+      "title": "The Rise and Fall of the Concorde",
       "channel": "Real Engineering",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-08-29T14:30:26Z",
+      "published_at": "2026-10-30T15:38:00Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 1311,
-      "view_count": 759176,
-      "like_count": 15408,
-      "comment_count": 692,
-      "has_captions": true,
+      "duration_seconds": 2409,
+      "view_count": 759599,
+      "like_count": 14458,
+      "comment_count": 866,
+      "has_captions": false,
       "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
-      "description": "Click this link https://boot.dev/?promo=REALENGINEER and use my code REALENGINEER to get 25% off your first payment for boot.dev\n\n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-insane-engineering-of-the-nancy-grace-roman-telescope\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\n\nSelect imagery/video supplied by Getty Images\n\n\nThank you to my patreon supporters: \nOliver Olsen\nGerard Maggiolino\nHayley\nBen\nJay Maglione\nVern Knowles\nFergus Lynch\nEric Lyness\nClaire\nHan C. Tran\nCasper Kroon\nSasha Reid\nNathan Baum\nJavier Soto\nCiarán\nEric S.\nJohn Monsees\nJohn C Monsees\nJonathan Mayhew\nGrant Grossbier\nAlfred Holzheu",
+      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
+      "description": "If you or someone you know experienced serious mental health struggles as a result of social media use, you may be entitled to a potential recovery of over $1,000. Visit https://morganmorganpa.sjv.io/c/7273707/4089046/23429?sharedid=real-engineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
       "myspace_topics": [
         "how-things-work"
       ]
@@ -3074,30 +3128,6 @@
       "_metadata_fetched_at": "2026-11-28T15:36:07Z",
       "myspace_topics": [
         "wanderlust"
-      ]
-    },
-    {
-      "id": "1MNtfa4Vz3A",
-      "title": "Solving my workshop’s most annoying problem",
-      "channel": "Simone Giertz",
-      "channel_id": "UC3KEoMzNz8eYnwBC34RaKCQ",
-      "published_at": "2026-10-09T17:00:35+00:00",
-      "description": "Want to turn your idea into a real product? I’m teaming up with eufyMake for The Maker Drop, a co-creation project looking to help turn your ideas into commercially viable products. The winner gets to co-create their idea with me (!!!) and bring it closer to becoming a real product.\n\n💡 Submit your idea by November 15th: https://eufymake.io/I4gwC1 \n🛒 Shop eufyMake: https://eufymake.io/7btfY1\n\nDiscount codes:\nUSD$2200-$50 simonegiertz1\nUSD$2600-$100 simonegiertz2\nUSD$3000-$200 simonegiertz3\n\n🛒 Shop Yetch Studio: https://yetch.studio/\n\n📱 Follow me:\nInstagram:   / https://www.instagram.com/simonegiertz  \nTikTok:   / https://www.tiktok.com/@simonegiertz",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 732,
-      "view_count": 711689,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/1MNtfa4Vz3A/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_llfi-8d2Zve1U9FXZPXZsKNB9_65U5gHwKRwAoHLOUDg=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "maker"
       ]
     },
     {
