@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:34:22Z",
+  "generated_at": "2026-12-23T23:29:43Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
@@ -8,48 +8,48 @@
   "dropped_short": 18,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 6,
+  "dropped_content_type": 7,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
   "final_count": 138,
   "topics": {
     "business-investing": [
       "jwArGSpUHZk",
-      "x30_deipx-w",
       "3m4YYczUUQ0",
+      "31-bhwAcNe0",
       "pxkCeRGgvqM",
       "S9InNdQhFwc",
       "7mD_ZMv9TZQ",
-      "HogW-SBsYE4",
       "bR2sb-QinFg",
+      "HogW-SBsYE4",
       "DOG2lmRNMdA",
       "3u-mP3C26mg",
       "Y75duRIVflM",
-      "UWvObtGg6Rk",
       "IFJK6zQ_ouc",
+      "UWvObtGg6Rk",
       "g6mOO3D9Mkc",
       "h3ajVyC5vJc",
       "bUG55deqDXE",
-      "qV-JDd4V41k",
       "6ZrgRjdJs3o",
+      "x30_deipx-w",
       "fqZ9olqIEwM",
       "E7pl0tqzIUQ",
       "T-oXyXwD6sE",
-      "PptRrzYY61w",
       "mzkdUnCThjc",
+      "qV-JDd4V41k",
       "6TW3BTOsS3U",
       "TdKK1f21xvA",
       "ajH6YVhdOZU",
-      "P8CVqDKeOKk",
       "0ZCVKL_PDsg",
+      "PptRrzYY61w",
       "82bDdAJ_UnI",
       "iOyFja87uyw"
     ],
     "comedy-talk": [
-      "Bdei40uSO7o",
+      "YSgYiK-9YSw",
       "xCRSZk58jZ0",
+      "Bdei40uSO7o",
       "njeB4G4bi84",
-      "BQrEQHKotQ4",
       "Ut0JKTJF3mk"
     ],
     "how-things-work": [
@@ -68,19 +68,19 @@
       "aa6YISbAJEA",
       "-17mPnFxi30",
       "I1rlK3BKmyA",
-      "of60wacXiTQ",
+      "KGX3NoVxPEM",
       "6B96xetwrqI",
       "N_6k_jd5pnA",
       "3YvwqMDDb3k",
       "_KWdCqpXB7A",
-      "KGX3NoVxPEM",
+      "0V-4lQYNugA",
       "xod_mCN-K38",
       "TfhL5kBiQVI",
-      "rj-G_gmFWtE",
+      "Ku_ockR2t44",
       "KnUFH5GX_fI",
       "NBXu6Z9Fw_M",
-      "y1KipwEoRBA",
-      "5_B1Mq02wcI",
+      "rCM6dvK2Hjg",
+      "rj-G_gmFWtE",
       "FcbwVXk83U8"
     ],
     "maker": [
@@ -115,7 +115,7 @@
     "nature-wild": [
       "m3l3JoTJdik",
       "NBOJt72M-Gg",
-      "MPqcJIzLN9c",
+      "wBYW2NRtcX8",
       "a3HCRS1vsNU",
       "89VT2fQhVIw",
       "c9XpGXEA-bI",
@@ -126,41 +126,41 @@
       "9786pKu8nh8",
       "tRkuVSfhvGo",
       "ro_9CKmnkM8",
-      "nupRKzorHsI",
+      "A1xI2dPoXTs",
       "d2gCv6PNffk",
       "_X3i1bxm9yU",
-      "gPcONI3FNIU",
+      "Ug5j2HRdo90",
       "dEO8dJa5Nfo",
       "S0Y2NCKGnpQ"
     ],
     "wanderlust": [
       "TH9gLyvOmlA",
       "oe4ndCUJtr4",
+      "7FQ-1j0UmYg",
       "UQPVJVRFaqs",
-      "Gnym15ElJH0",
       "fwCeap_T92Q",
       "i92uBelzEZc",
       "S7UTU-INa-U",
+      "Gnym15ElJH0",
       "uR9z5Ph3LRc",
-      "LR0vKhL29_Q",
       "zI9VYkPvXQc",
       "axRhjqd-rus",
       "dKS-CESxL5A",
+      "LR0vKhL29_Q",
       "TMQ31DQjjWg",
-      "g-gIX8qD8Xc",
       "8B9M6Bzc4Us",
       "20CgG5pUv9Q",
       "il2-GI1w7I0",
+      "g-gIX8qD8Xc",
       "dpHpKeXm-B0",
-      "UO4X2oKmi68",
       "YPRpDVqMgio",
       "bf8WxJw1uWk",
+      "UO4X2oKmi68",
       "66BDqIsByUE",
-      "2d3NsFfWVGo",
       "3xkbMQC3DAU",
       "1-lMqXJGbEs",
+      "2d3NsFfWVGo",
       "spzy1WWhN-w",
-      "eo0N-G-yEtM",
       "KayeBeE6hrs"
     ]
   },
@@ -243,27 +243,6 @@
         "wanderlust"
       ],
       "local_thumb": "/media/thumbs/TH9gLyvOmlA.jpg"
-    },
-    {
-      "id": "x30_deipx-w",
-      "title": "The Wells Fargo Banking Scandal",
-      "channel": "ColdFusion",
-      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "published_at": "2026-12-16T16:16:22Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1166,
-      "view_count": 221365,
-      "like_count": 4175,
-      "comment_count": 360,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
-      "description": "Try Mammouth now at http://mammouth.ai \nThe Wells Fargo scandal is one of the biggest frauds in history. Creating millions of fake customer accounts to charge clients fictitious fees. This year, the Fed closed their case against the bank but did the punishment work? In this episode we find out. \n\n\nColdFusion Music: \n\nhttps://www.youtube.com/@coldfusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
-      "myspace_topics": [
-        "business-investing"
-      ],
-      "local_thumb": "/media/thumbs/x30_deipx-w.jpg"
     },
     {
       "id": "oe4ndCUJtr4",
@@ -350,6 +329,27 @@
       "local_thumb": "/media/thumbs/3m4YYczUUQ0.jpg"
     },
     {
+      "id": "YSgYiK-9YSw",
+      "title": "Conan's \"Late Night\" Desk Was Auctioned Off For $26,000 | Conan O'Brien Needs A Friend",
+      "channel": "Team Coco",
+      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
+      "published_at": "2026-12-23T15:00:38Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 554,
+      "view_count": 82906,
+      "like_count": 1180,
+      "comment_count": 111,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "A fan calls in asking for precise details about Conan's \"Late Night\" desk in hopes of recreating it. \n\nWatch the full episode: https://youtu.be/RMi372vmDQk \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, The Three Questions with Andy Richter, and Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes).  \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
+      "myspace_topics": [
+        "comedy-talk"
+      ],
+      "local_thumb": "/media/thumbs/YSgYiK-9YSw.jpg"
+    },
+    {
       "id": "m3l3JoTJdik",
       "title": "The Forgotten WWII Wreck That May Hold the Amber Room | Full Documentary",
       "channel": "National Geographic",
@@ -369,6 +369,27 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/m3l3JoTJdik.jpg"
+    },
+    {
+      "id": "31-bhwAcNe0",
+      "title": "How North Korea Pulled Off the World's Largest Heist",
+      "channel": "ColdFusion",
+      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "published_at": "2026-12-23T20:24:38Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1175,
+      "view_count": 63605,
+      "like_count": 2065,
+      "comment_count": 158,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "Try Wispr Flow for free: ref.wisprflow.ai/coldfusion-yt-v05 and get 1 month of Wispr Flow Pro with unlimited words! \n\nColdFusion Music: \n\nhttps://www.youtube.com/@coldfusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/31-bhwAcNe0.jpg"
     },
     {
       "id": "Bdei40uSO7o",
@@ -475,47 +496,6 @@
       ]
     },
     {
-      "id": "BQrEQHKotQ4",
-      "title": "Sona Shares Her Hair Care Routine | Conan O'Brien Needs A Friend",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-16T15:00:17Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 655,
-      "view_count": 36057,
-      "like_count": 556,
-      "comment_count": 59,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
-      "description": "Sona shouts out her favorite haircare products in hopes of getting some freebies and Conan explains why he may be having a growth spurt. \n\nWatch the full episode: https://youtu.be/lBDylYtg8ck\n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT CONAN O’BRIEN NEEDS A FRIEND\nDeeper, unboundedly playful, and free from FCC regulations, Conan O’Brien Needs a Friend is a weekly opportunity for Conan to hang out with the people he enjoys most and perhaps find some real friendship along the way. Watch highlights of Conan, Sona Movsesian and Matt Gourley chatting with celebrities and meeting fans, along with special segments like “Review the Reviewers” and “Summer S’mores with Conan and the Chill Chums.” \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, The Three Questions with Andy Richter, and Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes).  \n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco",
-      "myspace_topics": [
-        "comedy-talk"
-      ],
-      "local_thumb": "/media/thumbs/BQrEQHKotQ4.jpg"
-    },
-    {
-      "id": "nupRKzorHsI",
-      "title": "Diving a Pristine Patagonia Kelp Forest Near Antarctica | Ocean Unknown | National Geographic",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-16T14:00:07Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1630,
-      "view_count": 33197,
-      "like_count": 395,
-      "comment_count": 15,
-      "has_captions": true,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
-      "description": "Presented by the @ROLEX and National Geographic Perpetual Planet Ocean Expeditions.\n\nTo investigate rumors of fish getting high at the bottom of the ocean in Antarctica, Dr. Shireen Rahimi meets up with marine biologists Dr. Manuel Novillo and Dr. Cristian Lagger in Patagonia. She faces her fear of cold-water diving as they document and explore Argentina’s lush kelp forests—pristine protected areas that are bursting with marine life, but, at first glance, hardly any fish. Along the way, the team examines a trove of images captured by their ROV deep in the Antarctic ocean. Sin miedo al exito!\n\nRolex and the National Geographic Society are partnering on select science-based expeditions to explore, study, and document change in the planet’s unique regions. #PerpetualPlanet.\n\nWatch Episode 1 \"What's Happening To Blue Whale Songs?\": https://youtu.be/bVbdM9yjj2Q\n\nOcean Unknown | S1 E2 \n\nChapters:\n00:00 - Kelp forest at the end of the world\n01:02 - Testing the dry suit\n04:28 - Nat Geo crew in Patagonia\n07:30 - Sailing to the bottom of Earth\n10:23 - Mother Nature shows she’s in charge\n13:13 - Fish getting high in Antarctica?\n16:07 - Filming the kelp forest\n20:30 - Dangers of exploring\n22:13 - Incredible kelp forest footage\n23:30 - Where are all the fish?\n25:55 - Up next!\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #OceanUnknown #patagonia #argentina #marinescience #marinelife #kelpforest \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nWhy Are Fish Getting High at the Bottom of the Ocean? | Ocean Unknown\nhttps://youtu.be/nupRKzorHsI",
-      "myspace_topics": [
-        "nature-wild"
-      ]
-    },
-    {
       "id": "4l7gFlo_YNw",
       "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
       "channel": "Branch Education",
@@ -579,25 +559,46 @@
       "local_thumb": "/media/thumbs/Ut0JKTJF3mk.jpg"
     },
     {
-      "id": "MPqcJIzLN9c",
-      "title": "Triton Bay: The Last Wild Paradise | Free Documentary Nature",
+      "id": "wBYW2NRtcX8",
+      "title": "Indonesia’s Spice Islands: A Dangerous Paradise | Free Documentary Nature",
       "channel": "Free Documentary - Nature",
       "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
-      "published_at": "2026-12-16T12:59:56Z",
+      "published_at": "2026-12-23T12:59:57Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 3070,
-      "view_count": 5788,
-      "like_count": 89,
-      "comment_count": 4,
+      "duration_seconds": 3007,
+      "view_count": 6005,
+      "like_count": 108,
+      "comment_count": 7,
       "has_captions": false,
       "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
-      "description": "Triton Bay: Home of the Whale Sharks | Free Documentary Nature\nTriton Bay: The Last Wild Paradise | Free Documentary Nature\nWest Papua’s Triton Bay: Giants of the Reef | Free Documentary Nature\n\nDive into the remote waters of Triton Bay, West Papua, where enormous whale sharks gather above some of the richest soft coral reefs in the Coral Triangle. Meet dolphins, bamboo sharks, zebra sharks and bizarre frogfish while exploring a place so wild and untouched that divers call it one of the last best places on Earth.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife #westpapua \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "Indonesia’s Spice Islands: A Dangerous Paradise | Free Documentary Nature\nSpice Islands: A Dangerous Paradise | Free Documentary Nature\nSpice Islands: Deadly Waters | Free Documentary Nature\n\nExplore the legendary Spice Islands, where beautiful reefs hide some of the ocean’s most dangerous inhabitants. Follow venomous sea snakes through the coral, meet the deadly blue-ringed octopus and the ingenious coconut octopus, and witness a mother sperm whale traveling through these remarkable waters with her young.\n\nAll episodes of this series - Into The Blue - can be found here: https://youtube.com/playlist?list=PLQr-wmD4sQE4&si=3vz8JmoiUzJC8wfR\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife \r\n▬▬▬▬▬▬▬▬▬\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories—about this place we call Mother Earth.",
       "myspace_topics": [
         "nature-wild"
       ],
-      "local_thumb": "/media/thumbs/MPqcJIzLN9c.jpg"
+      "local_thumb": "/media/thumbs/wBYW2NRtcX8.jpg"
+    },
+    {
+      "id": "7FQ-1j0UmYg",
+      "title": "This Japanese Train Disappears in 464 Days",
+      "channel": "Abroad in Japan",
+      "channel_id": "UCHL9bfHTxCMi-7vfxQ-AYtg",
+      "published_at": "2026-12-23T23:03:23Z",
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "duration_seconds": 1148,
+      "view_count": 5757,
+      "like_count": 654,
+      "comment_count": 51,
+      "has_captions": false,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "Japan's trains are legendary. But for the countryside, trouble lies ahead.\n🌟GRAB the  Insta360 X6 (free gift worth $34.99): https://bit.ly/4ffPLnQ \nFirst 50 orders get a FREE X6 Xtreme Battery OR a X5 battery \n\n🍿 Abroad in Japan Patreon: https://www.patreon.com/abroadinjapan\n🇯🇵 Travelling to Japan? Grab a SUPER FAST Journey Japan eSim: https://jjesim.com/\n🍹 LOST Bar, Shibuya: https://maps.app.goo.gl/2vh2aUtxyNr82QVq7\n\nFilmed by Chris Broad & Paul Ballard\nEdited by Chris Broad\nProducer: Ian Rudd\nAnimations: Marcus Canning\n\n► Instagram: @abroadinjapan\n\n00:00 Japan’s Lost Station\n01:47 The $7Billion Mega Tunnel\n04:06 Japan’s Legendary Winter Train\n09:20 The Stove Train Departs\n11:16 Japan’s Insane Train Ferry\n14:14 Aomori’s Disappearing Train\n\nBusiness Enquiries: hello@abroadinjapan.com",
+      "myspace_topics": [
+        "wanderlust"
+      ],
+      "local_thumb": "/media/thumbs/7FQ-1j0UmYg.jpg"
     },
     {
       "id": "pxkCeRGgvqM",
@@ -944,31 +945,6 @@
       "local_thumb": "/media/thumbs/UWvObtGg6Rk.jpg"
     },
     {
-      "id": "of60wacXiTQ",
-      "title": "Old trams waste power on purpose. Here's why (*this is mostly an excuse for a tram driving contest)",
-      "channel": "Tom Scott",
-      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
-      "published_at": "2026-11-23T16:00:11+00:00",
-      "description": "The World Tram Driving Championships aren't something that an average, non-tram-driver can enter. But... what if I held my own? (Thanks to the @Seaton-Tramway team!) | 🗺️ England series map: https://www.tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nBethan Leadley\n\nOnline Editor\nJamie MacLeod\n\nAssistant Editor\nMyles Wheeler \nDaniel Vamosi\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1631,
-      "view_count": 997411,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": false,
-      "thumb": "https://i.ytimg.com/vi/of60wacXiTQ/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/WxHs0Jf1Jp_4ZU84wxnRL0owNHkzaLUEiD-GIfgCrVjZ0JhgriPTdPfGrkf-U7zwIs5zQl9ccg=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "local_thumb": "/media/thumbs/of60wacXiTQ.jpg"
-    },
-    {
       "id": "g6mOO3D9Mkc",
       "title": "Hollow Core: Breakthrough Optical Fiber",
       "channel": "Asianometry",
@@ -1120,27 +1096,6 @@
       "local_thumb": "/media/thumbs/WH4E2UaiTiQ.jpg"
     },
     {
-      "id": "gPcONI3FNIU",
-      "title": "We Filmed 30,000 Bees Find a New Home | Documentary (Part 2) | National Geographic",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-11T14:00:02Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2747,
-      "view_count": 508683,
-      "like_count": 5412,
-      "comment_count": 281,
-      "has_captions": true,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
-      "description": "National Geographic Explorer Bertie Gregory returns to the honeybee sisterhood as they race to rebuild before winter. Across the planet, other bees face challenges of their own, from Dawson’s bees battling for mates to honeybees facing the global spread of varroa mites. With Explorer Dr. Sammy Ramsey, Bertie explores the mounting pressures on bees and the bold solutions to secure their future.\n\nSecrets of the Bees | S1, E2\n\nEpisode 1 here: https://youtu.be/UpqRWlL5Hfc\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #bees #secretsofthebees #wildlife #nature\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nSecrets of the Bees\nhttps://youtu.be/gPcONI3FNIU\n\nChapters:\n00:00 - Finding a new home\n06:00 - Moving 30 BILLION bees\n11:28 - Birth of a new queen\n16:40 - Mating bees\n24:25 - The parasites that threaten bees\n29:16 - Wool carder bee vs. honebees\n33:41 - A stingless bee?\n39:00 - Creating a giant pollinator habitat\n42:56 - Is the hive ready for winter?",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/gPcONI3FNIU.jpg"
-    },
-    {
       "id": "KGX3NoVxPEM",
       "title": "45 tonnes, 2000rpm, no brakes.",
       "channel": "Tom Scott",
@@ -1160,6 +1115,27 @@
         "how-things-work"
       ],
       "local_thumb": "/media/thumbs/KGX3NoVxPEM.jpg"
+    },
+    {
+      "id": "A1xI2dPoXTs",
+      "title": "Dismantling Drug Smuggling Networks | To Catch A Smuggler MEGA Episode",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-12T14:00:13Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 7934,
+      "view_count": 422853,
+      "like_count": 1336,
+      "comment_count": 65,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "In this 2+ Hour compilation of To Catch a Smuggler, go inside the frontlines with Homeland Security Investigations (HSI) and U.S. Customs and Border Protection (CBP) as federal agents execute high-stakes tactical operations across the United States to dismantle transnational methamphetamine smuggling networks. From busy international airports and commercial ports of entry to cross-country highway interdictions and clandestine stash house, watch how specialized united intercept multi-million-dollar shipments of crystal meth before they reach American streets. \n\nFeaturing three, full episodes: \n\nGas Tank Meth - 00:00 \nHSI San Diego catches a truckload of meth. CBP’s Beagle Brigade sniffs out bioterrorism, and wrong turns at the northern border lead to drug arrests.\n\nMeth in the City - 44:03\nHSI executes a controlled delivery of meth in Brooklyn, while CBP finds 2C on partiers in Florida and a vehicle bursting with meth in San Diego.\n\nFreeway Meth - 1:28:07\nHSI in San Diego tracks a vehicle stuffed with meth all the way to Long Beach. CBP & HSI in Philly test a new drug detection device.\n\nTo Catch a Smuggler | S4 & S5\n\n#ToCatchASmuggler #MegaEpisode #DrugSmuggling\n\n2+ Hours of High Stakes Smuggling Busts | To Catch A Smuggler MEGA Episode\nhttps://youtu.be/A1xI2dPoXTs",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/A1xI2dPoXTs.jpg"
     },
     {
       "id": "g-gIX8qD8Xc",
@@ -1296,6 +1272,27 @@
       "local_thumb": "/media/thumbs/abv1sWhdeZs.jpg"
     },
     {
+      "id": "Ug5j2HRdo90",
+      "title": "What Archaeology Revealed About King Herod, the Red Sea & Christ's Tomb | MEGA Episode | Nat Geo",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-13T14:00:15Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 8123,
+      "view_count": 262581,
+      "like_count": 1532,
+      "comment_count": 83,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "Celebrate the Christmas season with this MEGA episode from National Geographic. Explorer Albert Lin dives into the Lost Treasures of the Bible to reveal the truth of the Bible's villain, King Herod, as well as whether or not Moses' parting of the Red Sea really took place. Then, in an explorer special, archaeologists race to uncover the secrets of Christ's tomb. \n\nFeaturing three, full episodes: \n\nLost Treasures of the Bible- The Real King Herod - 00:00 \nKing Herod is reviled as one of the most evil characters in the Bible, responsible for the horrific “massacre of the innocents” in his efforts to kill the infant Jesus Christ. But later historians coin him “Herod the Great.” Now, immersive CGI and new archaeological discoveries—on land and deep underwater—reveal the truth about this Biblical villain.\n\nBuried Secrets of the Bible with Albert Lin - Parting the Red Sea - 44:03\nThe story of Moses and the parting of the Red Sea is one of the best-known moments in the Bible, but did it really take place? Albert Lin goes on an incredible adventure, hunting for clues throughout ancient Egypt. He uses the latest satellite technology to find the truth about what might have happened. Along the way he meets some of the world’s leading archaeologists and biblical scholars.\n\nSecrets of Christ's Tomb: Explorer Special- Secrets of Christ's Tomb - 1:28:05\nNational Geographic tracks a team of experts as they race to repair the structure housing Christ’s tomb. Evidence of the tomb’s origins are revealed. \n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #AlbertLin #MegaEpisode #Bible\n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nWhat Archaeology Revealed About King Herod, the Red Sea & Christ's Tomb | MEGA Episode | Nat Geo\nhttps://youtu.be/Ug5j2HRdo90",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/Ug5j2HRdo90.jpg"
+    },
+    {
       "id": "6TW3BTOsS3U",
       "title": "Austria Revolutionized Steelmaking with Pure Oxygen",
       "channel": "Asianometry",
@@ -1336,6 +1333,27 @@
         "how-things-work"
       ],
       "local_thumb": "/media/thumbs/A2jVyZbmw7A.jpg"
+    },
+    {
+      "id": "x30_deipx-w",
+      "title": "The Wells Fargo Banking Scandal",
+      "channel": "ColdFusion",
+      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "published_at": "2026-12-16T16:16:22Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1166,
+      "view_count": 221365,
+      "like_count": 4175,
+      "comment_count": 360,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-16T23:31:20Z",
+      "description": "Try Mammouth now at http://mammouth.ai \nThe Wells Fargo scandal is one of the biggest frauds in history. Creating millions of fake customer accounts to charge clients fictitious fees. This year, the Fed closed their case against the bank but did the punishment work? In this episode we find out. \n\n\nColdFusion Music: \n\nhttps://www.youtube.com/@coldfusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
+      "myspace_topics": [
+        "business-investing"
+      ],
+      "local_thumb": "/media/thumbs/x30_deipx-w.jpg"
     },
     {
       "id": "IFJK6zQ_ouc",
@@ -2326,6 +2344,27 @@
       ]
     },
     {
+      "id": "0V-4lQYNugA",
+      "title": "You can't touch Stonehenge any more. Here's why.",
+      "channel": "Tom Scott",
+      "channel_id": "UCBa659QWEk1AI4Tg--mrJ2A",
+      "published_at": "2026-11-09T16:00:27Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1585,
+      "view_count": 4384516,
+      "like_count": 58025,
+      "comment_count": 3664,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "1.4 million visitors a year is the short answer: but the long answer is fascinating. | AD: 🌎 Get an exclusive discount on Saily data plans! Use code TOMSCOTT at checkout. Download Saily app or go to https://saily.com/tomscott ⛵ | 🗺️ England series map: https://tomscott.com/england/\n\n🟥 MORE FROM TOM: https://www.tomscott.com/\n(you can find contact details and social links there too)\n❓ LATERAL, free weekly podcast: https://lateralcast.com/ https://youtube.com/lateralcast/\n👥 THE TECHNICAL DIFFICULTIES: https://youtube.com/techdif\n\nWritten and presented by\nTom Scott\n\nProducers\nfor Penny4 https://penny4.co.uk/\nCambria Bailey-Jones\nGuy Larsen\n\nStudio Associate Producer\nHeloise Lowenthal\n\nStudio Director of Photography\nJamie MacLeod\n\nStudio Gaffer\nFrank Hammond\n\nHead of Post\nfor Breadbox Studios https://www.breadboxstudios.co.uk/\nMandy Celine\n\nAssociate Post Producer\nIsla McTear\n\nSenior Editor\nMyles Wheeler\n\nOnline Editor\nJamie MacLeod\n\nAssistant Editor\nAlex “J’Rassic” Bate\n\nSound Supervisor\nDan Pugsley\n\nSound Assistant\nMaggy Apodaca\n\nSubtitles by So Speedy https://www.sospeedy.co.uk/\n\nWith thanks to the Historic County Borders Project https://www.county-borders.co.uk/\n\nSelect imagery/video supplied by Getty Images\n\nExecutive Producer\nTom Scott\n\n© Pad 26 Limited MMXXVI",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "local_thumb": "/media/thumbs/0V-4lQYNugA.jpg"
+    },
+    {
       "id": "4VnCJdYImb8",
       "title": "Building a NEW kind of invisible PC",
       "channel": "DIY Perks",
@@ -2731,6 +2770,26 @@
       ]
     },
     {
+      "id": "Ku_ockR2t44",
+      "title": "The Mind-Blowing Flaw That Flooded New Orleans",
+      "channel": "Practical Engineering",
+      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
+      "published_at": "2026-07-07T13:00:05Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 1474,
+      "view_count": 2092577,
+      "like_count": 54987,
+      "comment_count": 3084,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "Based on a chapter from Disasters By Design: How Engineering Failures Shaped the Modern World by Grady Hillhouse, coming March 2, 2027, and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nMore About the Book: https://practical.engineering/books\n\nWhat happened in New Orleans in August 2005 wasn’t a natural disaster. A number of engineering errors made the hurricane far more deadly than it would have been otherwise. And I built a model to show you why.\n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-why-the-levees-failed-in-new-orleans\n\nSigned copies of my first book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\n\nMUSIC CREDITS\n____________________________________\nAural Imprints from Epidemic Sound\nRhubarb from Epidemic Sound\nWoodland Expedition composed by Caleb Winters (https://beacons.ai/calebwinters)\nMagnified XY from Epidemic Sound\nAll Parts Equal from Epidemic Sound\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
+      "myspace_topics": [
+        "how-things-work"
+      ]
+    },
+    {
       "id": "UO4X2oKmi68",
       "title": "I Survived Britain's Cheapest Sleeper Train | Ft. @CDawgVA",
       "channel": "Abroad in Japan",
@@ -2774,26 +2833,6 @@
         "how-things-work"
       ],
       "local_thumb": "/media/thumbs/rj-G_gmFWtE.jpg"
-    },
-    {
-      "id": "5_B1Mq02wcI",
-      "title": "The Hidden Engineering of Pressure Regulators",
-      "channel": "Practical Engineering",
-      "channel_id": "UCMOqf8ab-42UUQIdVoKwjlQ",
-      "published_at": "2026-10-06T13:00:17Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 994,
-      "view_count": 2053874,
-      "like_count": 30631,
-      "comment_count": 885,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
-      "description": "Pressure regulators are Victorian-era mechanical computers, and I cut one in half so we can see how it works\n⚙️ Check out SendCutSend for custom parts fabricated from your CAD: http://sendcutsend.com/practicalengineering\n\nI just love that there’s stuff like this out there, pretty much anywhere you’re willing to look, doing an essential job that few people even consider, and that their basic function really hasn’t changed in centuries.\n\n📖My new book, Disasters By Design: How Engineering Failures Shaped the Modern World is coming March 2, 2027 and available for preorder now.\nUS: https://www.penguinrandomhouse.com/books/786143/disasters-by-design-by-grady-hillhouse/\nUK: https://www.penguin.co.uk/books/476190/disasters-by-design-by-hillhouse-grady/9780241798508\nMore About the Book: https://practical.engineering/books \n\nWatch this video ad-free on Nebula: https://nebula.tv/videos/practical-engineering-the-hidden-engineering-of-pressure-regulators\n\nSigned copies of my book (plus other cool stuff) are available here: https://store.practical.engineering/\n\nPractical Engineering is a YouTube channel about infrastructure and the human-made world around us. It is hosted, written, and produced by Grady Hillhouse. We have new videos posted regularly, so please subscribe for updates. If you enjoyed the video, hit that ‘like’ button, give us a comment, or watch another of our videos!\n\nCONNECT WITH ME\n____________________________________\nWebsite:         http://practical.engineering\nTwitter:           https://twitter.com/HillhouseGrady\nInstagram:     https://www.instagram.com/practicalengineering\nReddit:            https://www.reddit.com/r/PracticalEngineering\nFacebook:      https://www.facebook.com/PracticalEngineerGrady​\nPatreon:         http://patreon.com/PracticalEngineering\n\nSPONSORSHIP INQUIRIES\n____________________________________\nPlease email my agent at practicalengineering@standard.tv\n\nDISCLAIMER\n____________________________________\nThis is not engineering advice. Everything here is for informational and entertainment purposes only. Contact an engineer licensed to practice in your area if you need professional advice or services. All non-licensed clips used for fair use commentary, criticism, and educational purposes.\n\nSPECIAL THANKS\n____________________________________\nThis video is sponsored by SendCutSend.\nStock video and imagery provided by Getty Images, Shutterstock, Pond5, and Videoblocks.\nVideo by Grady Hillhouse\nEdited by Wesley Crump\nProduced by Ralph Crewe\nGraphics by Nebula Studios\n\nMUSIC CREDITS\n____________________________________\nCactus Song from Epidemic Sound\nPractical Engineering Theme composed by Caleb Winters (https://beacons.ai/calebwinters)\nEdge of a Knife composed by Caleb Winters\nWater and Light composed by Caleb Winters\nWoodland Expedition composed by Caleb Winters\nTonic and Energy by Elexive is licensed under a Creative Commons Attribution License\nSource: https://www.youtube.com/watch?v=U6fBPdu8w9U",
-      "myspace_topics": [
-        "how-things-work"
-      ]
     },
     {
       "id": "dKS-CESxL5A",
@@ -2844,30 +2883,6 @@
       ]
     },
     {
-      "id": "eo0N-G-yEtM",
-      "title": "You’ve Been Lied to About Japan",
-      "channel": "Abroad in Japan",
-      "channel_id": "UCHL9bfHTxCMi-7vfxQ-AYtg",
-      "published_at": "2026-09-14T13:49:11+00:00",
-      "description": "What if everything the world knows about Japan is wrong?\n🌟GRAB the Journey Across Japan Book! http://linktr.ee/abroadinjapanbook\n 🇯🇵  JAPAN'S Fastest, Most Reliable eSIM: https://jjesim.com/\n🍹 Drinks at LOST Bar, Shibuya: https://maps.app.goo.gl/2vh2aUtxyNr82QVq7\n🍿 MAKE this madness happen on Patreon: https://www.patreon.com/abroadinjapan\n\nEdited by Marcus Canning & Chris Broad\nAnimations by Marcus Canning\n\n**FOLLOW THE ADVENTURE**\n► Facebook: https://www.facebook.com/abroadinjapan/\n► Twitter: https://twitter.com/AbroadInJapan\n► Instagram: @abroadinjapan\n\n00:00 The Worst Lies of all\n11:08 Japan: An Awful Dystopia?\n15:45 A Not-so Ancient Philosophy\n\nBusiness Enquiries: hello@abroadinjapan.com",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1206,
-      "view_count": 1829467,
-      "like_count": null,
-      "comment_count": null,
-      "has_captions": null,
-      "has_chapters": true,
-      "thumb": "https://i.ytimg.com/vi/eo0N-G-yEtM/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "channel_thumbnail": "https://yt3.ggpht.com/I9vESrXdD_HEmY6MUs8Twi9WVYuGF2vovbKxr7mnO9bz_-FnulWR-yuByMS7KYlzlU8GEaJknDQ=s160-c-k-c0x00ffffff-no-rj",
-      "_metadata_source": "watch_page",
-      "_metadata_fetched_at": "2026-11-28T15:36:07Z",
-      "myspace_topics": [
-        "wanderlust"
-      ]
-    },
-    {
       "id": "il2-GI1w7I0",
       "title": "78 Hour Ferry Disaster on the Caspian Sea (Mongol Rally Ep. 8)",
       "channel": "Kara and Nate",
@@ -2905,26 +2920,6 @@
       "description": "Join us for ep. 2 of the Mongol Rally - our biggest adventure EVER! We drive through Romania and encounter wild bears, then get denied at the Moldovan border…Head to\nhttps://drinkag1.com/karaandnate\nto save an extra 20% on your first AG1 subscription with code BACK2ROUTINE, for a limited time!!!\n\nEpisode 997 | Filmed July 2026 | Romania\n\n——————————————————\n\n😍 Want to save money on flights and hotels?! Check out our all new @DailyDrop Pro! ➡️  https://s.dailydrop.com/yt_kn \n\n✈️ @DailyDrop is our *FREE travel newsletter!* Get all the best travel news, tips, and tricks every weekday in your inbox by subscribing here ➡️\nhttps://s.dailydrop.com/kn_sign-up\n\n🌎 Our FREE Miles & Points 101 Course - https://s.dailydrop.com/kn_101\n\n📸 Get behind the scenes content on our Instagram! @karaandnate\nhttps://www.instagram.com/karaandnate/  \n\n📧 Read our Sunday Summary email to know what goes on between videos -\nhttps://karaandnate.com/sunday-summary/  \n\n——————————————————\n\nWho are Kara and Nate?! \n\n2016-2019: https://www.youtube.com/watch?v=FuFv4iF8wgg&t=1s  \n\n2020-2024: https://youtu.be/ikAN9e0gBaU?si=G644UGWIqPrOzTYW \n\nOriginally from Nashville, Tennessee, we got married 2013 and were super “normal.” I was a teacher and Nate started a small printing business from the spare bedroom of our apartment. \n\nWe discovered the world of “travel hacking” while planning our honeymoon & became addicted ;)\n\nSo after 2 years of obsessively saving $35k and over 2 million miles and points, we sold our cars and apartment and left home January 10, 2016 for a “one year” trip around the world.\n\nOur goal was to see as many places as possible before we ran out of money and went back home to “normal life.” We started this channel to share our experiences with friends and family, but quickly fell in love with living on the road and found a new passion for capturing our travels through video. So we did everything we could to keep going.\n\n4 years later, we achieved our new goal of visiting 100 countries and all 7 continents. We had no plans to slow down, until 2020 forced us to ;) Which is when we bought a converted van to start exploring our own country for the first time!\n\nAfter ~2 years of van life, we are back to full time international traveling! And now we are in our 11TH YEAR of finding the best adventures the world has to offer :) \n\nWe are incredibly grateful to be able to continue doing something we love every day. 😊🎥🌎 Thank you to everyone who has been a part of our journey!\n\n0:00 What is the Mongol Rally?\n2:23 Day 4: Romania 🇷🇴\n6:18 Waterfall hike\n9:42 looking for wild bears\n12:41 hilariously bad bnb\n17:54 Day 5\n23:22 Moldova border crossing 🇲🇩\n33:54 2nd hilariously bad bnb\n38:31 Bloops :)",
       "myspace_topics": [
         "wanderlust"
-      ]
-    },
-    {
-      "id": "P8CVqDKeOKk",
-      "title": "Bill Gates’ Daughter is in Trouble",
-      "channel": "ColdFusion",
-      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
-      "published_at": "2026-10-15T15:30:15Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 1068,
-      "view_count": 1606228,
-      "like_count": 25237,
-      "comment_count": 3765,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-13T03:52:43Z",
-      "description": "Go to https://buyraycon.com/coldfusionCLIP to get 25% off! Thanks to Raycon for sponsoring!\n\nColdFusion Podcast: \n\nhttps://www.youtube.com/@ThroughTheWeb \n\nWatch or listen to ColdFusion on Spotify: https://open.spotify.com/show/1YEwCKoRz8fEDqheXB6UJ1\n\n\nColdFusion Music: \n\nhttps://www.youtube.com/@ColdFusionmusic\nhttp://burnwater.bandcamp.com   \n\nColdFusion Socials: \n\nhttps://discord.gg/coldfusion\nhttps://facebook.com/ColdFusionTV \nhttps://twitter.com/ColdFusion_TV \nhttps://instagram.com/coldfusiontv\n\nCreated by: Dagogo Altraide\nProducers: Tawsif Akkas, Dagogo Altraide",
-      "myspace_topics": [
-        "business-investing"
       ]
     },
     {
@@ -3120,21 +3115,21 @@
       ]
     },
     {
-      "id": "y1KipwEoRBA",
-      "title": "The Rise and Fall of the Concorde",
+      "id": "rCM6dvK2Hjg",
+      "title": "NASA’s Next Monster Telescope",
       "channel": "Real Engineering",
       "channel_id": "UCR1IuLEqb6UEA_zQ81kwXfg",
-      "published_at": "2026-10-30T15:38:00Z",
+      "published_at": "2026-08-29T14:30:26Z",
       "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 2409,
-      "view_count": 759599,
-      "like_count": 14458,
-      "comment_count": 866,
-      "has_captions": false,
+      "duration_seconds": 1311,
+      "view_count": 760181,
+      "like_count": 15422,
+      "comment_count": 690,
+      "has_captions": true,
       "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-22T23:34:13Z",
-      "description": "If you or someone you know experienced serious mental health struggles as a result of social media use, you may be entitled to a potential recovery of over $1,000. Visit https://morganmorganpa.sjv.io/c/7273707/4089046/23429?sharedid=real-engineering\n\nBuy a FormLabs Printer: https://tidd.ly/4y0yqWd\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\n\n\nHead of Moral: Shia LeWoof\nSelect imagery/video supplied by Getty Images\n\nThank you to my patreon supporters: Abdullah Alotaibi, Adam Flohr, Henning Basma,  Hank Green,  William Leu, Tristan Edwards, Ian Dundore, John & Becki Johnston. Nevin Spoljaric, Jason Clark, Thomas Barth, Johnny MacDonald, Stephen Foland, Alfred Holzheu, Abdulrahman Abdulaziz Binghaith, Brent Higgins, Dexter Appleberry, Alex Pavek, Marko Hirsch, Mikkel Johansen, Hibiyi Mori. Viktor Józsa, Ron Hochsprung",
+      "_metadata_fetched_at": "2026-12-23T23:29:19Z",
+      "description": "Click this link https://boot.dev/?promo=REALENGINEER and use my code REALENGINEER to get 25% off your first payment for boot.dev\n\n\nWatch this video ad free on Nebula: https://nebula.tv/videos/realengineering-the-insane-engineering-of-the-nancy-grace-roman-telescope\n\nLinks to everything I do: \nhttps://beacons.ai/brianmcmanus\n\nGet your Real Engineering shirts at: https://standard.tv/collections/real-engineering\n\nCredits:\nProducer/Writer/Narrator: Brian McManus\nHead of Production: Mike Ridolfi \nEditor: Dylan Hennessy \nWriter/Research: Josi Gold\nAnimator: Eli Prenten\nAnimator: Stijn Orlans\nSound and Production Coordinator: Graham Haerther\nSound: Donovan Bullen\nThumbnail: Simon Buckmaster \nHead of Moral: Shia LeWoof\n\n\nSelect imagery/video supplied by Getty Images\n\n\nThank you to my patreon supporters: \nOliver Olsen\nGerard Maggiolino\nHayley\nBen\nJay Maglione\nVern Knowles\nFergus Lynch\nEric Lyness\nClaire\nHan C. Tran\nCasper Kroon\nSasha Reid\nNathan Baum\nJavier Soto\nCiarán\nEric S.\nJohn Monsees\nJohn C Monsees\nJonathan Mayhew\nGrant Grossbier\nAlfred Holzheu",
       "myspace_topics": [
         "how-things-work"
       ]
@@ -3477,5 +3472,5 @@
   ],
   "dropped_missing": 0,
   "dropped_not_processed": 1,
-  "dropped_region_restricted": 4
+  "dropped_region_restricted": 3
 }

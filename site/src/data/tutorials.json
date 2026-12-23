@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T23:32:55Z",
+  "generated_at": "2026-12-23T23:27:52Z",
   "channel": "tutorials",
   "label": "工具教程",
   "window_days": 365,
   "exclude_shorts_under_seconds": 60,
   "max_per_tool": 6,
-  "quota_units_approx": 1,
+  "quota_units_approx": 0,
   "channels_checked": 14,
   "searches": 0,
   "seed_ids": [
@@ -29,10 +29,10 @@
     "kZ-zzHVUrO4"
   ],
   "dropped": {
-    "display_cap": 1
+    "display_cap": 0
   },
   "pending": [],
-  "pre_cap_count": 24,
+  "pre_cap_count": 23,
   "final_count": 23,
   "videos": [
     {

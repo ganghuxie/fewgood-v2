@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:36:19Z",
+  "generated_at": "2026-12-23T23:31:32Z",
   "feed": "visible",
   "videos": {
     "d-7o9xYp7eE": {
@@ -77348,16 +77348,1816 @@
       "youtube_comment_units": 0,
       "updated_at": "2026-12-22T23:36:19Z",
       "source_basis": "title+description"
+    },
+    "4dxwk9834IU": {
+      "title_zh": "对大型语言模型的最大押注",
+      "blurb_zh": "视频讨论Yann LeCun的JEPA。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 279,
+        "completion_tokens": 46,
+        "total_tokens": 325,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 279,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 279,
+        "completion_tokens": 46,
+        "total_tokens": 325,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 279,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:19Z",
+      "source_basis": "title+description"
+    },
+    "VMjjtybGcb0": {
+      "title_zh": "世界首款精密陶瓷打水漂石",
+      "blurb_zh": "展示世界首款干压陶瓷打水漂石的首次试跳，以及低成本模具的制作过程。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "低成本模具可稳定生产一致的陶瓷打水漂石。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 354,
+        "completion_tokens": 69,
+        "total_tokens": 423,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 354,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 354,
+        "completion_tokens": 69,
+        "total_tokens": 423,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 354,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:20Z",
+      "source_basis": "title+description"
+    },
+    "FtUCzaY2xX8": {
+      "title_zh": "劳力士不卖我表，我就自己做了一块劳力士",
+      "blurb_zh": "因买不到劳力士，作者自己动手制作了一块劳力士手表。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "买不到就自己动手做一块劳力士",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 354,
+        "completion_tokens": 63,
+        "total_tokens": 417,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 354,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 354,
+        "completion_tokens": 63,
+        "total_tokens": 417,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 354,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:21Z",
+      "source_basis": "title+description"
+    },
+    "GyDGAGYRoSE": {
+      "title_zh": "日本刀研磨：长冈康正 第1集｜一把从未为杀戮而生的800年古刀",
+      "blurb_zh": "日本刀研磨师长冈康正讲述800年古刀如何从武器演变为艺术品。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "研磨不是磨利刀锋，而是保存八百年历史。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 83,
+        "total_tokens": 681,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 598,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 598,
+        "completion_tokens": 83,
+        "total_tokens": 681,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 598,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:23Z",
+      "source_basis": "title+description"
+    },
+    "KegyZSGhVMg": {
+      "title_zh": "《创世纪：地下世界》回顾 | 开创全新纪元",
+      "blurb_zh": "回顾1992年《创世纪：地下世界》的诞生及其对3D游戏与沉浸式模拟的影响。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "《创世纪：地下世界》虽未获同等关注，但其意义与影响不可低",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 543,
+        "completion_tokens": 84,
+        "total_tokens": 627,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 543,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 543,
+        "completion_tokens": 84,
+        "total_tokens": 627,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 543,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:25Z",
+      "source_basis": "title+description"
+    },
+    "Cz3uqZJfPNA": {
+      "title_zh": "于是，我用 C3 重写了我的游戏",
+      "blurb_zh": "独立开发者分享用 C3 重写其自制引擎游戏 Traction Point 的经历",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 469,
+        "completion_tokens": 57,
+        "total_tokens": 526,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 469,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 469,
+        "completion_tokens": 57,
+        "total_tokens": 526,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 469,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:26Z",
+      "source_basis": "title+description"
+    },
+    "C0heNYbhG3s": {
+      "title_zh": "我造了一个像人眼一样工作的相机镜头",
+      "blurb_zh": "作者尝试制作一个工作原理更接近人眼的相机镜头。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 474,
+        "completion_tokens": 50,
+        "total_tokens": 524,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 474,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 474,
+        "completion_tokens": 50,
+        "total_tokens": 524,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 474,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:27Z",
+      "source_basis": "title+description"
+    },
+    "s11FdBY7j6I": {
+      "title_zh": "从零开始编写《刺猬索尼克》",
+      "blurb_zh": "用68k汇编语言和自研引擎LUMINARY，在SEGA Mega Drive上从",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "用68k汇编与LUMINARY引擎在Mega Drive",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 355,
+        "completion_tokens": 87,
+        "total_tokens": 442,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 355,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 355,
+        "completion_tokens": 87,
+        "total_tokens": 442,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 355,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:28Z",
+      "source_basis": "title+description"
+    },
+    "NjZjia_MyoI": {
+      "title_zh": "Phish - 2022年4月22日 - Waves ➪ Sand（4K HDR）",
+      "blurb_zh": "Phish于2022年4月22日在纽约麦迪逊广场花园演出的《Waves》衔接《S",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 321,
+        "completion_tokens": 78,
+        "total_tokens": 399,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 321,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 321,
+        "completion_tokens": 78,
+        "total_tokens": 399,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 321,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:30Z",
+      "source_basis": "title+description"
+    },
+    "F3NZJxrE3Fo": {
+      "title_zh": "互联网共同创造者：他会改变什么、智能体集群、星际网络 | 温特·瑟夫",
+      "blurb_zh": "温特·瑟夫谈若重来会如何修改TCP/IP设计，以及AI智能体流量与星际协议等互联",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "瑟夫谈TCP/IP设计反思与AI智能体、星际网络等未来方",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 721,
+        "completion_tokens": 96,
+        "total_tokens": 817,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 721,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 721,
+        "completion_tokens": 96,
+        "total_tokens": 817,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 721,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:31Z",
+      "source_basis": "title+description"
+    },
+    "-hVrnd1Kt_c": {
+      "title_zh": "完整比赛：2026年男子皇家大战：皇家大战2026",
+      "blurb_zh": "罗曼·雷恩斯、冈瑟、科迪·罗兹、布洛克·莱斯纳等巨星参加2026年皇家大战。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 565,
+        "completion_tokens": 72,
+        "total_tokens": 637,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 565,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 565,
+        "completion_tokens": 72,
+        "total_tokens": 637,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 565,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:37Z",
+      "source_basis": "title+description"
+    },
+    "mfgLIVLP3Mg": {
+      "title_zh": "《复仇者联盟：毁灭日》结局解析｜片尾彩蛋｜秘密战争（含剧透）",
+      "blurb_zh": "解析《复仇者联盟：毁灭日》结局、最终冲突、片尾彩蛋及重大揭秘。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "解析结局与彩蛋，说明影片如何过渡到《秘密战争》。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 589,
+        "completion_tokens": 87,
+        "total_tokens": 676,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 589,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 589,
+        "completion_tokens": 87,
+        "total_tokens": 676,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 589,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:38Z",
+      "source_basis": "title+description"
+    },
+    "OUkVaHNzNwY": {
+      "title_zh": "Ms Rachel幼儿学习视频——幼儿教育视频：农场动物与颜色",
+      "blurb_zh": "Ms Rachel通过农场动物、颜色、数数和儿歌，鼓励幼儿开口说话并学习社交技能",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "用农场动物和儿歌示范首词、短句与社交技能。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 418,
+        "completion_tokens": 79,
+        "total_tokens": 497,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 418,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 418,
+        "completion_tokens": 79,
+        "total_tokens": 497,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 418,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:39Z",
+      "source_basis": "title+description"
+    },
+    "i6uMvou3VYI": {
+      "title_zh": "如果你戴着1000磅重物十年会怎样？",
+      "blurb_zh": "一个人戴着四条各重1000磅的铁带十年，在体育学院垫底，决赛前四名强者向他走来。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "负重十年后，你会选择继续戴着吗？",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 609,
+        "completion_tokens": 74,
+        "total_tokens": 683,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 609,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 609,
+        "completion_tokens": 74,
+        "total_tokens": 683,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 609,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:41Z",
+      "source_basis": "title+description"
+    },
+    "0qpb2zqqsc8": {
+      "title_zh": "祖父只给海军陆战队孙女留了2美元，她翻过钞票背面后走进了他的银行",
+      "blurb_zh": "祖父遗嘱只给海军陆战队孙女留2美元，她翻过钞票发现线索后走进银行。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "别小看被轻视的人，她可能握着关键线索。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 519,
+        "completion_tokens": 83,
+        "total_tokens": 602,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 519,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 519,
+        "completion_tokens": 83,
+        "total_tokens": 602,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 519,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:42Z",
+      "source_basis": "title+description"
+    },
+    "vTmSe5Q-Qy0": {
+      "title_zh": "加长集锦：利物浦4-2伯恩茅斯｜尼奥尼精彩表现、穆尼奥斯双响与麦康奈尔破门",
+      "blurb_zh": "利物浦在联赛杯四分之一决赛4-2击败伯恩茅斯，麦康奈尔、穆尼奥斯和尼奥尼先后破门",
+      "shelf_life": "timely",
+      "one_line_takeaway": "利物浦上半场连入三球，伯恩茅斯随后追回两球。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 540,
+        "completion_tokens": 109,
+        "total_tokens": 649,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 540,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 540,
+        "completion_tokens": 109,
+        "total_tokens": 649,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 540,
+        "fallback_from": "gemini:HTTPError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:44Z",
+      "source_basis": "title+description"
+    },
+    "uuXSg6BG2ZI": {
+      "title_zh": "这些平板电脑在骗你",
+      "blurb_zh": "Linus 查看在 SCAMAZON 上购买的平板，这些平板以虚拟内存为卖点误导",
+      "shelf_life": "timely",
+      "one_line_takeaway": "低价平板宣称的 34GB 内存是虚拟内存，并非真实内存。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 606,
+        "completion_tokens": 75,
+        "total_tokens": 681,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 606,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 606,
+        "completion_tokens": 75,
+        "total_tokens": 681,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 606,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:45Z",
+      "source_basis": "title+description"
+    },
+    "Vj1E6chw-ro": {
+      "title_zh": "终于……我在《偷蛋》中成为第一玩家了..！☠️",
+      "blurb_zh": "在Roblox《偷蛋》中，无x2金钱的免费玩家终于成为第一玩家。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 330,
+        "completion_tokens": 66,
+        "total_tokens": 396,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 330,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 330,
+        "completion_tokens": 66,
+        "total_tokens": 396,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 330,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:46Z",
+      "source_basis": "title+description"
+    },
+    "6T-bP3J_Z0M": {
+      "title_zh": "澳大利亚对新西兰 2026-27 | 第二场测试赛 | 第一天集锦",
+      "blurb_zh": "澳大利亚对新西兰第二场测试赛首日集锦，双方均有阵容调整。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 387,
+        "completion_tokens": 64,
+        "total_tokens": 451,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 387,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 387,
+        "completion_tokens": 64,
+        "total_tokens": 451,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 387,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:47Z",
+      "source_basis": "title+description"
+    },
+    "Bq_J5gnyNe8": {
+      "title_zh": "如果尝试零击杀通关《GTA 6》会怎样？",
+      "blurb_zh": "探讨能否以和平主义方式通关《GTA 6》。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 578,
+        "completion_tokens": 55,
+        "total_tokens": 633,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 578,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 578,
+        "completion_tokens": 55,
+        "total_tokens": 633,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 578,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:48Z",
+      "source_basis": "title+description"
+    },
+    "3YccxxgD5iY": {
+      "title_zh": "[2026精选] 年度歌曲🎶 | 儿童鲨鱼宝宝歌曲 | Baby Shark Official",
+      "blurb_zh": "Baby Shark 年度歌曲合集，包含医生鲨鱼宝宝、细菌对战等歌曲与故事。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 660,
+        "completion_tokens": 69,
+        "total_tokens": 729,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 660,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 660,
+        "completion_tokens": 69,
+        "total_tokens": 729,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 660,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:49Z",
+      "source_basis": "title+description"
+    },
+    "rq-Fj65_zyc": {
+      "title_zh": "不可能不说“哇”挑战！",
+      "blurb_zh": "一个挑战观众忍住不说“哇”的视频。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 329,
+        "completion_tokens": 45,
+        "total_tokens": 374,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 329,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 329,
+        "completion_tokens": 45,
+        "total_tokens": 374,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 329,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:50Z",
+      "source_basis": "title+description"
+    },
+    "7wFubluDWgA": {
+      "title_zh": "我们在体育上正接近人类极限……而运动员却在不断突破",
+      "blurb_zh": "探讨运动员受伤增多，质疑“专项化”解释并量化更可能的原因。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "作者认为受伤增多更可能源于可量化的原因，而非专项化。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 73,
+        "total_tokens": 579,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 506,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 506,
+        "completion_tokens": 73,
+        "total_tokens": 579,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 506,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:51Z",
+      "source_basis": "title+description"
+    },
+    "8LoqMSiei-E": {
+      "title_zh": "我买下了这个中国品牌的所有骗局手机——令人震惊的真相 🤯",
+      "blurb_zh": "实测低价仿冒手机与配件，核查宣传参数、公司背景与售后。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "购买低价手机前，先核实宣传参数与售后保障。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 531,
+        "completion_tokens": 74,
+        "total_tokens": 605,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 531,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 531,
+        "completion_tokens": 74,
+        "total_tokens": 605,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 531,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:53Z",
+      "source_basis": "title+description"
+    },
+    "0niXcFLK2N4": {
+      "title_zh": "印度最疯狂的现金突袭",
+      "blurb_zh": "视频介绍印度一次现金突袭事件，并附有免责声明与UPSC备考资源推广。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 511,
+        "completion_tokens": 55,
+        "total_tokens": 566,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 511,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 511,
+        "completion_tokens": 55,
+        "total_tokens": 566,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 511,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:54Z",
+      "source_basis": "title+description"
+    },
+    "Q5Liq-FO2JY": {
+      "title_zh": "《鸣潮》共鸣者展示｜安娜—CHIP",
+      "blurb_zh": "《鸣潮》发布共鸣者安娜—CHIP的展示视频。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 460,
+        "completion_tokens": 55,
+        "total_tokens": 515,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 460,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 460,
+        "completion_tokens": 55,
+        "total_tokens": 515,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 460,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:55Z",
+      "source_basis": "title+description"
+    },
+    "SH5tAqqrzWs": {
+      "title_zh": "我给一只熊做了饭",
+      "blurb_zh": "视频中他们为包括熊在内的多种动物做饭，并感谢观众观看。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 514,
+        "completion_tokens": 49,
+        "total_tokens": 563,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 514,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 514,
+        "completion_tokens": 49,
+        "total_tokens": 563,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 514,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:56Z",
+      "source_basis": "title+description"
+    },
+    "NE_wLPHhCcE": {
+      "title_zh": "西雅图海鹰对阵费城老鹰比赛集锦 | 2026 NFL赛季第15周",
+      "blurb_zh": "2026 NFL赛季第15周西雅图海鹰对阵费城老鹰的比赛集锦。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 426,
+        "completion_tokens": 71,
+        "total_tokens": 497,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 426,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 426,
+        "completion_tokens": 71,
+        "total_tokens": 497,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 426,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:57Z",
+      "source_basis": "title+description"
+    },
+    "ptSX_IQQGmE": {
+      "title_zh": "蒂芙尼·亨亚德被起诉：曾协助揭露丑闻的FOX芝加哥记者解析案件",
+      "blurb_zh": "FOX芝加哥记者回顾前多尔顿市长蒂芙尼·亨亚德的任期，并解析导致其联邦起诉的案件",
+      "shelf_life": "timely",
+      "one_line_takeaway": "记者回顾亨亚德任期并解析其联邦起诉案。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 307,
+        "completion_tokens": 88,
+        "total_tokens": 395,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 307,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 307,
+        "completion_tokens": 88,
+        "total_tokens": 395,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 307,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:30:58Z",
+      "source_basis": "title+description"
+    },
+    "5Q9LPkfv-go": {
+      "title_zh": "国会通过新医保法案——每位老年人应知的7项重大变化",
+      "blurb_zh": "参议院以口头表决通过医保法案，众议院已通过，现待总统签署，介绍7项变化。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "法案已过国会待签署，尚未成为法律。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 537,
+        "completion_tokens": 76,
+        "total_tokens": 613,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 537,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 537,
+        "completion_tokens": 76,
+        "total_tokens": 613,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 537,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:00Z",
+      "source_basis": "title+description"
+    },
+    "j96gGtdQGpo": {
+      "title_zh": "走进地球上消亡最快的国家",
+      "blurb_zh": "韩国生育率全球最低，政府投入巨资仍难奏效，人口或将大幅萎缩。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "韩国生育率全球最低，巨额投入仍未见效。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 532,
+        "completion_tokens": 64,
+        "total_tokens": 596,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 532,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 532,
+        "completion_tokens": 64,
+        "total_tokens": 596,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 532,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:01Z",
+      "source_basis": "title+description"
+    },
+    "NzBelP6Srgo": {
+      "title_zh": "致OpenAI、Anthropic和谷歌员工",
+      "blurb_zh": "面向前沿AI从业者，借罗特布拉特的故事追问：什么证据会让你改变想法？",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "提前写下红线：什么会让你发声或离开",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 513,
+        "completion_tokens": 66,
+        "total_tokens": 579,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 513,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 513,
+        "completion_tokens": 66,
+        "total_tokens": 579,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 513,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:02Z",
+      "source_basis": "title+description"
+    },
+    "JeQHkcBmn4I": {
+      "title_zh": "大学橄榄球季后赛首轮：德州理工红突袭者 vs 迈阿密飓风 全场集锦 | ESPN CFB",
+      "blurb_zh": "迈阿密飓风双加时35-33击败德州理工红突袭者的季后赛首轮集锦。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "迈阿密双加时35-33胜德州理工，将战犹他。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 356,
+        "completion_tokens": 99,
+        "total_tokens": 455,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 356,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 356,
+        "completion_tokens": 99,
+        "total_tokens": 455,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 356,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:03Z",
+      "source_basis": "title+description"
+    },
+    "LKPwyTNNacA": {
+      "title_zh": "悉尼雷霆对悉尼六人｜第6场精彩集锦｜#BBL16",
+      "blurb_zh": "BBL16首场悉尼德比，雷霆能否从首战失利中反弹，六人能否延续胜势。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 316,
+        "completion_tokens": 71,
+        "total_tokens": 387,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 316,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 316,
+        "completion_tokens": 71,
+        "total_tokens": 387,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 316,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:04Z",
+      "source_basis": "title+description"
+    },
+    "S8_ppFo_vEQ": {
+      "title_zh": "我的新挚友！Roblox The Hob",
+      "blurb_zh": "Tyler和Snowi在Roblox恐怖过夜游戏中对抗邪恶实体并拯救Lily。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 382,
+        "completion_tokens": 57,
+        "total_tokens": 439,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 382,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 382,
+        "completion_tokens": 57,
+        "total_tokens": 439,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 382,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:05Z",
+      "source_basis": "title+description"
+    },
+    "YMRlpJbKiKU": {
+      "title_zh": "我搜遍全世界找一只鸭子",
+      "blurb_zh": "作者搜遍全世界，寻找一个形状像鸭子的湖泊。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "用全球湖泊与地图数据寻找鸭子形状的湖。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 462,
+        "completion_tokens": 59,
+        "total_tokens": 521,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 462,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 462,
+        "completion_tokens": 59,
+        "total_tokens": 521,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 462,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:06Z",
+      "source_basis": "title+description"
+    },
+    "hhhp8UYyDSQ": {
+      "title_zh": "科学家为何确信一切终将终结的真正原因",
+      "blurb_zh": "物理学家布莱恩·格林用登帝国大厦的比喻，讲述宇宙从今天到10的100次方年后的未",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "宇宙终将走向黑暗，我们身处两段永恒黑暗之间短暂的光亮中。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 483,
+        "completion_tokens": 81,
+        "total_tokens": 564,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 483,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 483,
+        "completion_tokens": 81,
+        "total_tokens": 564,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 483,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:07Z",
+      "source_basis": "title+description"
+    },
+    "WKzNP1fH8k8": {
+      "title_zh": "30分钟永久戒除色情成瘾",
+      "blurb_zh": "讲解色情成瘾对大脑的影响、多巴胺陷阱及摆脱循环的实用步骤。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "理解多巴胺陷阱并用实用步骤打破成瘾循环。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 646,
+        "completion_tokens": 69,
+        "total_tokens": 715,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 646,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 646,
+        "completion_tokens": 69,
+        "total_tokens": 715,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 646,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:09Z",
+      "source_basis": "title+description"
+    },
+    "TGqd-DVlYs0": {
+      "title_zh": "我在GTA 6中独自抢劫了5个金库，却无人察觉",
+      "blurb_zh": "视频展示在GTA 6中独自完成五次银行抢劫的过程。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 422,
+        "completion_tokens": 60,
+        "total_tokens": 482,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 422,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 422,
+        "completion_tokens": 60,
+        "total_tokens": 482,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 422,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:10Z",
+      "source_basis": "title+description"
+    },
+    "YHjkPU4PM6k": {
+      "title_zh": "（可能是）世界上最好的圣诞早餐",
+      "blurb_zh": "从零自制英式松饼、枫糖培根、水波蛋和荷兰酱，复刻米其林级班尼迪克蛋。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "水波蛋前过筛、荷兰酱加气泡水和打发奶油。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 401,
+        "completion_tokens": 81,
+        "total_tokens": 482,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 401,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 401,
+        "completion_tokens": 81,
+        "total_tokens": 482,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 401,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:11Z",
+      "source_basis": "title+description"
+    },
+    "Sd-LGYasJtM": {
+      "title_zh": "标志性声音的真实历史",
+      "blurb_zh": "介绍标志性声音的历史，并列出视频中使用的歌曲与素材来源。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 636,
+        "completion_tokens": 49,
+        "total_tokens": 685,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 636,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 636,
+        "completion_tokens": 49,
+        "total_tokens": 685,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 636,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:11Z",
+      "source_basis": "title+description"
+    },
+    "Kd0y5hAROgw": {
+      "title_zh": "我30天想吃什么就吃什么",
+      "blurb_zh": "记录连续30天随心所欲进食的体验。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 403,
+        "completion_tokens": 45,
+        "total_tokens": 448,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 403,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 403,
+        "completion_tokens": 45,
+        "total_tokens": 448,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 403,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:13Z",
+      "source_basis": "title+description"
+    },
+    "sPtym9S67TI": {
+      "title_zh": "终极惠灵顿牛排 2.0",
+      "blurb_zh": "厨师演示如何层层制作惠灵顿牛排，做出酥脆金黄外皮与完美红色中心。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "逐层制作，兼顾酥脆外皮与红色中心。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 70,
+        "total_tokens": 516,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 446,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 446,
+        "completion_tokens": 70,
+        "total_tokens": 516,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 446,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:14Z",
+      "source_basis": "title+description"
+    },
+    "Pv8mdNST8zM": {
+      "title_zh": "ChatGPT 现在可以通过 CapCut 创建 AI 视频",
+      "blurb_zh": "介绍 ChatGPT 中的 CapCut 插件，并演示其 AI 视频生成与编辑流",
+      "shelf_life": "timely",
+      "one_line_takeaway": "在 ChatGPT 中安装 CapCut 插件即可对话式",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 534,
+        "completion_tokens": 76,
+        "total_tokens": 610,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 534,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 534,
+        "completion_tokens": 76,
+        "total_tokens": 610,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 534,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:15Z",
+      "source_basis": "title+description"
+    },
+    "RiiuobRRwGo": {
+      "title_zh": "如果你在国际象棋中拥有无限智商会怎样？",
+      "blurb_zh": "一个拥有无限智商的孩子，从棋盘幻境走向世界象棋锦标赛的挑战。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "拥有无限智商后，他需同时挑战十位大师与无法战胜的机器。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 72,
+        "total_tokens": 624,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 552,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 72,
+        "total_tokens": 624,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 552,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:16Z",
+      "source_basis": "title+description"
+    },
+    "mwBreOZNtZA": {
+      "title_zh": "澳大利亚热门片段 | Max Amini | 单口喜剧",
+      "blurb_zh": "Max Amini分享在澳大利亚演出时的精彩瞬间，观众Charlie成了当晚的笑",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "澳大利亚观众热情十足，现场互动成为笑点。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 424,
+        "completion_tokens": 68,
+        "total_tokens": 492,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 424,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 424,
+        "completion_tokens": 68,
+        "total_tokens": 492,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 424,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:17Z",
+      "source_basis": "title+description"
+    },
+    "h2b-CN9LZdc": {
+      "title_zh": "GTA 6 失败与搞笑时刻 - #1",
+      "blurb_zh": "GTA 6 搞笑时刻与失败片段合集，包含精彩操作、恶搞和游戏瞬间。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 606,
+        "completion_tokens": 62,
+        "total_tokens": 668,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 606,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 606,
+        "completion_tokens": 62,
+        "total_tokens": 668,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 606,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:18Z",
+      "source_basis": "title+description"
+    },
+    "JCIeekb0Yr0": {
+      "title_zh": "彩虹与黑色时尚纸娃娃换装！| Lyra Dolls",
+      "blurb_zh": "Runee和Mary两位好友进行彩虹与黑色时尚纸娃娃换装。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "Mary穿黑色礼服，Runee穿彩虹裙。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 411,
+        "completion_tokens": 68,
+        "total_tokens": 479,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 411,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 411,
+        "completion_tokens": 68,
+        "total_tokens": 479,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 411,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:19Z",
+      "source_basis": "title+description"
+    },
+    "Bzdr2Zw8ef0": {
+      "title_zh": "👧💭 孩子们解释：谁是牙仙子？🦷🧚 最佳剧集动画合集 🎬 玛莎和熊 2026",
+      "blurb_zh": "玛莎和熊动画合集，孩子们讲述牙仙子的故事，并收录多集完整剧集。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 676,
+        "completion_tokens": 84,
+        "total_tokens": 760,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 676,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 676,
+        "completion_tokens": 84,
+        "total_tokens": 760,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 676,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:20Z",
+      "source_basis": "title+description"
+    },
+    "GDc0Yq38JA8": {
+      "title_zh": "我去了朝鲜——世界上最孤立的国家🇰🇵",
+      "blurb_zh": "作者前往朝鲜旅行，记录入境、平壤酒店、现代平壤、动物园及意识形态见闻。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "朝鲜之行无网络、无自由行走，行程全程精心安排。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 578,
+        "completion_tokens": 74,
+        "total_tokens": 652,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 578,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 578,
+        "completion_tokens": 74,
+        "total_tokens": 652,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 578,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:21Z",
+      "source_basis": "title+description"
+    },
+    "6XL5RtYNyTc": {
+      "title_zh": "Gemini后训练副总裁与API负责人谈谷歌如何加速AI突破",
+      "blurb_zh": "谷歌DeepMind与a16z讨论模型迭代、产品速度与可信AI智能体。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "最佳AI产品或需优化体验而非仅生产力。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 569,
+        "completion_tokens": 71,
+        "total_tokens": 640,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 569,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 569,
+        "completion_tokens": 71,
+        "total_tokens": 640,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 569,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:22Z",
+      "source_basis": "title+description"
+    },
+    "pIXMNT_dDNY": {
+      "title_zh": "【十字路口】巨头环伺之下，如何做出世界第一的视频模型？｜对谈 Sand AI，复盘 MAGI-2 的几个关键决策【视频播客】",
+      "blurb_zh": "Sand AI 团队复盘 MAGI-2 的关键决策、训练哲学、成本与团队文化。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "百人团队靠自研 Infra 与数据运营，把推理成本压到对",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 682,
+        "completion_tokens": 107,
+        "total_tokens": 789,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 682,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 682,
+        "completion_tokens": 107,
+        "total_tokens": 789,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 682,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:24Z",
+      "source_basis": "title+description"
+    },
+    "inUFH88D9iI": {
+      "title_zh": "专家警告：全球能源危机即将到来",
+      "blurb_zh": "专家警告全球电网升级速度远跟不上需求，大量可再生能源项目等待接入。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "电网升级速度远落后于可再生能源项目接入需求。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 592,
+        "completion_tokens": 62,
+        "total_tokens": 654,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 592,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 592,
+        "completion_tokens": 62,
+        "total_tokens": 654,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 592,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:25Z",
+      "source_basis": "title+description"
+    },
+    "31-bhwAcNe0": {
+      "title_zh": "朝鲜如何完成全球最大劫案",
+      "blurb_zh": "视频讲述朝鲜如何实施全球最大规模的劫案。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 384,
+        "completion_tokens": 46,
+        "total_tokens": 430,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 384,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 384,
+        "completion_tokens": 46,
+        "total_tokens": 430,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 384,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:26Z",
+      "source_basis": "title+description"
+    },
+    "JFkrJjvGFMk": {
+      "title_zh": "裁员后公司欠你什么？| Best of Luck",
+      "blurb_zh": "探讨如何找到适合自己的职业、为何没有稳定工作，以及被裁员后该怎么办。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "没有稳定的工作，被裁员后要主动规划职业方向。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 554,
+        "completion_tokens": 68,
+        "total_tokens": 622,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 554,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 554,
+        "completion_tokens": 68,
+        "total_tokens": 622,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 554,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:27Z",
+      "source_basis": "title+description"
+    },
+    "ejmoMSWVkNY": {
+      "title_zh": "第一讲：认识组织者",
+      "blurb_zh": "技术法西斯主义、女性主义与民主学习社区的组织者自我介绍并介绍后续课程。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 485,
+        "completion_tokens": 52,
+        "total_tokens": 537,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 485,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 485,
+        "completion_tokens": 52,
+        "total_tokens": 537,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 485,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:28Z",
+      "source_basis": "title+description"
+    },
+    "BwbNGKyhfcI": {
+      "title_zh": "消逝的黑暗：守护我们通往宇宙的窗口",
+      "blurb_zh": "天体物理学家科尔多瓦谈卫星星座对天文观测的干扰与空间治理。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "保护宇宙视野不等于抵制进步，而需在创新与空间责任间做明智",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 491,
+        "completion_tokens": 75,
+        "total_tokens": 566,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 491,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 491,
+        "completion_tokens": 75,
+        "total_tokens": 566,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 491,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:29Z",
+      "source_basis": "title+description"
+    },
+    "YSgYiK-9YSw": {
+      "title_zh": "柯南的《深夜秀》办公桌以2.6万美元拍卖成交 | 柯南·奥布莱恩需要朋友",
+      "blurb_zh": "一位粉丝来电询问柯南《深夜秀》办公桌的细节，希望复刻它。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 599,
+        "completion_tokens": 74,
+        "total_tokens": 673,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 599,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 599,
+        "completion_tokens": 74,
+        "total_tokens": 673,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 599,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:30Z",
+      "source_basis": "title+description"
+    },
+    "7FQ-1j0UmYg": {
+      "title_zh": "这列日本火车将在464天后消失",
+      "blurb_zh": "日本火车闻名世界，但乡村铁路正面临困境。",
+      "shelf_life": "timely",
+      "one_line_takeaway": "",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 509,
+        "completion_tokens": 48,
+        "total_tokens": 557,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 509,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 509,
+        "completion_tokens": 48,
+        "total_tokens": 557,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 509,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:31Z",
+      "source_basis": "title+description"
+    },
+    "wBYW2NRtcX8": {
+      "title_zh": "印尼香料群岛：危险的天堂｜免费自然纪录片",
+      "blurb_zh": "探索香料群岛的珊瑚礁与危险海洋生物，包括海蛇、蓝环章鱼和抹香鲸母子。",
+      "shelf_life": "evergreen",
+      "one_line_takeaway": "美丽珊瑚礁中潜藏着多种危险海洋生物。",
+      "highlights": [],
+      "comments_zh": [],
+      "has_transcript": false,
+      "llm_provider": "deepseek",
+      "llm_model": "deepseek-flash",
+      "llm_usage": {
+        "prompt_tokens": 593,
+        "completion_tokens": 74,
+        "total_tokens": 667,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 593,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "deepseek_usage": {
+        "prompt_tokens": 593,
+        "completion_tokens": 74,
+        "total_tokens": 667,
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 593,
+        "fallback_from": "gemini:RuntimeError"
+      },
+      "youtube_comment_units": 0,
+      "updated_at": "2026-12-23T23:31:32Z",
+      "source_basis": "title+description"
     }
   },
   "stats": {
-    "processed": 2950,
+    "processed": 3010,
     "with_transcript": 10,
-    "llm_tokens": 1422202,
-    "deepseek_tokens": 1422202,
+    "llm_tokens": 1456013,
+    "deepseek_tokens": 1456013,
     "youtube_units": 10,
     "providers": {
-      "deepseek": 68
+      "deepseek": 50
     }
   }
 }

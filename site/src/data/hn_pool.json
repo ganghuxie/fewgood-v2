@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T23:34:47Z",
+  "generated_at": "2026-12-23T23:30:17Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 890,
+  "count": 900,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -31611,6 +31611,286 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/WyNwOSzWPzM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "4dxwk9834IU",
+      "title": "The Biggest Bet Against Large Language Models",
+      "channel": "roov",
+      "channel_id": "UCQ5dPuAqTNvU1KJSBKklCpA",
+      "published_at": "2026-12-18T12:30:10Z",
+      "duration_seconds": 1718,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 42,
+      "like_count": 0,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797694119,
+      "last": 1797694119,
+      "quotes": [
+        {
+          "author": "lroe",
+          "text": "The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)",
+          "url": "https://news.ycombinator.com/item?id=50965949"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/4dxwk9834IU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "VMjjtybGcb0",
+      "title": "World's First Precision Ceramic Skimming Stones",
+      "channel": "Skipper Chris",
+      "channel_id": "UCpcZyiDQBfPo85CbZ85ilTg",
+      "published_at": "2026-06-05T00:10:14Z",
+      "duration_seconds": 856,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 816,
+      "like_count": 43,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797902708,
+      "last": 1797902708,
+      "quotes": [
+        {
+          "author": "adzm",
+          "text": "Knight's artificial stones really look pretty amazing! https://youtube.com/@liamknight-stoneskimmer this channel as well https://youtu.be/VMjjtybGcb0 I've had a fever and read through this whole thing and I'm not really even certain what I read.",
+          "url": "https://news.ycombinator.com/item?id=51000354"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/VMjjtybGcb0/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "FtUCzaY2xX8",
+      "title": "Rolex won't sell me a watch, so I built a Rolex instead",
+      "channel": "Mizwu",
+      "channel_id": "UC5IaXR5pgXArw8iTcqN0WhQ",
+      "published_at": "2026-12-11T22:02:00Z",
+      "duration_seconds": 2169,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 1417683,
+      "like_count": 22723,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797983046,
+      "last": 1797983046,
+      "quotes": [
+        {
+          "author": "vitaelabitur",
+          "text": "Rolex won't sell me a watch, so I built a Rolex instead [video]",
+          "url": "https://news.ycombinator.com/item?id=51015892"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/FtUCzaY2xX8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "GyDGAGYRoSE",
+      "title": "Japanese Sword Polishing with Yasumasa Nagaoka Ep.1 | An 800-Year-Old Blade Never Meant to Kill",
+      "channel": "Bespoke Discovery - Hidden Japan Experiences",
+      "channel_id": "UC-TJ_IDnicnpnKyET6VWCIw",
+      "published_at": "2026-07-27T13:00:17Z",
+      "duration_seconds": 492,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 4601,
+      "like_count": 39,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1797994478,
+      "last": 1797994478,
+      "quotes": [
+        {
+          "author": "bariumbitmap",
+          "text": "This is the corresponding YouTube video: https://www.youtube.com/watch?v=GyDGAGYRoSE Edit: full playlist: https://www.youtube.com/watch?v=GyDGAGYRoSE&list=PLf5K0pU05-...",
+          "url": "https://news.ycombinator.com/item?id=51017729"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/GyDGAGYRoSE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "KegyZSGhVMg",
+      "title": "Ultima Underworld Retrospective | Forging a New Era",
+      "channel": "Majuular",
+      "channel_id": "UCAYF6ZY9gWBR1GW3R7PX7yw",
+      "published_at": "2024-12-31T20:23:44Z",
+      "duration_seconds": 8663,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1786350,
+      "like_count": 28254,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798020111,
+      "last": 1798020111,
+      "quotes": [
+        {
+          "author": "komali2",
+          "text": "Majuular has been making detailed reviews and historical analysis videos for years now, I find them interesting and relaxing. Here's his Underworld video https://www.youtube.com/watch?v=KegyZSGhVMg Great way to experience these games when I will certainly never have time to play through them all myself.",
+          "url": "https://news.ycombinator.com/item?id=51020855"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/KegyZSGhVMg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Cz3uqZJfPNA",
+      "title": "So, I rewrote my game in C3",
+      "channel": "Madrigal Games",
+      "channel_id": "UCEKLeFrXYH0tuBiSxdjMgbw",
+      "published_at": "2026-12-23T09:59:16Z",
+      "duration_seconds": 506,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 8838,
+      "like_count": 235,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798029854,
+      "last": 1798029854,
+      "quotes": [
+        {
+          "author": "lerno",
+          "text": "So, I rewrote my game in C3 [video]",
+          "url": "https://news.ycombinator.com/item?id=51022289"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Cz3uqZJfPNA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "C0heNYbhG3s",
+      "title": "I Built a Camera Lens That Works Like the Human Eye",
+      "channel": "snappiness",
+      "channel_id": "UCUP07eevDGoVEmi9IuThtaQ",
+      "published_at": "2026-12-18T13:56:42Z",
+      "duration_seconds": 923,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 404386,
+      "like_count": 9580,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798037585,
+      "last": 1798037585,
+      "quotes": [
+        {
+          "author": "NordStreamYacht",
+          "text": "\"I Built a Camera Lens That Works Like the Human Eye\" [video]",
+          "url": "https://news.ycombinator.com/item?id=51023882"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/C0heNYbhG3s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "s11FdBY7j6I",
+      "title": "Coding Sonic the Hedgehog from scratch",
+      "channel": "BIG EVIL CORPORATION",
+      "channel_id": "UC9l5VPNy3ZCOoOVTqh4Q09g",
+      "published_at": "2026-12-22T23:17:07Z",
+      "duration_seconds": 2006,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 23149,
+      "like_count": 1005,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798039944,
+      "last": 1798039944,
+      "quotes": [
+        {
+          "author": "rikem",
+          "text": "Coding Sonic the Hedgehog from scratch [video]",
+          "url": "https://news.ycombinator.com/item?id=51024433"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/s11FdBY7j6I/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "NjZjia_MyoI",
+      "title": "Phish - 4/22/2022 - Waves ➪ Sand (4K HDR)",
+      "channel": "Phish",
+      "channel_id": "UCDEPOd0RCvw8iSTqFpSBZLA",
+      "published_at": "2022-04-23T20:29:46Z",
+      "duration_seconds": 1429,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 442886,
+      "like_count": 5213,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798042355,
+      "last": 1798042355,
+      "quotes": [
+        {
+          "author": "gnatman",
+          "text": "Phish had whales and dolphins flying at Madison Square Garden for Earth Day 2022: https://youtu.be/NjZjia_MyoI?t=184 . Lasers shot across the 200 level gave the appearance of water \"surface\" so it looked like everything was underwater. Pretty cool experience!",
+          "url": "https://news.ycombinator.com/item?id=51025016"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/NjZjia_MyoI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "F3NZJxrE3Fo",
+      "title": "Internet Co-Creator: What He’d Change, Agent Swarms, Interplanetary Networks | Vint Cerf",
+      "channel": "Ryan Peterman",
+      "channel_id": "UCzB7YGrrxDC_POenf86H3_Q",
+      "published_at": "2026-12-21T14:00:22Z",
+      "duration_seconds": 2882,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 41686,
+      "like_count": 937,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798060187,
+      "last": 1798060187,
+      "quotes": [
+        {
+          "author": "asxndu",
+          "text": "Vint Cerf on What He'd Change About the Internet [video]",
+          "url": "https://news.ycombinator.com/item?id=51028930"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/F3NZJxrE3Fo/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
