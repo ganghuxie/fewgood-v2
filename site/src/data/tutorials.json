@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T23:27:52Z",
+  "generated_at": "2026-12-29T23:28:27Z",
   "channel": "tutorials",
   "label": "工具教程",
   "window_days": 365,
   "exclude_shorts_under_seconds": 60,
   "max_per_tool": 6,
-  "quota_units_approx": 0,
+  "quota_units_approx": 1,
   "channels_checked": 14,
   "searches": 0,
   "seed_ids": [
@@ -29,10 +29,10 @@
     "kZ-zzHVUrO4"
   ],
   "dropped": {
-    "display_cap": 0
+    "display_cap": 1
   },
   "pending": [],
-  "pre_cap_count": 23,
+  "pre_cap_count": 24,
   "final_count": 23,
   "videos": [
     {
@@ -451,22 +451,22 @@
       "thumb_verified": true
     },
     {
-      "id": "PjYcrCEzV6M",
-      "title": "MCP Crash Course: Everything You Need to Know",
-      "channel": "Traversy Media",
-      "channel_id": "UC29ju8bIPH5as8OGnQzwJyA",
-      "published_at": "2026-11-16T15:30:10Z",
-      "default_audio_language": "en",
+      "id": "kb2Z0mZryNI",
+      "title": "Local AI Explained - How to Actually Use It",
+      "channel": "Tech With Tim",
+      "channel_id": "UC4JX40jDee_tINbkjycV4Sg",
+      "published_at": "2026-12-25T13:00:11Z",
+      "default_audio_language": "en-CA",
       "default_language": "en",
-      "duration_seconds": 2072,
-      "view_count": 67218,
-      "like_count": 1051,
-      "comment_count": 51,
+      "duration_seconds": 1416,
+      "view_count": 109331,
+      "like_count": 1456,
+      "comment_count": 83,
       "has_captions": false,
       "has_chapters": true,
-      "description": "Learn all about MCP from both ends. How to connect and how a server works. \n\nCheck out Apify and get $25 free in credits with the code: TRAVERSY25\nhttps://apify.it/4AvXy9N\n\nDevstash Link (All commands and prompts):\nhttps://devstash.io/s/7135xfuq\n\nOrders MCP Code:\nhttps://github.com/bradtraversy/simple-mcp-server-example\n\n0:00 Intro\n3:18 The problem MCP solves\n3:58 Hosts, servers and the USB hub\n4:37 What is a tool?\n5:47 Installing MCP servers\n7:33 Local, user and project scope\n8:53 Building a simple MCP server\n11:31 Adding the server to Claude Code\n13:21 Calling the tools from Claude\n14:58 Apify and Actors\n17:07 Adding the Apify MCP server\n18:29 Signing in to Apify\n20:14 Finding the right Actor\n22:18 Running the Google Maps Scraper\n24:29 Adding the Notion connector\n26:01 Saving the agencies to Notion\n26:58 Researching an agency with RAG Web Browser\n30:42 Adding the research to Notion\n32:20 MCP security: the postmark-mcp attack\n33:31 When to use MCP",
-      "_metadata_fetched_at": "2026-12-13T03:51:15Z",
-      "thumb": "https://i.ytimg.com/vi/PjYcrCEzV6M/maxresdefault.jpg",
+      "description": "Check out Udacity's programs, including Agentic AI, AI Programming with Python and Intro to Programming: https://udacityus.onepath.io/3kn9vd\n\nA few months ago I showed you how to get your first local model running, and the top comment was \"okay, it's installed, now what?\" This video is the answer. I start with the five building blocks you need to understand: the local server, the context window, tool calling, using your own files, and picking the right model for your memory. Then I set up LM Studio properly, step by step, and go through four real uses: chatting with your own documents, an agent that sorts files, Claude Code on a local model, and calling your model from your own Python code. I finish with my honest take on when local is enough and when to use the cloud.\n\nWant to LEARN how to build useful AI agents that actually get things done? Go here: https://aiagentbuilders.co/pro\n\nHow to Make Money With Coding instantly: https://techwithtim.net/newsletter\n\n🚀 Tools I Use\nOpenclaw setup: https://www.hostinger.com/techwithtim\nVPS setup: https://www.hostinger.com/techwithtim10\nWispr Flow (Best AI Dictation): https://ref.wisprflow.ai/TechWithTim-nov26\n\n🎞 Video Resources 🎞\nLM Studio: https://lmstudio.ai/download\n\n⏳ Timestamps ⏳\n00:00 | Intro\n00:59 | The One-Sentence Version\n01:23 | Building Block 1: The Local Server\n02:41 | Building Block 2: The Context Window\n04:56 | Udacity\n06:17 | Building Block 3: Tool Calling\n07:30 | Building Block 4: Your Own Files\n08:39 | Building Block 5: Picking a Model\n11:54 | Setting Up LM Studio\n16:57 | Use 1: Chat With Your Own Files\n18:22 | Use 2: An Agent That Works on Your Files\n19:07 | Use 3: A Coding Agent on Your Own Model\n20:49 | Use 4: Your Own Code\n22:15 | Local vs Cloud: My Honest Take\n\nHashtags\n#LocalAI #LMStudio #Udacity\n\nUAE Media License Number: 3635141",
+      "_metadata_fetched_at": "2026-12-29T23:28:28Z",
+      "thumb": "https://i.ytimg.com/vi/kb2Z0mZryNI/maxresdefault.jpg",
       "tool": "claude-code",
       "tool_label": "Claude Code",
       "source_type": "大神",

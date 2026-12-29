@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T23:30:17Z",
+  "generated_at": "2026-12-29T23:31:08Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 900,
+  "count": 927,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -26461,34 +26461,6 @@
       "thumb_verified": true
     },
     {
-      "id": "-XToMWLJEIg",
-      "title": "EXCLUSIVE STREAM: The Transformers: The Movie & Optimus Prime: Awakening | LIMITED TIME ONLY!",
-      "channel": "TRANSFORMERS",
-      "channel_id": "UCoUWYIKOr1pxtk_2pKtTzkQ",
-      "published_at": "2026-11-28T01:00:10Z",
-      "duration_seconds": 5849,
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "view_count": 731405,
-      "like_count": 30758,
-      "recommenders": 1,
-      "months": 1,
-      "span_days": 0,
-      "first": 1795879158,
-      "last": 1795879158,
-      "quotes": [
-        {
-          "author": "bookofjoe",
-          "text": "Exclusive Stream: The Transformers: The Movie and Optimus Prime: Awakening [video]",
-          "url": "https://news.ycombinator.com/item?id=50678544"
-        }
-      ],
-      "classic_speech": false,
-      "thumb": "https://i.ytimg.com/vi/-XToMWLJEIg/maxresdefault.jpg",
-      "thumb_kind": "maxresdefault",
-      "thumb_verified": true
-    },
-    {
       "id": "Mdj-EeFIKZc",
       "title": "Inside the country promising no taxes | In The Field",
       "channel": "Al Jazeera English",
@@ -32109,6 +32081,804 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/F3NZJxrE3Fo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "5Xhs11FMI0w",
+      "title": "Adobe Must Die.",
+      "channel": "hbomberguy",
+      "channel_id": "UClt01z1wHHT7c5lKcU8pxRQ",
+      "published_at": "2026-12-20T01:59:11Z",
+      "duration_seconds": 16326,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 9491468,
+      "like_count": 289366,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.708587962962963,
+      "first": 1798012400,
+      "last": 1798073622,
+      "quotes": [
+        {
+          "author": "danaris",
+          "text": "By a naïve colloquial definition, sure. Go read up on the actual law and how it defines monopolies, and you'll find that the operative definition for discussions like this is quite different. It has to do with market power more than being the sole entrant to a market. And cartels are also very much a thing, and are (justly) treated very similarly. (The probl",
+          "url": "https://news.ycombinator.com/item?id=51019838"
+        },
+        {
+          "author": "Pxtl",
+          "text": "Big viral YouTube video essay came out last week about the history of monopoly laws in the USA. The essayist, hbomberguy, was using Adobe (and his personal experiences with Premiere and other video editing programs) as a case study in the subversion of capitalism by the Borkian failure to fight monopolists. https://m.youtube.com/watch?v=5Xhs11FMI0w&pp=ygUOYW",
+          "url": "https://news.ycombinator.com/item?id=51031425"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/5Xhs11FMI0w/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/5Xhs11FMI0w.jpg"
+    },
+    {
+      "id": "MmV1eA1JTLM",
+      "title": "Federation Is Not Decentralization: Bluesky and Mastodon",
+      "channel": "Freenet",
+      "channel_id": "UCNVlXH0XHFqKoGL3RrbTy_w",
+      "published_at": "2026-12-21T05:40:52Z",
+      "duration_seconds": 1400,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 14348,
+      "like_count": 330,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.06613425925925925,
+      "first": 1798228371,
+      "last": 1798234085,
+      "quotes": [
+        {
+          "author": "sanity",
+          "text": "Good news, I covered this exact topic in a (very human) YouTube video just a few days ago [1]. I think the fundamental question is whether we should give users the ability to escape from those who exercise power over them, or whether we can design systems that avoid concentrating that power in the first place. [1] https://www.youtube.com/watch?v=MmV1eA1JTLM",
+          "url": "https://news.ycombinator.com/item?id=51053141"
+        },
+        {
+          "author": "quantadev",
+          "text": "79 comments so far and no mention of Nostr? hmm. I just watched this entire video: https://www.youtube.com/watch?v=MmV1eA1JTLM and I'm not convinced that the significant additional architectural complexity that Freenet has is a real win over Nostr. With Freenet you rely on enough people having their application running simultaneously to support the traffic, ",
+          "url": "https://news.ycombinator.com/item?id=51054140"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/MmV1eA1JTLM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "a3MZhZWLek4",
+      "title": "Baldur's Gate (Original) Hardcore No Reload Glitchless Solo Run in 43 minutes and 49 seconds",
+      "channel": "ADiiiihhh",
+      "channel_id": "UCWFJie4FzQlgDZc890cC_Kw",
+      "published_at": "2017-02-16T08:27:04Z",
+      "duration_seconds": 3001,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 168140,
+      "like_count": 1442,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798034134,
+      "last": 1798034134,
+      "quotes": [
+        {
+          "author": "ghastmaster",
+          "text": "I thought it was hard as well. Then I saw this glitchless solo speedrun that finished in 43:49. https://www.youtube.com/watch?v=a3MZhZWLek4",
+          "url": "https://news.ycombinator.com/item?id=51023099"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/a3MZhZWLek4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "CXOQwJiyBiI",
+      "title": "🔴I'M BUILDING MY OWN MULTIPLAYER SHOOTER | FINAL DAY",
+      "channel": "DrDisRespect",
+      "channel_id": "UCcJL2ld6kxy_nuV1u7PVQ0g",
+      "published_at": "2026-12-24T02:48:25Z",
+      "duration_seconds": 29808,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 631854,
+      "like_count": 6720,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798073337,
+      "last": 1798073337,
+      "quotes": [
+        {
+          "author": "pwdisswordfishq",
+          "text": "Doctor DisRespect Needs Help Launching His Multi-Player Game [video]",
+          "url": "https://news.ycombinator.com/item?id=51031382"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/CXOQwJiyBiI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "_Bk0_Dt6TPg",
+      "title": "Google just exposed OpenAI and Anthropic",
+      "channel": "Mo Bitar",
+      "channel_id": "UCAwT-7B6StW_xzXPku6v7MQ",
+      "published_at": "2026-12-03T11:00:26Z",
+      "duration_seconds": 572,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 459477,
+      "like_count": 15326,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798075455,
+      "last": 1798075455,
+      "quotes": [
+        {
+          "author": "rasengan0",
+          "text": "AI Profit Safety: Google Just Exposed OpenAI and Anthropic",
+          "url": "https://news.ycombinator.com/item?id=51031683"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/_Bk0_Dt6TPg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "BgHEX-9QdkA",
+      "title": "Gojira - Flying Whales (Live at Arkéa Arena, Bordeaux 09/12/2025)",
+      "channel": "Ferris Durandochine",
+      "channel_id": "UCua3i2Hy56aBjknro_lZrSg",
+      "published_at": "2025-12-10T06:27:08Z",
+      "duration_seconds": 520,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 3675,
+      "like_count": 69,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798112129,
+      "last": 1798112129,
+      "quotes": [
+        {
+          "author": "az09mugen",
+          "text": "The metal french band Gojira has a song called Flying Whales and you guessed it, a flying whale in the concert : https://www.youtube.com/watch?v=BgHEX-9QdkA",
+          "url": "https://news.ycombinator.com/item?id=51036191"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/BgHEX-9QdkA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "c5_Gz4prdJA",
+      "title": "Berlin by Bike 🚴🇩🇪 | POV Cycling Tour in 4K",
+      "channel": "Look Around With Me",
+      "channel_id": "UCUcDk9Mbw7ELuAdNPWQ2JuA",
+      "published_at": "2026-06-27T07:02:16Z",
+      "duration_seconds": 2413,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 876,
+      "like_count": 14,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798133955,
+      "last": 1798133955,
+      "quotes": [
+        {
+          "author": "mh2266",
+          "text": "https://www.youtube.com/watch?v=c5_Gz4prdJA https://www.youtube.com/watch?v=1qitNAzhxQk https://www.youtube.com/watch?v=SQFtqpuA-mQ https://www.youtube.com/watch?v=bTf0hD0YLSw ?",
+          "url": "https://news.ycombinator.com/item?id=51040482"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/c5_Gz4prdJA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9apDnRRSOCk",
+      "title": "FULL INTERVIEW with ex-KGB Yuri Bezmenov: The Four Stages of Ideological Subversion (1984)",
+      "channel": "Victor Kaminski",
+      "channel_id": "UCsvwlI8dtOxlQBFek6Xj-qg",
+      "published_at": "2023-09-09T22:41:37Z",
+      "duration_seconds": 4889,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 109520,
+      "like_count": 3602,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798200896,
+      "last": 1798200896,
+      "quotes": [
+        {
+          "author": "shevy-java",
+          "text": "Let's assume Finland's statement is correct - and I believe it is correct, Finns don't lie usually, at the least when you compare them to Russia. So this means Putin gave orders to aggravate and provoke. That's not an accident - that is clearly part of a strategy. The problem here is that the underlying strategy is ultimately one of escalation that Putin cho",
+          "url": "https://news.ycombinator.com/item?id=51048722"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9apDnRRSOCk/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "uwwmKcFVji8",
+      "title": "Enterprise -- Colonel Comes to Japan (Kentucky Fried Chicken) -- 1981",
+      "channel": "pressmin",
+      "channel_id": "UCZQoPKrcrklmfoW4nBNb7pg",
+      "published_at": "2016-08-09T04:45:19Z",
+      "duration_seconds": 1668,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 53492,
+      "like_count": 643,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798205341,
+      "last": 1798205341,
+      "quotes": [
+        {
+          "author": "kotaKat",
+          "text": "Here's a little Christmas movie for you from 1981 - Enterprise 's episode The Colonel Comes to Japan . It was really cool watching this back in the day. There's something very amusing watching the old white American screaming in Japanese and pounding sake with the rest of the franchise owners. https://www.youtube.com/watch?v=uwwmKcFVji8",
+          "url": "https://news.ycombinator.com/item?id=51049349"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/uwwmKcFVji8/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "rytQgMhjh5I",
+      "title": "Leonard Bernstein - Young People's Concerts: What is a Melody?",
+      "channel": "Trillo",
+      "channel_id": "UCxiHlxgPSXDGH69XJZwOefw",
+      "published_at": "2022-06-12T15:00:13Z",
+      "duration_seconds": 3174,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 20001,
+      "like_count": 396,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798220691,
+      "last": 1798220691,
+      "quotes": [
+        {
+          "author": "thunderbong",
+          "text": "Leonard Bernstein – What is a Melody? [video]",
+          "url": "https://news.ycombinator.com/item?id=51051835"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/rytQgMhjh5I/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "UVEU3AJzqZE",
+      "title": "Look Around You 2002 Pages From Ceefax - Peter Serafinowicz, Edgar Wright, Olivia Colman, Josie D",
+      "channel": "Luminous Studios",
+      "channel_id": "UC8wnFYMdsTqAQDSlYlZAIVQ",
+      "published_at": "2025-09-06T09:01:33Z",
+      "duration_seconds": 780,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 204,
+      "like_count": 3,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798289702,
+      "last": 1798289702,
+      "quotes": [
+        {
+          "author": "dcminter",
+          "text": "The DVD for the TV for Schools parody \"Look Around You\" (Popper & Serafinowicz) had a very well observed send up of Pages from Ceefax: https://m.youtube.com/watch?v=UVEU3AJzqZE \"Pages from Ceefax\" were often broadcast as actual channel content when nothing else was being broadcast on the BBC (the alternatives being static or a test card). In the late 80s for",
+          "url": "https://news.ycombinator.com/item?id=51060536"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/UVEU3AJzqZE/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "lLTfMLaX820",
+      "title": "Historical Scientific Instruments",
+      "channel": "Dan Gelbart",
+      "channel_id": "UCYA1VjSKXgNVh03wjw_HSRA",
+      "published_at": "2020-06-26T14:33:31Z",
+      "duration_seconds": 3260,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 173142,
+      "like_count": 6346,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798313352,
+      "last": 1798313352,
+      "quotes": [
+        {
+          "author": "DoctorOetker",
+          "text": "no history of the telephone is complete without mentioning Almon Strowger. https://en.wikipedia.org/wiki/Almon_Brown_Strowger Wikipedia does use an overly cautious stance though: > A commonly told story holds that Strowger believed that his undertaking business was losing clients to a competitor whose wife was a local telephone operator and was preventing te",
+          "url": "https://news.ycombinator.com/item?id=51065488"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/lLTfMLaX820/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Ss3CPR59gtI",
+      "title": "The engineering that makes the Extremely Large Telescope possible",
+      "channel": "Dr. Becky",
+      "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
+      "published_at": "2026-11-05T20:00:31Z",
+      "duration_seconds": 1408,
+      "default_audio_language": "en",
+      "default_language": "en-GB",
+      "view_count": 269887,
+      "like_count": 7236,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798318746,
+      "last": 1798318746,
+      "quotes": [
+        {
+          "author": "ck2",
+          "text": "Dr. Becky has some great videos on her visit to the ELT * https://www.youtube.com/watch?v=9RX22wW9c_c * https://www.youtube.com/watch?v=Ss3CPR59gtI",
+          "url": "https://news.ycombinator.com/item?id=51066576"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Ss3CPR59gtI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ywaTX-nLm6Y",
+      "title": "100 car batteries wired in parallel!",
+      "channel": "styropyro",
+      "channel_id": "UCJYJgj7rzsn0vdR7fkgjuIA",
+      "published_at": "2023-10-05T17:50:01Z",
+      "duration_seconds": 2303,
+      "default_audio_language": "en",
+      "default_language": "es",
+      "view_count": 11223337,
+      "like_count": 331687,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798344951,
+      "last": 1798344951,
+      "quotes": [
+        {
+          "author": "cogman10",
+          "text": "So, interestingly, it's not as bad as you might think. [1] The magic of such a high discharge rate is that whatever is getting discharged into both super heats and experiences extreme magnetic forces due to the current dump. It'll essentially automatically blow out the short in short order. The linked youtuber had to go to pretty great lengths to maintain a ",
+          "url": "https://news.ycombinator.com/item?id=51070251"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ywaTX-nLm6Y/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "sAp7oCB939c",
+      "title": "A Real Mini Map from Need for Speed",
+      "channel": "Garage Tinkering",
+      "channel_id": "UCUC7_Xen2GrE9xb9BxH-q6g",
+      "published_at": "2025-12-05T10:12:19Z",
+      "duration_seconds": 1400,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 881747,
+      "like_count": 41505,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798353955,
+      "last": 1798353955,
+      "quotes": [
+        {
+          "author": "piggycurse",
+          "text": "Garagetinkere did something similar in his project, and actually made a video about it installed. https://github.com/garagetinkering/Video_Game_Mini_Maps https://youtu.be/sAp7oCB939c",
+          "url": "https://news.ycombinator.com/item?id=51071121"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/sAp7oCB939c/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "7wLQmJN6-VM",
+      "title": "The Impossible Lens In You",
+      "channel": "Pseudoodle",
+      "channel_id": "UC9DSl-fyEL_eFFFoNj10XWg",
+      "published_at": "2026-03-13T14:00:13Z",
+      "duration_seconds": 1413,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 265060,
+      "like_count": 14776,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798369478,
+      "last": 1798369478,
+      "quotes": [
+        {
+          "author": "Arodex",
+          "text": "Note that this is about making a lens like the eye's cornea. Our vision doesn't exactly work \"simply\" like a physical lens and the brain does an awful lot of post-processing. Here's another video about it: https://youtu.be/7wLQmJN6-VM",
+          "url": "https://news.ycombinator.com/item?id=51072600"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/7wLQmJN6-VM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "x_0FybNDMNc",
+      "title": "The Philosophy of Obsidian, with CEO Steph Ango",
+      "channel": "Cortex Podcast",
+      "channel_id": "UCqoy014xOu7ICwgLWHd9BzQ",
+      "published_at": "2026-05-25T14:43:56Z",
+      "duration_seconds": 4317,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 15064,
+      "like_count": 237,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798371818,
+      "last": 1798371818,
+      "quotes": [
+        {
+          "author": "NalNezumi",
+          "text": "Happy user of Obsidian for several years. I don't use the sync too much but paying for it to support it, and the CEO interview[1] did make me feel warm since I've been burned by \"VC funded startup SaaS turning shit when monetization inevitably comes\" too many time (Discord probably being next on the list). I'm gonna go against the flow on HN obsidian users a",
+          "url": "https://news.ycombinator.com/item?id=51072808"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/x_0FybNDMNc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "mryQbC25G9k",
+      "title": "Solubility and Multi-Solute Solutions",
+      "channel": "Cody'sLab",
+      "channel_id": "UCu6mSoMNzHQiBIOCkHUa2Aw",
+      "published_at": "2020-08-08T22:23:01Z",
+      "duration_seconds": 1430,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 189060,
+      "like_count": 11267,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798381835,
+      "last": 1798381835,
+      "quotes": [
+        {
+          "author": "mrob",
+          "text": "Two videos that gave me practical demonstrations of how my mental model for things was wrong. First: \"Solubility and Multi-Solute Solutions\" by Cody's Lab: https://www.youtube.com/watch?v=mryQbC25G9k I'd previously assumed that solubility was about how much space there was between the molecules of the solvent. I imagined the solvent knocking molecules off th",
+          "url": "https://news.ycombinator.com/item?id=51074183"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/mryQbC25G9k/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "sCr_gb8rdEI",
+      "title": "Two decades of Git: A conversation with creator Linus Torvalds",
+      "channel": "GitHub",
+      "channel_id": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+      "published_at": "2025-04-09T19:01:30Z",
+      "duration_seconds": 2510,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 560176,
+      "like_count": 16991,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798386408,
+      "last": 1798386408,
+      "quotes": [
+        {
+          "author": "istjohn",
+          "text": "time link: https://www.youtube.com/watch?v=sCr_gb8rdEI&t=540s",
+          "url": "https://news.ycombinator.com/item?id=51075010"
+        }
+      ],
+      "classic_speech": true,
+      "classic_speech_reasons": [
+        "C_speaker_duration"
+      ],
+      "thumb": "https://i.ytimg.com/vi/sCr_gb8rdEI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "sQIqOtUfhBA",
+      "title": "The Last Pirates - Britains Rebel DJ's -- BBC Pirate Radio Documentary",
+      "channel": "The Sound Of The Underground",
+      "channel_id": "UCfkG5FYFkPARMqdeZuUKObw",
+      "published_at": "2019-08-18T14:25:22Z",
+      "duration_seconds": 3581,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 67455,
+      "like_count": 1690,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798397748,
+      "last": 1798397748,
+      "quotes": [
+        {
+          "author": "ndsipa_pomu",
+          "text": "There's an interesting documentary about the London pirate radio stations from the BBC - there's some great tunes in it: https://www.youtube.com/watch?v=sQIqOtUfhBA (The Last Pirates - Britains Rebel DJ's) It's interesting how radical it was to play black music as the legal stations pretty much never played it apart from the occasional artists who had manage",
+          "url": "https://news.ycombinator.com/item?id=51076941"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/sQIqOtUfhBA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hX4s1ZLW_PI",
+      "title": "How do you start a new country?",
+      "channel": "Map Men",
+      "channel_id": "UCbbQalJ4OaC0oQ0AqRaOJ9g",
+      "published_at": "2021-05-31T15:23:42Z",
+      "duration_seconds": 572,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 3922525,
+      "like_count": 107465,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798444940,
+      "last": 1798444940,
+      "quotes": [
+        {
+          "author": "ben_w",
+          "text": "There's a Map Men video about exactly this: https://www.youtube.com/watch?v=3nB688xBYdY Edit: two of them: https://www.youtube.com/watch?v=hX4s1ZLW_PI&t=313s",
+          "url": "https://news.ycombinator.com/item?id=51083583"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hX4s1ZLW_PI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3nB688xBYdY",
+      "title": "There are NOT 195 countries",
+      "channel": "Map Men",
+      "channel_id": "UCbbQalJ4OaC0oQ0AqRaOJ9g",
+      "published_at": "2024-06-23T14:59:38Z",
+      "duration_seconds": 736,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 4053173,
+      "like_count": 138071,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798444940,
+      "last": 1798444940,
+      "quotes": [
+        {
+          "author": "ben_w",
+          "text": "There's a Map Men video about exactly this: https://www.youtube.com/watch?v=3nB688xBYdY Edit: two of them: https://www.youtube.com/watch?v=hX4s1ZLW_PI&t=313s",
+          "url": "https://news.ycombinator.com/item?id=51083583"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3nB688xBYdY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "tQnB0cyfATk",
+      "title": "Chase HQ: How an Arcade Racer was crammed into a ZX Spectrum",
+      "channel": "reassembler",
+      "channel_id": "UCobN_78j7Dbv-VemISUex-w",
+      "published_at": "2026-12-28T15:08:30Z",
+      "duration_seconds": 1386,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 20067,
+      "like_count": 866,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798492813,
+      "last": 1798492813,
+      "quotes": [
+        {
+          "author": "fidotron",
+          "text": "Chase HQ: How an Arcade Racer Was Crammed into a ZX Spectrum [video]",
+          "url": "https://news.ycombinator.com/item?id=51094491"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/tQnB0cyfATk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "FRCkJYe_NcQ",
+      "title": "League of Legends (Patch 16.19) - Full 5v5 Games Trained Agent (v021075)",
+      "channel": "miscstuff",
+      "channel_id": "UCmbSw7ghL52WLoOcRWD0c1g",
+      "published_at": "2026-12-27T20:21:03Z",
+      "duration_seconds": 3322,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 136,
+      "like_count": 0,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798495211,
+      "last": 1798495211,
+      "quotes": [
+        {
+          "author": "joemakepeace01",
+          "text": "Based on this custom method: https://miscellaneousstuff.github.io/2026/11/13/superhuman-l... . Project aims to achieve superhuman League of Legends AI (racing Elon and others :P), on modest compute.",
+          "url": "https://news.ycombinator.com/item?id=51095107"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/FRCkJYe_NcQ/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "qzZLvw2AdvM",
+      "title": "How A Steam Bug Deleted Someone’s Entire PC",
+      "channel": "Kevin Fang",
+      "channel_id": "UCm8EsftbfNzSiRHzc7I59KQ",
+      "published_at": "2024-01-19T18:16:26Z",
+      "duration_seconds": 709,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1368603,
+      "like_count": 45793,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798533672,
+      "last": 1798533672,
+      "quotes": [
+        {
+          "author": "Calzifer",
+          "text": "The Steam bug explained in a (funny) video: https://www.youtube.com/watch?v=qzZLvw2AdvM For the flags: errexit (set -e) has way to many quirks to be useful (imo). nounset (set -u) is useful but would probably not prevented this bug if the variable was set but empty. Another useful construct is `${var:?This variable is important and must be set}`.",
+          "url": "https://news.ycombinator.com/item?id=51100867"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/qzZLvw2AdvM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "45yz18LLhf8",
+      "title": "My Space Cadet Pinball Machine has a Working Scoring System!",
+      "channel": "CNCDan",
+      "channel_id": "UCktCGXaNOhayFRU823ScWuA",
+      "published_at": "2026-12-29T09:02:08Z",
+      "duration_seconds": 943,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 78116,
+      "like_count": 3393,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798547054,
+      "last": 1798547054,
+      "quotes": [
+        {
+          "author": "skibz",
+          "text": "My Space Cadet Pinball Machine Has a Working Scoring System [video]",
+          "url": "https://news.ycombinator.com/item?id=51102604"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/45yz18LLhf8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "IS98a3KJTfg",
+      "title": "Introit in F Major, Op. 6",
+      "channel": "Lesley Hatfield - Topic",
+      "channel_id": "UCX7RStLZhRkuXiPKChqIALA",
+      "published_at": "2016-01-14T22:50:11Z",
+      "duration_seconds": 503,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 53076,
+      "like_count": 516,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798560301,
+      "last": 1798560301,
+      "quotes": [
+        {
+          "author": "tgv",
+          "text": "And Finzi and Gliere! If you don't know Finzi, he's the master of melancholy. I find so much of what he's written moving, apart from it being really well written, often also in the livelier works. You could do worse than listen to e.g. Introit[1] or Eclogue[2], both of which are reflective, fitting for the time of year. [1] https://www.youtube.com/watch?v=IS",
+          "url": "https://news.ycombinator.com/item?id=51105644"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/IS98a3KJTfg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "FhMftauQZqU",
+      "title": "The Fastest Gravity Algorithm You've Never Heard Of: Fast Multipole Method",
+      "channel": "Keyframe Codes",
+      "channel_id": "UC1ENY9kZpTxP0cVuV-D7TRw",
+      "published_at": "2026-07-26T13:12:16Z",
+      "duration_seconds": 1833,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 144707,
+      "like_count": 6040,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798583832,
+      "last": 1798583832,
+      "quotes": [
+        {
+          "author": "plasticchris",
+          "text": "The fastest gravity algorithm you’ve never heard of: Fast Multipole Method",
+          "url": "https://news.ycombinator.com/item?id=51111270"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/FhMftauQZqU/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }

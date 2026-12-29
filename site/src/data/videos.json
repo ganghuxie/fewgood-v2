@@ -1995,7 +1995,7 @@
         "lobsters"
       ],
       "community_source_count": 1,
-      "lobsters_score": 54,
+      "lobsters_score": 55,
       "lobsters_comments": 1,
       "lobsters_stories": 1,
       "lobsters_url": "https://lobste.rs/s/5dlyjb/devine_lu_linvega_computers_amber_oredev",
@@ -2111,6 +2111,52 @@
       ],
       "selected_at": 1797895671,
       "thumb": "https://i.ytimg.com/vi/vgLJN18-FWI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "YgsgyhA4LpU",
+      "title": "AI agents look a lot like malware, says Signal’s Meredith Whittaker",
+      "channel": "Decoder with Nilay Patel",
+      "channel_id": "UCYRwJnCWfBqFHEHrgc18FFw",
+      "published_at": "2026-12-17T14:00:37Z",
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "duration_seconds": 3954,
+      "view_count": 757018,
+      "like_count": 11100,
+      "comment_count": 1028,
+      "has_captions": false,
+      "has_chapters": true,
+      "description": "My guest today is Meredith Whittaker, the president of the Signal Foundation, the nonprofit organization that oversees the encrypted messaging app. Meredith is also the cofounder and chief advisor of the AI Now Institute. Until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. AI agents are now being built directly into the operating systems we all rely on, and to be useful, they need access to everything, including your Signal messages. Meredith explains why that could break private communication as we know it, and what Signal needs from Apple, Google, and regulators to survive. #ai #privacy #signal #encryption #tech \n\nHeading to CES? On January 7th, Decoder goes live at the Brooklyn Bowl in Las Vegas with Google's Rick Osterloh, head of platforms and devices, to talk about what happens when tech and entertainment keep crashing into each other. The Vergecast follows right after, and there's bowling and an open bar. RSVP at https://bit.ly/3VJkFhA \n\n0:00 Cold open\n1:17 Intro\n1:46 Encryption under threat\n4:08 AI agents in the OS\n10:09 Apps as databases\n14:21 Can Signal survive?\n16:30 Privacy and culture\n25:21 How Signal fights back\n28:57 Sponsor\n30:08 Inside Signal\n36:47 Post-quantum and the NSA\n45:17 Regulating AI access\n53:18 Tech culture and Project Maven\n58:26 The AI backlash\n1:03:08 Why privacy matters\n1:05:35 Wrap-up\n\nFollow Decoder on TikTok:  @decoderpod  \nFollow Decoder on Instagram:  @decoderpod  \n\nSubscribe: http://goo.gl/G5RXGs\nLike The Verge on Facebook: https://goo.gl/2P1aGc\nFollow on Twitter: https://goo.gl/XTWX61\nFollow on Instagram: https://goo.gl/7ZeLvX\nFollow on TikTok: http://bit.ly/42VeCVU\n\nWatch The Vergecast on YouTube: https://bit.ly/40RFRkg\nThe Vergecast Podcast: https://bit.ly/3WQDexZ\nDecoder with Nilay Patel: http://apple.co/3v29nDc \nMore about our podcasts: https://www.theverge.com/podcasts\n\nRead More: http://www.theverge.com\nCommunity guidelines: http://bit.ly/2D0hlAv\nWallpapers from The Verge: https://bit.ly/2xQXYJr\nShop our Verge merch store here: https://bit.ly/4kPCmEc",
+      "_metadata_fetched_at": "2026-12-29T23:30:06Z",
+      "source": "community",
+      "community_classic": true,
+      "recommenders": 0,
+      "community_sources": [
+        "lobsters"
+      ],
+      "community_source_count": 1,
+      "lobsters_score": 15,
+      "lobsters_comments": 2,
+      "lobsters_stories": 1,
+      "lobsters_url": "https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware",
+      "lobsters_tags": [
+        "privacy",
+        "video"
+      ],
+      "source_badge": "Lobste.rs 推荐",
+      "why_good": "Lobste.rs 社区 15 赞推荐",
+      "quotes": [
+        {
+          "source": "lobsters",
+          "author": "dgv",
+          "text": "AI agents look a lot like malware",
+          "url": "https://lobste.rs/s/5ndm0d/ai_agents_look_lot_like_malware"
+        }
+      ],
+      "selected_at": 1798587007,
+      "thumb": "https://i.ytimg.com/vi/YgsgyhA4LpU/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
@@ -2556,9 +2602,9 @@
         "deepseek_model": "deepseek-chat"
       }
     },
-    "lobsters_ingested_at": "2026-12-23T23:29:45Z",
-    "lobsters_cross_source_matches": 7,
-    "lobsters_standalone_added": 0
+    "lobsters_ingested_at": "2026-12-29T23:30:07Z",
+    "lobsters_cross_source_matches": 6,
+    "lobsters_standalone_added": 1
   },
   "dropped_language": 0,
   "dropped_channel": 0,
