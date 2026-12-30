@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T23:31:08Z",
+  "generated_at": "2026-12-30T23:38:03Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 927,
+  "count": 956,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -32660,6 +32660,828 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/FhMftauQZqU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "GhGmhIRKtfk",
+      "title": "A Star Died to Ring This Bell",
+      "channel": "SeanHodgins",
+      "channel_id": "UCE-bw6PRKuDlH6fP1mP4nOw",
+      "published_at": "2026-12-24T03:24:48Z",
+      "duration_seconds": 1329,
+      "default_audio_language": "en-CA",
+      "default_language": "en",
+      "view_count": 40660,
+      "like_count": 1160,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.5648842592592592,
+      "first": 1798549230,
+      "last": 1798598036,
+      "quotes": [
+        {
+          "author": "arbayi",
+          "text": "A Star Died to Ring This Bell [video]",
+          "url": "https://news.ycombinator.com/item?id=51103006"
+        },
+        {
+          "author": "geerlingguy",
+          "text": "A Star Died to Ring This Bell [video]",
+          "url": "https://news.ycombinator.com/item?id=51113522"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/GhGmhIRKtfk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "l86856vWoec",
+      "title": "Anthropic is f***ing done.",
+      "channel": "Mo Bitar",
+      "channel_id": "UCAwT-7B6StW_xzXPku6v7MQ",
+      "published_at": "2026-12-30T11:00:22Z",
+      "duration_seconds": 642,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 963886,
+      "like_count": 27337,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 0.14965277777777777,
+      "first": 1798641101,
+      "last": 1798654031,
+      "quotes": [
+        {
+          "author": "Bender",
+          "text": "Anthropic is f***ing done [video]",
+          "url": "https://news.ycombinator.com/item?id=51119306"
+        },
+        {
+          "author": "1vuio0pswjnm7",
+          "text": "1798425135 | Anthropic engineer confirms putting a trojan in Claude Desktop | https://twitter.com/addyosmani/status/2137276318526148657 | https://news.ycombinator.com/item?id=51080837 1798472579 | Anthropic faces criticism over hidden data collection in Claude apps | https://the-decoder.com/anthropic-faces-criticism-over-hidde... | https://news.ycombinator.c",
+          "url": "https://news.ycombinator.com/item?id=51121928"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/l86856vWoec/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6cjiLXZ9vE0",
+      "title": "\"RCA COMPUTER SYSTEMS DIVISION\"  1971 PROMO FILM FOR RCA 2, 3, 6 & 7 COMPUTERS  GG49205",
+      "channel": "PeriscopeFilm",
+      "channel_id": "UCddem5RlB3bQe99wyY49g0g",
+      "published_at": "2026-11-20T20:29:50Z",
+      "duration_seconds": 1858,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 26126,
+      "like_count": 381,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798127635,
+      "last": 1798127635,
+      "quotes": [
+        {
+          "author": "1970-01-01",
+          "text": "RCA Announces 2, 3, 6, 7 computer lineup (1971) [video]",
+          "url": "https://news.ycombinator.com/item?id=51039123"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6cjiLXZ9vE0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "1qitNAzhxQk",
+      "title": "BERLIN, Germany 🇩🇪 Europe’s Coolest Capital? | 4K Walking Tour",
+      "channel": "Walking OZ",
+      "channel_id": "UC20vyRWEaC2GIS8DkmeRQaA",
+      "published_at": "2025-11-16T10:12:36Z",
+      "duration_seconds": 15297,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 104536,
+      "like_count": 1003,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798133955,
+      "last": 1798133955,
+      "quotes": [
+        {
+          "author": "mh2266",
+          "text": "https://www.youtube.com/watch?v=c5_Gz4prdJA https://www.youtube.com/watch?v=1qitNAzhxQk https://www.youtube.com/watch?v=SQFtqpuA-mQ https://www.youtube.com/watch?v=bTf0hD0YLSw ?",
+          "url": "https://news.ycombinator.com/item?id=51040482"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/1qitNAzhxQk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "SQFtqpuA-mQ",
+      "title": "Berlin, Germany Walking Tour 4K 60FPS",
+      "channel": "Atmos Walks",
+      "channel_id": "UCP9ppOVBnkMvO09sd-SavSw",
+      "published_at": "2024-12-12T09:20:33Z",
+      "duration_seconds": 2776,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 113110,
+      "like_count": 1042,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798133955,
+      "last": 1798133955,
+      "quotes": [
+        {
+          "author": "mh2266",
+          "text": "https://www.youtube.com/watch?v=c5_Gz4prdJA https://www.youtube.com/watch?v=1qitNAzhxQk https://www.youtube.com/watch?v=SQFtqpuA-mQ https://www.youtube.com/watch?v=bTf0hD0YLSw ?",
+          "url": "https://news.ycombinator.com/item?id=51040482"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/SQFtqpuA-mQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "bTf0hD0YLSw",
+      "title": "BERLIN, Germany 🇩🇪 The Capital Without Makeup | 4K Walking Tour",
+      "channel": "Kendin Walks",
+      "channel_id": "UCdHoyXb4tnuHc9RI63ApMsw",
+      "published_at": "2026-11-22T12:00:09Z",
+      "duration_seconds": 6000,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 49356,
+      "like_count": 279,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798133955,
+      "last": 1798133955,
+      "quotes": [
+        {
+          "author": "mh2266",
+          "text": "https://www.youtube.com/watch?v=c5_Gz4prdJA https://www.youtube.com/watch?v=1qitNAzhxQk https://www.youtube.com/watch?v=SQFtqpuA-mQ https://www.youtube.com/watch?v=bTf0hD0YLSw ?",
+          "url": "https://news.ycombinator.com/item?id=51040482"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/bTf0hD0YLSw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "AAf1SePrKLc",
+      "title": "The Beating heart of an A350 (A350-1000 avionics bay)",
+      "channel": "Dennis Vijverberg, Brakes Released",
+      "channel_id": "UCpr-xdO4_TxxaRGq6ZArYEg",
+      "published_at": "2024-11-21T00:49:13Z",
+      "duration_seconds": 855,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 387208,
+      "like_count": 8229,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798137129,
+      "last": 1798137129,
+      "quotes": [
+        {
+          "author": "gregsadetsky",
+          "text": "A350-1000 avionics bay walkthrough [video]",
+          "url": "https://news.ycombinator.com/item?id=51041072"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/AAf1SePrKLc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3iGnR7wXS6M",
+      "title": "New York City Night Walk 4K Times Square Walking Tour at Night | New York City CRAZY Nightlife",
+      "channel": "THE WALKING NEW YORK",
+      "channel_id": "UCFB0glEufTNKzFvzpSpAf4Q",
+      "published_at": "2026-08-18T12:30:23Z",
+      "duration_seconds": 1915,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 4909,
+      "like_count": 58,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798151742,
+      "last": 1798151742,
+      "quotes": [
+        {
+          "author": "ThrowawayTestr",
+          "text": "https://youtu.be/3iGnR7wXS6M You can even see other people taking videos",
+          "url": "https://news.ycombinator.com/item?id=51043668"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3iGnR7wXS6M/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "umnuhjoBW3E",
+      "title": "Save a round trip: optimizing for IETF's Happy Eyeballs v3 - Max Inden - performance.now() 2026",
+      "channel": "Web Conferences Amsterdam",
+      "channel_id": "UCuZeHD5SGecQomz2pVDHGzg",
+      "published_at": "2026-12-10T12:00:05Z",
+      "duration_seconds": 2774,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 395,
+      "like_count": 8,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798279363,
+      "last": 1798279363,
+      "quotes": [
+        {
+          "author": "mxinden",
+          "text": "Max here, author of the above, networking engineer at Mozilla working on Firefox's networking stack. Since IETF 125 (March 2026) we have enabled Happy Eyeballs v3 on all of Firefox Desktop Release. Based on A/B experiments, the feature improves First Contentful Paint at every percentile (-2.4% (-16 ms) at the median, -2.6% (-231 ms) at P99). But more importa",
+          "url": "https://news.ycombinator.com/item?id=51059390"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/umnuhjoBW3E/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "s3SlpF-B8gw",
+      "title": "The $170,000-Per-Second Glitch That Broke Wall Street's Biggest Market Maker",
+      "channel": "StudioForensics",
+      "channel_id": "UCeg-JhrEOlCGD3qYrBdx0_Q",
+      "published_at": "2026-12-26T15:09:41Z",
+      "duration_seconds": 993,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 82,
+      "like_count": 0,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798297948,
+      "last": 1798297948,
+      "quotes": [
+        {
+          "author": "StudioForensics",
+          "text": "Forensic reconstruction of the 2012 Knight Capital $460M glitch [video]",
+          "url": "https://news.ycombinator.com/item?id=51061917"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/s3SlpF-B8gw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "je2AMFv9Pmo",
+      "title": "How a Tiny Army Reactor in Idaho Became the Deadliest Nuclear Accident in U.S. HISTORY",
+      "channel": "Cold War Close Calls",
+      "channel_id": "UC_NPLXFBeIcDrA_9bEj_W-A",
+      "published_at": "2026-10-20T13:48:05Z",
+      "duration_seconds": 3252,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 193573,
+      "like_count": 1643,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798322628,
+      "last": 1798322628,
+      "quotes": [
+        {
+          "author": "Bender",
+          "text": "In the USA the first incident was SL-1. Army reactor that would be deployed in Greenland (and was) but tested in Idaho, USA. In went horribly wrong. [1] They did not tell anyone and the fallout got into cattle feed and ultimately into milk. [1] - https://www.youtube.com/watch?v=je2AMFv9Pmo",
+          "url": "https://news.ycombinator.com/item?id=51067306"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/je2AMFv9Pmo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6zYDRfDFJLA",
+      "title": "Why Do They Pack Wire with Chinese Currency?",
+      "channel": "DeviantOllam",
+      "channel_id": "UC4dxXZQq-ofAadUWbqhoceQ",
+      "published_at": "2026-10-14T14:00:09Z",
+      "duration_seconds": 1299,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 113221,
+      "like_count": 2857,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798376483,
+      "last": 1798376483,
+      "quotes": [
+        {
+          "author": "gurjeet",
+          "text": "Some Manufacturers Now Pack Copper Wires with Chinese Currency [video]",
+          "url": "https://news.ycombinator.com/item?id=51073382"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6zYDRfDFJLA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "MtxA20Q-Uss",
+      "title": "Building Prototypes Dan Gelbart  part 18 of 18  Design",
+      "channel": "Dan Gelbart",
+      "channel_id": "UCYA1VjSKXgNVh03wjw_HSRA",
+      "published_at": "2013-02-04T08:40:30Z",
+      "duration_seconds": 1403,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 100530,
+      "like_count": 2305,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798381835,
+      "last": 1798381835,
+      "quotes": [
+        {
+          "author": "mrob",
+          "text": "Two videos that gave me practical demonstrations of how my mental model for things was wrong. First: \"Solubility and Multi-Solute Solutions\" by Cody's Lab: https://www.youtube.com/watch?v=mryQbC25G9k I'd previously assumed that solubility was about how much space there was between the molecules of the solvent. I imagined the solvent knocking molecules off th",
+          "url": "https://news.ycombinator.com/item?id=51074183"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/MtxA20Q-Uss/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hYyrgDEJLOA",
+      "title": "Williamson & Van der Mark electron model  |  Are electrons made of light?",
+      "channel": "Huygens Optics",
+      "channel_id": "UC26YLK0OEbLB3TCYxGh8xVQ",
+      "published_at": "2025-11-15T12:28:12Z",
+      "duration_seconds": 2068,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 454886,
+      "like_count": 15608,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798392398,
+      "last": 1798392398,
+      "quotes": [
+        {
+          "author": "maddie0",
+          "text": "If you like that, you may also appreciate the Willaimson and Van der Mark model of the electron (speculative but very elegant https://youtu.be/hYyrgDEJLOA ). I also will point you to the conservation of angular momentum, and the fact that angular momentum is also a quantum number. Feynman covered it in his physics lectures, and seeing it connected to Kepler ",
+          "url": "https://news.ycombinator.com/item?id=51076065"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hYyrgDEJLOA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "msO0ipLU3iQ",
+      "title": "The Arpanet Reconstruction Project",
+      "channel": "Obsolescence Guaranteed",
+      "channel_id": "UCchrV1aZ8F1PzcHiJeKYhnA",
+      "published_at": "2026-12-16T22:02:01Z",
+      "duration_seconds": 765,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 8885,
+      "like_count": 320,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798404612,
+      "last": 1798404612,
+      "quotes": [
+        {
+          "author": "rbanffy",
+          "text": "The Arpanet Reconstruction Project [video]",
+          "url": "https://news.ycombinator.com/item?id=51078066"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/msO0ipLU3iQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "k2FP-T6S1x0",
+      "title": "I never intuitively understood Tensors...until now!",
+      "channel": "FloatHeadPhysics",
+      "channel_id": "UCGfFUc6eWxfbtjYeun6r9xg",
+      "published_at": "2025-05-16T13:01:29Z",
+      "duration_seconds": 1405,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1597506,
+      "like_count": 56381,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798406923,
+      "last": 1798406923,
+      "quotes": [
+        {
+          "author": "rhdunn",
+          "text": "See [1] and [2]. The idea is that you have some properties you are indexing on (e.g. position delta per unit of time for velocity) over a set of coordinates (e.g. the 3 spacial coordinates). The number of indices are the rank (0=scalar, 1=vector, 2=matrix) and the number of coordinates are the dimension. In machine learning the dimensions are uneven (e.g. ch",
+          "url": "https://news.ycombinator.com/item?id=51078404"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/k2FP-T6S1x0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "4gt6K7Oy0-Y",
+      "title": "What Actually Happens When You Beat 2048 on a Real Phone?",
+      "channel": "Sayat Labs",
+      "channel_id": "UCdq2IX_o9wiDxn4STlnwUNQ",
+      "published_at": "2026-12-27T16:00:18Z",
+      "duration_seconds": 597,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 10,
+      "like_count": 2,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798456225,
+      "last": 1798456225,
+      "quotes": [
+        {
+          "author": "sayatraykulov",
+          "text": "Hi HN! I built an offline Rust solver (Apex) + Bevy visualizer + no-root Android Accessibility overlay that plays the real classic 4x4 mobile 2048 app using only its built-in 1-move Undo. After running 34h 11m 39s live on a real Android phone, it assembled the theoretical maximum board — all 16 unique tiles from 4 to 131,072 (score 3,876,560) — leaving zero ",
+          "url": "https://news.ycombinator.com/item?id=51085581"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/4gt6K7Oy0-Y/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "VA8vQorhAE0",
+      "title": "Donald Trump quotes by Zapp Brannigan: The Complete Edition (No Kif sighing)",
+      "channel": "Christian Frates",
+      "channel_id": "UCiukCQyDBVRZF3nVPpfDLtA",
+      "published_at": "2023-01-01T01:25:35Z",
+      "duration_seconds": 672,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 38444,
+      "like_count": 985,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798570462,
+      "last": 1798570462,
+      "quotes": [
+        {
+          "author": "duskwuff",
+          "text": "Billy West has helpfully voiced some related lines (outside your head): https://www.youtube.com/watch?v=VA8vQorhAE0",
+          "url": "https://news.ycombinator.com/item?id=51108102"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/VA8vQorhAE0/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "py-4U_C3uPM",
+      "title": "Helter Skelter 29th April 1994",
+      "channel": "The Rave Video Archive",
+      "channel_id": "UCFMxgePXzyDZxzJZ1xCUXFg",
+      "published_at": "2014-04-28T13:02:37Z",
+      "duration_seconds": 3597,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 13989,
+      "like_count": 247,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798577402,
+      "last": 1798577402,
+      "quotes": [
+        {
+          "author": "differentgravyo",
+          "text": "https://youtu.be/py-4U_C3uPM?is=KRgT9wAmm_1zHwXe Search for the rave events and then VHS 1995,1994 etc, terms like Helter Skelter. You can also buy tape packs from the events. https://ebay.io/m/xSNxx6",
+          "url": "https://news.ycombinator.com/item?id=51109754"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/py-4U_C3uPM/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "HXwNTw4I6Ok",
+      "title": "[Interview] Terry Davis - Part 1",
+      "channel": "Mihai Isvoranu",
+      "channel_id": "UCiIaG1UteSjEwamn4nuhDAg",
+      "published_at": "2020-04-19T05:15:44Z",
+      "duration_seconds": 2449,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 137991,
+      "like_count": 4919,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798598839,
+      "last": 1798598839,
+      "quotes": [
+        {
+          "author": "archargelod",
+          "text": "I think you've missed that Terry was an atheist for most of his life and only started being religious as his mental condition has worsened. If you watch some of his videos it's pretty clear when he's completely lucid and then starts dwindling into his episodes of mania that is usually accompanied by slurs and incoherent rambling. And when he's talking about ",
+          "url": "https://news.ycombinator.com/item?id=51113634"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/HXwNTw4I6Ok/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6eYziodi0m4",
+      "title": "OpenAI and Anthropic are faking it",
+      "channel": "Mo Bitar",
+      "channel_id": "UCAwT-7B6StW_xzXPku6v7MQ",
+      "published_at": "2026-12-28T11:00:27Z",
+      "duration_seconds": 712,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 524020,
+      "like_count": 14938,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798607391,
+      "last": 1798607391,
+      "quotes": [
+        {
+          "author": "Bender",
+          "text": "OpenAI and Anthropic are faking it [video]",
+          "url": "https://news.ycombinator.com/item?id=51114673"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6eYziodi0m4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3kGQ7gsrOeA",
+      "title": "The Most Profitable Subway on Earth",
+      "channel": "Bloomberg Originals",
+      "channel_id": "UCUMZ7gohGI9HcU9VNsr2FJQ",
+      "published_at": "2026-10-27T08:00:38Z",
+      "duration_seconds": 681,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2403308,
+      "like_count": 14658,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798613001,
+      "last": 1798613001,
+      "quotes": [
+        {
+          "author": "thenthenthen",
+          "text": "The difference is urban planning. HK has a rail+property scheme, spawning malls and subway stations in conjunction, check out this video for more info: https://youtu.be/3kGQ7gsrOeA?si=-B3FF5B5x6kaw4V0",
+          "url": "https://news.ycombinator.com/item?id=51115305"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3kGQ7gsrOeA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "gWerwfLe-MU",
+      "title": "Super Mario Bros. Any% Speedrun in 4:54.299 *WR*",
+      "channel": "Niftski",
+      "channel_id": "UCWdQCuLMf45n-_PHWu4sJNw",
+      "published_at": "2026-11-02T03:00:10Z",
+      "duration_seconds": 613,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1041239,
+      "like_count": 30098,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798622023,
+      "last": 1798622023,
+      "quotes": [
+        {
+          "author": "troupo",
+          "text": "Depends on the game and the category :) In SMB it's the moment Bowser is defeated. See the current record-holding near-perfect run: https://www.youtube.com/watch?v=gWerwfLe-MU Note \"Any%\". It's a category where you just need to reach the end of the game, regardless of how much of the game you skip. See also https://www.speedrun.com/smb1 Some games would have",
+          "url": "https://news.ycombinator.com/item?id=51116494"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/gWerwfLe-MU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "efgZ-xfPba4",
+      "title": "Modern Times: LTJ Bukem/Good Looking Records documentary (upscaled)",
+      "channel": "Creative Republic",
+      "channel_id": "UC_PlCq2AOl2qt4N51sT3b4A",
+      "published_at": "2025-02-05T11:34:44Z",
+      "duration_seconds": 2890,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 70917,
+      "like_count": 2411,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798625846,
+      "last": 1798625846,
+      "quotes": [
+        {
+          "author": "dintech",
+          "text": "The people that released tape packs didn't have copyright on the individual tracks the DJ played either or often even the DJ's permission, but it was part of the scene at the time. The DJ and venue also often didn't have a public broadcast license (nowadays PPL PRS), so it's \"stolen content\" all the way down. The creators of the tracks would have been thrill",
+          "url": "https://news.ycombinator.com/item?id=51116998"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/efgZ-xfPba4/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "3XDH-fZKnQk",
+      "title": "Let's build a digital clock!",
+      "channel": "Ben Eater",
+      "channel_id": "UCS0N5baNlQWJCUrhCEo8WlA",
+      "published_at": "2026-08-08T15:00:10Z",
+      "duration_seconds": 1607,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 348482,
+      "like_count": 15906,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798635206,
+      "last": 1798635206,
+      "quotes": [
+        {
+          "author": "vismit2000",
+          "text": "Let's build a digital breadboard clock (Ben Eater) [video]",
+          "url": "https://news.ycombinator.com/item?id=51118305"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/3XDH-fZKnQk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "UjewKK09SfI",
+      "title": "BIG DRUM AND BASS PARTY: DIESELBOY @ Roberta's Pizza, Brooklyn - August 13th 2023",
+      "channel": "DrivenAM",
+      "channel_id": "UCmWZ2JHfjU1fIKwO2cYSuNw",
+      "published_at": "2023-08-15T17:05:27Z",
+      "duration_seconds": 743,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 1111,
+      "like_count": 31,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798646391,
+      "last": 1798646391,
+      "quotes": [
+        {
+          "author": "evanelias",
+          "text": "What region and what years are you referring to? Your original statement implied there's never been much of a US DnB scene, yet I've been in packed DnB rooms in the 90s, 00s, 10s, and modern days. Here's footage from two events in Brooklyn in 2023. Definitely doesn't look like a severe shortage of fans to me. https://youtu.be/UjewKK09SfI?si=Qsq7kcWjupHjoZpH&",
+          "url": "https://news.ycombinator.com/item?id=51120390"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/UjewKK09SfI/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "vgWAzlpV9go",
+      "title": "BIG DRUM & BASS PARTY: Downlink B2B Dieselboy @ Roberta's Pizza, Brooklyn - October 15th, 2023",
+      "channel": "DrivenAM",
+      "channel_id": "UCmWZ2JHfjU1fIKwO2cYSuNw",
+      "published_at": "2023-10-18T16:00:46Z",
+      "duration_seconds": 1272,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 1038,
+      "like_count": 20,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798646391,
+      "last": 1798646391,
+      "quotes": [
+        {
+          "author": "evanelias",
+          "text": "What region and what years are you referring to? Your original statement implied there's never been much of a US DnB scene, yet I've been in packed DnB rooms in the 90s, 00s, 10s, and modern days. Here's footage from two events in Brooklyn in 2023. Definitely doesn't look like a severe shortage of fans to me. https://youtu.be/UjewKK09SfI?si=Qsq7kcWjupHjoZpH&",
+          "url": "https://news.ycombinator.com/item?id=51120390"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/vgWAzlpV9go/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "B9plLNJZFnU",
+      "title": "[061] solstice: an AS/400 emulator",
+      "channel": "Mainframes & More with Matthew",
+      "channel_id": "UCFvM_17zCxRhXHIhOyg-N3Q",
+      "published_at": "2026-12-30T02:54:18Z",
+      "duration_seconds": 5369,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 6986,
+      "like_count": 207,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798657377,
+      "last": 1798657377,
+      "quotes": [
+        {
+          "author": "rbanffy",
+          "text": "Solstice: An as/400 Emulator [video]",
+          "url": "https://news.ycombinator.com/item?id=51122668"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/B9plLNJZFnU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "PsxOxAvG-CA",
+      "title": "Making an erosion simulator 66x faster",
+      "channel": "LessInfinite",
+      "channel_id": "UCDlDLZNLiutfFnx0oC-E8tg",
+      "published_at": "2026-12-12T19:40:33Z",
+      "duration_seconds": 995,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 32961,
+      "like_count": 1411,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.0,
+      "first": 1798661325,
+      "last": 1798661325,
+      "quotes": [
+        {
+          "author": "maxglute",
+          "text": "Making an erosion simulator 66x faster [video]",
+          "url": "https://news.ycombinator.com/item?id=51123671"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/PsxOxAvG-CA/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
