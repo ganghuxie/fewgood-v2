@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T23:38:03Z",
+  "generated_at": "2026-12-31T23:29:45Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 956,
+  "count": 974,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -33702,6 +33702,523 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/PsxOxAvG-CA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9C9BfaGgDDM",
+      "title": "Who Took Down Anna's Archive?",
+      "channel": "InGenius by Veritasium",
+      "channel_id": "UC1UmujXTizWokDHojdEOdow",
+      "published_at": "2026-12-23T19:14:04Z",
+      "duration_seconds": 2327,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 3748122,
+      "like_count": 55098,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 3.8377083333333335,
+      "first": 1798357485,
+      "last": 1798689063,
+      "quotes": [
+        {
+          "author": "rib3ye",
+          "text": "Video Filters Who Took Down Anna's Archive? [video]",
+          "url": "https://news.ycombinator.com/item?id=51071484"
+        },
+        {
+          "author": "dataflow",
+          "text": "Who Took Down Anna's Archive? [video]",
+          "url": "https://news.ycombinator.com/item?id=51128404"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9C9BfaGgDDM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "t9HmOz8H0qI",
+      "title": "A 28-year-old Steve Jobs gives a talk at the 1983 International Design Conference in Aspen",
+      "channel": "Steve Jobs Archive",
+      "channel_id": "UCtieZ1nS_tpjGEama6Kjxcg",
+      "published_at": "2025-03-17T18:45:50Z",
+      "duration_seconds": 3315,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 1097749,
+      "like_count": 17869,
+      "recommenders": 2,
+      "months": 1,
+      "span_days": 2.262662037037037,
+      "first": 1798443332,
+      "last": 1798638826,
+      "quotes": [
+        {
+          "author": "helsinkiandrew",
+          "text": "Was that his talk at the 1983 International Design Conference in Aspen? https://www.youtube.com/watch?v=t9HmOz8H0qI Thank god he ditched the bow ties for a turtle neck.",
+          "url": "https://news.ycombinator.com/item?id=51083309"
+        },
+        {
+          "author": "so-cal-schemer",
+          "text": "Steve Jobs gives a talk at the 1983 International Design Conference in Aspen [video]",
+          "url": "https://news.ycombinator.com/item?id=51118910"
+        }
+      ],
+      "classic_speech": true,
+      "classic_speech_reasons": [
+        "C_speaker_duration"
+      ],
+      "thumb": "https://i.ytimg.com/vi/t9HmOz8H0qI/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "v2wmsGFGyAo",
+      "title": "Tango Down - Update 5 - Improvements in UI, Lighting and NPC logic",
+      "channel": "tomaytotomato",
+      "channel_id": "UCDQSEJ0IJFWMOYgpwQENETg",
+      "published_at": "2026-12-18T10:10:28Z",
+      "duration_seconds": 629,
+      "default_audio_language": null,
+      "default_language": "en-GB",
+      "view_count": 389,
+      "like_count": 8,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0.23032407407407407,
+      "first": 1798450595,
+      "last": 1798470495,
+      "quotes": [
+        {
+          "author": "tomaytotomato",
+          "text": "I am making a Tactical FPS shooter game in Java using JmonkeyEngine, called Tango Down If you ever played the old Rainbow Six, SWAT or Ghost Recon games from the 2000s, then you might be interested in this. It's more of a \"thinking man's\" kind of game, not arcadey like Call of Duty or Battlefield. Itch.io: https://tomayt0.itch.io/tangodown More info: https:/",
+          "url": "https://news.ycombinator.com/item?id=51084614"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/v2wmsGFGyAo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "NpsUhS7Mi5w",
+      "title": "The Case For Selling Chips To China, with ASML's Christophe Fouquet | Future Proof",
+      "channel": "Semafor",
+      "channel_id": "UCtB4ylCuQW0ue8ACIsHmD1w",
+      "published_at": "2026-11-25T15:18:54Z",
+      "duration_seconds": 2892,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 25348,
+      "like_count": 218,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798191144,
+      "last": 1798191144,
+      "quotes": [
+        {
+          "author": "ksec",
+          "text": "The Case for Selling Chips to China, with ASML's Christophe Fouquet [video]",
+          "url": "https://news.ycombinator.com/item?id=51047778"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/NpsUhS7Mi5w/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "wSiP0xD5wA0",
+      "title": "Windows 3.1 Source Code Just Leaked...",
+      "channel": "Enderman",
+      "channel_id": "UCWb-66XSFCV5vgKEbl22R6Q",
+      "published_at": "2026-12-25T15:48:17Z",
+      "duration_seconds": 1475,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 202817,
+      "like_count": 4198,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798228907,
+      "last": 1798228907,
+      "quotes": [
+        {
+          "author": "TheDanikReal",
+          "text": "Swearing in leaked Windows 3.1 source code [video]",
+          "url": "https://news.ycombinator.com/item?id=51053229"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/wSiP0xD5wA0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "mi1D4S6b_hE",
+      "title": "I Made a Dial-Up Modem Play Beethoven",
+      "channel": "Railways | Retro Tech | DIY",
+      "channel_id": "UC2IW5YxobFz2cgqClr9MMQQ",
+      "published_at": "2026-12-17T14:45:14Z",
+      "duration_seconds": 1120,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 54195,
+      "like_count": 1202,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798237372,
+      "last": 1798237372,
+      "quotes": [
+        {
+          "author": "rasz",
+          "text": ">no spec or standard for modem handshaking I was curious about this one last ween and found \"The Dial-up Modem Sound Was Much More Complex Than You Think\" by Railways | Retro Tech | DIY https://www.youtube.com/watch?v=9fp6CP8oB5M he also made \"I Made a Dial-Up Modem Play Beethoven\" using one of those claude modem projects test harnesses :) https://www.youtub",
+          "url": "https://news.ycombinator.com/item?id=51054578"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/mi1D4S6b_hE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "z7cGDl6DjcQ",
+      "title": "IETF 127: Heuristics and Algorithms to Prioritize Protocol deploYment (HAPPY) 2026-11-17 00:30",
+      "channel": "IETF - Internet Engineering Task Force",
+      "channel_id": "UC8dtK9njBLdFnBahHFp0eZQ",
+      "published_at": "2026-11-17T15:24:42Z",
+      "duration_seconds": 7557,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 126,
+      "like_count": 0,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798279363,
+      "last": 1798279363,
+      "quotes": [
+        {
+          "author": "mxinden",
+          "text": "Max here, author of the above, networking engineer at Mozilla working on Firefox's networking stack. Since IETF 125 (March 2026) we have enabled Happy Eyeballs v3 on all of Firefox Desktop Release. Based on A/B experiments, the feature improves First Contentful Paint at every percentile (-2.4% (-16 ms) at the median, -2.6% (-231 ms) at P99). But more importa",
+          "url": "https://news.ycombinator.com/item?id=51059390"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/z7cGDl6DjcQ/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "G1hi8wvhDjk",
+      "title": "Zapheap Episode 1: Power Pullers!",
+      "channel": "Everything Electric CARS",
+      "channel_id": "UCzz4CoEgSgWNs9ZAvRMhW2A",
+      "published_at": "2026-12-08T17:00:00Z",
+      "duration_seconds": 3133,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 2322677,
+      "like_count": 42042,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798285994,
+      "last": 1798285994,
+      "quotes": [
+        {
+          "author": "zeristor",
+          "text": "Scrap heap Challenge was mentioned. Zapheap challenge has just started. https://youtube.com/watch?v=G1hi8wvhDjk Personally I am more of a Great Egg Race person",
+          "url": "https://news.ycombinator.com/item?id=51060098"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/G1hi8wvhDjk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "9RX22wW9c_c",
+      "title": "Why you should believe the hype for the EXTREMELY LARGE TELESCOPE (visiting ESO HQ!)",
+      "channel": "Dr. Becky",
+      "channel_id": "UCYNbYGl89UUowy8oXkipC-Q",
+      "published_at": "2026-11-26T20:00:20Z",
+      "duration_seconds": 1513,
+      "default_audio_language": "en",
+      "default_language": "en-GB",
+      "view_count": 452614,
+      "like_count": 7769,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798318746,
+      "last": 1798318746,
+      "quotes": [
+        {
+          "author": "ck2",
+          "text": "Dr. Becky has some great videos on her visit to the ELT * https://www.youtube.com/watch?v=9RX22wW9c_c * https://www.youtube.com/watch?v=Ss3CPR59gtI",
+          "url": "https://news.ycombinator.com/item?id=51066576"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/9RX22wW9c_c/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "DkaJ6iK2CJc",
+      "title": "I Can Twist My Eye Around Its Pupil (And So Can You)",
+      "channel": "Steve Mould",
+      "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
+      "published_at": "2020-09-24T18:00:01Z",
+      "duration_seconds": 771,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 7475826,
+      "like_count": 231583,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798432369,
+      "last": 1798432369,
+      "quotes": [
+        {
+          "author": "Joel_Mckay",
+          "text": "The eye does a lot of weird motions, and includes rotation as researchers discovered. =3 https://en.wikipedia.org/wiki/Saccade https://www.youtube.com/watch?v=DkaJ6iK2CJc",
+          "url": "https://news.ycombinator.com/item?id=51081891"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/DkaJ6iK2CJc/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "fT2KhJ8W-Kg",
+      "title": "How petrol pumps know when to turn themselves off",
+      "channel": "Steve Mould",
+      "channel_id": "UCEIwxahdLz7bap-VDs9h35A",
+      "published_at": "2022-09-16T15:00:03Z",
+      "duration_seconds": 836,
+      "default_audio_language": "en",
+      "default_language": "en-GB",
+      "view_count": 15585909,
+      "like_count": 291675,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798482426,
+      "last": 1798482426,
+      "quotes": [
+        {
+          "author": "thunderbong",
+          "text": "How gas pumps know when to turn themselves off [video]",
+          "url": "https://news.ycombinator.com/item?id=51091890"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/fT2KhJ8W-Kg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "AhPvq4feNDk",
+      "title": "I Ported Windows 98 to ARM",
+      "channel": "Andreas Horvath",
+      "channel_id": "UCTORETmsb3rZ9wRKFKQnUFg",
+      "published_at": "2026-12-25T13:46:36Z",
+      "duration_seconds": 571,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 67070,
+      "like_count": 2007,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798537647,
+      "last": 1798537647,
+      "quotes": [
+        {
+          "author": "donatj",
+          "text": "Windows 98 Ported to ARM (macOS)",
+          "url": "https://news.ycombinator.com/item?id=51101357"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/AhPvq4feNDk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "5bqujaldaCQ",
+      "title": "Repurposing Optical Pickup Units from CD/DVD/Blu-ray Drives for Research",
+      "channel": "Edwin Hwu",
+      "channel_id": "UC3oqy8mjC0lO-AqjKlyyr1g",
+      "published_at": "2018-08-21T07:48:25Z",
+      "duration_seconds": 554,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 87970,
+      "like_count": 1929,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798697140,
+      "last": 1798697140,
+      "quotes": [
+        {
+          "author": "peter_d_sherman",
+          "text": "Repurposing Optical Pickup Units from CD/DVD/Blu-ray Drives for Research (2018) [video]",
+          "url": "https://news.ycombinator.com/item?id=51129196"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/5bqujaldaCQ/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "nQYt2Hwpn5w",
+      "title": "D&D's Cursed Project",
+      "channel": "William SRD",
+      "channel_id": "UCnzCMY7s2iTtYECSf-oM8yQ",
+      "published_at": "2026-02-28T19:02:56Z",
+      "duration_seconds": 2259,
+      "default_audio_language": "en-CA",
+      "default_language": "en",
+      "view_count": 20419,
+      "like_count": 1810,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798706447,
+      "last": 1798706447,
+      "quotes": [
+        {
+          "author": "Apocryphon",
+          "text": "There's a whole history on D&D's inability to make virtual tabletop games: https://www.youtube.com/watch?v=nQYt2Hwpn5w",
+          "url": "https://news.ycombinator.com/item?id=51130117"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/nQYt2Hwpn5w/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "tCgXqqw_aNk",
+      "title": "Marketing is not a dirty word - Kamila Pokój | Goatmire Elixir 2026",
+      "channel": "Goatmire International",
+      "channel_id": "UCXxeqT86A4lpLxeru63LzoA",
+      "published_at": "2026-12-22T09:30:05Z",
+      "duration_seconds": 1110,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 265,
+      "like_count": 4,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798717828,
+      "last": 1798717828,
+      "quotes": [
+        {
+          "author": "kamilap",
+          "text": "Marketing is not a dirty word",
+          "url": "https://news.ycombinator.com/item?id=51131575"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/tCgXqqw_aNk/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "8lkIFYpI0p8",
+      "title": "RIPE for Change",
+      "channel": "USCSB",
+      "channel_id": "UCXIkr0SRTnZO4_QpZozvCCA",
+      "published_at": "2026-11-12T15:14:45Z",
+      "duration_seconds": 528,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 235627,
+      "like_count": 6894,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798749676,
+      "last": 1798749676,
+      "quotes": [
+        {
+          "author": "qrush",
+          "text": "Video of the explosion. Huge yikes. https://www.youtube.com/watch?v=SxdKeaT51NQ CSB also puts out great videos about how these happen, worth watching for any curious engineer. Their most recent: https://www.youtube.com/watch?v=8lkIFYpI0p8",
+          "url": "https://news.ycombinator.com/item?id=51138503"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/8lkIFYpI0p8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "vPpPFor9d68",
+      "title": "Guide to the RL task market | Om Buddhdev, CEO of Olam Labs",
+      "channel": "Chris Barber",
+      "channel_id": "UCJlL9eLc58XPdjKpniHQSAQ",
+      "published_at": "2026-12-18T17:11:21Z",
+      "duration_seconds": 2842,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 13793,
+      "like_count": 123,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798751271,
+      "last": 1798751271,
+      "quotes": [
+        {
+          "author": "modeless",
+          "text": "I'd bet the reason is third party data providers. There's a huge market for training data right now, especially RL environments, and the providers want to resell the same data over and over to every lab. Here's an interview with a guy who sells data to the labs: https://youtu.be/vPpPFor9d68",
+          "url": "https://news.ycombinator.com/item?id=51138784"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/vPpPFor9d68/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "hIXhnWUmMvw",
+      "title": "Shoshana Zuboff on surveillance capitalism | VPRO Documentary",
+      "channel": "vpro documentary",
+      "channel_id": "UC9sXw4ZdPEIp6bYGvLW-_iA",
+      "published_at": "2019-12-21T01:00:04Z",
+      "duration_seconds": 3000,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 4707693,
+      "like_count": 81862,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798753546,
+      "last": 1798753546,
+      "quotes": [
+        {
+          "author": "nurple",
+          "text": "Back in 2019, Shoshana Zuboff detailed this exact strategy of plausible deniability: \"oops, so sorry, we didn't know there was [data collection] there! Sorry, sorry. Somebody put that [data collection] there, but we never intended to use it! This is their business, to obfuscate, to misdirect, to engineer our ignorance with mechanisms and methods that are ind",
+          "url": "https://news.ycombinator.com/item?id=51139220"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/hIXhnWUmMvw/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
