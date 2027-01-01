@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:27:26Z",
+  "generated_at": "2027-01-01T23:32:59Z",
   "window_days": 30,
   "exclude_shorts_under_seconds": 60,
   "quota_units_approx": 23,
@@ -18,6 +18,27 @@
   "pre_cap_count": 26,
   "final_count": 26,
   "videos": [
+    {
+      "id": "NljjYWP_4g0",
+      "title": "AI Cyberattacks, Breaking Encryption, Spying, Hacking & Software Exploits | Lex Fridman Podcast #508",
+      "channel": "Lex Fridman",
+      "channel_id": "UCSHZKyawb77ixDdsGog4iWA",
+      "published_at": "2026-12-31T23:18:28Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 9581,
+      "view_count": 439385,
+      "like_count": 4127,
+      "comment_count": 368,
+      "has_captions": true,
+      "has_chapters": true,
+      "description": "Bruce Schneier is a legendary cryptographer and security expert, and author of many books, including A Hacker's Mind and his classic book, Applied Cryptography. For more than 30 years, he has been studying how systems get broken and how to make them more secure.\nThank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep508-sb\nSee below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc.\n\n*Transcript:*\nhttps://lexfridman.com/bruce-schneier-transcript\n\n*CONTACT LEX:*\n*Feedback* - give feedback to Lex: https://lexfridman.com/survey\n*AMA* - submit questions, videos or call-in: https://lexfridman.com/ama\n*Hiring* - join our team: https://lexfridman.com/hiring\n*Other* - other ways to get in touch: https://lexfridman.com/contact\n\n*EPISODE LINKS:*\nBruce's Website: https://www.schneier.com\n\n*SPONSORS:*\nTo support this podcast, check out our sponsors & get discounts:\n*GiveDirectly:* Direct donations to people living in extreme poverty.\nGo to https://lexfridman.com/s/givedirectly-ep508-sb\n*Crosby:* AI law firm for commercial contracts.\nGo to https://lexfridman.com/s/crosby-ep508-sb\n*Fin:* AI agent for customer service.\nGo to https://lexfridman.com/s/fin-ep508-sb\n*LMNT:* Zero-sugar electrolyte drink mix.\nGo to https://lexfridman.com/s/lmnt-ep508-sb\n*Blitzy:* AI agent for large enterprise codebases.\nGo to https://lexfridman.com/s/blitzy-ep508-sb\n*Perplexity:* AI-powered answer engine.\nGo to https://lexfridman.com/s/perplexity-ep508-sb\n\n*OUTLINE:*\n0:00 - Introduction\n0:48 - AI and cybersecurity\n9:44 - NSA and credential stealing\n16:07 - Can AI break cryptography?\n44:25 - Encryption predictions for 2027\n53:45 - NSA power and secret hacking tools\n1:03:27 - Edward Snowden\n1:08:04 - Mass surveillance and privacy\n1:21:01 - Recent widespread system outages\n1:30:27 - AI existential risk\n1:37:14 - Security theater\n1:44:53 - Passwords\n1:55:40 - Bitcoin and cryptocurrency\n1:58:55 - Hacking social systems\n2:08:08 - Hacking political systems\n2:17:06 - Backdoors in hardware and software\n2:32:23 - What makes humans special\n\n*PODCAST LINKS:*\n- Podcast Website: https://lexfridman.com/podcast\n- Apple Podcasts: https://apple.co/2lwqZIr\n- Spotify: https://open.spotify.com/episode/5yn4U22zffL8WAqm7lul8P\n- RSS: https://lexfridman.com/feed/podcast/\n- Podcast Playlist: https://youtube.com/playlist?list=PLrAXtmErZgOdP_8GztsuKi9nrraNbKKp4\n- Clips Channel: https://youtube.com/lexclips\n\n*SOCIAL LINKS:*\n- X: https://x.com/lexfridman\n- Instagram: https://instagram.com/lexfridman\n- TikTok: https://tiktok.com/@lexfridman\n- LinkedIn: https://linkedin.com/in/lexfridman\n- Facebook: https://facebook.com/lexfridman\n- Patreon: https://patreon.com/lexfridman\n- Telegram: https://t.me/lexfridman\n- Reddit: https://reddit.com/r/lexfridman",
+      "_metadata_fetched_at": "2027-01-01T23:32:59Z",
+      "why_good": "来自 AI 策展频道「Lex Fridman」",
+      "thumb": "https://i.ytimg.com/vi/NljjYWP_4g0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
     {
       "id": "ftEec0Ein6E",
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -208,27 +229,6 @@
       "thumb_verified": true
     },
     {
-      "id": "78uR65ljtUU",
-      "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
-      "channel": "Y Combinator",
-      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
-      "published_at": "2026-12-02T17:45:54Z",
-      "default_audio_language": "en-US",
-      "default_language": "en-US",
-      "duration_seconds": 2917,
-      "view_count": 100502,
-      "like_count": 897,
-      "comment_count": 31,
-      "has_captions": false,
-      "has_chapters": true,
-      "description": "When does it make sense for a startup to train its own AI model? Igor Babuschkin co-founded xAI with Elon Musk and helped build Grok. Now he’s building River AI for founders whose token bills are growing and whose own customer data could help them train a better model. River has raised over $1 billion and recently surpassed $100 million in annual recurring revenue.\n\nIn this episode of Lightcone, Jared puts Igor’s idea to the test. With one prompt and $46 in River AI credits, he has Claude fine-tune an open model to invent YC startups. Then he shows Igor two descriptions and asks which company YC actually funded. In Jared’s test, the fine-tuned model writes slightly more convincing fakes than Claude at about a thousandth of the cost to run. Igor also explains how agents could help a five-person startup compete with a company of thousands, and what it would take for an agent to learn from one teammate’s feedback and put it to work for everyone.\n\nhttps://river.ai\n\n00:00 — Owning AI Instead of Renting It  \n03:52 — A Fine-Tuned Model That’s 1,000x Cheaper to Run  \n08:14 — Why Fine-Tuning Makes Sense Again  \n11:30 — Helping Enterprises Train Their Own Models  \n15:19 — The Race for US Open-Weight Models  \n18:31 — Building a Data Center in 60 Days  \n22:26 — Hiring and Building With Agents  \n26:14 — Coordinating Humans and Agents  \n29:46 — Continual Learning and the Future of Personal AI  \n33:46 — Why AI Ownership Matters  \n37:26 — Lessons From DeepMind and OpenAI  \n41:47 — Choosing the Right Research Bets  \n44:48 — Open Models for Cyber Defense\n\nApply to Y Combinator — https://www.ycombinator.com/apply  \nWork at a startup — https://www.ycombinator.com/jobs",
-      "_metadata_fetched_at": "2026-12-29T23:28:20Z",
-      "why_good": "来自 AI 策展频道「Y Combinator」",
-      "thumb": "https://i.ytimg.com/vi/78uR65ljtUU/maxresdefault.jpg",
-      "thumb_kind": "maxresdefault",
-      "thumb_verified": true
-    },
-    {
       "id": "vlV_19KFp0Y",
       "title": "Edit Videos With Prompts: I Turned My Tutorial Into a Short With CapCut in ChatGPT",
       "channel": "Siraj Raval",
@@ -330,6 +330,27 @@
       "_metadata_fetched_at": "2026-12-20T23:33:58Z",
       "why_good": "来自 AI 策展频道「Grok Build」",
       "thumb": "https://i.ytimg.com/vi/UkbI8NI83zg/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "cg-hhrSNXtg",
+      "title": "How DoorDash Is Building For The Agentic Era",
+      "channel": "Y Combinator",
+      "channel_id": "UCcefcZRL2oaA_uBNeo5UOWg",
+      "published_at": "2026-12-15T15:00:13Z",
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "duration_seconds": 1763,
+      "view_count": 30141,
+      "like_count": 274,
+      "comment_count": 16,
+      "has_captions": false,
+      "has_chapters": true,
+      "description": "DoorDash (S13) started with a website built in 45 minutes and founders making deliveries themselves. Today, individual engineers at the company are using AI to complete migrations in two weeks that would once have taken a team an entire quarter.\n\nIn this conversation from Startup School Taipei, co-founder Andy Fang joins Garry to talk about how DoorDash found an edge against Uber by focusing on suburban customers and restaurant choice, and why he thinks the lean startup playbook needs to change. \n\nhttps://doordash.com\n\nChapters:\n00:00 — The website built in 45 minutes that became DoorDash\n04:27 — Learning from failure, trusting your gut\n08:17 — Betting on the suburbs\n11:38 — Customer obsession vs. copying competitors\n14:48 — Test demand before you scale\n17:55 — How AI is changing engineering at DoorDash\n21:00 — Smaller teams, bigger token budgets\n24:00 — AI ROI and build vs. buy\n27:03 — DoorDash’s approach to AI ordering agents\n\nApply to Y Combinator: https://www.ycombinator.com/apply\nWork at a startup: https://www.ycombinator.com/jobs",
+      "_metadata_fetched_at": "2027-01-01T23:32:59Z",
+      "why_good": "来自 AI 策展频道「Y Combinator」",
+      "thumb": "https://i.ytimg.com/vi/cg-hhrSNXtg/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     },
@@ -502,27 +523,6 @@
       "thumb_verified": true
     },
     {
-      "id": "aQ1PSf3LsXI",
-      "title": "Post-training frontier models at scale with Together AI",
-      "channel": "Together AI",
-      "channel_id": "UCgiSqzt-AFeQFa6-pAxTIvA",
-      "published_at": "2026-12-16T21:56:07Z",
-      "default_audio_language": null,
-      "default_language": "en",
-      "duration_seconds": 3642,
-      "view_count": 442,
-      "like_count": null,
-      "comment_count": 1,
-      "has_captions": false,
-      "has_chapters": false,
-      "description": "Connor Manuel and Denis Mazur from Together AI's model shaping team presented a webinar on their new Post-Training service, explaining how they address challenges in large-scale post-training of language models. They discuss the importance of post-training for customizing open-weight models to specific use cases, highlighting benefits like improved language handling and reduced hallucinations in model behavior.\n\nThe team details their solutions for managing infrastructure stability, particularly addressing the mismatch between training and inference engines through techniques like router replay and precision-aware merging. They demonstrate how their service enables users to run multiple experiments simultaneously on the same hardware deployment, and present their multi-stage quantization pipeline to preserve model quality when deploying to production.\n\nThe presentation includes examples showing improved performance through their approaches, and the team answers questions about handling tasks with limited data, managing task difficulty levels, and comparing different training methods like SFT with LoRA versus full training.\n\nTogether AI is the AI Native Cloud — fast, scalable inference, fine-tuning, and dedicated GPU clusters for building with open-source and custom models. Built by the researchers behind FlashAttention. Subscribe for more on inference, fine-tuning, open models, and AI infrastructure. #TogetherAI #AI #OpenSourceAI\n\nGet started: https://together.ai\nDocs: https://docs.together.ai\nModels & API: https://api.together.ai\nX: https://x.com/togethercompute\nLinkedIn: linkedin.com/company/togethercompute\nCareers: https://together.ai/careers",
-      "_metadata_fetched_at": "2026-12-30T23:35:04Z",
-      "why_good": "来自 AI 策展频道「Together AI」",
-      "thumb": "https://i.ytimg.com/vi/aQ1PSf3LsXI/hqdefault.jpg",
-      "thumb_kind": "hqdefault",
-      "thumb_verified": true
-    },
-    {
       "id": "_akW4N5qt4E",
       "title": "Gurus, Hucksters, Entertainers: How Influencers Reshaped Social Media",
       "channel": "Stanford HAI",
@@ -568,6 +568,5 @@
     }
   ],
   "dropped_missing": 0,
-  "dropped_not_embeddable": 26,
-  "dropped_not_processed": 1
+  "dropped_not_embeddable": 28
 }

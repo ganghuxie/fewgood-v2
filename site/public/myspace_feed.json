@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-31T23:29:16Z",
+  "generated_at": "2027-01-01T23:34:43Z",
   "source": "myspace_curated",
   "mode": "api",
   "channels_configured": 30,
   "channels_ok": 30,
   "channels_failed": [],
-  "dropped_short": 18,
+  "dropped_short": 19,
   "dropped_language": 0,
   "dropped_visible_language": 0,
-  "dropped_content_type": 8,
+  "dropped_content_type": 7,
   "dropped_official_short": 0,
   "quota_units_approx": 4,
   "final_count": 140,
@@ -48,39 +48,39 @@
     "comedy-talk": [
       "BghgOHFHiME",
       "xCRSZk58jZ0",
-      "ZXvLmIzduJ8",
       "sBXgQFL2xbc",
       "SXLIMbVuLaQ",
-      "2G2e6zs6QKs"
+      "2G2e6zs6QKs",
+      "ZXvLmIzduJ8"
     ],
     "how-things-work": [
-      "XhxgnM3QQVk",
       "jiEcp2Ym000",
       "wXCV1rCd6rg",
+      "XhxgnM3QQVk",
       "_wpj-7r_Exs",
       "WH4E2UaiTiQ",
-      "KtQ9nt2ZeGM",
       "smdGqiV2oyk",
       "6Vz6FdzikMQ",
+      "KtQ9nt2ZeGM",
       "A2jVyZbmw7A",
       "-17mPnFxi30",
-      "I1rlK3BKmyA",
       "KGX3NoVxPEM",
       "vDwLVl_A_Sk",
+      "I1rlK3BKmyA",
       "3edb4xqo-k4",
       "3YvwqMDDb3k",
-      "_KWdCqpXB7A",
       "QdPBNbWylK8",
       "4l7gFlo_YNw",
+      "_KWdCqpXB7A",
       "6B96xetwrqI",
       "AbNJtcEoqL8",
-      "KnUFH5GX_fI",
       "0V-4lQYNugA",
       "N_6k_jd5pnA",
+      "KnUFH5GX_fI",
       "xod_mCN-K38",
       "rj-G_gmFWtE",
-      "FcbwVXk83U8",
       "NBXu6Z9Fw_M",
+      "FcbwVXk83U8",
       "y1KipwEoRBA",
       "Ku_ockR2t44"
     ],
@@ -118,22 +118,22 @@
       "95Koh7QO1Cg",
       "Nr6rrbNeDRg",
       "n_JZOO_JaNU",
-      "QRZKSq9j8ys",
+      "MZBRKgoB6Mo",
       "FY332CHVHE4",
       "oIjMLsebpHc",
       "c9XpGXEA-bI",
-      "MZBRKgoB6Mo",
-      "aHuLeiTBR_U",
-      "bObwpL68f-M",
       "Jbdiu4ZPjrE",
       "ro_9CKmnkM8",
+      "bObwpL68f-M",
+      "h1saNYVhVio",
+      "MPqcJIzLN9c",
       "tRkuVSfhvGo",
       "Mb_A7SqUiX8",
-      "MPqcJIzLN9c",
-      "sOC76jIErYc",
-      "m3l3JoTJdik",
       "_X3i1bxm9yU",
-      "NBOJt72M-Gg"
+      "dEO8dJa5Nfo",
+      "CHFkH3g88G0",
+      "wBYW2NRtcX8",
+      "sOC76jIErYc"
     ],
     "wanderlust": [
       "APvpMgnS1go",
@@ -167,56 +167,6 @@
     ]
   },
   "videos": [
-    {
-      "id": "Vd0ZKnoib7A",
-      "title": "I Finally Have My Dream Job",
-      "channel": "Mark Rober",
-      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "published_at": "2026-12-25T14:00:01Z",
-      "default_audio_language": "en-US",
-      "default_language": "en",
-      "duration_seconds": 549,
-      "view_count": 9621198,
-      "like_count": 55070,
-      "comment_count": 950,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-29T23:29:54Z",
-      "description": "Schooled! my new Netflix series premieres January 1 https://Netflix.com/Schooled\n\nWelcome to CrunchLabs Academy where I’m your Principal. 14 students compete to win a half a million dollars for college and an apprenticeship at CrunchLabs.\n\n\nThanks to these folks for providing some of the music in the video:\nPonder-  ‪@Pondermusic \nBlue Wednesday -   @BlueWednesday",
-      "myspace_topics": [
-        "maker"
-      ],
-      "local_thumb": "/media/thumbs/Vd0ZKnoib7A.jpg"
-    },
-    {
-      "id": "XhxgnM3QQVk",
-      "title": "Batteries are really good now",
-      "channel": "Technology Connections",
-      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
-      "published_at": "2026-12-25T15:19:46Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 3144,
-      "view_count": 4126474,
-      "like_count": 71081,
-      "comment_count": 8924,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-29T23:29:54Z",
-      "description": "They're putting chips in the batteries! So... why not make use of 'em?\nPrevious video: https://youtu.be/I1rlK3BKmyA\nlinks 'n stuff:\n\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
-      "myspace_topics": [
-        "how-things-work"
-      ],
-      "quotes": [
-        {
-          "author": "AntiqueFig",
-          "text": "There's a recent Technology Connections video on that subject btw: https://www.youtube.com/watch?v=XhxgnM3QQVk",
-          "url": "https://news.ycombinator.com/item?id=51119046",
-          "source": "hn"
-        }
-      ],
-      "local_thumb": "/media/thumbs/XhxgnM3QQVk.jpg"
-    },
     {
       "id": "jiEcp2Ym000",
       "title": "Aboard the sea forts that once housed radio pirates",
@@ -323,27 +273,6 @@
       "local_thumb": "/media/thumbs/wXCV1rCd6rg.jpg"
     },
     {
-      "id": "QRZKSq9j8ys",
-      "title": "2004 Boxing Day Tsunami Disaster (Minute by Minute) | National Geographic",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-25T14:00:03Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 10591,
-      "view_count": 171474,
-      "like_count": 1105,
-      "comment_count": 70,
-      "has_captions": true,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-29T23:29:54Z",
-      "description": "Tsunami: Race Against Time chronicles the devastating December 26, 2004 Indian Ocean tsunami. Through raw firsthand footage and gripping eyewitness accounts from survivors, tourists, locals, and journalists on the ground, step inside the unfolding catastrophe as it sweeps from Indonesia to Thailand, Sri Lanka, and beyond. From directors Daniel Bogado and James Parris. \n\nWatch the complete, four episode National Geographic documentary series here:\n\nThe Wave - 00:00\nA massive earthquake off the Indonesian coast generates a huge tsunami. It makes landfall within minutes. Caught unaware, people fight to survive.\n\nThailand - 44:04\nThe tsunami reaches Thailand, impacting locals and tourists. Survivors separated by the waves search for their loved ones.\n\nBreaking News - 01:28:16\nThe wave hits Sri Lanka. As tragedy expands across the Indian Ocean, journalists race to understand the scope of what is happening and tell the world.\n\nRescue - 02:12:18\nIn the aftermath of the tsunami, tourists and locals band together to survive. With hundreds of casualties, they do all they can to save lives.\n\nTsunami: Race Against Time | S1\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #2004tsunami #tsunami #naturaldisaster #weather #disaster \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nTsunami: Race Against Time FULL SERIES | MEGA Episode | National Geographic\nhttps://youtu.be/QRZKSq9j8ys\n\nChapters:",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/QRZKSq9j8ys.jpg"
-    },
-    {
       "id": "-QIiwjhgopk",
       "title": "The Japanese Town Tearing Down Its Own Buildings",
       "channel": "Life Where I'm From",
@@ -423,7 +352,8 @@
       "description": "Venturing into vast underwater graveyards of Mayan human sacrifices in Mexico, journalist Diego Buñuel searches for new revelations about the infamous upcoming doomsday.\n\nMaya Underworld: The Real Doomsday | SPECIAL\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #maya #mayancalendar #mayanculture #doomsday #prophecy #history #chichenitza \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nMaya Underworld: The Real Doomsday (Full Episode) | SPECIAL | National Geographic\nhttps://youtu.be/MZBRKgoB6Mo",
       "myspace_topics": [
         "nature-wild"
-      ]
+      ],
+      "local_thumb": "/media/thumbs/MZBRKgoB6Mo.jpg"
     },
     {
       "id": "Jbdiu4ZPjrE",
@@ -467,25 +397,24 @@
       "local_thumb": "/media/thumbs/BghgOHFHiME.jpg"
     },
     {
-      "id": "ZXvLmIzduJ8",
-      "title": "The Best of 2026 | Bley's Arcade",
-      "channel": "Team Coco",
-      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
-      "published_at": "2026-12-25T15:00:02Z",
-      "default_audio_language": "en-US",
+      "id": "h1saNYVhVio",
+      "title": "We Found a 2,000-Year-Old Roman Ship Buried in the Ocean | National Geographic",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2027-01-01T14:00:36Z",
+      "default_audio_language": "en",
       "default_language": "en",
-      "duration_seconds": 3741,
-      "view_count": 46152,
-      "like_count": 283,
-      "comment_count": 104,
-      "has_captions": false,
+      "duration_seconds": 7945,
+      "view_count": 70654,
+      "like_count": 526,
+      "comment_count": 32,
+      "has_captions": true,
       "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-29T23:29:54Z",
-      "description": "As the year winds to a close Aaron Bleyaert and Andrew Gruss (with a prank appearance by Eduardo Perez) count down their favorite movies and show of 2026, plus the best thing they saw, played or read! From Nirvanna The Band The Show The Movie to Project Hail Mary; from Industry to Widow's Bay and more - it was a great year for entertainment. Leave your 2026 favorites below - and extra points for any books (and if you want a book rec from Bley, drop the kind of book you're looking for and he'll recommend you a banger).\n\nListen to Bley's Arcade LIVE every Thursday at 10am PT / 1pm ET on Sirius XM Channel 104 \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast  https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT BLEY'S ARCADE\n\"Bley's Arcade\" is the live call-in show where Aaron Bleyaert from Conan O’Brien's \"Clueless Gamer\" series leads deep dives into the TV and movie moments we obsess over, argue about, and endlessly rewatch.  \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley.\n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco\n\nCHAPTERS:\n0:00 - Intro: TV Peaked at Cagney & Lacy\n1:05 - Avengers: Doomsday chat\n3:08 - Arcade Rules: Best of 2026\n13:26 - TV Honorable Mentions: Furious, Knight of the Seven Kingdoms, House of the Dragon\n25:11 - Best TV: Industry, The Bear, Widow's Bay, Lioness\n35:05 - Eduardo's TV picks: Wonder Man, VisionQuest, The Rooster\n39:39 - Eduardo's #1: Project Hail Mary\n46:00 - Movie Honorable mentions: The Rip, Animals\n48:25 - Bley's Ben Affleck story\n50:53 - Honorable movie mentions: Primetime, The Drama, Paper Tiger, The Odyssey, Obsession\n53:50 - #1s: Toy Story 5, Nirvanna The Band The Show The Movie\n56:00 - Best things Gruss and Bley saw: Gracie Abrams concert, GTA VI\n1:02:14 - [Easter Egg]",
+      "_metadata_fetched_at": "2027-01-01T23:34:37Z",
+      "description": "Dive beneath the Mediterranean, dig beside Vatican City, and step inside buried Roman arenas in this Lost Treasures of Rome mega episode. Across three investigations, archaeologists excavate a 2,000-year-old Roman shipwreck and ancient grain port, unearth Emperor Nero’s long-lost private theater, and uncover the hidden chambers, graves, and fan culture behind Rome’s gladiators.\n\nLost Ships of Rome\nArchaeologists excavate a buried shipwreck, dive ancient ports and reconstruct Roman boats to uncover how Rome ruled the seas for four centuries.\n\nNero's Lost Megastructures\nArchaeologists reveal the stunning new discovery of a Nero megastructure once thought to only exist in ancient texts and legend. \n\nGladiators of the Lost Colosseum\nArchaeologists discover evidence that sheds fresh light on the enduring appeal of Roman gladiator games, and the stars who fought in the arena.\n\nLost Treasures of Rome | MEGA EPISODE | National Geographic\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #romanhistory #rome #losttreasure #ancienthistory \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nChapters:\n00:00 - Discovering a sunken Roman ship\n07:20 - Recreating a Roman ship\n10:21 - Hidden treasures underwater\n17:28 - Rome’s naval dominance\n34:30 - What we discovered\n44:03 - Unearthing Nero’s megastructure\n52:06 - Who was Nero?\n57:00 - Discovering a Roman Theater\n1:05:58 - Nero’s crimes\n1:11:14 - The Great Fire of Rome\n1:16:25 - Nero’s downfall\n1:28:06 - The Gladiators of the Colosseum \n1:33:17 - Roman amphitheater in Turkey\n1:41:15 - A Gladiator cemetery?\n1:51:00 - Gladiator Fan Club?\n1:59:32 - Gladiator games in Pompeii\n\nLost Treasures of Rome | MEGA EPISODE | National Geographic\nhttps://youtu.be/h1saNYVhVio",
       "myspace_topics": [
-        "comedy-talk"
-      ],
-      "local_thumb": "/media/thumbs/ZXvLmIzduJ8.jpg"
+        "nature-wild"
+      ]
     },
     {
       "id": "Mb_A7SqUiX8",
@@ -640,6 +569,56 @@
         "nature-wild"
       ],
       "local_thumb": "/media/thumbs/FY332CHVHE4.jpg"
+    },
+    {
+      "id": "Vd0ZKnoib7A",
+      "title": "I Finally Have My Dream Job",
+      "channel": "Mark Rober",
+      "channel_id": "UCY1kMZp36IQSyNx_9h4mpCg",
+      "published_at": "2026-12-25T14:00:01Z",
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "duration_seconds": 549,
+      "view_count": 9621198,
+      "like_count": 55070,
+      "comment_count": 950,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-29T23:29:54Z",
+      "description": "Schooled! my new Netflix series premieres January 1 https://Netflix.com/Schooled\n\nWelcome to CrunchLabs Academy where I’m your Principal. 14 students compete to win a half a million dollars for college and an apprenticeship at CrunchLabs.\n\n\nThanks to these folks for providing some of the music in the video:\nPonder-  ‪@Pondermusic \nBlue Wednesday -   @BlueWednesday",
+      "myspace_topics": [
+        "maker"
+      ],
+      "local_thumb": "/media/thumbs/Vd0ZKnoib7A.jpg"
+    },
+    {
+      "id": "XhxgnM3QQVk",
+      "title": "Batteries are really good now",
+      "channel": "Technology Connections",
+      "channel_id": "UCy0tKL1T7wFoYcxCe0xjN6Q",
+      "published_at": "2026-12-25T15:19:46Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 3144,
+      "view_count": 4126474,
+      "like_count": 71081,
+      "comment_count": 8924,
+      "has_captions": true,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2026-12-29T23:29:54Z",
+      "description": "They're putting chips in the batteries! So... why not make use of 'em?\nPrevious video: https://youtu.be/I1rlK3BKmyA\nlinks 'n stuff:\n\nTechnology Connections on Bluesky:\nhttps://bsky.app/profile/techconnectify.bsky.social\n\nTechnology Connections on Mastodon:\nhttps://mas.to/@TechConnectify\n\nHave you ever noticed that I've never done that whole influencer thing? That's all thanks to people like you! Viewer support through Patreon keeps this channel independent and possible. If you'd like to join the amazing folks who fund my work, as well as folks in need in Chicagoland and beyond, check out the link below. Thank you!\nhttps://www.patreon.com/technologyconnections",
+      "myspace_topics": [
+        "how-things-work"
+      ],
+      "quotes": [
+        {
+          "author": "AntiqueFig",
+          "text": "There's a recent Technology Connections video on that subject btw: https://www.youtube.com/watch?v=XhxgnM3QQVk",
+          "url": "https://news.ycombinator.com/item?id=51119046",
+          "source": "hn"
+        }
+      ],
+      "local_thumb": "/media/thumbs/XhxgnM3QQVk.jpg"
     },
     {
       "id": "Om5BiG1LgKI",
@@ -850,27 +829,6 @@
         "maker"
       ],
       "local_thumb": "/media/thumbs/W0xK2jxiIx4.jpg"
-    },
-    {
-      "id": "m3l3JoTJdik",
-      "title": "The Forgotten WWII Wreck That May Hold the Amber Room | Full Documentary",
-      "channel": "National Geographic",
-      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
-      "published_at": "2026-12-20T14:00:33Z",
-      "default_audio_language": "en",
-      "default_language": "en",
-      "duration_seconds": 2658,
-      "view_count": 630532,
-      "like_count": 3110,
-      "comment_count": 234,
-      "has_captions": true,
-      "has_chapters": true,
-      "_metadata_fetched_at": "2026-12-31T23:29:09Z",
-      "description": "In this episode of Drain the Oceans from National Geographic, the team travels to the Baltic Sea to investigate a 2020 shipwreck discovery by Polish divers that has clues to the missing 18th-century Amber Room, stolen by Nazi forces during World War II. The discovery uncovers secret cargo and highlights the 1945 tragedy, Germany's 'Dunkirk,' which claimed the lives of over 1,000 women and children. \n\nDrain The Oceans | S5, E3 | \"The Amber Room\"\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #wwii #sunkenships #shipwreck #amberroom #treasure #losttreasure \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nThe Secret Cargo Hidden Inside a Sunken WWII Ship (Full Episode) | Drain the Oceans | Nat Geo\nhttps://youtu.be/m3l3JoTJdik\n\nChapters:\n0:00 The mystery begins\n3:08 Tracking the Karlsruhe\n6:02 Locating the wreck\n10:19 The dive expedition\n14:44 Operation Hannibal\n19:19 Searching for the treasure\n24:49 Historical context of ships\n31:29 Exploring the cargo holds\n35:13 Recovery and disappointment\n38:39 Human stories of survival",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/m3l3JoTJdik.jpg"
     },
     {
       "id": "Y75duRIVflM",
@@ -1183,6 +1141,27 @@
       "local_thumb": "/media/thumbs/IFJK6zQ_ouc.jpg"
     },
     {
+      "id": "CHFkH3g88G0",
+      "title": "Can You Outrun a Volcanic Eruption? | Pompeii: Out of Time with Tom Hiddleston | Nat Geo",
+      "channel": "National Geographic",
+      "channel_id": "UCpVm7bg6pXKo1Pr6k5kxG9A",
+      "published_at": "2026-12-24T14:00:11Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 2685,
+      "view_count": 206422,
+      "like_count": 1788,
+      "comment_count": 121,
+      "has_captions": true,
+      "has_chapters": true,
+      "_metadata_fetched_at": "2027-01-01T23:34:37Z",
+      "description": "In the second episode of Pompeii: Out of Time from National Geographic, Tom Hiddleston asks: In the face of chaos, who escapes, and who takes control? Following two possible survivors after Vesuvius erupts, he also uncovers a mysterious Praetorian Guard in Herculaneum. Is he a bystander or a leader? As darkness falls and the first deadly phase hits, Tom investigates whether anyone can still get out alive.\n\nPompeii: Out of Time with Tom Hiddleston | S1 E2 \"Eruption\"\n\nCatch episode 1 here: https://youtu.be/G_jL4H4m1oM\n\nSubscribe: https://www.youtube.com/natgeo?sub_confirmation=1\n\nStream more on Disney+\n➡ Disney Plus: https://www.disneyplus.com/browse/national-geographic\n\nGet unlimited access to National Geographic stories, photography, and more by subscribing today:\n➡ National Geographic Magazines: https://natgeo.com/ytngmagazine\n\n#NationalGeographic #pompeii #tomhiddleston #vesuvius #italy #history #worldhistory \n\nAbout National Geographic: National Geographic is the world's premium destination for critically acclaimed storytelling around science and exploration. Discover amazing wildlife, ancient civilizations, hidden worlds, and the incredible wonders of our Earth. Through world-class scientists, photographers, journalists, and filmmakers, Nat Geo inspires fans of all ages to connect with, explore, and care about the world.\n\nWho Survived Pompeii? (Full Episode) | Pompeii: Out of Time with Tom Hiddleston | Nat Geo\nhttps://youtu.be/CHFkH3g88G0\n\nChapters:\n00:00 - Tom traces the survivors after Vesuvius\n03:35 - Discovery of a rescue mission\n07:44 - Tom revisits Herculaneum\n10:17 - A Roman solider enters the story\n17:42 - A classic redemption story?\n20:25 - Phase 3 of the Eruption\n29:20 - A story of death?\n37:52 - How can anyone survive?",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/CHFkH3g88G0.jpg"
+    },
+    {
       "id": "82bDdAJ_UnI",
       "title": "The Soviet UNIX Connected a Dying Country",
       "channel": "Asianometry",
@@ -1372,6 +1351,27 @@
       "local_thumb": "/media/thumbs/3m4YYczUUQ0.jpg"
     },
     {
+      "id": "dEO8dJa5Nfo",
+      "title": "The Wildest Underwater Encounters Caught on Camera | 4K UHD | BBC Earth",
+      "channel": "BBC Earth",
+      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
+      "published_at": "2026-12-15T17:51:02Z",
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "duration_seconds": 2764,
+      "view_count": 92257,
+      "like_count": 663,
+      "comment_count": 77,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2027-01-01T23:34:37Z",
+      "description": "Discover the extraordinary beauty of our oceans, where remarkable marine creatures thrive beneath the waves.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/dEO8dJa5Nfo.jpg"
+    },
+    {
       "id": "sOC76jIErYc",
       "title": "The Remarkable Secrets Of How Animals Survive The Winter | BBC Earth",
       "channel": "BBC Earth",
@@ -1456,24 +1456,25 @@
       "local_thumb": "/media/thumbs/fwCeap_T92Q.jpg"
     },
     {
-      "id": "aHuLeiTBR_U",
-      "title": "The Banda Sea: The Deepest Sea on Earth | Free Documentary Nature",
-      "channel": "Free Documentary - Nature",
-      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
-      "published_at": "2026-12-02T12:59:48Z",
-      "default_audio_language": "en",
+      "id": "ZXvLmIzduJ8",
+      "title": "The Best of 2026 | Bley's Arcade",
+      "channel": "Team Coco",
+      "channel_id": "UCi7GJNg51C3jgmYTUwqoUXA",
+      "published_at": "2026-12-25T15:00:02Z",
+      "default_audio_language": "en-US",
       "default_language": "en",
-      "duration_seconds": 3021,
-      "view_count": 45667,
-      "like_count": 392,
-      "comment_count": 33,
+      "duration_seconds": 3741,
+      "view_count": 46152,
+      "like_count": 283,
+      "comment_count": 104,
       "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-14T23:34:19Z",
-      "description": "Flores: The Wild Waters of the Banda Sea | Free Documentary Nature\nThe Banda Sea: Life Beneath the Volcanoes | Free Documentary Nature\nThe Banda Sea: Life in the Deepest Sea on Earth | Free Documentary Nature\nThe Banda Sea: The Deepest Sea on Earth | Free Documentary Nature\n\nWe travel to Flores, Indonesia, where towering volcanoes and the deep waters of the Banda Sea have created an extraordinary home for marine life. Encounter schools of hammerhead sharks, discover strange creatures hidden on the seabed and witness spectacular spawning rituals in reefs shaped by the forces of fire and water.\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife #asia #indonesia \r\n▬▬▬▬▬▬▬▬▬\r\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories - about this place we call Mother Earth.",
+      "has_chapters": true,
+      "_metadata_fetched_at": "2026-12-29T23:29:54Z",
+      "description": "As the year winds to a close Aaron Bleyaert and Andrew Gruss (with a prank appearance by Eduardo Perez) count down their favorite movies and show of 2026, plus the best thing they saw, played or read! From Nirvanna The Band The Show The Movie to Project Hail Mary; from Industry to Widow's Bay and more - it was a great year for entertainment. Leave your 2026 favorites below - and extra points for any books (and if you want a book rec from Bley, drop the kind of book you're looking for and he'll recommend you a banger).\n\nListen to Bley's Arcade LIVE every Thursday at 10am PT / 1pm ET on Sirius XM Channel 104 \n\nSubscribe to watch more Team Coco videos https://www.youtube.com/channel/UCi7GJNg51C3jgmYTUwqoUXA?sub_confirmation=1 \nListen to the Full Podcast  https://teamcoco.com/podcasts/conan-obrien-needs-a-friend \n \nFOLLOW TEAM COCO PODCASTS ON SOCIAL\nConan O’Brien on X https://twitter.com/conanobrien/ \nTeam Coco Podcasts on Instagram  https://www.instagram.com/teamcocopodcasts/ \n \nFOLLOW TEAM COCO ON SOCIAL\nTeam Coco on Facebook https://www.facebook.com/teamcoco \nTeam Coco on X https://twitter.com/teamcoco \nTeam Coco on Instagram  https://www.instagram.com/teamcoco/\nTeam Coco on TikTok https://www.tiktok.com/@teamcoco \n \nABOUT BLEY'S ARCADE\n\"Bley's Arcade\" is the live call-in show where Aaron Bleyaert from Conan O’Brien's \"Clueless Gamer\" series leads deep dives into the TV and movie moments we obsess over, argue about, and endlessly rewatch.  \n \nABOUT TEAM COCO\nTeam Coco features over a decade of comedy sketches, celebrity interviews and stand-up comedy sets from CONAN on TBS, as well as exclusive videos from Team Coco podcasts like Conan O’Brien Needs A Friend, Why Won’t You Date Me? with Nicole Byer, The Three Questions with Andy Richter, Literally! With Rob Lowe, Where Everybody Knows Your Name with Ted Danson and Woody Harrelson (sometimes), and Scam Goddess with Laci Mosley.\n\nTeam Coco\nhttps://www.youtube.com/c/TeamCoco\n\nCHAPTERS:\n0:00 - Intro: TV Peaked at Cagney & Lacy\n1:05 - Avengers: Doomsday chat\n3:08 - Arcade Rules: Best of 2026\n13:26 - TV Honorable Mentions: Furious, Knight of the Seven Kingdoms, House of the Dragon\n25:11 - Best TV: Industry, The Bear, Widow's Bay, Lioness\n35:05 - Eduardo's TV picks: Wonder Man, VisionQuest, The Rooster\n39:39 - Eduardo's #1: Project Hail Mary\n46:00 - Movie Honorable mentions: The Rip, Animals\n48:25 - Bley's Ben Affleck story\n50:53 - Honorable movie mentions: Primetime, The Drama, Paper Tiger, The Odyssey, Obsession\n53:50 - #1s: Toy Story 5, Nirvanna The Band The Show The Movie\n56:00 - Best things Gruss and Bley saw: Gracie Abrams concert, GTA VI\n1:02:14 - [Easter Egg]",
       "myspace_topics": [
-        "nature-wild"
-      ]
+        "comedy-talk"
+      ],
+      "local_thumb": "/media/thumbs/ZXvLmIzduJ8.jpg"
     },
     {
       "id": "ro_9CKmnkM8",
@@ -1539,6 +1540,27 @@
       "local_thumb": "/media/thumbs/_X3i1bxm9yU.jpg"
     },
     {
+      "id": "wBYW2NRtcX8",
+      "title": "Indonesia’s Spice Islands: A Dangerous Paradise | Free Documentary Nature",
+      "channel": "Free Documentary - Nature",
+      "channel_id": "UCQtW2oz8ec8pHjjxawujNjg",
+      "published_at": "2026-12-23T12:59:57Z",
+      "default_audio_language": "en",
+      "default_language": "en",
+      "duration_seconds": 3007,
+      "view_count": 25191,
+      "like_count": 261,
+      "comment_count": 31,
+      "has_captions": false,
+      "has_chapters": false,
+      "_metadata_fetched_at": "2027-01-01T23:34:37Z",
+      "description": "Indonesia’s Spice Islands: A Dangerous Paradise | Free Documentary Nature\nSpice Islands: A Dangerous Paradise | Free Documentary Nature\nSpice Islands: Deadly Waters | Free Documentary Nature\n\nExplore the legendary Spice Islands, where beautiful reefs hide some of the ocean’s most dangerous inhabitants. Follow venomous sea snakes through the coral, meet the deadly blue-ringed octopus and the ingenious coconut octopus, and witness a mother sperm whale traveling through these remarkable waters with her young.\n\nAll episodes of this series - Into The Blue - can be found here: https://youtube.com/playlist?list=PLQr-wmD4sQE4&si=3vz8JmoiUzJC8wfR\n▬▬▬▬▬▬▬▬▬\r\n\r\nSubscribe to Free Documentary - Nature Channel for free: http://bit.ly/2mFDC3Q\r\nFacebook: https://bit.ly/2QfRxbG\r\nTwitter: https://bit.ly/2QlwRiI\r\n\r\n▬▬▬▬▬▬▬▬▬\r\n#FreeDocumentaryNature #Documentary #ocean #wildlife \r\n▬▬▬▬▬▬▬▬▬\nFree Documentary Nature aims to provide high-quality documentaries on YouTube for free, utilizing the best practices in nature documentary filmmaking and collaborating with renowned filmmakers and production studios. You will see amazing footage; you will hear amazing stories—about this place we call Mother Earth.",
+      "myspace_topics": [
+        "nature-wild"
+      ],
+      "local_thumb": "/media/thumbs/wBYW2NRtcX8.jpg"
+    },
+    {
       "id": "4l7gFlo_YNw",
       "title": "How does HBM [High Bandwidth Memory] Work and How is it Made?",
       "channel": "Branch Education",
@@ -1558,27 +1580,6 @@
         "how-things-work"
       ],
       "local_thumb": "/media/thumbs/4l7gFlo_YNw.jpg"
-    },
-    {
-      "id": "NBOJt72M-Gg",
-      "title": "Breathtaking 4K Nature Scenes | BBC Earth",
-      "channel": "BBC Earth",
-      "channel_id": "UCwmZiChSryoWQCZMIQezgTg",
-      "published_at": "2026-12-20T15:00:01Z",
-      "default_audio_language": "en-GB",
-      "default_language": "en-GB",
-      "duration_seconds": 7228,
-      "view_count": 18483,
-      "like_count": 248,
-      "comment_count": 18,
-      "has_captions": false,
-      "has_chapters": false,
-      "_metadata_fetched_at": "2026-12-20T23:35:42Z",
-      "description": "From family bonds to cooperation and survival, explore how animals interact, communicate and thrive in the natural world.\n\n#BBCEarth #Animals #Nature #Wildlife\n\nSubscribe: http://bit.ly/BBCEarthSub \nSign up to our newsletter for the latest news, updates and exclusives from BBC Earth https://www.bbcearth.com/newsletter\n\nWatch more: \nBest of BBC Earth 🌍 https://bit.ly/BestOfBBCEarth\nBest Animal Fights 🥊 https://bit.ly/BestAnimalFights\nVideos over 10 minutes ⏰ https://bit.ly/3SHJCEJ\nPlanet Earth III 🌍 https://bit.ly/PlanetEarthIIIPlaylist\nFrozen Planet II ❄️ https:/bit.ly/FrozenPlanetIIPlaylist\nBlue Planet II in 4K 🌊 https://bit.ly/BluePlanetII4kPlaylist\n\nWelcome to BBC EARTH! The world is an amazing place full of stories, beauty and natural wonder. Here you'll find 50 years worth of entertaining and thought-provoking natural history content. Dramatic, rare, and exclusive, nature doesn't get more exciting than this.\n\nThis is a commercial page from BBC Studios. Service information and feedback: http://bbcworldwide.com/vod-feedback--contact-details.aspx",
-      "myspace_topics": [
-        "nature-wild"
-      ],
-      "local_thumb": "/media/thumbs/NBOJt72M-Gg.jpg"
     },
     {
       "id": "zI9VYkPvXQc",

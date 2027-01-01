@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T23:29:45Z",
+  "generated_at": "2027-01-01T23:35:15Z",
   "kind": "hn_pool",
   "limit": 1000,
-  "count": 974,
+  "count": 994,
   "videos": [
     {
       "id": "d-7o9xYp7eE",
@@ -32947,7 +32947,8 @@
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/l86856vWoec/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
-      "thumb_verified": true
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/l86856vWoec.jpg"
     },
     {
       "id": "6cjiLXZ9vE0",
@@ -34219,6 +34220,572 @@
       ],
       "classic_speech": false,
       "thumb": "https://i.ytimg.com/vi/hIXhnWUmMvw/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "u4XSH6x8Kd8",
+      "title": "When the system makes things worse for everyone",
+      "channel": "2veritasium",
+      "channel_id": "UC2LZO6swZ9SLUEOks3WnsfA",
+      "published_at": "2026-12-29T19:55:36Z",
+      "duration_seconds": 1235,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 8388917,
+      "like_count": 99882,
+      "recommenders": 2,
+      "months": 2,
+      "span_days": 2.4716435185185186,
+      "first": 1798605219,
+      "last": 1798818769,
+      "quotes": [
+        {
+          "author": "xmprt",
+          "text": "When the system makes things worse for everyone [video]",
+          "url": "https://news.ycombinator.com/item?id=51114410"
+        },
+        {
+          "author": "dataflow",
+          "text": "When the system makes things worse for everyone [video]",
+          "url": "https://news.ycombinator.com/item?id=51148026"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/u4XSH6x8Kd8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "NQSg9779JRs",
+      "title": "The changing American PSTN core",
+      "channel": "Southern California Linux Expo",
+      "channel_id": "UCN2nbMPLJWv3Y__4JuF_hMQ",
+      "published_at": "2026-04-01T00:08:40Z",
+      "duration_seconds": 2642,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 275,
+      "like_count": 7,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798261378,
+      "last": 1798261378,
+      "quotes": [
+        {
+          "author": "abalashov",
+          "text": "Those of us who dwell in the SIP and VoIP world, of course, have an extra appreciation for this history. At the risk of tooting own horn, I gave a talk last year at the Southern California Linux Expo where I laid out some of the most recent, post-1980s history--more from a business and regulatory perspective than a technological one, but all the same: https:",
+          "url": "https://news.ycombinator.com/item?id=51057608"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/NQSg9779JRs/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "EkQbzZgwfl0",
+      "title": "Gerald Finzi - Eclogue for Piano and Strings Op. 10",
+      "channel": "AntPDC",
+      "channel_id": "UCxf-AbCh1l6RZjMdV-iEp-g",
+      "published_at": "2010-11-26T06:21:57Z",
+      "duration_seconds": 662,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 626013,
+      "like_count": 4795,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798560301,
+      "last": 1798560301,
+      "quotes": [
+        {
+          "author": "tgv",
+          "text": "And Finzi and Gliere! If you don't know Finzi, he's the master of melancholy. I find so much of what he's written moving, apart from it being really well written, often also in the livelier works. You could do worse than listen to e.g. Introit[1] or Eclogue[2], both of which are reflective, fitting for the time of year. [1] https://www.youtube.com/watch?v=IS",
+          "url": "https://news.ycombinator.com/item?id=51105644"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/EkQbzZgwfl0/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Py1wm4mjdkM",
+      "title": "The Economy Is Breaking Where Nobody Is Looking",
+      "channel": "Casual Finance",
+      "channel_id": "UCrNfRFWnLC3tCy1TnyhVQ7g",
+      "published_at": "2026-12-28T16:00:09Z",
+      "duration_seconds": 736,
+      "default_audio_language": "en",
+      "default_language": "en-US",
+      "view_count": 549049,
+      "like_count": 6794,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798579850,
+      "last": 1798579850,
+      "quotes": [
+        {
+          "author": "toomuchtodo",
+          "text": "https://youtube.com/watch?v=Py1wm4mjdkM",
+          "url": "https://news.ycombinator.com/item?id=51110374"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Py1wm4mjdkM/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "6D0yT1bgH0s",
+      "title": "Porting Elite to the Commodore PET the very very long way",
+      "channel": "Poking Technology",
+      "channel_id": "UCd4JHuCOTQn1CV6q9EGEwkA",
+      "published_at": "2026-11-13T09:10:48Z",
+      "duration_seconds": 41994,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 10093,
+      "like_count": 188,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798605832,
+      "last": 1798605832,
+      "quotes": [
+        {
+          "author": "PortableCode",
+          "text": "Porting Elite to the Commodore PET the long way (12h video)",
+          "url": "https://news.ycombinator.com/item?id=51114481"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/6D0yT1bgH0s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ZYGrm-M2hWU",
+      "title": "What is swarm engineering? | Brendan Hopper, Commonwealth Bank of Australia",
+      "channel": "Platform Engineering",
+      "channel_id": "UCKjVI0LawDxHaXSBMBOK1tA",
+      "published_at": "2026-12-07T14:57:27Z",
+      "duration_seconds": 1597,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 2109,
+      "like_count": 44,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798614451,
+      "last": 1798614451,
+      "quotes": [
+        {
+          "author": "ur-whale",
+          "text": "What is swarm engineering [video]",
+          "url": "https://news.ycombinator.com/item?id=51115477"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ZYGrm-M2hWU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "1MGjFKs9bnU",
+      "title": "FarewellEtaoinShrdlu",
+      "channel": "Drinks and Dice",
+      "channel_id": "UC46QfcVd5VwvNJZu-8KNImg",
+      "published_at": "2016-07-14T02:35:14Z",
+      "duration_seconds": 1726,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 270763,
+      "like_count": 5088,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798670532,
+      "last": 1798670532,
+      "quotes": [
+        {
+          "author": "amiga386",
+          "text": "Compare the New York Times typesetting room, pre- and post-1978 in FAREWELL ETAOIN SHRDLU, when they switched from Linotype hot metal typesetting to digital editing and photolithography. Pre-1978: https://www.youtube.com/watch?v=1MGjFKs9bnU Post-1978: https://www.youtube.com/watch?v=1MGjFKs9bnU&t=1333",
+          "url": "https://news.ycombinator.com/item?id=51125674"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/1MGjFKs9bnU/hqdefault.jpg",
+      "thumb_kind": "hqdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "gYKlACNs2Ns",
+      "title": "New ISS Experiments Reveal A Big Problem For Mars Missions",
+      "channel": "Scott Manley",
+      "channel_id": "UCxzC4EngIsMrPmbm6Nxvb-A",
+      "published_at": "2026-11-30T17:53:49Z",
+      "duration_seconds": 1119,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 812392,
+      "like_count": 15274,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798686842,
+      "last": 1798686842,
+      "quotes": [
+        {
+          "author": "shagie",
+          "text": "Scot Manly did a video on this paper (along with some of the history of microgravity experiments) - https://youtu.be/gYKlACNs2Ns ?",
+          "url": "https://news.ycombinator.com/item?id=51128123"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/gYKlACNs2Ns/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "oWxUCkXSXIY",
+      "title": "1,200 Miles Against the Wind. The Dreaded Tasman Sea from New Zealand to Australia",
+      "channel": "SailingAlone",
+      "channel_id": "UCnO-iKkEZwKfc2HUQJ7Hf-A",
+      "published_at": "2026-05-02T06:00:00Z",
+      "duration_seconds": 628,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 31159,
+      "like_count": 455,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798698941,
+      "last": 1798698941,
+      "quotes": [
+        {
+          "author": "defrost",
+          "text": "> Regardless, ... There's a tangent of zero consequence, there's no barrier to NZ entry into Australia and the conditions aren't remotely comparable in any case. That aside, yes, New Zealanders and Australians frequently boat the waters between back and forth, people in both countries love the ocean and love a challenge. FWiW, the people considered native to",
+          "url": "https://news.ycombinator.com/item?id=51129377"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/oWxUCkXSXIY/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "T1_OVfmfNDo",
+      "title": "The story of stereoscopy and the Victorian fascination with 3D photographs",
+      "channel": "Westminster City Council",
+      "channel_id": "UCiBJoktetqLcI_pL8u-Q0oA",
+      "published_at": "2021-04-07T08:00:14Z",
+      "duration_seconds": 832,
+      "default_audio_language": "en-GB",
+      "default_language": "en",
+      "view_count": 12649,
+      "like_count": 351,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798709834,
+      "last": 1798709834,
+      "quotes": [
+        {
+          "author": "zeristor",
+          "text": "Stereoscopy and the Victorian fascination with 3D photographs (2021) [video]",
+          "url": "https://news.ycombinator.com/item?id=51130504"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/T1_OVfmfNDo/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "jenXIqUE4vA",
+      "title": "\"Neurobots: Living Cellular Robots with a Nervous System\" by Haleh Fotowat",
+      "channel": "Michael Levin's Academic Content",
+      "channel_id": "UC3pVafx6EZqXVI2V_Efu2uw",
+      "published_at": "2026-12-05T12:09:59Z",
+      "duration_seconds": 1718,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 3891,
+      "like_count": 84,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798720809,
+      "last": 1798720809,
+      "quotes": [
+        {
+          "author": "surprisetalk",
+          "text": "Neurobots: Living Cellular Robots with a Nervous System [video]",
+          "url": "https://news.ycombinator.com/item?id=51131992"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/jenXIqUE4vA/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "7KaDrGmG-5k",
+      "title": "Credit cards explained in 9 minutes",
+      "channel": "Emerald Press",
+      "channel_id": "UCHhhfnB7lMzhPs0lQiFXYgA",
+      "published_at": "2026-12-31T13:25:28Z",
+      "duration_seconds": 554,
+      "default_audio_language": "en-US",
+      "default_language": "en-US",
+      "view_count": 18,
+      "like_count": 0,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798733774,
+      "last": 1798733774,
+      "quotes": [
+        {
+          "author": "darioshi888",
+          "text": "Show HN: Hand-drawn anatomy of a 300ms card tap (ISO 8583 to Fedwire) [video]",
+          "url": "https://news.ycombinator.com/item?id=51134780"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/7KaDrGmG-5k/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "JNGDfewL4-k",
+      "title": "What’s at the End of Zzyzx Road?",
+      "channel": "Sidetrack Adventures",
+      "channel_id": "UCdueDRFYPVgzPAAOM_bxVWA",
+      "published_at": "2026-04-01T16:00:00Z",
+      "duration_seconds": 1099,
+      "default_audio_language": "en-US",
+      "default_language": "en",
+      "view_count": 2871171,
+      "like_count": 65245,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798733921,
+      "last": 1798733921,
+      "quotes": [
+        {
+          "author": "bombcar",
+          "text": "https://www.youtube.com/watch?v=JNGDfewL4-k - there is something and it's still somewhat active (now owned by a university).",
+          "url": "https://news.ycombinator.com/item?id=51134826"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/JNGDfewL4-k/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ThNfkjukMvU",
+      "title": "I Made a Really Fast Multicolor Drawing Machine",
+      "channel": "Alex Yu",
+      "channel_id": "UCui8tTdhiFAbNl0eBrk-FmA",
+      "published_at": "2026-12-31T13:30:08Z",
+      "duration_seconds": 926,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 143546,
+      "like_count": 2472,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798743539,
+      "last": 1798743539,
+      "quotes": [
+        {
+          "author": "alexanderlin2",
+          "text": "Fast Multicolor Drawing Machine [video]",
+          "url": "https://news.ycombinator.com/item?id=51137198"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ThNfkjukMvU/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "izqHdwMnU7g",
+      "title": "DIY Mainframe computer with eight Z80 / Z180 CPUs. Retro / Vintage Computing project.",
+      "channel": "smbakeryt",
+      "channel_id": "UC447n3ekXiEXOYTgOcENiEw",
+      "published_at": "2026-12-31T15:00:06Z",
+      "duration_seconds": 1572,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 22064,
+      "like_count": 710,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798763799,
+      "last": 1798763799,
+      "quotes": [
+        {
+          "author": "fortran77",
+          "text": "DIY \"Mainframe\" computer with eight Z80 / Z180 CPUs [video]",
+          "url": "https://news.ycombinator.com/item?id=51140858"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/izqHdwMnU7g/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "Fjc6wQ-ih7s",
+      "title": "I Made a Traditional Kintsugi Repair (with no experience)",
+      "channel": "Dave Fogler at the Cinodrome",
+      "channel_id": "UCydaUi9uY9LuCZ97qHfpzhQ",
+      "published_at": "2026-01-16T20:00:13Z",
+      "duration_seconds": 957,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 89052,
+      "like_count": 3375,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798792454,
+      "last": 1798792454,
+      "quotes": [
+        {
+          "author": "pkamb",
+          "text": "The kintsugi episode by 'Dave Fogler at the Cinodrome' is really worth a watch (along with the rest of his channel): https://www.youtube.com/watch?v=Fjc6wQ-ih7s",
+          "url": "https://news.ycombinator.com/item?id=51144304"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/Fjc6wQ-ih7s/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "vsZs9ONwcJE",
+      "title": "11 Times Humanity Won in 2026",
+      "channel": "ColdFusion",
+      "channel_id": "UC4QZ_LsYcvcq7qOsOhpAX4A",
+      "published_at": "2026-12-31T14:49:39Z",
+      "duration_seconds": 946,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 277807,
+      "like_count": 5984,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798806729,
+      "last": 1798806729,
+      "quotes": [
+        {
+          "author": "lain98",
+          "text": "Times Humanity Won in 2026 [video]",
+          "url": "https://news.ycombinator.com/item?id=51146070"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/vsZs9ONwcJE/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true,
+      "local_thumb": "/media/thumbs/vsZs9ONwcJE.jpg"
+    },
+    {
+      "id": "IYYdsfUMPR8",
+      "title": "Age of Empires II DE – Montezuma #1 Reign of Blood | Hard | No Commentary",
+      "channel": "Gameplay Guy",
+      "channel_id": "UC-P-IpfBCyI4krET45Xx5UQ",
+      "published_at": "2026-04-03T18:30:34Z",
+      "duration_seconds": 4216,
+      "default_audio_language": null,
+      "default_language": "en",
+      "view_count": 53,
+      "like_count": 2,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798812056,
+      "last": 1798812056,
+      "quotes": [
+        {
+          "author": "fakedang",
+          "text": "Not for the Aztecs apparently. https://youtu.be/IYYdsfUMPR8?t=163",
+          "url": "https://news.ycombinator.com/item?id=51146873"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/IYYdsfUMPR8/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "ZZvhUdVDU0k",
+      "title": "The Amazing Science Inside this Simple Switch",
+      "channel": "CuriousInventor",
+      "channel_id": "UCOGrxFj_j7PZRQM63OFCwmA",
+      "published_at": "2026-12-16T15:07:51Z",
+      "duration_seconds": 2915,
+      "default_audio_language": "en",
+      "default_language": "en",
+      "view_count": 3597,
+      "like_count": 37,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798825954,
+      "last": 1798825954,
+      "quotes": [
+        {
+          "author": "scott_ci",
+          "text": "This video is the result of almost 3 years of research into this little well pump switch I found in my house. Trying to understand and explain this turned into quite the obsession. I found this switch when my well pump stopped working. These switches are found in almost every home on a well, and rely solely on a mechanical mechanism to reliably turn on and o",
+          "url": "https://news.ycombinator.com/item?id=51149583"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/ZZvhUdVDU0k/maxresdefault.jpg",
+      "thumb_kind": "maxresdefault",
+      "thumb_verified": true
+    },
+    {
+      "id": "W_n1Gz6V7yY",
+      "title": "Advent of μarchitecture Day 22: How do we know all this?",
+      "channel": "Matt Godbolt",
+      "channel_id": "UCC3kVzi4cWpLl16KmzsEtiQ",
+      "published_at": "2026-12-22T12:00:00Z",
+      "duration_seconds": 903,
+      "default_audio_language": "en-GB",
+      "default_language": "en-GB",
+      "view_count": 9008,
+      "like_count": 255,
+      "recommenders": 1,
+      "months": 1,
+      "span_days": 0,
+      "first": 1798831647,
+      "last": 1798831647,
+      "quotes": [
+        {
+          "author": "petterroea",
+          "text": "The exact details are unknown but there's a lot you can learn through experimentation. Matt (the author) talks about it in an episode of his 2026 Christmas calendar [1], where he made an episode a day on out of order execution in modern processors. [1]: https://youtu.be/W_n1Gz6V7yY",
+          "url": "https://news.ycombinator.com/item?id=51150980"
+        }
+      ],
+      "classic_speech": false,
+      "thumb": "https://i.ytimg.com/vi/W_n1Gz6V7yY/maxresdefault.jpg",
       "thumb_kind": "maxresdefault",
       "thumb_verified": true
     }
